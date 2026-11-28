@@ -3375,3 +3375,4 @@
 {"start_utc": "2026-11-28T22:56:40Z", "start_epoch": 1795906600, "playlist_time": "17:56", "artist": "Dovid Pearlman", "title": "Modim", "raw": "17:56\tDovid Pearlman\tModim", "logged_utc": "2026-11-28T22:57:03Z"}
 {"start_utc": "2026-11-28T22:59:57Z", "start_epoch": 1795906797, "playlist_time": "18:00", "artist": "", "title": "Childrens Hour", "raw": "18:00\tChildrens Hour", "logged_utc": "2026-11-28T23:00:02Z"}
 {"start_utc": "2026-11-28T23:01:16Z", "start_epoch": 1795906876, "playlist_time": null, "artist": "18:01\tLev Tahor", "title": "Chaverim", "raw": "4\tChaverim", "logged_utc": "2026-11-28T23:02:03Z"}
+{"start_utc": "2026-11-28T23:05:04Z", "start_epoch": 1795907104, "playlist_time": "18:05", "artist": "The Lipa Experience", "title": "Oy Chanukah", "raw": "18:05\tThe Lipa Experience\tOy Chanukah", "logged_utc": "2026-11-28T23:06:03Z"}
