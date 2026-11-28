@@ -3333,3 +3333,4 @@
 {"start_utc": "2026-11-28T19:50:46Z", "start_epoch": 1795895446, "playlist_time": "14:50", "artist": "Yeshiva Boys Choir Chanukah", "title": "chanukah", "raw": "14:50\tYeshiva Boys Choir Chanukah \tchanukah", "logged_utc": "2026-11-28T19:51:03Z"}
 {"start_utc": "2026-11-28T19:55:30Z", "start_epoch": 1795895730, "playlist_time": null, "artist": "14:55\tV'Havienu", "title": "Sameach", "raw": "2\tSameach", "logged_utc": "2026-11-28T19:56:02Z"}
 {"start_utc": "2026-11-28T19:59:47Z", "start_epoch": 1795895987, "playlist_time": "14:59", "artist": "Yehudah and Friends", "title": "Kol Yisroel Chaverim", "raw": "14:59\tYehudah and Friends\tKol Yisroel Chaverim", "logged_utc": "2026-11-28T20:00:02Z"}
+{"start_utc": "2026-11-28T20:06:37Z", "start_epoch": 1795896397, "playlist_time": null, "artist": "15:06\tLanzbom", "title": "Shiru Lo", "raw": "Butterfly\tShiru Lo", "logged_utc": "2026-11-28T20:07:02Z"}
