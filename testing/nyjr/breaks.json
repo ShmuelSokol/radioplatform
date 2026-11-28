@@ -6378,5 +6378,27 @@
   "block_names": "CANDLES AT 4:15",
   "items": "CANDLES AT 4:15 | CANDLES AT 4:15 | CANDLES AT 4:15 | CANDLES AT 4:15",
   "next_item": "Meydad Tasa - Mizrach Medley"
+ },
+ {
+  "start_utc": "2026-11-28T22:45:01Z",
+  "start_et": "2026-11-28 17:45:01",
+  "hour_et": "2026-11-28 17:00",
+  "spots": 1,
+  "total_seconds": 112,
+  "spot_seconds": "112",
+  "block_names": "Kol B'Ramah Sponsors",
+  "items": "Kol B'Ramah Sponsors",
+  "next_item": "Rechnitz 2018 - Yonim Weber"
+ },
+ {
+  "start_utc": "2026-11-28T22:59:57Z",
+  "start_et": "2026-11-28 17:59:57",
+  "hour_et": "2026-11-28 17:00",
+  "spots": 1,
+  "total_seconds": 79,
+  "spot_seconds": "79",
+  "block_names": "Childrens Hour",
+  "items": "Childrens Hour",
+  "next_item": "18:01\tLev Tahor - Chaverim"
  }
 ]
