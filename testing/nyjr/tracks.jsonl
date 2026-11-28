@@ -3360,3 +3360,4 @@
 {"start_utc": "2026-11-28T21:48:06Z", "start_epoch": 1795902486, "playlist_time": "16:48", "artist": "BENNY CHANUKAH", "title": "Dreidel Karahod", "raw": "16:48\tBENNY CHANUKAH\tDreidel Karahod", "logged_utc": "2026-11-28T21:49:03Z"}
 {"start_utc": "2026-11-28T21:56:32Z", "start_epoch": 1795902992, "playlist_time": "16:56", "artist": "Dovid Gabay  Eretz Yisroel", "title": "Eretz Yisroel.", "raw": "16:56\tDovid Gabay  Eretz Yisroel\tEretz Yisroel.", "logged_utc": "2026-11-28T21:57:02Z"}
 {"start_utc": "2026-11-28T22:00:13Z", "start_epoch": 1795903213, "playlist_time": null, "artist": "17:00\tRubashkin Unity Song", "title": "Unity Song", "raw": "MBD +\tUnity Song", "logged_utc": "2026-11-28T22:01:03Z"}
+{"start_utc": "2026-11-28T22:05:58Z", "start_epoch": 1795903558, "playlist_time": "17:06", "artist": "Tefilat Haderech", "title": "Pa'monim", "raw": "17:06\tTefilat Haderech\tPa'monim", "logged_utc": "2026-11-28T22:06:02Z"}
