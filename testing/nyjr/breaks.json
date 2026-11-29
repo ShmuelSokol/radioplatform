@@ -6697,5 +6697,27 @@
   "block_names": "Weather Sponsors",
   "items": "Weather Sponsors",
   "next_item": "The Rebbe's Nigun  Williger - V'Yizku Lirot Banim"
+ },
+ {
+  "start_utc": "2026-11-29T13:31:17Z",
+  "start_et": "2026-11-29 08:31:17",
+  "hour_et": "2026-11-29 08:00",
+  "spots": 4,
+  "total_seconds": 235,
+  "spot_seconds": "55 54 60 66",
+  "block_names": "Sponsors",
+  "items": "Sponsors | Sponsors | Sponsors | Sponsors",
+  "next_item": "Ezkero - Al Zois"
+ },
+ {
+  "start_utc": "2026-11-29T13:59:59Z",
+  "start_et": "2026-11-29 08:59:59",
+  "hour_et": "2026-11-29 08:00",
+  "spots": 3,
+  "total_seconds": 151,
+  "spot_seconds": "66 81 4",
+  "block_names": "Weather Sponsors",
+  "items": "Weather Sponsors | Weather Sponsors | Weather Sponsors",
+  "next_item": "Pliskin R. Zeleg - 98 FromSelfish to Unselfish"
  }
 ]
