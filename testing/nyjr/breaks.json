@@ -6499,5 +6499,38 @@
   "block_names": "Mesivta D'Rakia | Kol B'Ramah Sponsors",
   "items": "Mesivta D'Rakia | Kol B'Ramah Sponsors | Kol B'Ramah Sponsors | Kol B'Ramah Sponsors | Mesivta D'Rakia | Mesivta D'Rakia | Mesivta D'Rakia",
   "next_item": "Glatstein R. Daniel - VAYEISHEV CHANUKAH  YOSEF BEIT YOSEF"
+ },
+ {
+  "start_utc": "2026-11-29T05:18:04Z",
+  "start_et": "2026-11-29 00:18:04",
+  "hour_et": "2026-11-29 00:00",
+  "spots": 3,
+  "total_seconds": 192,
+  "spot_seconds": "101 31 60",
+  "block_names": "Mesivta D'Rakia | Kol B'Ramah Sponsors",
+  "items": "Mesivta D'Rakia | Kol B'Ramah Sponsors | Kol B'Ramah Sponsors",
+  "next_item": "Shlomo Old Stories - Rizhner"
+ },
+ {
+  "start_utc": "2026-11-29T05:50:12Z",
+  "start_et": "2026-11-29 00:50:12",
+  "hour_et": "2026-11-29 00:00",
+  "spots": 1,
+  "total_seconds": 30,
+  "spot_seconds": "30",
+  "block_names": "107.9  Kol  B'Ramah  Lakewood",
+  "items": "107.9  Kol  B'Ramah  Lakewood",
+  "next_item": "Benny Friedman   Light - Al Yishalel"
+ },
+ {
+  "start_utc": "2026-11-29T06:03:23Z",
+  "start_et": "2026-11-29 01:03:23",
+  "hour_et": "2026-11-29 01:00",
+  "spots": 1,
+  "total_seconds": 29,
+  "spot_seconds": "29",
+  "block_names": "Tikun Chatzos",
+  "items": "Tikun Chatzos",
+  "next_item": "1:03\tLand of Your Soul - Al Naharos Bavel"
  }
 ]
