@@ -6455,5 +6455,38 @@
   "block_names": "Mesivta D'Rakia",
   "items": "Mesivta D'Rakia | Mesivta D'Rakia | Mesivta D'Rakia",
   "next_item": "21:03\tMiracles 2\tHope In Their Hearts - Instrumental"
+ },
+ {
+  "start_utc": "2026-11-29T02:35:23Z",
+  "start_et": "2026-11-28 21:35:23",
+  "hour_et": "2026-11-28 21:00",
+  "spots": 2,
+  "total_seconds": 120,
+  "spot_seconds": "62 58",
+  "block_names": "Kol B'Ramah Sponsors",
+  "items": "Kol B'Ramah Sponsors | Kol B'Ramah Sponsors",
+  "next_item": "Chanukah - Yevonim Pirchei London"
+ },
+ {
+  "start_utc": "2026-11-29T02:47:09Z",
+  "start_et": "2026-11-28 21:47:09",
+  "hour_et": "2026-11-28 21:00",
+  "spots": 1,
+  "total_seconds": 61,
+  "spot_seconds": "61",
+  "block_names": "Kol B'Ramah Sponsors",
+  "items": "Kol B'Ramah Sponsors",
+  "next_item": "21:48\tShabbas - Friday Morning part 1"
+ },
+ {
+  "start_utc": "2026-11-29T02:59:57Z",
+  "start_et": "2026-11-28 21:59:57",
+  "hour_et": "2026-11-28 21:00",
+  "spots": 2,
+  "total_seconds": 145,
+  "spot_seconds": "78 67",
+  "block_names": "Mesivta D'Rakia",
+  "items": "Mesivta D'Rakia | Mesivta D'Rakia",
+  "next_item": "22:02\tWEINBERGER INTRO 718 - Intro"
  }
 ]
