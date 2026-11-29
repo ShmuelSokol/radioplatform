@@ -6730,5 +6730,38 @@
   "block_names": "Weather Sponsors",
   "items": "Weather Sponsors",
   "next_item": "Glatstein R. Daniel - CHANUKAH  Great Name in the World"
+ },
+ {
+  "start_utc": "2026-11-29T14:07:35Z",
+  "start_et": "2026-11-29 09:07:35",
+  "hour_et": "2026-11-29 09:00",
+  "spots": 2,
+  "total_seconds": 85,
+  "spot_seconds": "56 29",
+  "block_names": "Weather Sponsors",
+  "items": "Weather Sponsors | Weather Sponsors",
+  "next_item": "Yehudah Green  Neshameleh - Shema Koleinu"
+ },
+ {
+  "start_utc": "2026-11-29T14:32:38Z",
+  "start_et": "2026-11-29 09:32:38",
+  "hour_et": "2026-11-29 09:00",
+  "spots": 4,
+  "total_seconds": 211,
+  "spot_seconds": "55 38 59 59",
+  "block_names": "Kol B'Ramah Sponsors",
+  "items": "Kol B'Ramah Sponsors | Kol B'Ramah Sponsors | Kol B'Ramah Sponsors | Kol B'Ramah Sponsors",
+  "next_item": "Red Green - VeAl Hakol"
+ },
+ {
+  "start_utc": "2026-11-29T15:01:40Z",
+  "start_et": "2026-11-29 10:01:40",
+  "hour_et": "2026-11-29 10:00",
+  "spots": 3,
+  "total_seconds": 147,
+  "spot_seconds": "66 17 64",
+  "block_names": "Weather Sponsors",
+  "items": "Weather Sponsors | Weather Sponsors | Weather Sponsors",
+  "next_item": "DR DAVE INTRO - HOW BITACHON WORKS"
  }
 ]
