@@ -3390,3 +3390,4 @@
 {"start_utc": "2026-11-28T23:58:30Z", "start_epoch": 1795910310, "playlist_time": "18:58", "artist": "Oneg", "title": "dror yikrah", "raw": "18:58\tOneg\tdror yikrah", "logged_utc": "2026-11-28T23:59:02Z"}
 {"start_utc": "2026-11-29T00:04:09Z", "start_epoch": 1795910649, "playlist_time": "19:04", "artist": "", "title": "Krias Shema Al HaMitah", "raw": "19:04\tKrias Shema Al HaMitah", "logged_utc": "2026-11-29T00:05:03Z"}
 {"start_utc": "2026-11-29T00:05:36Z", "start_epoch": 1795910736, "playlist_time": "19:05", "artist": "Chanukah Coming to Life", "title": "1st hour", "raw": "19:05\tChanukah Coming to Life\t1st hour", "logged_utc": "2026-11-29T00:06:03Z"}
+{"start_utc": "2026-11-29T01:06:33Z", "start_epoch": 1795914393, "playlist_time": "20:06", "artist": "Chanukah Coming to Life", "title": "2nd hour  16 min", "raw": "20:06\tChanukah Coming to Life\t2nd hour  16 min", "logged_utc": "2026-11-29T01:07:03Z"}
