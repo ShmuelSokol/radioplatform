@@ -450,6 +450,21 @@ class SchedulerEngine:
                 except Exception:
                     logger.warning("Skipping sponsorships past quiet time failed for station %s", station_id, exc_info=True)
                     await _safe_rollback(db)
+                # Timed items long past their time never air (the day's backlog after
+                # a database outage, 2026-11-29): services/stale_timed.py
+                from app.services.stale_timed import skip_stale_timed
+                try:
+                    station = await db.get(Station, station_id)
+                    async with advance_lock(station_id):
+                        closed = await skip_stale_timed(db, station)
+                        if closed:
+                            await db.commit()
+                    if closed and settings.engine_drives(station_id):
+                        from app.services import playout_engine
+                        await playout_engine.forget_closed_timed(db, station_id, closed)
+                except Exception:
+                    logger.warning("Closing stale timed items failed for station %s", station_id, exc_info=True)
+                    await _safe_rollback(db)
                 station = await db.get(Station, station_id)
                 if settings.engine_drives(station.id):
                     # The playout engine owns the clock for this station: it asks for the

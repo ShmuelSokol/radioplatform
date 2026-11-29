@@ -281,7 +281,7 @@ Timing on the server stream:
 
 `backend/tests/test_engine_backend.py` recorded these as strict xfail tests; all pass now:
 
-- **Missed hand-over**: a hard item whose 45 s window was missed (restart, slow pass, created late) still goes to the timed lane and airs at once while it is at most `MISSED_HAND_OVER_SECONDS` (5 min) late; never during a blackout (silence excepted), never one the engine already holds in its music lane. Later than that, `pick_next` plays it next: it now takes every due timed item first, hard as well as soft (the browser rule), not by queue position.
+- **Missed hand-over**: a hard item whose 45 s window was missed (restart, slow pass, created late) still goes to the timed lane and airs at once while it is at most `MISSED_HAND_OVER_SECONDS` (5 min) late; never during a blackout (silence excepted), never one the engine already holds in its music lane. Later than that, `pick_next` plays it next: it now takes every due timed item first, hard as well as soft (the browser rule), not by queue position. Since 2026-11-29 that holds only up to 5 min late: see "After an outage: stale timed items never air" below.
 - **Never delivered**: a hard item whose time passed while every `/timed` failed raises "Timed item did not reach the playout engine" (once per item).
 - **Watchdog**: `_alert` treats `last_alert` 0 as "never" (it compared with `time.monotonic()`, so no alert for 30 min after the host booted); silence counts from the first tick until the engine first calls; no "not responding" while the item on air has not reached its end (the engine calls only between items). Past the end the overrun alert covers it.
 - **Blackout silence in the timed lane**: at blackout end the silences still waiting there are closed and sent to the engine's new `/timed_drop` (proto 2 engines only) (`radio.liq` skips a dropped id the moment it would start), before `/flush` + `/skip`.
@@ -520,3 +520,16 @@ Why the station simulator missed it: its fake engine starts every item the momen
 ## Nightly updates must not restart the engines (2026-11-26)
 
 Main lost three songs at 1:01-1:05 AM ET on 2026-11-26 (and two on 11-25 at 1:49 and 1:53): unattended-upgrades installed library updates, and its needrestart step restarted `icecast2`. `kbr-engine@` has `Requires=icecast2`, so systemd restarted every engine, about 20 s of silence each, and the engine came back on the next queue entry. `setup.sh` (and `infra/local/setup-box.sh`) now write `/etc/needrestart/conf.d/kbr-no-auto-restart.conf`, which keeps needrestart off icecast2, every `kbr-*` unit and nginx. Updates still install; the engines take new libraries at the next setup run or a planned reboot (automatic reboot is off). A song that ends early with no `/skip` or `/flush` in the engine log: look for "Shutdown signal received" in the journal first.
+
+## After an outage: stale timed items never air (2026-11-29)
+
+Sun 2026-11-29 the database stopped answering from 9:47 AM to 3:32 PM ET. Both engines kept to emergency music, as they should, but on the return `pick_next` step 1 handed out every overdue timed item at once: for about 2 minutes Main aired its 10 AM to 3 PM time checks, weather, IDs and sponsorships back to back (Jerusalem its 5 to 10 PM). The PC stopped it by marking Main's 32 entries skipped.
+
+`services/stale_timed.py` now closes timed items that are past saving, on every scheduler pass (both players, before the engine tick), and both picks (`pick_next`, `queue._pick_next_pending`) pass over them in the meantime (read only, no UPDATE in the pick path):
+
+- hard: more than 5 min late (the timed lane's own `MISSED_HAND_OVER_SECONDS`);
+- soft (sponsorship breaks): more than 10 min late, unless still waiting behind the item that was on air when it came due (a shiur or story) and that item ended at most 5 min ago; never more than 3 h;
+- never while its own break airs (an item of the same `preempt_at` started in the last 30 min: a 6-minute hour block);
+- never operator items (`manual`, `request`, `loop`), `shabbos_end`, `live`, resume entries, blackout silence, or anything during a live show.
+
+`ad_slot` plays become `cancelled` (so the planner does not put them back), the rest `skipped`; program-block entries are never re-expanded for past times. Not in the play log, so the sponsor portal counts each as a missed play. Three or more at once raise one `playback_gap` alert. Simulator test: `tests/test_station_sim_outage.py` (Main loses its backend 10:02 to 13:32; without the fix it fails with the 10:15 sponsorship airing at 13:32).

@@ -254,6 +254,7 @@ radioplatform/
 | emergency_alerts.py | The emergency override: sends an alert to each station (engine `/alert`, or WS `emergency_alert` to browser players), takes the engine's start/end reports into the log, drops hard items due during it, alert + ntfy on each (see `wiki/emergency-alerts.md`) |
 | eas_tones.py | Finds EAS attention signal and SAME bursts in a recording, so a staff upload with them is refused |
 | job_progress.py | How far a long audio edit (Smart Enhance, Remove All Found Silence) has got: FFmpeg `-progress` on temp files, kept in memory per progress id for `GET /assets/progress/{id}` and the item page's progress bar (`components/audio/EditProgressBar.tsx`) |
+| stale_timed.py | After an outage: timed items past saving (hard >5 min, soft >10 min late) are closed each pass instead of airing back to back; sponsorships become missed plays (see `wiki/streaming-architecture.md`) |
 | playout_engine.py | Link to the playout engine: hands it the next track, records what really went on air, sends Next/flush/timed commands (see `wiki/streaming-architecture.md`) |
 
 ## Frontend Details
