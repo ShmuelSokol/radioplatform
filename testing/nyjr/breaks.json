@@ -7076,11 +7076,44 @@
   "start_utc": "2026-11-29T22:05:41Z",
   "start_et": "2026-11-29 17:05:41",
   "hour_et": "2026-11-29 17:00",
-  "spots": 2,
-  "total_seconds": null,
-  "spot_seconds": "18 ?",
+  "spots": 4,
+  "total_seconds": 184,
+  "spot_seconds": "18 82 39 45",
   "block_names": "Weather Schedule Sponsors",
-  "items": "Weather Schedule Sponsors | Weather Schedule Sponsors",
-  "next_item": ""
+  "items": "Weather Schedule Sponsors | Weather Schedule Sponsors | Weather Schedule Sponsors | Weather Schedule Sponsors",
+  "next_item": "Glatstein R. Daniel - CHANUKAH  Spans 2 Months"
+ },
+ {
+  "start_utc": "2026-11-29T22:11:06Z",
+  "start_et": "2026-11-29 17:11:06",
+  "hour_et": "2026-11-29 17:00",
+  "spots": 1,
+  "total_seconds": 54,
+  "spot_seconds": "54",
+  "block_names": "Weather Schedule Sponsors",
+  "items": "Weather Schedule Sponsors",
+  "next_item": "Shapiro Mordechai - Ein Od Milvado"
+ },
+ {
+  "start_utc": "2026-11-29T22:34:19Z",
+  "start_et": "2026-11-29 17:34:19",
+  "hour_et": "2026-11-29 17:00",
+  "spots": 2,
+  "total_seconds": 140,
+  "spot_seconds": "57 83",
+  "block_names": "Kol B'Ramah Sponsors",
+  "items": "Kol B'Ramah Sponsors | Kol B'Ramah Sponsors",
+  "next_item": "Shulem Lemmer - Samcheini"
+ },
+ {
+  "start_utc": "2026-11-29T22:59:57Z",
+  "start_et": "2026-11-29 17:59:57",
+  "hour_et": "2026-11-29 17:00",
+  "spots": 4,
+  "total_seconds": 265,
+  "spot_seconds": "66 56 113 30",
+  "block_names": "Childrens Hour",
+  "items": "Childrens Hour | Childrens Hour | Childrens Hour | Childrens Hour",
+  "next_item": "Reb Alter  Chanukah - Dreidel 3"
  }
 ]
