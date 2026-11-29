@@ -6807,5 +6807,38 @@
   "block_names": "Weather Sponsors",
   "items": "Weather Sponsors | Weather Sponsors | Weather Sponsors",
   "next_item": "Ask Rabbi Leff  Kosher - Bugs Bodek"
+ },
+ {
+  "start_utc": "2026-11-29T16:07:41Z",
+  "start_et": "2026-11-29 11:07:41",
+  "hour_et": "2026-11-29 11:00",
+  "spots": 2,
+  "total_seconds": 73,
+  "spot_seconds": "19 54",
+  "block_names": "Weather Sponsors",
+  "items": "Weather Sponsors | Weather Sponsors",
+  "next_item": "Micha Gammerman - Guedoila Torah"
+ },
+ {
+  "start_utc": "2026-11-29T16:31:59Z",
+  "start_et": "2026-11-29 11:31:59",
+  "hour_et": "2026-11-29 11:00",
+  "spots": 2,
+  "total_seconds": 119,
+  "spot_seconds": "72 47",
+  "block_names": "Kol B'Ramah Sponsors",
+  "items": "Kol B'Ramah Sponsors | Kol B'Ramah Sponsors",
+  "next_item": "Eli Marcus - Keili Machzik"
+ },
+ {
+  "start_utc": "2026-11-29T17:01:20Z",
+  "start_et": "2026-11-29 12:01:20",
+  "hour_et": "2026-11-29 12:00",
+  "spots": 4,
+  "total_seconds": 169,
+  "spot_seconds": "76 26 63 4",
+  "block_names": "Weather Schedule Sponsors",
+  "items": "Weather Schedule Sponsors | Weather Schedule Sponsors | Weather Schedule Sponsors | Weather Schedule Sponsors",
+  "next_item": "Pliskin My Father My King - 59 Why R U Doing That"
  }
 ]
