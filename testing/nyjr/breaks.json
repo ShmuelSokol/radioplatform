@@ -6400,5 +6400,27 @@
   "block_names": "Childrens Hour",
   "items": "Childrens Hour",
   "next_item": "18:01\tLev Tahor - Chaverim"
+ },
+ {
+  "start_utc": "2026-11-28T23:30:46Z",
+  "start_et": "2026-11-28 18:30:46",
+  "hour_et": "2026-11-28 18:00",
+  "spots": 1,
+  "total_seconds": 62,
+  "spot_seconds": "62",
+  "block_names": "Kol B'Ramah Sponsors",
+  "items": "Kol B'Ramah Sponsors",
+  "next_item": "Ezkero - Yehi."
+ },
+ {
+  "start_utc": "2026-11-29T00:04:09Z",
+  "start_et": "2026-11-28 19:04:09",
+  "hour_et": "2026-11-28 19:00",
+  "spots": 1,
+  "total_seconds": 87,
+  "spot_seconds": "87",
+  "block_names": "Krias Shema Al HaMitah",
+  "items": "Krias Shema Al HaMitah",
+  "next_item": "Chanukah Coming to Life - 1st hour"
  }
 ]
