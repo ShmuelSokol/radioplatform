@@ -6851,5 +6851,49 @@
   "block_names": "Weather Schedule Sponsors",
   "items": "Weather Schedule Sponsors",
   "next_item": "Glatstein R. Daniel - VAYEISHEV   HEI ADDED TO YOSEF"
+ },
+ {
+  "start_utc": "2026-11-29T17:08:00Z",
+  "start_et": "2026-11-29 12:08:00",
+  "hour_et": "2026-11-29 12:00",
+  "spots": 1,
+  "total_seconds": 85,
+  "spot_seconds": "85",
+  "block_names": "Weather Schedule Sponsors",
+  "items": "Weather Schedule Sponsors",
+  "next_item": "12:09\tV'Havienu - Shomer Yisroel"
+ },
+ {
+  "start_utc": "2026-11-29T17:32:17Z",
+  "start_et": "2026-11-29 12:32:17",
+  "hour_et": "2026-11-29 12:00",
+  "spots": 3,
+  "total_seconds": 176,
+  "spot_seconds": "56 62 58",
+  "block_names": "Kol B'Ramah Sponsors",
+  "items": "Kol B'Ramah Sponsors | Kol B'Ramah Sponsors | Kol B'Ramah Sponsors",
+  "next_item": "BENNY FRIEDMAN - HOLD ON TIGHT"
+ },
+ {
+  "start_utc": "2026-11-29T17:59:58Z",
+  "start_et": "2026-11-29 12:59:58",
+  "hour_et": "2026-11-29 12:00",
+  "spots": 3,
+  "total_seconds": 143,
+  "spot_seconds": "66 62 15",
+  "block_names": "Weather Schedule Sponsors",
+  "items": "Weather Schedule Sponsors | Weather Schedule Sponsors | Weather Schedule Sponsors",
+  "next_item": "Rabbi Leff Fund - 518 323 0376    ID 64848"
+ },
+ {
+  "start_utc": "2026-11-29T18:04:00Z",
+  "start_et": "2026-11-29 13:04:00",
+  "hour_et": "2026-11-29 13:00",
+  "spots": 1,
+  "total_seconds": 30,
+  "spot_seconds": "30",
+  "block_names": "Weather Schedule Sponsors",
+  "items": "Weather Schedule Sponsors",
+  "next_item": "Glatstein R. Daniel - VAYEISHEV   REUVEN'S DILEMA"
  }
 ]
