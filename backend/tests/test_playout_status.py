@@ -89,3 +89,18 @@ async def test_status_says_when_the_stream_carries_a_live_show(client, engine_st
     await playout_engine.handle_hello(station.id, 5)
     s = (await client.get("/api/v1/playout-status")).json()["stations"][str(station.id)]
     assert s["engine_proto"] == 5 and s["live_on_stream"] is True
+
+
+@pytest.mark.asyncio
+async def test_emergency_music_is_shown(client, engine_station, monkeypatch):
+    """2026-11-29: both stations played emergency music for 6 h; the outside watch reads
+    on_emergency from here."""
+    station, _ = engine_station
+    _engine_says(monkeypatch, {"ok": True, "entry_id": None, "title": "Emergency song"})
+    monkeypatch.setattr(playout_engine.get_state(station.id), "on_emergency", True)
+    s = (await client.get("/api/v1/playout-status")).json()["stations"][str(station.id)]
+    assert s["on_emergency"] is True
+    playout_status._cache.clear()
+    monkeypatch.setattr(playout_engine.get_state(station.id), "on_emergency", False)
+    s = (await client.get("/api/v1/playout-status")).json()["stations"][str(station.id)]
+    assert s["on_emergency"] is False

@@ -55,12 +55,20 @@ The two indexes are built in the background after start (`CONCURRENT_INDEXES`). 
 Air watch runs inside the backend, so it cannot report the backend itself being down; the
 PC's `kbr_247_watch.py` misses whatever happens while the PC is off, asleep or at the
 login screen. `.github/workflows/outside-watch.yml` is the backstop: every 5 minutes
-(GitHub may run it a few minutes late) `.github/scripts/outside_watch.py` checks
-`/health` and, for each station `/playout-status` lists as `mode: "server"`, that the
-engine answers and its stream (`stream.kbrlive.com/live-<id>`) sends audio. A failure is
+(GitHub may run it a few minutes late) `.github/scripts/outside_watch.py` checks the
+website (`kbrlive.com`), `/health` (SELECT 1 on the database: 503 or a timeout means the
+backend or database is down), the station list (a real read through the backend's
+pool), `/playout-status`, that no engine station is on emergency music
+(`/playout-status` `on_emergency`, the engine's last start report had no queue entry),
+and, for each station listed as `mode: "server"`, that the engine answers and its stream
+(`stream.kbrlive.com/live-<id>`) sends audio. Each failure is its own line. A failure is
 rechecked 30 s later. State lives in an open issue titled "Outside watch: the station is
 failing a check": opened with an ntfy push, a comment + push at most every 30 minutes
 while failing, closed with one "OK again" push. It does not check silence (blackouts are
-silent on purpose). The ntfy topic is the repo Actions secret `NTFY_TOPIC`; without it the
-issue still opens but nothing is pushed. The run stays green on a failure so GitHub does
-not email every 5 minutes.
+silent on purpose), and a browser-player station (All Day Stories) only through the
+backend checks. The ntfy topic is the repo Actions secret `NTFY_TOPIC`; without it the
+issue still opens but nothing is pushed. A run that pushes is red (exit 1, at most twice
+an hour); every failing run also writes `::error` annotations. Before 2026-11-30 every
+run stayed green: on 2026-11-29 (database down 9:47 AM to 3:32 PM ET, emergency music on
+both stations) the watch opened issue 513 and pushed at 9:46 AM and every 30 min, but the
+Actions list read as passing. Tests: `backend/tests/test_outside_watch.py`.
