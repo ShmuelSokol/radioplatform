@@ -7032,11 +7032,11 @@
   "start_utc": "2026-11-29T21:04:26Z",
   "start_et": "2026-11-29 16:04:26",
   "hour_et": "2026-11-29 16:00",
-  "spots": 1,
-  "total_seconds": null,
-  "spot_seconds": "?",
+  "spots": 3,
+  "total_seconds": 140,
+  "spot_seconds": "72 33 35",
   "block_names": "Weather Schedule Sponsors",
-  "items": "Weather Schedule Sponsors",
-  "next_item": ""
+  "items": "Weather Schedule Sponsors | Weather Schedule Sponsors | Weather Schedule Sponsors",
+  "next_item": "Glatstein R. Daniel - CHANUKAH  Chanukah Party R A Miller"
  }
 ]
