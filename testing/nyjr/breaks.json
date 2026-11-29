@@ -6895,5 +6895,49 @@
   "block_names": "Weather Schedule Sponsors",
   "items": "Weather Schedule Sponsors",
   "next_item": "Glatstein R. Daniel - VAYEISHEV   REUVEN'S DILEMA"
+ },
+ {
+  "start_utc": "2026-11-29T18:07:46Z",
+  "start_et": "2026-11-29 13:07:46",
+  "hour_et": "2026-11-29 13:00",
+  "spots": 1,
+  "total_seconds": 54,
+  "spot_seconds": "54",
+  "block_names": "Weather Schedule Sponsors",
+  "items": "Weather Schedule Sponsors",
+  "next_item": "Fried  This Way and That - Lo Ovo"
+ },
+ {
+  "start_utc": "2026-11-29T18:31:10Z",
+  "start_et": "2026-11-29 13:31:10",
+  "hour_et": "2026-11-29 13:00",
+  "spots": 1,
+  "total_seconds": 52,
+  "spot_seconds": "52",
+  "block_names": "Kol B'Ramah Sponsors",
+  "items": "Kol B'Ramah Sponsors",
+  "next_item": "RAV YERACHMIEL. MILLSTEIN - PARNOSSA K'HALACHA 8"
+ },
+ {
+  "start_utc": "2026-11-29T18:32:53Z",
+  "start_et": "2026-11-29 13:32:53",
+  "hour_et": "2026-11-29 13:00",
+  "spots": 2,
+  "total_seconds": 94,
+  "spot_seconds": "30 64",
+  "block_names": "Kol B'Ramah Sponsors",
+  "items": "Kol B'Ramah Sponsors | Kol B'Ramah Sponsors",
+  "next_item": "YBC Chanukah - Chasoif"
+ },
+ {
+  "start_utc": "2026-11-29T19:03:53Z",
+  "start_et": "2026-11-29 14:03:53",
+  "hour_et": "2026-11-29 14:00",
+  "spots": 3,
+  "total_seconds": null,
+  "spot_seconds": "11 54 ?",
+  "block_names": "Weather Schedule Sponsors",
+  "items": "Weather Schedule Sponsors | Weather Schedule Sponsors | Weather Schedule Sponsors",
+  "next_item": ""
  }
 ]
