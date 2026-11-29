@@ -81,6 +81,27 @@ def talk_tier(b: "Break", quiet: "list[tuple[datetime, datetime]] | None") -> in
     return 2 if b.timing_mode == "soft" else 1
 
 
+# Station setting: how many sponsorships a hard break may hold when it pauses a shiur
+# (Shmuel 2026-11-29: yes to one sponsorship in Main's 9 PM time-check pause of the
+# Daf Yomi). 0, the default, keeps every break inside a shiur free of sponsorships.
+PAUSE_ROOM_KEY = "sponsorships_in_shiur_pause"
+
+
+def pause_room(station) -> int:
+    try:
+        return max(0, int((station.automation_config or {}).get(PAUSE_ROOM_KEY) or 0))
+    except (TypeError, ValueError):
+        return 0
+
+
+def may_seat(b: "Break", quiet, used: int, room_in_pause: int) -> bool:
+    """May one more sponsorship go into break `b`, which holds `used` already? Outside
+    a shiur, yes; in a hard break that pauses one, up to the station's pause room;
+    never in a soft break inside one."""
+    tier = talk_tier(b, quiet)
+    return tier == 0 or (tier == 1 and used < room_in_pause)
+
+
 # Talk windows read before a block rebuild deleted the queued shiurim it is about
 # to queue again (see program_block_service.reconcile_block_entries).
 TALKS_BEFORE_REBUILD: ContextVar[list[tuple[datetime, datetime]] | None] = ContextVar(
@@ -260,6 +281,7 @@ def plan_spots(
     breaks: list[Break] | None = None,
     durations: dict[str, float] | None = None,
     quiet: list[tuple[datetime, datetime]] | None = None,
+    room_in_pause: int = 0,
 ) -> tuple[list[Placement], list[Unplaced]]:
     """Assign each schedule's plays to clock slots, spread evenly through each daypart.
 
@@ -482,9 +504,12 @@ def plan_spots(
                         # Never inside a shiur, and never one sponsor twice within 20
                         # minutes (Shmuel 2026-11-18): a play with no other room is left
                         # out rather than break either rule
+                        # (a hard break that pauses a shiur takes the station's
+                        # sponsorships_in_shiur_pause, and only when no other is as empty)
                         open_ = [
                             ib for ib in open_
-                            if not talk_tier(ib[1], quiet) and not next_to_own(ib[1], sched)
+                            if may_seat(ib[1], quiet, ib[1].capacity - room[ib[1].local], room_in_pause)
+                            and not next_to_own(ib[1], sched)
                         ]
                         chosen = min(
                             open_,
@@ -493,6 +518,7 @@ def plan_spots(
                                 # sponsor's own play counts one more, so one sponsor is not
                                 # heard back to back while another break is about as empty
                                 ib[1].capacity - room[ib[1].local] + next_to_own(ib[1], sched),
+                                talk_tier(ib[1], quiet) > 0,
                                 near_own(ib[1], sched, plays),  # same sponsor too close
                                 id(sched) in holding.get(ib[1].local, ()),
                                 (ib[0] - idx) % n,  # nearest after its aim
@@ -1074,10 +1100,11 @@ async def plan_for_station(
         breaks,
         durations,
         quiet,
+        pause_room(station),
     )
     if breaks:
         aired = await aired_today(db, station, tz, now, schedules)
-        placements = settle_today(placements, breaks, blackouts, tz, now, aired, quiet)
+        placements = settle_today(placements, breaks, blackouts, tz, now, aired, quiet, pause_room(station))
     # A part of the day that is already over cannot be fixed; leave it out.
     unplaced = [u for u in unplaced if not daypart_over(u, tz, now)]
     return placements, unplaced
@@ -1187,6 +1214,7 @@ def settle_today(
     now: datetime,
     aired: dict[str, list[datetime]],
     quiet: list[tuple[datetime, datetime]] | None = None,
+    room_in_pause: int = 0,
 ) -> list[Placement]:
     """Fit today's plan to what has already aired.
 
@@ -1270,7 +1298,8 @@ def settle_today(
             # never inside a shiur, never within 20 minutes of the sponsor's own play
             pool = [
                 b for b in pool
-                if not talk_tier(b, quiet) and not any(abs(b.local - t) < NEIGHBOUR for t in others)
+                if may_seat(b, quiet, held.get(b.local, 0), room_in_pause)
+                and not any(abs(b.local - t) < NEIGHBOUR for t in others)
             ]
             if not pool:
                 continue

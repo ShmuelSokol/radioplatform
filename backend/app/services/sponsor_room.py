@@ -30,6 +30,7 @@ from app.services.spot_schedule_service import (
     load_sponsor_blackouts,
     plan_for_station,
     station_tz,
+    pause_room,
     talk_tier,
     talk_windows,
 )
@@ -101,6 +102,7 @@ async def slot_room(db: AsyncSession, station: Station, days: int = 7, now: date
 
     breaks = await load_breaks(db, station, start, end)
     mode = "blocks" if breaks else "clock"
+    room_in_pause = pause_room(station)
     if breaks:
         quiet = list(await talk_windows(db, station, tz, now)) + list(
             await block_talk_windows(db, station, start, end)
@@ -109,9 +111,11 @@ async def slot_room(db: AsyncSession, station: Station, days: int = 7, now: date
             cell = cells.get((br.local.date(), slot_of(br.local.hour)))
             if cell is None or br.capacity <= 0 or dark(br.local):
                 continue
-            if talk_tier(br, quiet) != 0:
+            tier = talk_tier(br, quiet)
+            if tier == 2:
                 continue
-            cell.room += br.capacity
+            # a hard break pausing a shiur holds only the station's pause room
+            cell.room += br.capacity if tier == 0 else min(br.capacity, room_in_pause)
     else:
         minutes = (station.automation_config or {}).get("ad_slot_minutes") or DEFAULT_SLOT_MINUTES
         for (day, key), cell in cells.items():

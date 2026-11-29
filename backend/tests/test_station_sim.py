@@ -315,3 +315,34 @@ async def test_nothing_from_erev_shabbos_airs_on_motzei_shabbos(tmp_path, statio
     for check in ("Shabbos/Yom Tov: silence from candle lighting to 72 min after shekia", SPOKEN_CUT):
         assert result.checks_run[check] >= 1, check
         assert not result.failed(check), _failing(result, check)
+
+
+@pytest.mark.asyncio
+@pytest.mark.parametrize("room", [1, 0])
+async def test_one_sponsorship_in_the_time_check_pause_of_the_daf(tmp_path, room):
+    """Shmuel 2026-11-29: yes to one sponsorship in the pause the 9 PM time check makes in
+    Main's Daf Yomi (`sponsorships_in_shiur_pause: 1`). The Daf is moved to 8:35 so the
+    9:00 hourly break (hard, with sponsor places) pauses it: one sponsorship airs there,
+    no more, none in the soft breaks inside it, and the Daf carries on after it."""
+    from tests.sim.stations import DAF_BLOCK, MAIN
+
+    _, result = await simulate(
+        EXPORT, datetime(2026, 11, 18, 20, 25, tzinfo=NY), 1.2, ["main"], tmp_path, quiet_pass=12.0,
+        overrides={MAIN: {"sponsorships_in_shiur_pause": room}},
+        blocks={DAF_BLOCK[MAIN]: {"is_active": True, "days_of_week": "0,1,2,3,4,5,6", "times": "20:35"}},
+    )
+    print(result.report())
+    rows = [r for r in result.rows if r.station == MAIN]
+    cut = next(i for i, r in enumerate(rows) if r.kind == "daf_yomi" and r.cut)
+    back = next(i for i in range(cut + 1, len(rows)) if rows[i].asset_id == rows[cut].asset_id)
+    resumed_at = datetime.fromtimestamp(rows[back].start, NY)
+    assert resumed_at.hour == 21 and resumed_at.minute < 5, str(rows[back])
+    in_pause = [r for r in rows[cut + 1:back] if r.is_sponsorship]
+    assert len(in_pause) == room, [str(r) for r in rows[cut + 1:back]]  # 0: none, as before
+    daf_end = rows[back].end
+    inside = [r for r in rows if r.is_sponsorship and rows[cut].start < r.start < daf_end and r not in in_pause]
+    assert not inside, [str(r) for r in inside]
+    for check in ("no sponsorship inside a shiur or story", "paused shiur: one resume per pause, no audio lost or repeated",
+                  "no dead air or emergency music", "time check at :00 and :30 within 1 s",
+                  "same sponsor never twice within 20 min"):
+        assert not result.failed(check), _failing(result, check)

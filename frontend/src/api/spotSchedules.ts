@@ -46,6 +46,8 @@ export interface TimingDefaults {
   sponsor_quiet_end?: string;
   // Sponsorships stop this many minutes before Shabbos and Yom Tov (0 = right up to it)
   sponsors_stop_before_blackout_minutes?: number;
+  // Sponsorships a time check's pause of a shiur may hold (0 = none inside a shiur)
+  sponsorships_in_shiur_pause?: number;
 }
 
 export interface SpotSchedule {
