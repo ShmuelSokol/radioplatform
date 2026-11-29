@@ -6422,5 +6422,38 @@
   "block_names": "Krias Shema Al HaMitah",
   "items": "Krias Shema Al HaMitah",
   "next_item": "Chanukah Coming to Life - 1st hour"
+ },
+ {
+  "start_utc": "2026-11-29T01:20:40Z",
+  "start_et": "2026-11-28 20:20:40",
+  "hour_et": "2026-11-28 20:00",
+  "spots": 6,
+  "total_seconds": 301,
+  "spot_seconds": "30 54 76 78 34 29",
+  "block_names": "Krias Shema Al HaMitah | More Stories for Kids | Kol B'Ramah Sponsors | Weather Schedule Sponsors",
+  "items": "Krias Shema Al HaMitah | More Stories for Kids | Kol B'Ramah Sponsors | Weather Schedule Sponsors | Weather Schedule Sponsors | Weather Schedule Sponsors",
+  "next_item": "Ohad   Oh ! - Gdola Shira"
+ },
+ {
+  "start_utc": "2026-11-29T01:30:46Z",
+  "start_et": "2026-11-28 20:30:46",
+  "hour_et": "2026-11-28 20:00",
+  "spots": 5,
+  "total_seconds": 263,
+  "spot_seconds": "30 94 54 25 60",
+  "block_names": "Kol B'Ramah Sponsors",
+  "items": "Kol B'Ramah Sponsors | Kol B'Ramah Sponsors | Kol B'Ramah Sponsors | Kol B'Ramah Sponsors | Kol B'Ramah Sponsors",
+  "next_item": "Fried - Nu Nu Nu"
+ },
+ {
+  "start_utc": "2026-11-29T01:59:57Z",
+  "start_et": "2026-11-28 20:59:57",
+  "hour_et": "2026-11-28 20:00",
+  "spots": 3,
+  "total_seconds": 181,
+  "spot_seconds": "79 72 30",
+  "block_names": "Mesivta D'Rakia",
+  "items": "Mesivta D'Rakia | Mesivta D'Rakia | Mesivta D'Rakia",
+  "next_item": "21:03\tMiracles 2\tHope In Their Hearts - Instrumental"
  }
 ]
