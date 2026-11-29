@@ -6653,5 +6653,49 @@
   "block_names": "Weather Sponsors",
   "items": "Weather Sponsors | Weather Sponsors",
   "next_item": "Sruly Bornstein - Arachin 12"
+ },
+ {
+  "start_utc": "2026-11-29T12:44:31Z",
+  "start_et": "2026-11-29 07:44:31",
+  "hour_et": "2026-11-29 07:00",
+  "spots": 2,
+  "total_seconds": 79,
+  "spot_seconds": "71 8",
+  "block_names": "Weather Sponsors",
+  "items": "Weather Sponsors | Weather Sponsors",
+  "next_item": "Kosman R. Mishna - Eruvin 5b"
+ },
+ {
+  "start_utc": "2026-11-29T12:52:58Z",
+  "start_et": "2026-11-29 07:52:58",
+  "hour_et": "2026-11-29 07:00",
+  "spots": 2,
+  "total_seconds": 41,
+  "spot_seconds": "12 29",
+  "block_names": "Weather Sponsors",
+  "items": "Weather Sponsors | Weather Sponsors",
+  "next_item": "Benny Kulanu Nelech - Bishvili."
+ },
+ {
+  "start_utc": "2026-11-29T12:59:59Z",
+  "start_et": "2026-11-29 07:59:59",
+  "hour_et": "2026-11-29 07:00",
+  "spots": 2,
+  "total_seconds": 146,
+  "spot_seconds": "69 77",
+  "block_names": "Weather Sponsors",
+  "items": "Weather Sponsors | Weather Sponsors",
+  "next_item": "Glatstein R. Daniel - CHANUKAH  Chanukah Party R A Miller"
+ },
+ {
+  "start_utc": "2026-11-29T13:04:00Z",
+  "start_et": "2026-11-29 08:04:00",
+  "hour_et": "2026-11-29 08:00",
+  "spots": 1,
+  "total_seconds": null,
+  "spot_seconds": "?",
+  "block_names": "Weather Sponsors",
+  "items": "Weather Sponsors",
+  "next_item": ""
  }
 ]
