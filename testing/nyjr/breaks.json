@@ -7005,5 +7005,38 @@
   "block_names": "Weather Schedule Sponsors",
   "items": "Weather Schedule Sponsors",
   "next_item": "Glatstein R. Daniel - CHANUKAH  Thanksgiving"
+ },
+ {
+  "start_utc": "2026-11-29T20:09:37Z",
+  "start_et": "2026-11-29 15:09:37",
+  "hour_et": "2026-11-29 15:00",
+  "spots": 1,
+  "total_seconds": 55,
+  "spot_seconds": "55",
+  "block_names": "Weather Schedule Sponsors",
+  "items": "Weather Schedule Sponsors",
+  "next_item": "Shwekey Live at Nokia - Mi Sheberach"
+ },
+ {
+  "start_utc": "2026-11-29T20:32:14Z",
+  "start_et": "2026-11-29 15:32:14",
+  "hour_et": "2026-11-29 15:00",
+  "spots": 3,
+  "total_seconds": 158,
+  "spot_seconds": "58 65 35",
+  "block_names": "Kol B'Ramah Sponsors",
+  "items": "Kol B'Ramah Sponsors | Kol B'Ramah Sponsors | Kol B'Ramah Sponsors",
+  "next_item": "Eitan Katz  Unplugged 3 - Chasdei Hashem"
+ },
+ {
+  "start_utc": "2026-11-29T21:04:26Z",
+  "start_et": "2026-11-29 16:04:26",
+  "hour_et": "2026-11-29 16:00",
+  "spots": 1,
+  "total_seconds": null,
+  "spot_seconds": "?",
+  "block_names": "Weather Schedule Sponsors",
+  "items": "Weather Schedule Sponsors",
+  "next_item": ""
  }
 ]
