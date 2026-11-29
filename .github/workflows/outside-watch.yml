@@ -1,8 +1,9 @@
 name: Outside watch
 
-# A backstop from outside every Kol B'ramah machine: backend health and the server
-# streams, every 5 minutes, ntfy on failure (once, then at most every 30 min) and once
-# on recovery. State is an open issue; see .github/scripts/outside_watch.py.
+# A backstop from outside every Kol B'ramah machine: website, backend and database
+# health, the station list, playout status, emergency music and the server streams,
+# every 5 minutes, ntfy on failure (once, then at most every 30 min) and once on
+# recovery. State is an open issue; see .github/scripts/outside_watch.py.
 on:
   schedule:
     - cron: "*/5 * * * *"
@@ -28,6 +29,8 @@ jobs:
         env:
           NTFY_TOPIC: ${{ secrets.NTFY_TOPIC }}
           GITHUB_TOKEN: ${{ github.token }}
-        # A failing station is reported by the push and the issue; the run itself
-        # stays green so GitHub does not email a failed-run notice every 5 minutes
-        run: python3 .github/scripts/outside_watch.py || true
+        # The script exits 1 only on a run that pushed (the first failure, then at most
+        # every 30 min), so that run is red without a failed-run email every 5 minutes.
+        # While failing, every run also writes an error annotation, so no run reads as
+        # all well (2026-11-29: 6 h of outage, every run green).
+        run: python3 .github/scripts/outside_watch.py

@@ -59,6 +59,9 @@ async def station_status(db: AsyncSession, station_id: str, engine=_UNASKED) -> 
         # a live show, so listener pages play the stream then instead of their own feed
         "engine_proto": playout_engine.get_state(station_id).engine_proto,
         "live_on_stream": playout_engine.get_state(station_id).engine_proto >= playout_engine.ENGINE_PROTO_LIVE_AUDIO,
+        # The engine's last start report was its emergency music (no queue entry): the
+        # outside watch alerts on it (2026-11-29: 6 h of emergency music went unflagged)
+        "on_emergency": playout_engine.get_state(station_id).on_emergency,
     }
     if station_id in settings.relay_station_ids:
         # A local FM box: what its relay last said about itself (None = not heard from)
