@@ -116,6 +116,26 @@ export default function BreakSettings({ stationId }: { stationId: string }) {
         />
         minutes before Shabbos and Yom Tov
       </label>
+      <label className="flex items-center gap-2">
+        Up to
+        <input
+          type="number"
+          min={0}
+          max={5}
+          defaultValue={timing.sponsorships_in_shiur_pause ?? 0}
+          key={`sp-${timing.sponsorships_in_shiur_pause}`}
+          disabled={busy}
+          onBlur={(e) => {
+            const count = Math.max(0, Math.min(5, Math.round(Number(e.target.value) || 0)));
+            if (count !== (timing.sponsorships_in_shiur_pause ?? 0)) {
+              save.mutate({ ...timing, sponsorships_in_shiur_pause: count });
+            }
+          }}
+          data-testid="sponsorships-in-shiur-pause"
+          className="w-16 px-2 py-1 border rounded-lg"
+        />
+        sponsorships when the time check pauses a shiur (0 = none)
+      </label>
       {save.isError && <p className="w-full text-red-700" role="alert">That change was not saved. Try again in a moment.</p>}
       {!mayChange && <p className="w-full text-xs text-gray-600">Only managers can change these.</p>}
     </div>

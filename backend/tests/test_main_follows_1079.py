@@ -93,10 +93,15 @@ async def test_station_setting_reaches_the_planner_and_the_api(
     # an older page that does not send them keeps them
     r = await client.put(url, json=base, headers=auth_headers)
     assert r.json()["sponsor_quiet_end"] == "06:00" and r.json()["sponsors_stop_before_blackout_minutes"] == 45
+    r = await client.put(url, json={**base, "sponsorships_in_shiur_pause": 1}, headers=auth_headers)
+    assert r.json()["sponsorships_in_shiur_pause"] == 1 and r.json()["sponsor_quiet_start"] == "00:35"
+    r = await client.put(url, json=base, headers=auth_headers)
+    assert r.json()["sponsorships_in_shiur_pause"] == 1
     for bad in ({"sponsor_quiet_start": "00:35", "sponsor_quiet_end": ""},
                 {"sponsor_quiet_start": "25:00", "sponsor_quiet_end": "06:00"},
                 {"sponsor_quiet_start": "06:00", "sponsor_quiet_end": "06:00"},
-                {"sponsors_stop_before_blackout_minutes": -5}):
+                {"sponsors_stop_before_blackout_minutes": -5},
+                {"sponsorships_in_shiur_pause": 9}):
         r = await client.put(url, json={**base, **bad}, headers=auth_headers)
         assert r.status_code == 422, bad
 
@@ -109,7 +114,7 @@ async def test_station_setting_reaches_the_planner_and_the_api(
 
     # clearing both
     r = await client.put(url, json={**base, "sponsor_quiet_start": "", "sponsor_quiet_end": "",
-                                    "sponsors_stop_before_blackout_minutes": 0}, headers=auth_headers)
+                                    "sponsors_stop_before_blackout_minutes": 0, "sponsorships_in_shiur_pause": 0}, headers=auth_headers)
     assert r.json()["sponsor_quiet_start"] == "" and r.json()["sponsors_stop_before_blackout_minutes"] == 0
     await db_session.refresh(station)
     found = await load_sponsor_blackouts(db_session, station, now, now + timedelta(days=3))

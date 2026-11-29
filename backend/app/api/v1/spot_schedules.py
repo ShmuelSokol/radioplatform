@@ -314,6 +314,8 @@ class TimingDefaults(BaseModel):
     sponsor_quiet_end: str | None = Field(None, pattern=r"^$|^([01]?\d|2[0-4]):[0-5]\d$")
     # Sponsorships stop this many minutes before Shabbos / Yom Tov (0 = right up to it)
     sponsors_stop_before_blackout_minutes: int | None = Field(None, ge=0, le=180)
+    # Sponsorships a time check's pause of a shiur may hold (0 = none inside a shiur)
+    sponsorships_in_shiur_pause: int | None = Field(None, ge=0, le=5)
 
 
 def _timing_out(config: dict | None) -> dict:
@@ -327,6 +329,7 @@ def _timing_out(config: dict | None) -> dict:
         "sponsors_stop_before_blackout_minutes": int(
             config.get("sponsors_stop_before_blackout_minutes") or 0
         ),
+        "sponsorships_in_shiur_pause": int(config.get("sponsorships_in_shiur_pause") or 0),
     }
 
 
@@ -372,6 +375,11 @@ async def set_timing_defaults(
             config["sponsors_stop_before_blackout_minutes"] = data.sponsors_stop_before_blackout_minutes
         else:
             config.pop("sponsors_stop_before_blackout_minutes", None)
+    if data.sponsorships_in_shiur_pause is not None:
+        if data.sponsorships_in_shiur_pause:
+            config["sponsorships_in_shiur_pause"] = data.sponsorships_in_shiur_pause
+        else:
+            config.pop("sponsorships_in_shiur_pause", None)
     station.automation_config = config
     await db.flush()
     await _retime_announcements(db, station)

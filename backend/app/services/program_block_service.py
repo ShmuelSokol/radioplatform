@@ -586,9 +586,12 @@ class _SponsorGuard:
     minute later; on Main 2026-11-18 a new 8:45 occurrence took two sponsorships
     that were still queued at 9:00, during a pause of the Daf Yomi."""
 
-    def __init__(self, talks, near):
+    def __init__(self, talks, near, room_in_pause: int = 0):
         self.talks = talks  # UTC windows
         self.near = near  # asset id -> UTC times
+        # sponsorships a hard break pausing a shiur may hold (spot_schedule_service.pause_room)
+        self.room_in_pause = room_in_pause
+        self.in_pause: dict[datetime, int] = {}
 
     @classmethod
     async def load(cls, db: AsyncSession, station, now: datetime) -> "_SponsorGuard":
@@ -619,18 +622,31 @@ class _SponsorGuard:
         for asset_id, start in played.all():
             if start is not None:
                 near.setdefault(str(asset_id), []).append(as_utc(start))
-        return cls([(as_utc(a), as_utc(b)) for a, b in talks], near)
+        from app.services.spot_schedule_service import pause_room
 
-    def allows(self, asset_id, at: datetime) -> bool:
-        from app.services.spot_schedule_service import NEIGHBOUR, TALK_TAIL
+        return cls([(as_utc(a), as_utc(b)) for a, b in talks], near, pause_room(station))
+
+    def _inside_talk(self, at: datetime) -> bool:
+        from app.services.spot_schedule_service import TALK_TAIL
+
+        return any(start < at < end - TALK_TAIL for start, end in self.talks)
+
+    def allows(self, asset_id, at: datetime, timing_mode: str = "soft") -> bool:
+        from app.services.spot_schedule_service import NEIGHBOUR
 
         at = as_utc(at)
-        if any(start < at < end - TALK_TAIL for start, end in self.talks):
-            return False
+        if self._inside_talk(at):
+            # A hard break pauses the shiur; the station may allow a sponsorship or two
+            # there (Main's 9 PM Daf Yomi pause, Shmuel 2026-11-29). A soft one never.
+            if timing_mode != "hard" or self.in_pause.get(at, 0) >= self.room_in_pause:
+                return False
         return not any(abs(at - t) < NEIGHBOUR for t in self.near.get(str(asset_id), ()))
 
     def took(self, asset_id, at: datetime) -> None:
-        self.near.setdefault(str(asset_id), []).append(as_utc(at))
+        at = as_utc(at)
+        self.near.setdefault(str(asset_id), []).append(at)
+        if self._inside_talk(at):
+            self.in_pause[at] = self.in_pause.get(at, 0) + 1
 
 
 # A block holding a recording longer than this is a programme (a shiur): no ID after it
@@ -746,7 +762,7 @@ async def _reconcile_blocks(
         for item in occurrence.items:
             if item.asset_id is None:
                 continue
-            if item.kind == "sponsor" and not guard.allows(item.asset_id, at):
+            if item.kind == "sponsor" and not guard.allows(item.asset_id, at, occurrence.block.timing_mode):
                 continue
             max_pos += 1
             db.add(
