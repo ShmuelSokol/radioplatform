@@ -6565,5 +6565,38 @@
   "block_names": "Highest Frequncy",
   "items": "Highest Frequncy",
   "next_item": "Aslan Rav - Segulah   Hafkeid Alav"
+ },
+ {
+  "start_utc": "2026-11-29T08:34:17Z",
+  "start_et": "2026-11-29 03:34:17",
+  "hour_et": "2026-11-29 03:00",
+  "spots": 1,
+  "total_seconds": 14,
+  "spot_seconds": "14",
+  "block_names": "Night Mix ID",
+  "items": "Night Mix ID",
+  "next_item": "Greg Siegle - Hashkiveinu"
+ },
+ {
+  "start_utc": "2026-11-29T08:38:04Z",
+  "start_et": "2026-11-29 03:38:04",
+  "hour_et": "2026-11-29 03:00",
+  "spots": 1,
+  "total_seconds": 235,
+  "spot_seconds": "235",
+  "block_names": "Rain Forest",
+  "items": "Rain Forest",
+  "next_item": "Kakadu - Gagadju Life Force"
+ },
+ {
+  "start_utc": "2026-11-29T09:00:40Z",
+  "start_et": "2026-11-29 04:00:40",
+  "hour_et": "2026-11-29 04:00",
+  "spots": 1,
+  "total_seconds": 15,
+  "spot_seconds": "15",
+  "block_names": "Highest Frequncy",
+  "items": "Highest Frequncy",
+  "next_item": "4:00\tEyal Sela - Edom Mount Slow"
  }
 ]
