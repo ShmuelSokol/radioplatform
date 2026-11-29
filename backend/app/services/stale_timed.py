@@ -13,9 +13,11 @@ picks pass over them in the meantime:
 - A hard item more than HARD_STALE_SECONDS late (the timed lane's own window,
   playout_engine.MISSED_HAND_OVER_SECONDS). "The time is 10 AM" at 3:32 PM must never air.
 - A soft item (a sponsorship break that waits for the song) more than
-  SOFT_STALE_SECONDS late, unless it is still waiting behind the item that was on air
-  when it came due (a story or shiur; Stories lets sponsorships wait for the whole
-  story). Never more than SOFT_STALE_MAX late.
+  SOFT_STALE_SECONDS late.
+- Neither while it is still waiting behind the item that was on air when it came due
+  (a shiur or story, or the rest of one paused by a time check): soft breaks wait for
+  its end, and so do hard items on a station set to "wait" or "sponsorships wait for
+  talks". Never more than SOFT_STALE_MAX late.
 - Neither while its own break is airing. A group shares one time, and the last of a
   6-minute hour block starts 6 minutes after its time.
 
@@ -98,13 +100,24 @@ async def find_stale(db: AsyncSession, station_id, now: datetime | None = None, 
     )).scalars().all()
     airing = {_aware(t) for t in started}
 
+    # The item on air, or the one that just ended (the browser player marks it played
+    # just before it picks what follows)
     playing = (await db.execute(
         select(QueueEntry)
         .options(joinedload(QueueEntry.asset))
-        .where(QueueEntry.station_id == station_id, QueueEntry.status == "playing")
-        .order_by(QueueEntry.started_at.desc().nullslast())
+        .where(QueueEntry.station_id == station_id, QueueEntry.status.in_(["playing", "played"]),
+               QueueEntry.started_at.isnot(None))
+        .order_by(QueueEntry.started_at.desc())
         .limit(1)
     )).unique().scalar_one_or_none()
+    # A talk paused by a timed item comes back as a pending resume entry; what came due
+    # while it was on air waits for the rest of it (made when the pause began)
+    paused = (await db.execute(
+        select(QueueEntry.position, QueueEntry.created_at).where(
+            QueueEntry.station_id == station_id, QueueEntry.status == "pending",
+            QueueEntry.source.like(f"{RESUME_PREFIX}%"),
+        )
+    )).all()
     on_air_from = on_air_end = None
     if playing is not None and playing.started_at is not None:
         from app.models.queue_entry import aired_from
@@ -112,20 +125,29 @@ async def find_stale(db: AsyncSession, station_id, now: datetime | None = None, 
         on_air_from = _aware(aired_from(playing) if engine else playing.started_at)
         on_air_end = _aware(on_air_until(playing, engine))
 
+    def waits_behind_talk(e, at) -> bool:
+        """Still waiting, on purpose, behind the item that was on air when it came due:
+        a soft break waits for the end of the shiur, and a station set to "wait"
+        (long_items) or "sponsorships wait for talks" holds hard items for it too."""
+        if on_air_from is not None and on_air_end is not None \
+                and on_air_from <= at + WAITED_FOR_GRACE and on_air_end >= now - JUST_ENDED:
+            return True
+        return any(
+            pos is not None and e.position is not None and pos < e.position
+            and made is not None and _aware(made) >= at - WAITED_FOR_GRACE
+            for pos, made in paused
+        )
+
     stale = []
     for e in candidates:
         at = _aware(e.preempt_at)
         if at in airing:
             continue
         late = (now - at).total_seconds()
-        if not is_soft_timed(e):
-            stale.append(e)
+        if is_soft_timed(e) and late <= SOFT_STALE_SECONDS:
             continue
-        if late <= SOFT_STALE_SECONDS:
+        if late <= SOFT_STALE_MAX and waits_behind_talk(e, at):
             continue
-        if late <= SOFT_STALE_MAX and on_air_from is not None and on_air_end is not None \
-                and on_air_from <= at + WAITED_FOR_GRACE and on_air_end >= now - JUST_ENDED:
-            continue  # still waiting behind the story that was on when it came due
         stale.append(e)
     return stale
 

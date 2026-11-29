@@ -528,7 +528,8 @@ Sun 2026-11-29 the database stopped answering from 9:47 AM to 3:32 PM ET. Both e
 `services/stale_timed.py` now closes timed items that are past saving, on every scheduler pass (both players, before the engine tick), and both picks (`pick_next`, `queue._pick_next_pending`) pass over them in the meantime (read only, no UPDATE in the pick path):
 
 - hard: more than 5 min late (the timed lane's own `MISSED_HAND_OVER_SECONDS`);
-- soft (sponsorship breaks): more than 10 min late, unless still waiting behind the item that was on air when it came due (a shiur or story) and that item ended at most 5 min ago; never more than 3 h;
+- soft (sponsorship breaks): more than 10 min late;
+- neither while it still waits, on purpose, behind the item that was on air when it came due (a shiur or story on air or ended at most 5 min ago, or the pending rest of one a time check paused): soft breaks wait for the end, and so do hard items on a station set to "wait" or "sponsorships wait for talks"; never more than 3 h;
 - never while its own break airs (an item of the same `preempt_at` started in the last 30 min: a 6-minute hour block);
 - never operator items (`manual`, `request`, `loop`), `shabbos_end`, `live`, resume entries, blackout silence, or anything during a live show.
 
