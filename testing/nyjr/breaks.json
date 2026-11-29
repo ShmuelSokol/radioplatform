@@ -6488,5 +6488,16 @@
   "block_names": "Mesivta D'Rakia",
   "items": "Mesivta D'Rakia | Mesivta D'Rakia",
   "next_item": "22:02\tWEINBERGER INTRO 718 - Intro"
+ },
+ {
+  "start_utc": "2026-11-29T04:21:12Z",
+  "start_et": "2026-11-28 23:21:12",
+  "hour_et": "2026-11-28 23:00",
+  "spots": 7,
+  "total_seconds": 275,
+  "spot_seconds": "30 53 34 33 72 24 29",
+  "block_names": "Mesivta D'Rakia | Kol B'Ramah Sponsors",
+  "items": "Mesivta D'Rakia | Kol B'Ramah Sponsors | Kol B'Ramah Sponsors | Kol B'Ramah Sponsors | Mesivta D'Rakia | Mesivta D'Rakia | Mesivta D'Rakia",
+  "next_item": "Glatstein R. Daniel - VAYEISHEV CHANUKAH  YOSEF BEIT YOSEF"
  }
 ]
