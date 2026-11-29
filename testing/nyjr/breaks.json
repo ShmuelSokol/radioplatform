@@ -6939,5 +6939,60 @@
   "block_names": "Weather Schedule Sponsors",
   "items": "Weather Schedule Sponsors | Weather Schedule Sponsors | Weather Schedule Sponsors | Weather Schedule Sponsors",
   "next_item": "Glatstein R. Daniel - CHANUKAH  24 25 R Y Emden"
+ },
+ {
+  "start_utc": "2026-11-29T19:11:24Z",
+  "start_et": "2026-11-29 14:11:24",
+  "hour_et": "2026-11-29 14:00",
+  "spots": 1,
+  "total_seconds": 84,
+  "spot_seconds": "84",
+  "block_names": "Weather Schedule Sponsors",
+  "items": "Weather Schedule Sponsors",
+  "next_item": "14:12\tRechnitz\tHinei Hinei - Benny Friedman"
+ },
+ {
+  "start_utc": "2026-11-29T19:19:58Z",
+  "start_et": "2026-11-29 14:19:58",
+  "hour_et": "2026-11-29 14:00",
+  "spots": 1,
+  "total_seconds": 57,
+  "spot_seconds": "57",
+  "block_names": "Kol B'Ramah Sponsors",
+  "items": "Kol B'Ramah Sponsors",
+  "next_item": "MICHA GAMMERMAN - CHANUKAH MEDLEY"
+ },
+ {
+  "start_utc": "2026-11-29T19:29:58Z",
+  "start_et": "2026-11-29 14:29:58",
+  "hour_et": "2026-11-29 14:00",
+  "spots": 1,
+  "total_seconds": 66,
+  "spot_seconds": "66",
+  "block_names": "Kol B'Ramah Sponsors",
+  "items": "Kol B'Ramah Sponsors",
+  "next_item": "Yingerlach - Eich Glibedt"
+ },
+ {
+  "start_utc": "2026-11-29T19:38:58Z",
+  "start_et": "2026-11-29 14:38:58",
+  "hour_et": "2026-11-29 14:00",
+  "spots": 1,
+  "total_seconds": 62,
+  "spot_seconds": "62",
+  "block_names": "Kol B'Ramah Sponsors",
+  "items": "Kol B'Ramah Sponsors",
+  "next_item": "Yehudah Green  Neshameleh - Kel Shomreinu"
+ },
+ {
+  "start_utc": "2026-11-29T20:00:17Z",
+  "start_et": "2026-11-29 15:00:17",
+  "hour_et": "2026-11-29 15:00",
+  "spots": 3,
+  "total_seconds": 134,
+  "spot_seconds": "66 53 15",
+  "block_names": "Weather Schedule Sponsors",
+  "items": "Weather Schedule Sponsors | Weather Schedule Sponsors | Weather Schedule Sponsors",
+  "next_item": "DR DAVE INTRO - HOW BITACHON WORKS"
  }
 ]
