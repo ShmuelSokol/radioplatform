@@ -6774,5 +6774,38 @@
   "block_names": "Weather Sponsors",
   "items": "Weather Sponsors",
   "next_item": "Glatstein R. Daniel - CHANUKAH  HIP"
+ },
+ {
+  "start_utc": "2026-11-29T15:11:19Z",
+  "start_et": "2026-11-29 10:11:19",
+  "hour_et": "2026-11-29 10:00",
+  "spots": 1,
+  "total_seconds": 55,
+  "spot_seconds": "55",
+  "block_names": "Weather Sponsors",
+  "items": "Weather Sponsors",
+  "next_item": "Simcha Friedman - Daven Mit A Niggun."
+ },
+ {
+  "start_utc": "2026-11-29T15:32:08Z",
+  "start_et": "2026-11-29 10:32:08",
+  "hour_et": "2026-11-29 10:00",
+  "spots": 3,
+  "total_seconds": 176,
+  "spot_seconds": "55 68 53",
+  "block_names": "Kol B'Ramah Sponsors",
+  "items": "Kol B'Ramah Sponsors | Kol B'Ramah Sponsors | Kol B'Ramah Sponsors",
+  "next_item": "Leiner   Home - MILIMALAH"
+ },
+ {
+  "start_utc": "2026-11-29T15:59:58Z",
+  "start_et": "2026-11-29 10:59:58",
+  "hour_et": "2026-11-29 10:00",
+  "spots": 3,
+  "total_seconds": 149,
+  "spot_seconds": "66 79 4",
+  "block_names": "Weather Sponsors",
+  "items": "Weather Sponsors | Weather Sponsors | Weather Sponsors",
+  "next_item": "Ask Rabbi Leff  Kosher - Bugs Bodek"
  }
 ]
