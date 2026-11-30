@@ -7665,5 +7665,49 @@
   "block_names": "Weather Schedule Sponsors",
   "items": "Weather Schedule Sponsors",
   "next_item": "Glatstein R. Daniel - CHANUKAH  Shabbos before R  Y Engel"
+ },
+ {
+  "start_utc": "2026-11-30T20:07:02Z",
+  "start_et": "2026-11-30 15:07:02",
+  "hour_et": "2026-11-30 15:00",
+  "spots": 1,
+  "total_seconds": 55,
+  "spot_seconds": "55",
+  "block_names": "Weather Schedule Sponsors",
+  "items": "Weather Schedule Sponsors",
+  "next_item": "Silberstein Tzvi  Simcha - Lo Ira"
+ },
+ {
+  "start_utc": "2026-11-30T20:32:52Z",
+  "start_et": "2026-11-30 15:32:52",
+  "hour_et": "2026-11-30 15:00",
+  "spots": 4,
+  "total_seconds": 177,
+  "spot_seconds": "53 31 58 35",
+  "block_names": "Kol B'Ramah Sponsors",
+  "items": "Kol B'Ramah Sponsors | Kol B'Ramah Sponsors | Kol B'Ramah Sponsors | Kol B'Ramah Sponsors",
+  "next_item": "Sruli Werdiger - Yehi Ratzon"
+ },
+ {
+  "start_utc": "2026-11-30T21:00:34Z",
+  "start_et": "2026-11-30 16:00:34",
+  "hour_et": "2026-11-30 16:00",
+  "spots": 3,
+  "total_seconds": 127,
+  "spot_seconds": "58 34 35",
+  "block_names": "Weather Schedule Sponsors",
+  "items": "Weather Schedule Sponsors | Weather Schedule Sponsors | Weather Schedule Sponsors",
+  "next_item": "Glatstein R. Daniel - VAYEISHEV   YIBUM"
+ },
+ {
+  "start_utc": "2026-11-30T21:03:39Z",
+  "start_et": "2026-11-30 16:03:39",
+  "hour_et": "2026-11-30 16:00",
+  "spots": 1,
+  "total_seconds": 55,
+  "spot_seconds": "55",
+  "block_names": "Weather Schedule Sponsors",
+  "items": "Weather Schedule Sponsors",
+  "next_item": "Sinai - Mai Dechuzi"
  }
 ]
