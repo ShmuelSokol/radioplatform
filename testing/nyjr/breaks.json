@@ -7154,10 +7154,32 @@
   "start_et": "2026-11-29 20:03:24",
   "hour_et": "2026-11-29 20:00",
   "spots": 6,
-  "total_seconds": null,
-  "spot_seconds": "11 32 53 72 47 ?",
+  "total_seconds": 245,
+  "spot_seconds": "11 32 53 72 47 30",
   "block_names": "More Stories for Kids | Kol B'Ramah Sponsors | Weather Schedule Sponsors",
   "items": "More Stories for Kids | Kol B'Ramah Sponsors | Kol B'Ramah Sponsors | Weather Schedule Sponsors | Weather Schedule Sponsors | Weather Schedule Sponsors",
-  "next_item": ""
+  "next_item": "Voice of the Stars - Al Hatorah  Dedi"
+ },
+ {
+  "start_utc": "2026-11-30T01:30:49Z",
+  "start_et": "2026-11-29 20:30:49",
+  "hour_et": "2026-11-29 20:00",
+  "spots": 5,
+  "total_seconds": 228,
+  "spot_seconds": "30 94 33 33 38",
+  "block_names": "Kol B'Ramah Sponsors",
+  "items": "Kol B'Ramah Sponsors | Kol B'Ramah Sponsors | Kol B'Ramah Sponsors | Kol B'Ramah Sponsors | Kol B'Ramah Sponsors",
+  "next_item": "GERSHON VEROBA MAN TO MAN - Lonely Man"
+ },
+ {
+  "start_utc": "2026-11-30T01:59:57Z",
+  "start_et": "2026-11-29 20:59:57",
+  "hour_et": "2026-11-29 20:00",
+  "spots": 3,
+  "total_seconds": 150,
+  "spot_seconds": "72 71 7",
+  "block_names": "Mesivta D'Rakia",
+  "items": "Mesivta D'Rakia | Mesivta D'Rakia | Mesivta D'Rakia",
+  "next_item": "Krohn R. Pesach - Inspire Kiruv Training Seminar 2008"
  }
 ]
