@@ -7258,5 +7258,27 @@
   "block_names": "Highest Frequncy",
   "items": "Highest Frequncy",
   "next_item": "Aslan Rav - Segulah   Hafkeid Alav"
+ },
+ {
+  "start_utc": "2026-11-30T08:38:22Z",
+  "start_et": "2026-11-30 03:38:22",
+  "hour_et": "2026-11-30 03:00",
+  "spots": 1,
+  "total_seconds": 14,
+  "spot_seconds": "14",
+  "block_names": "Night Mix ID",
+  "items": "Night Mix ID",
+  "next_item": "Rainbow - Swallowtail"
+ },
+ {
+  "start_utc": "2026-11-30T09:02:43Z",
+  "start_et": "2026-11-30 04:02:43",
+  "hour_et": "2026-11-30 04:00",
+  "spots": 1,
+  "total_seconds": 15,
+  "spot_seconds": "15",
+  "block_names": "Highest Frequncy",
+  "items": "Highest Frequncy",
+  "next_item": "Rainforest Magic - One Spirit"
  }
 ]
