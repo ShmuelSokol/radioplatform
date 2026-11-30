@@ -7368,5 +7368,27 @@
   "block_names": "Weather Sponsors",
   "items": "Weather Sponsors | Weather Sponsors",
   "next_item": "8:06\tMP - Zeh Lazeh"
+ },
+ {
+  "start_utc": "2026-11-30T13:30:32Z",
+  "start_et": "2026-11-30 08:30:32",
+  "hour_et": "2026-11-30 08:00",
+  "spots": 4,
+  "total_seconds": 236,
+  "spot_seconds": "41 54 78 63",
+  "block_names": "Sponsors",
+  "items": "Sponsors | Sponsors | Sponsors | Sponsors",
+  "next_item": "8:34\tFligman - Peeroi Olai"
+ },
+ {
+  "start_utc": "2026-11-30T13:59:59Z",
+  "start_et": "2026-11-30 08:59:59",
+  "hour_et": "2026-11-30 08:00",
+  "spots": 3,
+  "total_seconds": 137,
+  "spot_seconds": "69 64 4",
+  "block_names": "Weather Sponsors",
+  "items": "Weather Sponsors | Weather Sponsors | Weather Sponsors",
+  "next_item": "9:02\tUpgrades - 48  Joy"
  }
 ]
