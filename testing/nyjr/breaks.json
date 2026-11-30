@@ -7742,5 +7742,38 @@
   "block_names": "Weather Schedule Sponsors",
   "items": "Weather Schedule Sponsors | Weather Schedule Sponsors | Weather Schedule Sponsors",
   "next_item": "Glatstein R. Daniel - CHANUKAH  RH TILL CHANUKAH"
+ },
+ {
+  "start_utc": "2026-11-30T22:09:21Z",
+  "start_et": "2026-11-30 17:09:21",
+  "hour_et": "2026-11-30 17:00",
+  "spots": 1,
+  "total_seconds": 55,
+  "spot_seconds": "55",
+  "block_names": "Weather Schedule Sponsors",
+  "items": "Weather Schedule Sponsors",
+  "next_item": "Hooked on Chanukah - Hooked on Chanukah"
+ },
+ {
+  "start_utc": "2026-11-30T22:30:00Z",
+  "start_et": "2026-11-30 17:30:00",
+  "hour_et": "2026-11-30 17:00",
+  "spots": 3,
+  "total_seconds": 175,
+  "spot_seconds": "91 30 54",
+  "block_names": "Kol B'Ramah Sponsors",
+  "items": "Kol B'Ramah Sponsors | Kol B'Ramah Sponsors | Kol B'Ramah Sponsors",
+  "next_item": "17:32\tBENNY FRIEDMAN COMP\tBENNY COMP 13 - 18"
+ },
+ {
+  "start_utc": "2026-11-30T22:59:58Z",
+  "start_et": "2026-11-30 17:59:58",
+  "hour_et": "2026-11-30 17:00",
+  "spots": 4,
+  "total_seconds": 253,
+  "spot_seconds": "80 73 71 29",
+  "block_names": "Childrens Hour",
+  "items": "Childrens Hour | Childrens Hour | Childrens Hour | Childrens Hour",
+  "next_item": "Miraculous Menorah - 1 Miraculous Menorah"
  }
 ]
