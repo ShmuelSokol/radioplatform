@@ -7120,11 +7120,44 @@
   "start_utc": "2026-11-30T00:03:59Z",
   "start_et": "2026-11-29 19:03:59",
   "hour_et": "2026-11-29 19:00",
-  "spots": 2,
-  "total_seconds": null,
-  "spot_seconds": "66 ?",
+  "spots": 3,
+  "total_seconds": 140,
+  "spot_seconds": "66 63 11",
   "block_names": "Krias Shema Al HaMitah",
-  "items": "Krias Shema Al HaMitah | Krias Shema Al HaMitah",
+  "items": "Krias Shema Al HaMitah | Krias Shema Al HaMitah | Krias Shema Al HaMitah",
+  "next_item": "Cohen Rabbi Mordchai - Krias Shma al Hamitah"
+ },
+ {
+  "start_utc": "2026-11-30T00:13:24Z",
+  "start_et": "2026-11-29 19:13:24",
+  "hour_et": "2026-11-29 19:00",
+  "spots": 2,
+  "total_seconds": 104,
+  "spot_seconds": "39 65",
+  "block_names": "Krias Shema Al HaMitah | More Stories for Kids",
+  "items": "Krias Shema Al HaMitah | More Stories for Kids",
+  "next_item": "19:15\tOUR POWER\t1 - 5"
+ },
+ {
+  "start_utc": "2026-11-30T00:52:39Z",
+  "start_et": "2026-11-29 19:52:39",
+  "hour_et": "2026-11-29 19:00",
+  "spots": 2,
+  "total_seconds": 50,
+  "spot_seconds": "43 7",
+  "block_names": "More Stories for Kids",
+  "items": "More Stories for Kids | More Stories for Kids",
+  "next_item": "Kosman R. Mishna - Eruvin 3b"
+ },
+ {
+  "start_utc": "2026-11-30T01:03:24Z",
+  "start_et": "2026-11-29 20:03:24",
+  "hour_et": "2026-11-29 20:00",
+  "spots": 4,
+  "total_seconds": null,
+  "spot_seconds": "11 32 53 ?",
+  "block_names": "More Stories for Kids | Kol B'Ramah Sponsors | Weather Schedule Sponsors",
+  "items": "More Stories for Kids | Kol B'Ramah Sponsors | Kol B'Ramah Sponsors | Weather Schedule Sponsors",
   "next_item": ""
  }
 ]
