@@ -7561,10 +7561,21 @@
   "start_et": "2026-11-30 13:03:48",
   "hour_et": "2026-11-30 13:00",
   "spots": 1,
-  "total_seconds": null,
-  "spot_seconds": "?",
+  "total_seconds": 30,
+  "spot_seconds": "30",
   "block_names": "Weather Schedule Sponsors",
   "items": "Weather Schedule Sponsors",
-  "next_item": ""
+  "next_item": "13:04\tGlatstein R. Daniel\tCHANUKAH  24 - 25"
+ },
+ {
+  "start_utc": "2026-11-30T18:05:51Z",
+  "start_et": "2026-11-30 13:05:51",
+  "hour_et": "2026-11-30 13:00",
+  "spots": 1,
+  "total_seconds": 54,
+  "spot_seconds": "54",
+  "block_names": "Weather Schedule Sponsors",
+  "items": "Weather Schedule Sponsors",
+  "next_item": "13:06\tRechnitz\tElokei - Yoely Greenfeld"
  }
 ]
