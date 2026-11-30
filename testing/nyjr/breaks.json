@@ -7236,5 +7236,16 @@
   "block_names": "Highest Frequncy",
   "items": "Highest Frequncy",
   "next_item": "Shulem Lemmer - Kiddush Hashem"
+ },
+ {
+  "start_utc": "2026-11-30T07:33:46Z",
+  "start_et": "2026-11-30 02:33:46",
+  "hour_et": "2026-11-30 02:00",
+  "spots": 1,
+  "total_seconds": 14,
+  "spot_seconds": "14",
+  "block_names": "Night Mix ID",
+  "items": "Night Mix ID",
+  "next_item": "Shulem Lemmer - Kiddush Hashem"
  }
 ]
