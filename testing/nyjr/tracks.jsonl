@@ -3878,3 +3878,20 @@
 {"start_utc": "2026-11-30T13:05:33Z", "start_epoch": 1796043933, "playlist_time": "8:05", "artist": "", "title": "Weather Sponsors", "raw": "8:05\tWeather Sponsors", "logged_utc": "2026-11-30T13:06:02Z"}
 {"start_utc": "2026-11-30T13:06:27Z", "start_epoch": 1796043987, "playlist_time": "8:06", "artist": "", "title": "Weather Sponsors", "raw": "8:06\tWeather Sponsors", "logged_utc": "2026-11-30T13:07:02Z"}
 {"start_utc": "2026-11-30T13:06:57Z", "start_epoch": 1796044017, "playlist_time": null, "artist": "8:06\tMP", "title": "Zeh Lazeh", "raw": "3 Pruzansky\tZeh Lazeh", "logged_utc": "2026-11-30T13:07:02Z"}
+{"start_utc": "2026-11-30T13:12:03Z", "start_epoch": 1796044323, "playlist_time": "8:12", "artist": "Fried Avrohom  Kama Tov", "title": "Yerushalayim Sh'balev", "raw": "8:12\tFried Avrohom  Kama Tov\tYerushalayim Sh'balev", "logged_utc": "2026-11-30T13:13:02Z"}
+{"start_utc": "2026-11-30T13:15:46Z", "start_epoch": 1796044546, "playlist_time": null, "artist": "8:15\tGuitar Soulo", "title": "Ben Taymoh", "raw": "Singolda\tBen Taymoh", "logged_utc": "2026-11-30T13:16:03Z"}
+{"start_utc": "2026-11-30T13:20:28Z", "start_epoch": 1796044828, "playlist_time": "8:20", "artist": "Shalsheles Jr. 3", "title": "Al Hanisim", "raw": "8:20\tShalsheles Jr. 3\tAl Hanisim", "logged_utc": "2026-11-30T13:21:02Z"}
+{"start_utc": "2026-11-30T13:24:00Z", "start_epoch": 1796045040, "playlist_time": "8:24", "artist": "Chevra 3", "title": "Lemaan Achai", "raw": "8:24\tChevra 3\tLemaan Achai", "logged_utc": "2026-11-30T13:24:02Z"}
+{"start_utc": "2026-11-30T13:30:32Z", "start_epoch": 1796045432, "playlist_time": "8:30", "artist": "", "title": "Sponsors", "raw": "8:30\tSponsors", "logged_utc": "2026-11-30T13:31:02Z"}
+{"start_utc": "2026-11-30T13:31:13Z", "start_epoch": 1796045473, "playlist_time": "8:31", "artist": "", "title": "Sponsors", "raw": "8:31\tSponsors", "logged_utc": "2026-11-30T13:32:02Z"}
+{"start_utc": "2026-11-30T13:32:07Z", "start_epoch": 1796045527, "playlist_time": "8:32", "artist": "", "title": "Sponsors", "raw": "8:32\tSponsors", "logged_utc": "2026-11-30T13:33:02Z"}
+{"start_utc": "2026-11-30T13:33:25Z", "start_epoch": 1796045605, "playlist_time": "8:33", "artist": "", "title": "Sponsors", "raw": "8:33\tSponsors", "logged_utc": "2026-11-30T13:34:03Z"}
+{"start_utc": "2026-11-30T13:34:28Z", "start_epoch": 1796045668, "playlist_time": null, "artist": "8:34\tFligman", "title": "Peeroi Olai", "raw": "Hamechadesh\tPeeroi Olai", "logged_utc": "2026-11-30T13:35:03Z"}
+{"start_utc": "2026-11-30T13:42:31Z", "start_epoch": 1796046151, "playlist_time": "8:42", "artist": "Pruzcontrol", "title": "Aleinu", "raw": "8:42\tPruzcontrol\tAleinu", "logged_utc": "2026-11-30T13:43:02Z"}
+{"start_utc": "2026-11-30T13:47:59Z", "start_epoch": 1796046479, "playlist_time": "8:48", "artist": "Chanukah", "title": "V'Aher Kain Miami", "raw": "8:48\tChanukah\tV'Aher Kain Miami", "logged_utc": "2026-11-30T13:48:02Z"}
+{"start_utc": "2026-11-30T13:52:56Z", "start_epoch": 1796046776, "playlist_time": null, "artist": "8:52\tRechnitz\tMenagen", "title": "Shloime Daskal", "raw": "Shloime Daskal", "logged_utc": "2026-11-30T13:53:02Z"}
+{"start_utc": "2026-11-30T13:57:21Z", "start_epoch": 1796047041, "playlist_time": null, "artist": "8:57\tV'Havienu", "title": "Yevanim", "raw": "3\tYevanim", "logged_utc": "2026-11-30T13:58:02Z"}
+{"start_utc": "2026-11-30T13:59:59Z", "start_epoch": 1796047199, "playlist_time": "9:00", "artist": "", "title": "Weather Sponsors", "raw": "9:00\tWeather Sponsors", "logged_utc": "2026-11-30T14:00:02Z"}
+{"start_utc": "2026-11-30T14:01:08Z", "start_epoch": 1796047268, "playlist_time": "9:01", "artist": "", "title": "Weather Sponsors", "raw": "9:01\tWeather Sponsors", "logged_utc": "2026-11-30T14:02:02Z"}
+{"start_utc": "2026-11-30T14:02:12Z", "start_epoch": 1796047332, "playlist_time": "9:02", "artist": "", "title": "Weather Sponsors", "raw": "9:02\tWeather Sponsors", "logged_utc": "2026-11-30T14:03:03Z"}
+{"start_utc": "2026-11-30T14:02:16Z", "start_epoch": 1796047336, "playlist_time": null, "artist": "9:02\tUpgrades", "title": "48  Joy", "raw": "Rav Zelig Pliskin\t48  Joy", "logged_utc": "2026-11-30T14:03:03Z"}
