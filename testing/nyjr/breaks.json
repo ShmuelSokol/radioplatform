@@ -7323,6 +7323,17 @@
   "spot_seconds": "?",
   "block_names": "Weather Sponsors",
   "items": "Weather Sponsors",
-  "next_item": ""
+  "next_item": "KEMPEH NAFTOLI - Yachdav Nigun"
+ },
+ {
+  "start_utc": "2026-11-30T11:59:59Z",
+  "start_et": "2026-11-30 06:59:59",
+  "hour_et": "2026-11-30 06:00",
+  "spots": 1,
+  "total_seconds": 60,
+  "spot_seconds": "60",
+  "block_names": "Weather Sponsors",
+  "items": "Weather Sponsors",
+  "next_item": "Kosman R. Mishna - Eruvin 6a"
  }
 ]
