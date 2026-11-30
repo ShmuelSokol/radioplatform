@@ -3895,3 +3895,5 @@
 {"start_utc": "2026-11-30T14:01:08Z", "start_epoch": 1796047268, "playlist_time": "9:01", "artist": "", "title": "Weather Sponsors", "raw": "9:01\tWeather Sponsors", "logged_utc": "2026-11-30T14:02:02Z"}
 {"start_utc": "2026-11-30T14:02:12Z", "start_epoch": 1796047332, "playlist_time": "9:02", "artist": "", "title": "Weather Sponsors", "raw": "9:02\tWeather Sponsors", "logged_utc": "2026-11-30T14:03:03Z"}
 {"start_utc": "2026-11-30T14:02:16Z", "start_epoch": 1796047336, "playlist_time": null, "artist": "9:02\tUpgrades", "title": "48  Joy", "raw": "Rav Zelig Pliskin\t48  Joy", "logged_utc": "2026-11-30T14:03:03Z"}
+{"start_utc": "2026-11-30T14:05:13Z", "start_epoch": 1796047513, "playlist_time": "9:05", "artist": "", "title": "Weather Sponsors", "raw": "9:05\tWeather Sponsors", "logged_utc": "2026-11-30T14:06:03Z"}
+{"start_utc": "2026-11-30T14:05:18Z", "start_epoch": 1796047518, "playlist_time": "9:05", "artist": "Glatstein R. Daniel", "title": "CHANUKAH  24 25 R Y Emden", "raw": "9:05\tGlatstein R. Daniel\tCHANUKAH  24 25 R Y Emden", "logged_utc": "2026-11-30T14:06:03Z"}
