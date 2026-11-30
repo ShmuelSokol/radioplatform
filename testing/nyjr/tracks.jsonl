@@ -3875,3 +3875,6 @@
 {"start_utc": "2026-11-30T12:59:59Z", "start_epoch": 1796043599, "playlist_time": "8:00", "artist": "", "title": "Weather Sponsors", "raw": "8:00\tWeather Sponsors", "logged_utc": "2026-11-30T13:00:03Z"}
 {"start_utc": "2026-11-30T13:01:12Z", "start_epoch": 1796043672, "playlist_time": "8:01", "artist": "", "title": "Weather Sponsors", "raw": "8:01\tWeather Sponsors", "logged_utc": "2026-11-30T13:02:02Z"}
 {"start_utc": "2026-11-30T13:02:11Z", "start_epoch": 1796043731, "playlist_time": "8:02", "artist": "Glatstein R. Daniel", "title": "CHANUKAH  KI TAVO RH", "raw": "8:02\tGlatstein R. Daniel\tCHANUKAH  KI TAVO RH", "logged_utc": "2026-11-30T13:03:02Z"}
+{"start_utc": "2026-11-30T13:05:33Z", "start_epoch": 1796043933, "playlist_time": "8:05", "artist": "", "title": "Weather Sponsors", "raw": "8:05\tWeather Sponsors", "logged_utc": "2026-11-30T13:06:02Z"}
+{"start_utc": "2026-11-30T13:06:27Z", "start_epoch": 1796043987, "playlist_time": "8:06", "artist": "", "title": "Weather Sponsors", "raw": "8:06\tWeather Sponsors", "logged_utc": "2026-11-30T13:07:02Z"}
+{"start_utc": "2026-11-30T13:06:57Z", "start_epoch": 1796044017, "playlist_time": null, "artist": "8:06\tMP", "title": "Zeh Lazeh", "raw": "3 Pruzansky\tZeh Lazeh", "logged_utc": "2026-11-30T13:07:02Z"}
