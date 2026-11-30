@@ -533,3 +533,4 @@ UPDATE 2026-11-25 playlist-generation.md hourly-slots.md artist rule gives way b
 INGEST 2026-11-26 streaming-architecture.md nightly unattended-upgrades + needrestart restarted icecast2 and with it every engine (Requires=); setup scripts now keep needrestart off icecast2/kbr-*/nginx
 INGEST 2026-11-29 spot-schedules.md sponsorships_in_shiur_pause: a hard break pausing a shiur may hold N sponsorships (Main 9 PM Daf, Shmuel yes); soft breaks inside a shiur still none
 INGEST 2026-11-29 streaming-architecture.md after a DB outage both engines aired the day's overdue timed items back to back; stale_timed.py closes hard >5 min / soft >10 min late (sponsorships cancelled = missed), both picks pass over them
+UPDATE 2026-11-29 air-watch.md outside watch also checks website, station list, emergency music (playout-status on_emergency); runs that push are red; 11-29 DB outage: it did open issue 513 and push, but every run was green
