@@ -72,3 +72,12 @@ an hour); every failing run also writes `::error` annotations. Before 2026-11-30
 run stayed green: on 2026-11-29 (database down 9:47 AM to 3:32 PM ET, emergency music on
 both stations) the watch opened issue 513 and pushed at 9:46 AM and every 30 min, but the
 Actions list read as passing. Tests: `backend/tests/test_outside_watch.py`.
+
+**Drill (test the alert path on production, nothing on air changes):** run the workflow by
+hand (Actions > Outside watch > Run workflow) with `drill_station` set to a station name
+or id. The real checks run with that station reported as on emergency music, then the
+run writes the error annotations, opens an issue titled "Outside watch TEST drill: not a
+real problem", pushes, closes the issue with "OK again", pushes again and ends red. Pushes
+go to the Actions secret `NTFY_TEST_TOPIC`, or, without it, to a throwaway topic printed
+in the run log; never to Shmuel's topic. The real watch's issue is not touched. Exit 2
+(with an error line) means a step did not fire.

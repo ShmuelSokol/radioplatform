@@ -56,12 +56,13 @@ def watch(monkeypatch):
         if method == "GET":
             return []
         sent["issues"].append((method, path, data))
-        return {}
+        return {"number": 7} if path == "/issues" else {}
 
     monkeypatch.setattr(mod, "get", get)
     monkeypatch.setattr(mod, "stream_bytes", lambda url, seconds=6.0: 64_000)
     monkeypatch.setattr(mod, "gh", gh)
-    monkeypatch.setattr(mod, "push", lambda title, text, priority="high": sent["pushes"].append((title, text)))
+    monkeypatch.setattr(mod, "push", lambda title, text, priority="high", topic=None:
+                        sent["pushes"].append((title, text, topic)))
     return mod, answers, sent
 
 
@@ -166,3 +167,34 @@ def test_still_failing_between_reminders_does_not_push_again(watch):
         [{"title": mod.TITLE, "number": 7, "updated_at": now}] if method == "GET" else {})
     code, pushes = _run(mod, sent)
     assert code == 0 and pushes == []
+
+
+def test_the_drill_fires_every_step_on_a_test_topic(watch, monkeypatch):
+    """A manual drill run on a healthy station: red run, issue opened and closed, two
+    pushes, all on a test topic and never on Shmuel's."""
+    mod, _, sent = watch
+    monkeypatch.setenv("NTFY_TOPIC", "real-topic")
+    monkeypatch.delenv("NTFY_TEST_TOPIC", raising=False)
+    code = mod.drill("KBR Jerusalem", sleep=lambda s: None)
+    assert code == 1
+    titles = [t for t, _, _ in sent["pushes"]]
+    assert len(titles) == 2 and all(t.startswith("TEST drill") for t in titles)
+    assert "KBR Jerusalem: on emergency music" in sent["pushes"][0][1]
+    topics = {topic for _, _, topic in sent["pushes"]}
+    assert len(topics) == 1 and topics != {None} and "real-topic" not in topics
+    opened = [d for m, p, d in sent["issues"] if m == "POST" and p == "/issues"]
+    assert opened and opened[0]["title"] == mod.DRILL_TITLE != mod.TITLE
+    assert ("PATCH", "/issues/7", {"state": "closed"}) in sent["issues"]
+    assert mod.problems() == []  # the fake stays inside the drill
+
+
+def test_the_drill_uses_the_test_topic_secret(watch, monkeypatch):
+    mod, _, sent = watch
+    monkeypatch.setenv("NTFY_TEST_TOPIC", "test-topic")
+    assert mod.drill(JERU, sleep=lambda s: None) == 1
+    assert {topic for _, _, topic in sent["pushes"]} == {"test-topic"}
+
+
+def test_a_drill_on_an_unknown_station_says_so(watch):
+    mod, _, sent = watch
+    assert mod.drill("No Such Station", sleep=lambda s: None) == 2

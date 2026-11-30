@@ -8,6 +8,11 @@ on:
   schedule:
     - cron: "*/5 * * * *"
   workflow_dispatch:
+    inputs:
+      drill_station:
+        description: "TEST drill: a station name or id to report as on emergency music (empty = a normal run). Pushes go to a test topic, not Shmuel's."
+        required: false
+        default: ""
 
 concurrency:
   group: outside-watch
@@ -28,6 +33,8 @@ jobs:
       - name: Check the station
         env:
           NTFY_TOPIC: ${{ secrets.NTFY_TOPIC }}
+          NTFY_TEST_TOPIC: ${{ secrets.NTFY_TEST_TOPIC }}
+          WATCH_DRILL_STATION: ${{ inputs.drill_station }}
           GITHUB_TOKEN: ${{ github.token }}
         # The script exits 1 only on a run that pushed (the first failure, then at most
         # every 30 min), so that run is red without a failed-run email every 5 minutes.

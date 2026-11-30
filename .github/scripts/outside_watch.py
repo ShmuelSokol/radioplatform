@@ -25,10 +25,20 @@ GitHub's schedule keeps no state, so an open issue titled TITLE remembers "faili
 first failure opens it and pushes ntfy, a reminder push at most every 30 minutes
 (a comment on the issue marks it), and recovery closes it with one "OK again" push.
 
-Env: NTFY_TOPIC (repo secret; never print it), GITHUB_TOKEN, GITHUB_REPOSITORY.
+Drill (WATCH_DRILL_STATION = a station name or id, from the workflow's manual run): the
+real checks run, with that one station reported as on emergency music, so the whole path
+fires against production without touching the air: error annotations, a red run, an
+issue (DRILL_TITLE, separate from the real one) and a push. The push goes to the
+NTFY_TEST_TOPIC secret if it is set, else to a new throwaway topic printed in the log,
+never to Shmuel's topic. The drill then runs recovery: the issue gets "OK again" and
+closes, with a second push.
+
+Env: NTFY_TOPIC (repo secret; never print it), NTFY_TEST_TOPIC (optional),
+WATCH_DRILL_STATION (optional), GITHUB_TOKEN, GITHUB_REPOSITORY.
 """
 import json
 import os
+import secrets
 import sys
 import time
 import urllib.error
@@ -39,6 +49,7 @@ API = os.environ.get("KBR_API", "https://api.kbrlive.com")
 SITE = os.environ.get("KBR_SITE", "https://kbrlive.com")
 STREAM_BASE = os.environ.get("KBR_STREAM_BASE", "https://stream.kbrlive.com/live")
 TITLE = "Outside watch: the station is failing a check"
+DRILL_TITLE = "Outside watch TEST drill: not a real problem"
 REMIND_EVERY = timedelta(minutes=30)
 RECHECK_AFTER_SECONDS = 30
 MIN_STREAM_BYTES = 16_000  # about 1 s of 128 kbps audio
@@ -88,7 +99,8 @@ def station_names():
     return names, None
 
 
-def problems():
+def problems(drill=None):
+    """Problem lines. `drill` = a station name or id reported as on emergency music."""
     found = []
     try:
         status, _ = get(SITE, timeout=15, limit=2048)
@@ -113,6 +125,8 @@ def problems():
         return found + [f"/playout-status {_why(e)}"]
     for sid, st in sorted(stations.items()):
         name = names.get(sid, sid)
+        if drill and drill.strip().lower() in (sid.lower(), str(name).lower()):
+            st = {**st, "on_emergency": True}
         if st.get("on_emergency"):
             found.append(f"{name}: on emergency music")
         if st.get("mode") != "server":
@@ -122,6 +136,9 @@ def problems():
         got = stream_bytes(f"{STREAM_BASE}-{sid}")
         if got < MIN_STREAM_BYTES:
             found.append(f"{name}: the stream sent {got} bytes in 6 s (no audio)")
+    if drill and not any(drill.strip().lower() in (sid.lower(), str(names.get(sid, sid)).lower())
+                         for sid in stations):
+        found.append(f"drill station {drill!r} is not in /playout-status")
     return found
 
 
@@ -139,15 +156,15 @@ def gh(method, path, data=None):
         return json.loads(r.read() or b"null")
 
 
-def open_issue():
+def open_issue(title=TITLE):
     for issue in gh("GET", "/issues?state=open&creator=github-actions%5Bbot%5D&per_page=50") or []:
-        if issue.get("title") == TITLE and "pull_request" not in issue:
+        if issue.get("title") == title and "pull_request" not in issue:
             return issue
     return None
 
 
-def push(title, text, priority="high"):
-    topic = os.environ.get("NTFY_TOPIC")
+def push(title, text, priority="high", topic=None):
+    topic = topic or os.environ.get("NTFY_TOPIC")
     if not topic:
         print("NTFY_TOPIC is not set; no push sent")
         return
@@ -155,9 +172,43 @@ def push(title, text, priority="high"):
         f"https://ntfy.sh/{topic}", data=text.encode(), method="POST",
         headers={**UA, "Title": title, "Priority": priority, "Tags": "radio"})
     try:
-        urllib.request.urlopen(req, timeout=10).read()
+        with urllib.request.urlopen(req, timeout=10) as r:
+            r.read()
+            print(f"ntfy push {title!r} accepted ({r.status})")
     except Exception as e:
         print(f"ntfy push failed ({type(e).__name__})")
+
+
+def drill(station, sleep=time.sleep):
+    """Fire the whole failure path for one station on fake emergency music, then recover.
+    Returns 1 (a red run) when every step fired, 2 when one did not."""
+    topic = os.environ.get("NTFY_TEST_TOPIC")
+    if not topic:
+        topic = f"kbr-watch-drill-{secrets.token_hex(8)}"
+        print(f"NTFY_TEST_TOPIC is not set; drill pushes go to throwaway topic {topic}")
+    found = problems(drill=station)
+    if found:
+        sleep(RECHECK_AFTER_SECONDS)
+        found = problems(drill=station)
+    expected = [p for p in found if p.endswith(": on emergency music")]
+    text = "\n".join(f"- {p}" for p in found)
+    print("DRILL FAILING\n" + text)
+    for p in found:
+        print(f"::error title=Outside watch TEST drill::{p}")
+    now = datetime.now(timezone.utc)
+    issue = gh("POST", "/issues", {"title": DRILL_TITLE,
+                                   "body": f"TEST drill at {now:%Y-%m-%d %H:%M} UTC, not a real problem\n\n{text}"})
+    print(f"drill issue opened: #{(issue or {}).get('number')}")
+    push("TEST drill, not real: KBR outside watch problem", text, priority="low", topic=topic)
+    if issue and issue.get("number"):
+        gh("POST", f"/issues/{issue['number']}/comments", {"body": f"OK again at {now:%H:%M} UTC (drill over)"})
+        gh("PATCH", f"/issues/{issue['number']}", {"state": "closed"})
+        print(f"drill issue #{issue['number']} closed")
+    push("TEST drill, not real: KBR outside watch OK again", "Drill over.", priority="low", topic=topic)
+    if not expected or not issue:
+        print("::error title=Outside watch TEST drill::the drill did not fire every step")
+        return 2
+    return 1
 
 
 def main(sleep=time.sleep):
@@ -198,4 +249,5 @@ def main(sleep=time.sleep):
 
 
 if __name__ == "__main__":
-    sys.exit(main())
+    station = os.environ.get("WATCH_DRILL_STATION", "").strip()
+    sys.exit(drill(station) if station else main())
