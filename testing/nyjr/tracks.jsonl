@@ -3823,3 +3823,5 @@
 {"start_utc": "2026-11-30T07:45:50Z", "start_epoch": 1796024750, "playlist_time": "2:45", "artist": "Kinderlach", "title": "Ki Maaleh Pi", "raw": "2:45\tKinderlach\tKi Maaleh Pi", "logged_utc": "2026-11-30T07:46:02Z"}
 {"start_utc": "2026-11-30T07:50:02Z", "start_epoch": 1796025002, "playlist_time": null, "artist": "2:50\tAvremi Roth", "title": "Lechu Banim", "raw": "Malachei Hashares\tLechu Banim", "logged_utc": "2026-11-30T07:50:02Z"}
 {"start_utc": "2026-11-30T07:57:42Z", "start_epoch": 1796025462, "playlist_time": null, "artist": "2:57\tShwekey  Shabbas\t10", "title": "13", "raw": "13", "logged_utc": "2026-11-30T07:58:02Z"}
+{"start_utc": "2026-11-30T08:05:24Z", "start_epoch": 1796025924, "playlist_time": "3:05", "artist": "", "title": "Highest Frequncy", "raw": "3:05\tHighest Frequncy", "logged_utc": "2026-11-30T08:06:02Z"}
+{"start_utc": "2026-11-30T08:05:38Z", "start_epoch": 1796025938, "playlist_time": "3:05", "artist": "Aslan Rav", "title": "Segulah   Hafkeid Alav", "raw": "3:05\tAslan Rav\tSegulah   Hafkeid Alav", "logged_utc": "2026-11-30T08:06:02Z"}
