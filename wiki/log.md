@@ -534,3 +534,4 @@ INGEST 2026-11-26 streaming-architecture.md nightly unattended-upgrades + needre
 INGEST 2026-11-29 spot-schedules.md sponsorships_in_shiur_pause: a hard break pausing a shiur may hold N sponsorships (Main 9 PM Daf, Shmuel yes); soft breaks inside a shiur still none
 INGEST 2026-11-29 streaming-architecture.md after a DB outage both engines aired the day's overdue timed items back to back; stale_timed.py closes hard >5 min / soft >10 min late (sponsorships cancelled = missed), both picks pass over them
 UPDATE 2026-11-29 air-watch.md outside watch also checks website, station list, emergency music (playout-status on_emergency); runs that push are red; 11-29 DB outage: it did open issue 513 and push, but every run was green
+UPDATE 2026-11-30 air-watch.md outside watch drill: workflow_dispatch drill_station fakes emergency music for one station, fires annotations, red run, separate TEST issue and pushes to a test or throwaway topic
