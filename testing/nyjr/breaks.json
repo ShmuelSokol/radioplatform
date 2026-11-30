@@ -7401,5 +7401,27 @@
   "block_names": "Weather Sponsors",
   "items": "Weather Sponsors",
   "next_item": "Glatstein R. Daniel - CHANUKAH  24 25 R Y Emden"
+ },
+ {
+  "start_utc": "2026-11-30T14:10:04Z",
+  "start_et": "2026-11-30 09:10:04",
+  "hour_et": "2026-11-30 09:00",
+  "spots": 2,
+  "total_seconds": 84,
+  "spot_seconds": "55 29",
+  "block_names": "Weather Sponsors",
+  "items": "Weather Sponsors | Weather Sponsors",
+  "next_item": "JOEY 3 - A Gutte Voch"
+ },
+ {
+  "start_utc": "2026-11-30T14:35:34Z",
+  "start_et": "2026-11-30 09:35:34",
+  "hour_et": "2026-11-30 09:00",
+  "spots": 4,
+  "total_seconds": 203,
+  "spot_seconds": "40 67 69 27",
+  "block_names": "Kol B'Ramah Sponsors",
+  "items": "Kol B'Ramah Sponsors | Kol B'Ramah Sponsors | Kol B'Ramah Sponsors | Kol B'Ramah Sponsors",
+  "next_item": "Shalsheles 5 - Poseach"
  }
 ]
