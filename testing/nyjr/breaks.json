@@ -7478,5 +7478,16 @@
   "block_names": "Weather Sponsors",
   "items": "Weather Sponsors | Weather Sponsors | Weather Sponsors",
   "next_item": "Ask Rabbi Leff  Kosher - Fish and Meat"
+ },
+ {
+  "start_utc": "2026-11-30T16:05:37Z",
+  "start_et": "2026-11-30 11:05:37",
+  "hour_et": "2026-11-30 11:00",
+  "spots": 1,
+  "total_seconds": 74,
+  "spot_seconds": "74",
+  "block_names": "Weather Sponsors",
+  "items": "Weather Sponsors",
+  "next_item": "Micha Gamerman - Tiskabel"
  }
 ]
