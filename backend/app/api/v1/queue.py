@@ -748,6 +748,10 @@ async def _pick_next_pending(
             .limit(1)
         )
         return res.scalar_one_or_none()
+    # A timed item long past its time never airs (stale_timed; the scheduler pass closes it)
+    from app.services.stale_timed import stale_ids
+
+    stale = [uuid.UUID(x) for x in await stale_ids(db, station_id, now_utc)]
     ad_result = await db.execute(
         select(QueueEntry)
         .where(
@@ -755,6 +759,7 @@ async def _pick_next_pending(
             QueueEntry.status == "pending",
             QueueEntry.preempt_at.isnot(None),
             QueueEntry.preempt_at <= now_utc,
+            *([QueueEntry.id.notin_(stale)] if stale else []),
         )
         .order_by(QueueEntry.preempt_at, QueueEntry.position)
         .limit(1)
@@ -795,6 +800,7 @@ async def _pick_next_pending(
                 QueueEntry.station_id == station_id,
                 QueueEntry.status == "pending",
                 or_(QueueEntry.preempt_at.is_(None), QueueEntry.preempt_at <= now_utc),
+                *([QueueEntry.id.notin_(stale)] if stale else []),
             )
             .order_by(QueueEntry.position)
             .limit(1)

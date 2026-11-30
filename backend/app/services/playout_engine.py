@@ -476,6 +476,19 @@ async def _soft_items_during_show(db: AsyncSession, station, state: EngineState,
     state.cued_for_after_show = None
 
 
+async def forget_closed_timed(db: AsyncSession, station_id, ids: list[str]) -> None:
+    """Timed entries were closed in the queue (stale_timed): the engine may hold one in its
+    timed lane (handed before an outage) or have one cued in the music lane."""
+    state = get_state(station_id)
+    held = [i for i in ids if i in state.timed_sent]
+    for key in held:
+        state.timed_sent.discard(key)
+    if held:
+        await engine_timed_drop(station_id, held)
+    if state.cued_entry_id in ids:
+        await take_operator_change(db, station_id)
+
+
 async def close_timed_lost_to_live_show(db: AsyncSession, station_id, now: datetime) -> list[str]:
     """A live show has ended on an engine station. Hard items whose time passed while the
     host was on air never aired (the stream was the host's) and no start report will come.
@@ -727,6 +740,10 @@ async def pick_next(
     from app.services.spot_schedule_service import close_repeat_ids
 
     exclude |= {str(x) for x in await close_repeat_ids(db, station_id, now)}
+    # Nor a timed item long past its time (the next scheduler pass closes it)
+    from app.services.stale_timed import stale_ids
+
+    exclude |= await stale_ids(db, station_id, now)
 
     def usable(entries):
         for e in entries:

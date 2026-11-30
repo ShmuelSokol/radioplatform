@@ -2575,3 +2575,109 @@ async def test_a_restarted_backend_learns_the_engine_proto_from_its_levels(clien
                       headers={**HEADERS, "X-Playout-Instance": "a-second-engine"},
                       json={"l": [0.1], "r": [0.1], "step": 0.1, "proto": 7})
     assert playout_engine.get_state(station.id).engine_proto == 0
+
+
+# ── After an outage: timed items whose time is long gone never air (2026-11-29) ──
+# The database was down from 9:47 AM to 3:32 PM ET; when it came back both engines aired
+# the day's time checks, weather, IDs and sponsorships back to back (services/stale_timed.py).
+
+
+@pytest.mark.asyncio
+async def test_a_time_check_hours_late_is_closed_not_handed_out(client, db_session, eng):
+    from app.services.stale_timed import skip_stale_timed
+
+    station, entries, engine, _ = eng
+    now = datetime.now(UTC)
+    old = [await _add(db_session, station, title=f"Time {h}", duration=8.0, kind="time",
+                      position=90 + h, timing_mode="hard", preempt_at=now - timedelta(hours=h))
+           for h in (1, 2, 3)]
+    fresh = await _add(db_session, station, title="Time now", duration=8.0, kind="time",
+                       position=99, timing_mode="hard", preempt_at=now - timedelta(seconds=40))
+    # Before a pass closes them, the pick already passes over the stale ones
+    r = await _next(client, station)
+    assert r.json()["entry_id"] == str(fresh.id)
+
+    closed = await skip_stale_timed(db_session, station)
+    await db_session.commit()
+    assert set(closed) == {str(e.id) for e in old}
+    assert await _statuses(db_session, old) == {"skipped"}
+    assert (await _fresh(db_session, fresh.id)).status in ("pending", "playing")
+    assert any("too late to air" in a.title for a in await _alerts(db_session, station.id))
+
+
+@pytest.mark.asyncio
+async def test_a_sponsorship_long_overdue_is_cancelled_so_it_counts_as_missed(db_session, eng):
+    from app.services.stale_timed import skip_stale_timed
+
+    station, *_ = eng
+    now = datetime.now(UTC)
+    spot = await _add(db_session, station, title="SPONSOR Hardware", duration=30.0, kind="spot",
+                      position=60, source="ad_slot", preempt_at=now - timedelta(minutes=40))
+    soon = await _add(db_session, station, title="SPONSOR Bakery", duration=30.0, kind="spot",
+                      position=61, source="ad_slot", preempt_at=now - timedelta(minutes=6))
+    await skip_stale_timed(db_session, station)
+    await db_session.commit()
+    assert (await _fresh(db_session, spot.id)).status == "cancelled"
+    # a break waits for the song on air: six minutes late is still on its way
+    assert (await _fresh(db_session, soon.id)).status == "pending"
+    assert not await db_session.scalar(select(PlayLog.id).where(PlayLog.asset_id == spot.asset_id))
+
+
+@pytest.mark.asyncio
+async def test_a_sponsorship_waiting_behind_a_long_shiur_is_kept(db_session, eng):
+    from app.services.stale_timed import skip_stale_timed
+
+    station, entries, *_ = eng
+    now = datetime.now(UTC)
+    for e in entries:
+        e.status = "played"
+    shiur = await _add(db_session, station, title="Shiur", duration=3600.0, kind="shiur",
+                       position=1, status="playing", started_at=now - timedelta(minutes=40))
+    spot = await _add(db_session, station, title="SPONSOR Linen", duration=30.0, kind="spot",
+                      position=2, source="ad_slot", preempt_at=now - timedelta(minutes=35))
+    await skip_stale_timed(db_session, station)
+    await db_session.commit()
+    assert (await _fresh(db_session, spot.id)).status == "pending"
+    assert (await _fresh(db_session, shiur.id)).status == "playing"
+
+
+@pytest.mark.asyncio
+async def test_a_long_hour_block_airing_keeps_its_last_items(db_session, eng):
+    from app.services.stale_timed import skip_stale_timed
+
+    station, *_ = eng
+    now = datetime.now(UTC)
+    due = (now - timedelta(minutes=7)).replace(microsecond=0)
+    first = await _add(db_session, station, title="Weather Room", duration=400.0, kind="weather",
+                       position=10, timing_mode="hard", preempt_at=due, source="block",
+                       status="played", started_at=due)
+    last = await _add(db_session, station, title="Station ID", duration=10.0, kind="jingle",
+                      position=11, timing_mode="hard", preempt_at=due, source="block")
+    await skip_stale_timed(db_session, station)
+    await db_session.commit()
+    assert first.id and (await _fresh(db_session, last.id)).status == "pending"
+
+
+@pytest.mark.asyncio
+async def test_blackout_silence_and_operator_items_are_never_closed(db_session, eng):
+    from app.services.stale_timed import skip_stale_timed
+
+    station, *_ = eng
+    now = datetime.now(UTC)
+    silence = await _add(db_session, station, title="Silence", duration=3600.0, kind="silence",
+                         position=10, timing_mode="hard", preempt_at=now - timedelta(hours=2))
+    manual = await _add(db_session, station, title="Operator's pick", duration=60.0, kind="jingle",
+                        position=11, timing_mode="hard", preempt_at=now - timedelta(hours=1),
+                        source="manual")
+    assert await skip_stale_timed(db_session, station) == []
+    assert await _statuses(db_session, [silence, manual]) == {"pending"}
+
+
+@pytest.mark.asyncio
+async def test_the_browser_pick_passes_over_stale_timed_items(db_session, eng):
+    station, entries, *_ = eng
+    now = datetime.now(UTC)
+    await _add(db_session, station, title="Time 10 AM", duration=8.0, kind="time",
+               position=0, timing_mode="hard", preempt_at=now - timedelta(hours=4))
+    picked = await queue_module._pick_next_pending(db_session, station.id, now)
+    assert picked is not None and picked.id == entries[0].id
