@@ -8325,5 +8325,60 @@
   "block_names": "Weather Schedule Sponsors",
   "items": "Weather Schedule Sponsors | Weather Schedule Sponsors | Weather Schedule Sponsors",
   "next_item": "Glatstein R. Daniel - VAYEISHEV   REUVEN'S DILEMA"
+ },
+ {
+  "start_utc": "2026-12-01T19:07:21Z",
+  "start_et": "2026-12-01 14:07:21",
+  "hour_et": "2026-12-01 14:00",
+  "spots": 1,
+  "total_seconds": 84,
+  "spot_seconds": "84",
+  "block_names": "Weather Schedule Sponsors",
+  "items": "Weather Schedule Sponsors",
+  "next_item": "Tasa  Yehudah B'nishmati - Osim Teshuvah"
+ },
+ {
+  "start_utc": "2026-12-01T19:19:59Z",
+  "start_et": "2026-12-01 14:19:59",
+  "hour_et": "2026-12-01 14:00",
+  "spots": 1,
+  "total_seconds": 65,
+  "spot_seconds": "65",
+  "block_names": "Kol B'Ramah Sponsors",
+  "items": "Kol B'Ramah Sponsors",
+  "next_item": "Gertner  Imagine - Moshiach Magiah"
+ },
+ {
+  "start_utc": "2026-12-01T19:29:59Z",
+  "start_et": "2026-12-01 14:29:59",
+  "hour_et": "2026-12-01 14:00",
+  "spots": 1,
+  "total_seconds": 58,
+  "spot_seconds": "58",
+  "block_names": "Kol B'Ramah Sponsors",
+  "items": "Kol B'Ramah Sponsors",
+  "next_item": "14:30\tRechnitz\tKi Besimcha - Itzik Dadya & Uzia Tzadok"
+ },
+ {
+  "start_utc": "2026-12-01T19:38:58Z",
+  "start_et": "2026-12-01 14:38:58",
+  "hour_et": "2026-12-01 14:00",
+  "spots": 1,
+  "total_seconds": 62,
+  "spot_seconds": "62",
+  "block_names": "Kol B'Ramah Sponsors",
+  "items": "Kol B'Ramah Sponsors",
+  "next_item": "Tanchum Portnoy - Eitz Chaim 1975"
+ },
+ {
+  "start_utc": "2026-12-01T20:02:42Z",
+  "start_et": "2026-12-01 15:02:42",
+  "hour_et": "2026-12-01 15:00",
+  "spots": 3,
+  "total_seconds": 140,
+  "spot_seconds": "49 30 61",
+  "block_names": "Weather Schedule Sponsors",
+  "items": "Weather Schedule Sponsors | Weather Schedule Sponsors | Weather Schedule Sponsors",
+  "next_item": "DR DAVE INTRO - HOW BITACHON WORKS"
  }
 ]
