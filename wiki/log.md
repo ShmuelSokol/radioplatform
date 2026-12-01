@@ -538,3 +538,4 @@ INGEST 2026-11-29 spot-schedules.md sponsorships_in_shiur_pause: a hard break pa
 INGEST 2026-11-29 streaming-architecture.md after a DB outage both engines aired the day's overdue timed items back to back; stale_timed.py closes hard >5 min / soft >10 min late (sponsorships cancelled = missed), both picks pass over them
 UPDATE 2026-11-29 air-watch.md outside watch also checks website, station list, emergency music (playout-status on_emergency); runs that push are red; 11-29 DB outage: it did open issue 513 and push, but every run was green
 UPDATE 2026-11-30 air-watch.md outside watch drill: workflow_dispatch drill_station fakes emergency music for one station, fires annotations, red run, separate TEST issue and pushes to a test or throwaway topic
+INGEST 2026-12-01 streaming-architecture.md hourly /timed group: slow load (engine answers after download) counted as taken while >=10 s ahead, info not warning; engine command logs name the station

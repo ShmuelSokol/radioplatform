@@ -534,3 +534,7 @@ Sun 2026-11-29 the database stopped answering from 9:47 AM to 3:32 PM ET. Both e
 - never operator items (`manual`, `request`, `loop`), `shabbos_end`, `live`, resume entries, blackout silence, or anything during a live show.
 
 `ad_slot` plays become `cancelled` (so the planner does not put them back), the rest `skipped`; program-block entries are never re-expanded for past times. Not in the play log, so the sponsor portal counts each as a missed play. Three or more at once raise one `playback_gap` alert. Simulator test: `tests/test_station_sim_outage.py` (Main loses its backend 10:02 to 13:32; without the fix it fails with the 10:15 sponsorship airing at 13:32).
+
+## A slow-loading hourly group is taken, not retried (2026-12-01)
+
+The engine answers a `/timed` only once the file is downloaded. The hourly group goes over 45 s ahead and its files often take longer than the 4 s wait: Railway logged "Playout engine /timed: no answer after 4 s" 13 times on 2026-11-30, all at hh:59:19-27, while every time check started on its second. Each pass handed the group over again (harmless: the engine ignores an id it holds). Now a hand-over at least `SLOW_TIMED_OK_AHEAD` (10 s) before its time counts "still loading" as taken, like Next's timed hand-over (`slow_is_ok`), and that line is logged at info; a hand-over at or after its time still needs a real answer and is retried and alerted. A group that never loads is caught by air watch at its time. Engine command log lines now name the station.
