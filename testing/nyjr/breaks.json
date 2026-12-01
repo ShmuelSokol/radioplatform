@@ -8127,5 +8127,60 @@
   "block_names": "Weather Sponsors",
   "items": "Weather Sponsors",
   "next_item": "Glatstein R. Daniel - CHANUKAH  Yevonim Avnei Nezer 2"
+ },
+ {
+  "start_utc": "2026-12-01T14:07:16Z",
+  "start_et": "2026-12-01 09:07:16",
+  "hour_et": "2026-12-01 09:00",
+  "spots": 2,
+  "total_seconds": 84,
+  "spot_seconds": "54 30",
+  "block_names": "Weather Sponsors",
+  "items": "Weather Sponsors | Weather Sponsors",
+  "next_item": "Chanukah - Yevonim Pirchei London"
+ },
+ {
+  "start_utc": "2026-12-01T14:32:08Z",
+  "start_et": "2026-12-01 09:32:08",
+  "hour_et": "2026-12-01 09:00",
+  "spots": 4,
+  "total_seconds": 201,
+  "spot_seconds": "77 62 35 27",
+  "block_names": "Kol B'Ramah Sponsors",
+  "items": "Kol B'Ramah Sponsors | Kol B'Ramah Sponsors | Kol B'Ramah Sponsors | Kol B'Ramah Sponsors",
+  "next_item": "Shalsheles 4 - Kullam"
+ },
+ {
+  "start_utc": "2026-12-01T15:00:04Z",
+  "start_et": "2026-12-01 10:00:04",
+  "hour_et": "2026-12-01 10:00",
+  "spots": 2,
+  "total_seconds": 132,
+  "spot_seconds": "66 66",
+  "block_names": "Weather Sponsors",
+  "items": "Weather Sponsors | Weather Sponsors",
+  "next_item": "DR DAVE INTRO - HOW BITACHON WORKS"
+ },
+ {
+  "start_utc": "2026-12-01T15:04:38Z",
+  "start_et": "2026-12-01 10:04:38",
+  "hour_et": "2026-12-01 10:00",
+  "spots": 1,
+  "total_seconds": 19,
+  "spot_seconds": "19",
+  "block_names": "Weather Sponsors",
+  "items": "Weather Sponsors",
+  "next_item": "Glatstein R. Daniel - VAYEISHEV   YAAKOV WANTED TRANQUILITY"
+ },
+ {
+  "start_utc": "2026-12-01T15:06:59Z",
+  "start_et": "2026-12-01 10:06:59",
+  "hour_et": "2026-12-01 10:00",
+  "spots": 1,
+  "total_seconds": null,
+  "spot_seconds": "?",
+  "block_names": "Weather Sponsors",
+  "items": "Weather Sponsors",
+  "next_item": ""
  }
 ]
