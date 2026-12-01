@@ -23,7 +23,7 @@ import asyncio
 import logging
 from datetime import UTC, datetime, timedelta
 
-from sqlalchemy import and_, delete, func, or_, select
+from sqlalchemy import and_, delete, func, or_, select, text
 
 from app.config import settings
 from app.models.queue_entry import QueueEntry
@@ -92,6 +92,28 @@ async def prune_all(keep_days: int, pause: float = PAUSE_SECONDS, batch: int = B
 
 
 TIDY_AFTER_ROWS = 50_000
+# Indexes of a healthy table are about 90 bytes a row; far more means they are mostly
+# empty pages left by a big clean-up
+BLOATED_INDEX_BYTES_PER_ROW = 300
+BLOATED_INDEX_MIN_BYTES = 20 * 1024 * 1024
+
+
+def bloated(index_bytes: int, rows: int) -> bool:
+    return index_bytes >= BLOATED_INDEX_MIN_BYTES and index_bytes > BLOATED_INDEX_BYTES_PER_ROW * max(rows, 1)
+
+
+async def needs_tidy() -> bool:
+    """A backend restart in the middle of a big clean-up leaves the last run with only a
+    few rows to remove, so "this run removed many rows" never comes true and the indexes
+    stay as large as they were. The table itself says whether it needs tidying."""
+    from app.db.engine import async_session_factory
+
+    if not settings.DATABASE_URL.startswith("postgresql"):
+        return False
+    async with async_session_factory() as db:
+        index_bytes = (await db.execute(text("SELECT pg_indexes_size('queue_entries')"))).scalar() or 0
+        rows = (await db.execute(select(func.count()).select_from(QueueEntry))).scalar() or 0
+    return bloated(int(index_bytes), int(rows))
 
 
 async def tidy_table() -> str | None:
@@ -130,7 +152,7 @@ async def prune_loop() -> None:
                 gone = await prune_all(keep_days)
                 logger.info("Queue history: %d old finished rows removed (keeping %d days)",
                             gone, max(keep_days, MIN_KEEP_DAYS))
-                if gone >= TIDY_AFTER_ROWS:
+                if gone >= TIDY_AFTER_ROWS or await needs_tidy():
                     logger.info("Queue history: table tidied, %s", await tidy_table())
             else:
                 from app.db.engine import async_session_factory

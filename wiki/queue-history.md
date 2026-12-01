@@ -11,3 +11,5 @@
 While off it logs once a day how many rows it would remove.
 
 Who reads finished queue rows: Sponsor panel and Sponsors tab (today), station-ID spacing and stale timed items (hours), block rotation (current). Missed plays use `play_logs`.
+
+The tidy step (VACUUM, REINDEX CONCURRENTLY) runs when one run removed 50,000 rows or more, or when the table's indexes are over 300 bytes a row (and over 20 MB): a backend restart in the middle of the first big clean-up leaves the last run with few rows, and the indexes would have stayed as large as before (seen 2026-12-01, three deploys during the clean-up).
