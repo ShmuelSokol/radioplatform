@@ -4157,3 +4157,4 @@
 {"start_utc": "2026-12-01T06:00:42Z", "start_epoch": 1796104842, "playlist_time": "1:00", "artist": "", "title": "107.9  Kol  B'Ramah  Lakewood", "raw": "1:00\t107.9  Kol  B'Ramah  Lakewood", "logged_utc": "2026-12-01T06:01:03Z"}
 {"start_utc": "2026-12-01T06:01:12Z", "start_epoch": 1796104872, "playlist_time": "1:01", "artist": "", "title": "Tikun Chatzos", "raw": "1:01\tTikun Chatzos", "logged_utc": "2026-12-01T06:02:02Z"}
 {"start_utc": "2026-12-01T06:01:40Z", "start_epoch": 1796104900, "playlist_time": null, "artist": "1:01\tLand of Your Soul", "title": "Im Eshkachech.", "raw": "Green\tIm Eshkachech.", "logged_utc": "2026-12-01T06:02:02Z"}
+{"start_utc": "2026-12-01T06:06:43Z", "start_epoch": 1796105203, "playlist_time": "1:06", "artist": "Shwekey", "title": "Al Naharos Bavel", "raw": "1:06\tShwekey\tAl Naharos Bavel", "logged_utc": "2026-12-01T06:07:02Z"}
