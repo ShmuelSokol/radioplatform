@@ -7984,5 +7984,16 @@
   "block_names": "Night Mix ID",
   "items": "Night Mix ID",
   "next_item": "Windjana - Skyland."
+ },
+ {
+  "start_utc": "2026-12-01T09:06:29Z",
+  "start_et": "2026-12-01 04:06:29",
+  "hour_et": "2026-12-01 04:00",
+  "spots": 1,
+  "total_seconds": 14,
+  "spot_seconds": "14",
+  "block_names": "Highest Frequncy",
+  "items": "Highest Frequncy",
+  "next_item": "Uluru - Dune"
  }
 ]
