@@ -8424,5 +8424,49 @@
   "block_names": "Weather Schedule Sponsors",
   "items": "Weather Schedule Sponsors | Weather Schedule Sponsors | Weather Schedule Sponsors",
   "next_item": "Glatstein R. Daniel - CHANUKAH  Shabbos before R  Y Engel"
+ },
+ {
+  "start_utc": "2026-12-01T21:07:34Z",
+  "start_et": "2026-12-01 16:07:34",
+  "hour_et": "2026-12-01 16:00",
+  "spots": 1,
+  "total_seconds": 55,
+  "spot_seconds": "55",
+  "block_names": "Weather Schedule Sponsors",
+  "items": "Weather Schedule Sponsors",
+  "next_item": "Yumi - Umipnei"
+ },
+ {
+  "start_utc": "2026-12-01T21:09:58Z",
+  "start_et": "2026-12-01 16:09:58",
+  "hour_et": "2026-12-01 16:00",
+  "spots": 1,
+  "total_seconds": 63,
+  "spot_seconds": "63",
+  "block_names": "CANDLES AT 4:15",
+  "items": "CANDLES AT 4:15",
+  "next_item": "Sheves Achim 2 - Shema HaShem"
+ },
+ {
+  "start_utc": "2026-12-01T21:29:22Z",
+  "start_et": "2026-12-01 16:29:22",
+  "hour_et": "2026-12-01 16:00",
+  "spots": 3,
+  "total_seconds": 184,
+  "spot_seconds": "39 80 65",
+  "block_names": "Kol B'Ramah Sponsors",
+  "items": "Kol B'Ramah Sponsors | Kol B'Ramah Sponsors | Kol B'Ramah Sponsors",
+  "next_item": "16:32\tMendy Wald - Echad"
+ },
+ {
+  "start_utc": "2026-12-01T22:01:37Z",
+  "start_et": "2026-12-01 17:01:37",
+  "hour_et": "2026-12-01 17:00",
+  "spots": 4,
+  "total_seconds": 174,
+  "spot_seconds": "56 28 61 29",
+  "block_names": "Weather Schedule Sponsors",
+  "items": "Weather Schedule Sponsors | Weather Schedule Sponsors | Weather Schedule Sponsors | Weather Schedule Sponsors",
+  "next_item": "Glatstein R. Daniel - CHANUKAH  Thanksgiving"
  }
 ]
