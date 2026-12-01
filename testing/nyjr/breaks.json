@@ -7929,5 +7929,16 @@
   "block_names": "107.9  Kol  B'Ramah  Lakewood",
   "items": "107.9  Kol  B'Ramah  Lakewood",
   "next_item": "Shlomo at Dr Ritchies - 13 You Are Jewish!"
+ },
+ {
+  "start_utc": "2026-12-01T06:00:42Z",
+  "start_et": "2026-12-01 01:00:42",
+  "hour_et": "2026-12-01 01:00",
+  "spots": 2,
+  "total_seconds": 58,
+  "spot_seconds": "30 28",
+  "block_names": "107.9  Kol  B'Ramah  Lakewood | Tikun Chatzos",
+  "items": "107.9  Kol  B'Ramah  Lakewood | Tikun Chatzos",
+  "next_item": "1:01\tLand of Your Soul - Im Eshkachech."
  }
 ]
