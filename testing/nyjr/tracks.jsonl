@@ -4141,3 +4141,7 @@
 {"start_utc": "2026-12-01T04:05:46Z", "start_epoch": 1796097946, "playlist_time": "23:05", "artist": "", "title": "Mesivta D'Rakia", "raw": "23:05\tMesivta D'Rakia", "logged_utc": "2026-12-01T04:06:02Z"}
 {"start_utc": "2026-12-01T04:06:29Z", "start_epoch": 1796097989, "playlist_time": "23:06", "artist": "", "title": "Mesivta D'Rakia", "raw": "23:06\tMesivta D'Rakia", "logged_utc": "2026-12-01T04:07:03Z"}
 {"start_utc": "2026-12-01T04:06:33Z", "start_epoch": 1796097993, "playlist_time": null, "artist": "23:06\tLeff Rabbi Zev\tChanukah", "title": "Tahara & Kedusha", "raw": "Tahara & Kedusha", "logged_utc": "2026-12-01T04:07:03Z"}
+{"start_utc": "2026-12-01T04:58:36Z", "start_epoch": 1796101116, "playlist_time": "23:58", "artist": "", "title": "Mesivta D'Rakia", "raw": "23:58\tMesivta D'Rakia", "logged_utc": "2026-12-01T04:59:02Z"}
+{"start_utc": "2026-12-01T04:59:22Z", "start_epoch": 1796101162, "playlist_time": "23:59", "artist": "", "title": "Kol B'Ramah Sponsors", "raw": "23:59\tKol B'Ramah Sponsors", "logged_utc": "2026-12-01T05:00:03Z"}
+{"start_utc": "2026-12-01T05:00:27Z", "start_epoch": 1796101227, "playlist_time": "0:00", "artist": "", "title": "Kol B'Ramah Sponsors", "raw": "0:00\tKol B'Ramah Sponsors", "logged_utc": "2026-12-01T05:01:02Z"}
+{"start_utc": "2026-12-01T05:01:21Z", "start_epoch": 1796101281, "playlist_time": "0:01", "artist": "Goldwag, Ari", "title": "lo lirkod", "raw": "0:01\tGoldwag, Ari\tlo lirkod", "logged_utc": "2026-12-01T05:02:03Z"}
