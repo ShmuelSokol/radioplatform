@@ -8094,5 +8094,38 @@
   "block_names": "Weather Sponsors",
   "items": "Weather Sponsors | Weather Sponsors",
   "next_item": "BENNY CHANUKAH - Chanukah Again"
+ },
+ {
+  "start_utc": "2026-12-01T13:33:55Z",
+  "start_et": "2026-12-01 08:33:55",
+  "hour_et": "2026-12-01 08:00",
+  "spots": 5,
+  "total_seconds": 217,
+  "spot_seconds": "38 54 62 31 32",
+  "block_names": "Sponsors",
+  "items": "Sponsors | Sponsors | Sponsors | Sponsors | Sponsors",
+  "next_item": "Baruch Levine   Kumzitz - Achas Shoalti"
+ },
+ {
+  "start_utc": "2026-12-01T13:59:59Z",
+  "start_et": "2026-12-01 08:59:59",
+  "hour_et": "2026-12-01 08:00",
+  "spots": 3,
+  "total_seconds": 135,
+  "spot_seconds": "67 65 3",
+  "block_names": "Weather Sponsors",
+  "items": "Weather Sponsors | Weather Sponsors | Weather Sponsors",
+  "next_item": "Pliskin My Father My King - 14 All for Your Good"
+ },
+ {
+  "start_utc": "2026-12-01T14:05:04Z",
+  "start_et": "2026-12-01 09:05:04",
+  "hour_et": "2026-12-01 09:00",
+  "spots": 1,
+  "total_seconds": 5,
+  "spot_seconds": "5",
+  "block_names": "Weather Sponsors",
+  "items": "Weather Sponsors",
+  "next_item": "Glatstein R. Daniel - CHANUKAH  Yevonim Avnei Nezer 2"
  }
 ]
