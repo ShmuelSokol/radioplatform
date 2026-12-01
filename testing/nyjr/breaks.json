@@ -7824,11 +7824,44 @@
   "start_utc": "2026-12-01T01:04:01Z",
   "start_et": "2026-11-30 20:04:01",
   "hour_et": "2026-11-30 20:00",
-  "spots": 4,
-  "total_seconds": null,
-  "spot_seconds": "12 58 63 ?",
+  "spots": 6,
+  "total_seconds": 259,
+  "spot_seconds": "12 58 63 58 57 11",
   "block_names": "More Stories for Kids | Kol B'Ramah Sponsors | Weather Schedule Sponsors",
-  "items": "More Stories for Kids | Kol B'Ramah Sponsors | Kol B'Ramah Sponsors | Weather Schedule Sponsors",
-  "next_item": ""
+  "items": "More Stories for Kids | Kol B'Ramah Sponsors | Kol B'Ramah Sponsors | Weather Schedule Sponsors | Weather Schedule Sponsors | Weather Schedule Sponsors",
+  "next_item": "Glatstein R. Daniel - VAYEISHEV   YAAKOV AND KIBUD AV VAIM"
+ },
+ {
+  "start_utc": "2026-12-01T01:18:34Z",
+  "start_et": "2026-11-30 20:18:34",
+  "hour_et": "2026-11-30 20:00",
+  "spots": 1,
+  "total_seconds": 29,
+  "spot_seconds": "29",
+  "block_names": "Weather Schedule Sponsors",
+  "items": "Weather Schedule Sponsors",
+  "next_item": "DOVID PEARLMAN - ACHSHAV"
+ },
+ {
+  "start_utc": "2026-12-01T01:32:33Z",
+  "start_et": "2026-11-30 20:32:33",
+  "hour_et": "2026-11-30 20:00",
+  "spots": 3,
+  "total_seconds": 134,
+  "spot_seconds": "30 72 32",
+  "block_names": "Kol B'Ramah Sponsors",
+  "items": "Kol B'Ramah Sponsors | Kol B'Ramah Sponsors | Kol B'Ramah Sponsors",
+  "next_item": "Simcha Jacoby - Yismechi."
+ },
+ {
+  "start_utc": "2026-12-01T01:59:57Z",
+  "start_et": "2026-11-30 20:59:57",
+  "hour_et": "2026-11-30 20:00",
+  "spots": 3,
+  "total_seconds": 152,
+  "spot_seconds": "69 71 12",
+  "block_names": "Mesivta D'Rakia",
+  "items": "Mesivta D'Rakia | Mesivta D'Rakia | Mesivta D'Rakia",
+  "next_item": "Weinberger MordechaI - CALL IN  718 298 2011 Nov. 30 2026"
  }
 ]
