@@ -7824,11 +7824,11 @@
   "start_utc": "2026-12-01T01:04:01Z",
   "start_et": "2026-11-30 20:04:01",
   "hour_et": "2026-11-30 20:00",
-  "spots": 2,
+  "spots": 4,
   "total_seconds": null,
-  "spot_seconds": "12 ?",
-  "block_names": "More Stories for Kids | Kol B'Ramah Sponsors",
-  "items": "More Stories for Kids | Kol B'Ramah Sponsors",
+  "spot_seconds": "12 58 63 ?",
+  "block_names": "More Stories for Kids | Kol B'Ramah Sponsors | Weather Schedule Sponsors",
+  "items": "More Stories for Kids | Kol B'Ramah Sponsors | Kol B'Ramah Sponsors | Weather Schedule Sponsors",
   "next_item": ""
  }
 ]
