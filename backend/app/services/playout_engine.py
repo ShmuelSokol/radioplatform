@@ -332,10 +332,12 @@ async def _command(
         if got is not None and got[0] == 200:
             return True
         if got is not None and got[0] == playout_tunnel.STILL_WORKING:
-            logger.warning("Playout engine %s by relay: no answer after %.0f s%s", path, wait,
-                           " (still loading; taken)" if slow_is_ok else "")
+            (logger.info if slow_is_ok else logger.warning)(
+                "Playout engine %s for station %s by relay: no answer after %.0f s%s", path, station_id,
+                wait, " (still loading; taken)" if slow_is_ok else "")
             return slow_is_ok
-        logger.warning("Playout engine %s by relay -> %s", path, "not fetched" if got is None else got[0])
+        logger.warning("Playout engine %s for station %s by relay -> %s", path, station_id,
+                       "not fetched" if got is None else got[0])
         return False
     url = settings.engine_control_url(station_id) + path
     try:
@@ -344,15 +346,17 @@ async def _command(
             timeout=wait,
         )
         if resp.status_code != 200:
-            logger.warning("Playout engine %s -> HTTP %s", path, resp.status_code)
+            logger.warning("Playout engine %s for station %s -> HTTP %s", path, station_id, resp.status_code)
             return False
         return True
     except httpx.ReadTimeout:
-        logger.warning("Playout engine %s: no answer after %.0f s%s", path, wait,
-                       " (still loading; taken)" if slow_is_ok else "")
+        # Still loading is what a slow file does; worth a warning only when it counts as a miss
+        (logger.info if slow_is_ok else logger.warning)(
+            "Playout engine %s for station %s: no answer after %.0f s%s", path, station_id, wait,
+            " (still loading; taken)" if slow_is_ok else "")
         return slow_is_ok
     except Exception as e:
-        logger.warning("Playout engine %s failed: %s", path, e)
+        logger.warning("Playout engine %s for station %s failed: %s", path, station_id, e)
         return False
 
 
@@ -2199,6 +2203,8 @@ async def head_the_engine_does_not_hold(db: AsyncSession, station_id) -> QueueEn
 
 # How long Next waits for the engine to load the item it sends down the timed lane.
 NEXT_LOAD_WAIT = 6.0
+# A timed hand-over at least this far ahead of its time takes "still loading" as taken
+SLOW_TIMED_OK_AHEAD = 10.0
 # Next uses the timed lane only for items this short, and only when no hard timed item is
 # due until this long after the item would end.
 NEXT_TIMED_LANE_MAX = 120.0
@@ -2434,15 +2440,22 @@ async def _hand_over_timed(db: AsyncSession, station_id, state: EngineState, now
         leader = state.follows.get(str(items[0][0].id))
         if leader is not None and (at - now).total_seconds() > 1.0:
             send_at = leader
+        # The engine answers a /timed once the file is downloaded; the hourly group goes
+        # over 45 s ahead and its files often take longer than the 4 s wait (13 warnings
+        # at hh:59:19-27 in a day, 2026-11-30, every time check on the second). While the
+        # group is still ahead, a slow answer counts as taken, as Next's timed hand-over
+        # does; a late hand-over still needs a real answer, so a refusal is retried and
+        # alerted. A group that never loads is caught by air watch at its time.
+        ahead = (at - now).total_seconds() > SLOW_TIMED_OK_AHEAD
         if parallel:
             oks = await asyncio.gather(*(
-                engine_timed(station_id, uri, send_at, str(entry.id), seq=i, of=len(items))
+                engine_timed(station_id, uri, send_at, str(entry.id), seq=i, of=len(items), slow_is_ok=ahead)
                 for i, (entry, uri) in enumerate(items)
             ))
         else:
             # An older engine plays a group in the order it receives it: one at a time
             oks = [
-                await engine_timed(station_id, uri, send_at, str(entry.id))
+                await engine_timed(station_id, uri, send_at, str(entry.id), slow_is_ok=ahead)
                 for entry, uri in items
             ]
         for (entry, _), ok in zip(items, oks):

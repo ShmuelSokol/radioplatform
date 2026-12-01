@@ -28,6 +28,8 @@ from app.models.station import Station
 from app.services import playout_engine
 from tests.timing import limit
 
+_REAL_COMMAND = playout_engine._command  # the `eng` fixture swaps it for a recorder
+
 TOKEN = "made-up-engine-token"
 HEADERS = {"X-Playout-Token": TOKEN}
 # Section S of the checklist: operator and engine calls answer within 300 ms server time
@@ -2681,3 +2683,38 @@ async def test_the_browser_pick_passes_over_stale_timed_items(db_session, eng):
                position=0, timing_mode="hard", preempt_at=now - timedelta(hours=4))
     picked = await queue_module._pick_next_pending(db_session, station.id, now)
     assert picked is not None and picked.id == entries[0].id
+
+
+@pytest.mark.asyncio
+async def test_a_slow_loading_hourly_group_counts_as_taken_while_it_is_ahead(db_session, eng, monkeypatch):
+    """Railway, 2026-11-30: "Playout engine /timed: no answer after 4 s" 13 times at
+    hh:59:19-27. The engine answers once the file is downloaded; the group goes over 45 s
+    ahead. While it is ahead, still loading counts as taken (handed once, no retry). A
+    hand-over after its time still needs a real answer, so it is retried."""
+    import httpx
+
+    station, *_ = eng
+    calls = []
+
+    class SlowClient:
+        async def post(self, url, json=None, **kw):
+            calls.append(json["id"])
+            raise httpx.ReadTimeout("still downloading")
+
+    monkeypatch.setattr(playout_engine, "_client", lambda: SlowClient())
+    monkeypatch.setattr(playout_engine, "_command", _REAL_COMMAND)
+
+    at = datetime.now(UTC) + timedelta(seconds=40)
+    clock = await _add(db_session, station, title="Time", duration=8.0, kind="time",
+                       position=60, timing_mode="hard", preempt_at=at)
+    await playout_engine.tick(db_session, station)
+    await playout_engine.tick(db_session, station)
+    assert calls == [str(clock.id)]  # taken on the first pass, not handed again
+    assert str(clock.id) in playout_engine.get_state(station.id).timed_sent
+
+    late = await _add(db_session, station, title="Time late", duration=8.0, kind="time",
+                      position=61, timing_mode="hard", preempt_at=datetime.now(UTC) - timedelta(seconds=2))
+    await playout_engine.tick(db_session, station)
+    await playout_engine.tick(db_session, station)
+    assert calls.count(str(late.id)) == 2  # no real answer: tried again
+    assert str(late.id) not in playout_engine.get_state(station.id).timed_sent
