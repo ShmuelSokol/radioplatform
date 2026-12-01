@@ -17,3 +17,5 @@ Changes the server makes by itself (the scheduler topping up the queue, the engi
 
 ## Test
 `frontend/e2e/live-refresh.mjs` (two people on a real backend: 187 ms for a list, 182 ms for the control room queue, was up to 10 s or never), `backend/tests/test_change_push.py`.
+
+The emergency banner (`components/layout/EmergencyBanner.tsx`) is pushed over the same socket; its safety poll is every 60 s while the socket is open and every 5 s while it is down, and runs in background windows too.

@@ -19,6 +19,8 @@ export default function EmergencyBanner() {
     // sure; with it down the banner is asked for every 5 s as before. It was every 5 s
     // from every open staff tab whatever the socket did: 17,000 requests a day a tab.
     refetchInterval: () => (siteSocketOpen() ? 60_000 : 5_000),
+    // In a window that is not in front too: an alert must be there when it is looked at
+    refetchIntervalInBackground: true,
     retry: false,
   });
   // Pushed over the site socket the moment an alert is sent, starts or ends (polling alone
