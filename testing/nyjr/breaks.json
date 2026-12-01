@@ -8060,6 +8060,39 @@
   "spot_seconds": "?",
   "block_names": "Weather Sponsors",
   "items": "Weather Sponsors",
-  "next_item": ""
+  "next_item": " - Weather Sponsors"
+ },
+ {
+  "start_utc": "2026-12-01T12:11:07Z",
+  "start_et": "2026-12-01 07:11:07",
+  "hour_et": "2026-12-01 07:00",
+  "spots": 1,
+  "total_seconds": 41,
+  "spot_seconds": "41",
+  "block_names": "Weather Sponsors",
+  "items": "Weather Sponsors",
+  "next_item": "Pruzansky Michoel  Moon - Chitty Bum"
+ },
+ {
+  "start_utc": "2026-12-01T12:59:59Z",
+  "start_et": "2026-12-01 07:59:59",
+  "hour_et": "2026-12-01 07:00",
+  "spots": 2,
+  "total_seconds": 131,
+  "spot_seconds": "71 60",
+  "block_names": "Weather Sponsors",
+  "items": "Weather Sponsors | Weather Sponsors",
+  "next_item": "Glatstein R. Daniel - CHANUKAH  Mincha before Candles"
+ },
+ {
+  "start_utc": "2026-12-01T13:04:54Z",
+  "start_et": "2026-12-01 08:04:54",
+  "hour_et": "2026-12-01 08:00",
+  "spots": 2,
+  "total_seconds": 84,
+  "spot_seconds": "55 29",
+  "block_names": "Weather Sponsors",
+  "items": "Weather Sponsors | Weather Sponsors",
+  "next_item": "BENNY CHANUKAH - Chanukah Again"
  }
 ]
