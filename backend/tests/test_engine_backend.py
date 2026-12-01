@@ -2718,3 +2718,101 @@ async def test_a_slow_loading_hourly_group_counts_as_taken_while_it_is_ahead(db_
     await playout_engine.tick(db_session, station)
     assert calls.count(str(late.id)) == 2  # no real answer: tried again
     assert str(late.id) not in playout_engine.get_state(station.id).timed_sent
+
+
+# ── Play next / Insert make room without moving the queue (queue_positions.make_room) ──
+
+async def _press_play_next(client, db, station, auth_headers, n):
+    pressed = []
+    for i in range(n):
+        a = Asset(id=uuid.uuid4(), title=f"Pressed {i}", duration=200.0, asset_type="music",
+                  file_path=f"https://cdn.example.com/audio/p{uuid.uuid4().hex}.mp3")
+        db.add(a)
+        await db.commit()
+        r = await client.post(f"/api/v1/stations/{station.id}/queue/play-next", headers=auth_headers,
+                              json={"asset_id": str(a.id)})
+        assert r.status_code == 201, r.text
+        pressed.append(str(a.id))
+    return pressed
+
+
+async def _play_out(client, db, station, on_air_id, count):
+    """Ask for the next item and start it, `count` times; the asset ids in the order aired."""
+    aired, given = [], str(on_air_id)
+    for _ in range(count):
+        r = await _next(client, station, given)
+        if r.status_code != 200:
+            break
+        eid = r.json()["entry_id"]
+        await _on_air(client, station, eid)
+        aired.append(str((await _fresh(db, eid)).asset_id))
+        given = eid
+    return aired
+
+
+async def _live_rows(db, station):
+    return (await db.execute(
+        select(QueueEntry).where(QueueEntry.station_id == station.id,
+                                 QueueEntry.status.in_(["pending", "playing"]))
+        .execution_options(populate_existing=True)
+    )).scalars().all()
+
+
+def _places_are_sound(rows):
+    waiting = [r.position for r in rows if r.status == "pending"]
+    assert len(set(waiting)) == len(waiting), "two waiting rows share a place"
+    assert all(p >= 1 for p in waiting), f"a waiting row below 1: {sorted(waiting)[:5]}"
+    assert all(r.position >= 0 for r in rows if r.status == "playing")
+
+
+@pytest.mark.asyncio
+async def test_ten_play_next_presses_air_newest_first_and_a_due_time_check_goes_ahead(
+    client, db_session, auth_headers, eng
+):
+    """Ten presses in a row on an engine station: each goes directly after the item on
+    air (so the last pressed plays first, as before), the songs that were waiting follow
+    in their old order, and a time check that falls due in between still goes first."""
+    station, entries, _, _ = eng
+    await _next(client, station)
+    await _on_air(client, station, entries[0].id)
+    pressed = await _press_play_next(client, db_session, station, auth_headers, 10)
+    _places_are_sound(await _live_rows(db_session, station))
+
+    first_three = await _play_out(client, db_session, station, entries[0].id, 3)
+    assert first_three == pressed[::-1][:3]
+    clock = await _add(db_session, station, title="Time 9 PM", duration=8.0, kind="time",
+                       position=99, timing_mode="hard", preempt_at=datetime.now(UTC) - timedelta(seconds=5))
+    on_air = [r for r in await _live_rows(db_session, station) if r.status == "playing"][0]
+    rest = await _play_out(client, db_session, station, on_air.id, 11)
+    assert rest[0] == str(clock.asset_id)
+    assert rest[1:8] == pressed[::-1][3:]
+    assert rest[8:] == [str(e.asset_id) for e in entries[1:]]
+
+
+@pytest.mark.asyncio
+async def test_play_next_presses_around_a_shiur_paused_by_the_time_check(client, db_session, auth_headers, eng):
+    """The Daf at 9 PM: the time check pauses the shiur and a "carry on" entry is queued
+    right after the item on air. Presses before and after the pause all air once, the
+    shiur carries on, and no waiting row ends below place 1."""
+    station, entries, _, _ = eng
+    st, shiur, clock = await _shiur_on_air(client, db_session, station, "pause")
+    before = await _press_play_next(client, db_session, station, auth_headers, 5)
+    _places_are_sound(await _live_rows(db_session, station))
+    await playout_engine.tick(db_session, st)
+    await _on_air(client, station, clock.id, lane="timed")
+    rows = await _live_rows(db_session, station)
+    _places_are_sound(rows)
+    resumes = [r for r in rows if r.status == "pending" and r.asset_id == shiur.asset_id]
+    assert len(resumes) == 1
+    waiting = sorted((r for r in rows if r.status == "pending"), key=lambda r: r.position)
+    assert waiting[0].id == resumes[0].id, "the shiur carries on first, ahead of the songs pressed before the pause"
+
+    after = await _press_play_next(client, db_session, station, auth_headers, 5)
+    rows = await _live_rows(db_session, station)
+    _places_are_sound(rows)
+    order = [str(r.asset_id) for r in sorted((r for r in rows if r.status == "pending"), key=lambda r: r.position)]
+    assert order[:5] == after[::-1]
+    assert order[5] == str(shiur.asset_id)
+    assert order[6:11] == before[::-1]
+    assert order[11:] == [str(e.asset_id) for e in entries]
+    assert len(order) == len(set(order))
