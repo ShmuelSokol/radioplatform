@@ -7907,5 +7907,16 @@
   "block_names": "Mesivta D'Rakia",
   "items": "Mesivta D'Rakia | Mesivta D'Rakia",
   "next_item": "23:06\tLeff Rabbi Zev\tChanukah - Tahara & Kedusha"
+ },
+ {
+  "start_utc": "2026-12-01T04:58:36Z",
+  "start_et": "2026-11-30 23:58:36",
+  "hour_et": "2026-11-30 23:00",
+  "spots": 3,
+  "total_seconds": 165,
+  "spot_seconds": "46 65 54",
+  "block_names": "Mesivta D'Rakia | Kol B'Ramah Sponsors",
+  "items": "Mesivta D'Rakia | Kol B'Ramah Sponsors | Kol B'Ramah Sponsors",
+  "next_item": "Goldwag, Ari - lo lirkod"
  }
 ]
