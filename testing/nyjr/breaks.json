@@ -8204,5 +8204,49 @@
   "block_names": "Weather Sponsors",
   "items": "Weather Sponsors | Weather Sponsors | Weather Sponsors",
   "next_item": "Ask Rabbi Leff - Tefillin Mincha"
+ },
+ {
+  "start_utc": "2026-12-01T16:07:54Z",
+  "start_et": "2026-12-01 11:07:54",
+  "hour_et": "2026-12-01 11:00",
+  "spots": 2,
+  "total_seconds": 74,
+  "spot_seconds": "19 55",
+  "block_names": "Weather Sponsors",
+  "items": "Weather Sponsors | Weather Sponsors",
+  "next_item": "Hooked on Chanukah - Brochos"
+ },
+ {
+  "start_utc": "2026-12-01T16:33:24Z",
+  "start_et": "2026-12-01 11:33:24",
+  "hour_et": "2026-12-01 11:00",
+  "spots": 3,
+  "total_seconds": 173,
+  "spot_seconds": "39 57 77",
+  "block_names": "Kol B'Ramah Sponsors",
+  "items": "Kol B'Ramah Sponsors | Kol B'Ramah Sponsors | Kol B'Ramah Sponsors",
+  "next_item": "Gabay  Omar Dovid - Rachem"
+ },
+ {
+  "start_utc": "2026-12-01T17:01:48Z",
+  "start_et": "2026-12-01 12:01:48",
+  "hour_et": "2026-12-01 12:00",
+  "spots": 4,
+  "total_seconds": 166,
+  "spot_seconds": "11 75 48 32",
+  "block_names": "Weather Schedule Sponsors",
+  "items": "Weather Schedule Sponsors | Weather Schedule Sponsors | Weather Schedule Sponsors | Weather Schedule Sponsors",
+  "next_item": "Pliskin R. Zeleg Encourage - Encourage 20"
+ },
+ {
+  "start_utc": "2026-12-01T17:06:42Z",
+  "start_et": "2026-12-01 12:06:42",
+  "hour_et": "2026-12-01 12:00",
+  "spots": 1,
+  "total_seconds": 4,
+  "spot_seconds": "4",
+  "block_names": "Weather Schedule Sponsors",
+  "items": "Weather Schedule Sponsors",
+  "next_item": "Glatstein R. Daniel - VAYEISHEV   YOSEF  BAKER WILL DIE"
  }
 ]
