@@ -8248,5 +8248,60 @@
   "block_names": "Weather Schedule Sponsors",
   "items": "Weather Schedule Sponsors",
   "next_item": "Glatstein R. Daniel - VAYEISHEV   YOSEF  BAKER WILL DIE"
+ },
+ {
+  "start_utc": "2026-12-01T17:09:03Z",
+  "start_et": "2026-12-01 12:09:03",
+  "hour_et": "2026-12-01 12:00",
+  "spots": 1,
+  "total_seconds": 84,
+  "spot_seconds": "84",
+  "block_names": "Weather Schedule Sponsors",
+  "items": "Weather Schedule Sponsors",
+  "next_item": "Gertner   Mincha - Ameilim"
+ },
+ {
+  "start_utc": "2026-12-01T17:32:20Z",
+  "start_et": "2026-12-01 12:32:20",
+  "hour_et": "2026-12-01 12:00",
+  "spots": 3,
+  "total_seconds": 183,
+  "spot_seconds": "56 62 65",
+  "block_names": "Kol B'Ramah Sponsors",
+  "items": "Kol B'Ramah Sponsors | Kol B'Ramah Sponsors | Kol B'Ramah Sponsors",
+  "next_item": "12:35\tYeedle - Return"
+ },
+ {
+  "start_utc": "2026-12-01T17:59:59Z",
+  "start_et": "2026-12-01 12:59:59",
+  "hour_et": "2026-12-01 12:00",
+  "spots": 2,
+  "total_seconds": 137,
+  "spot_seconds": "79 58",
+  "block_names": "Weather Schedule Sponsors",
+  "items": "Weather Schedule Sponsors | Weather Schedule Sponsors",
+  "next_item": "Rabbi Leff Fund - 518 323 0376    ID 64848"
+ },
+ {
+  "start_utc": "2026-12-01T18:03:56Z",
+  "start_et": "2026-12-01 13:03:56",
+  "hour_et": "2026-12-01 13:00",
+  "spots": 1,
+  "total_seconds": 30,
+  "spot_seconds": "30",
+  "block_names": "Weather Schedule Sponsors",
+  "items": "Weather Schedule Sponsors",
+  "next_item": "13:04\tGlatstein R. Daniel\tCHANUKAH  24 - 25"
+ },
+ {
+  "start_utc": "2026-12-01T18:05:59Z",
+  "start_et": "2026-12-01 13:05:59",
+  "hour_et": "2026-12-01 13:00",
+  "spots": 1,
+  "total_seconds": 54,
+  "spot_seconds": "54",
+  "block_names": "Weather Schedule Sponsors",
+  "items": "Weather Schedule Sponsors",
+  "next_item": "Ungar Shmueli - Emes"
  }
 ]
