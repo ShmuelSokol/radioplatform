@@ -6,6 +6,7 @@ import SponsorLayout from './components/layout/SponsorLayout';
 import ErrorBoundary from './components/ErrorBoundary';
 import BugReporter from './components/BugReporter';
 import { setQueryClient } from './lib/diagnostics';
+import { startLiveRefresh } from './lib/liveRefresh';
 import { useAuth } from './hooks/useAuth';
 import { canAccess, homeFor } from './auth/access';
 import { applyUpdateOnNavigation } from './lib/appUpdate';
@@ -82,6 +83,7 @@ const queryClient = new QueryClient({
   },
 });
 setQueryClient(queryClient);
+startLiveRefresh(queryClient);
 
 /**
  * Gate for signed-in screens. Sends anonymous visitors to the right login page

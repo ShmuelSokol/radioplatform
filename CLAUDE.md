@@ -255,6 +255,8 @@ radioplatform/
 | eas_tones.py | Finds EAS attention signal and SAME bursts in a recording, so a staff upload with them is refused |
 | job_progress.py | How far a long audio edit (Smart Enhance, Remove All Found Silence) has got: FFmpeg `-progress` on temp files, kept in memory per progress id for `GET /assets/progress/{id}` and the item page's progress bar (`components/audio/EditProgressBar.tsx`) |
 | stale_timed.py | After an outage: timed items past saving (hard >5 min, soft >10 min late) are closed each pass instead of airing back to back; sponsorships become missed plays (see `wiki/streaming-architecture.md`) |
+| change_push.py | After every signed-in change, tells every open tab (over `/ws/site`) which area changed so it refetches what it shows; no reloads (see `wiki/live-refresh.md`) |
+| queue_history.py | Once a day removes old finished queue rows (what aired stays in play_logs); off until `QUEUE_HISTORY_KEEP_DAYS` is set (see `wiki/queue-history.md`) |
 | playout_engine.py | Link to the playout engine: hands it the next track, records what really went on air, sends Next/flush/timed commands (see `wiki/streaming-architecture.md`) |
 
 ## Frontend Details
@@ -474,6 +476,7 @@ auth.ts, stations.ts, assets.ts, assetTypes.ts, queue.ts, rules.ts, users.ts, pl
 | `BUG_REPORTS_REPO` | Private repo for bug reports (default ShmuelSokol/kbr-bug-reports) | No |
 | `EMERGENCY_API_TOKEN` | Secret the station's EAS box sends to `POST /emergency/device/activate` (header or Basic auth password); empty = only staff can send; never commit it | For the EAS box |
 | `NTFY_TOPIC` | Secret ntfy topic for "fix ready" pushes; never commit it | For bug triage |
+| `QUEUE_HISTORY_KEEP_DAYS` | Days of finished queue rows kept; 0 (default) = keep everything, no clean-up (see `wiki/queue-history.md`) | No |
 | `PLAYOUT_STREAM_LIVE` | true = the site plays the engine's stream instead of the in-browser player | For the engine |
 
 ### Frontend (Vercel)
@@ -492,6 +495,8 @@ auth.ts, stations.ts, assets.ts, assetTypes.ts, queue.ts, rules.ts, users.ts, pl
 - **requirements.txt must stay in sync**: Railway installs from `requirements.txt`, not `pyproject.toml`. When adding dependencies to pyproject.toml, also add them to requirements.txt.
 - **DB migrations in main.py**: When adding columns to models, add corresponding `ALTER TABLE ... ADD COLUMN IF NOT EXISTS` to `_add_missing_columns()` in `main.py`. Each migration runs in its own transaction so one failure doesn't block others.
 - **bcrypt**: Must pin `bcrypt==4.1.3` — passlib breaks with bcrypt 5.x
+- **Idle database links**: a pooled connection that sits silent is forgotten somewhere between Railway and the database; the next request on it waited the whole ping time. Every connection has TCP keepalive (`app/db/engine.py` `keep_alive`); keep it when changing how connections are made.
+- **Live refresh**: a new list on a screen whose React Query key does not start with its API area's name needs a line in `TOUCHES` (`frontend/src/lib/liveRefresh.ts`), or other tabs will not follow changes to it (see `wiki/live-refresh.md`).
 - **Supabase pooler**: Must use port 6543 (transaction mode) + `statement_cache_size=0`
 - **Slow requests**: a `SLOW QUERY` line times the app's wait, not the database. Read its "loop held N s" and "pool N in use" parts and look for `EVENT LOOP HELD ... by:` (code that ran without `await`, `app/core/loop_watch.py`) and `SLOW CONNECT` before blaming a query. See "Where the seconds go" in `wiki/playlist-generation.md`.
 - **Vercel IPv6**: Direct Supabase connection fails (IPv6 not supported). Use pooler URL.

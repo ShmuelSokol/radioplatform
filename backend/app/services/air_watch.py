@@ -490,6 +490,40 @@ class AirWatch:
         return found
 
 
+# What the self-check reports is a moment on air (a time check 133 s late, an item
+# shown past its end). A day later it is over, whatever happened. On 2026-12-01
+# production showed 60 open alerts, the newest two days old and the oldest two weeks:
+# a list nobody could tell a new problem in. Dead air, drift and a stopped stream
+# clear themselves when they end; the rest close after this long.
+STALE_ALERT_HOURS = 24
+CLOSE_STALE_EVERY_SECONDS = 1800.0
+
+
+async def close_stale_alerts(db: AsyncSession, now: datetime | None = None) -> int:
+    """Resolves the self-check's own open alerts older than STALE_ALERT_HOURS (no user).
+    Alerts made by anything else are left for a person. Returns how many closed."""
+    from app.models.alert import Alert
+
+    now = now or datetime.now(UTC)
+    rows = (await db.execute(
+        select(Alert).where(Alert.is_resolved == False,  # noqa: E712
+                            Alert.created_at < now - timedelta(hours=STALE_ALERT_HOURS))
+    )).scalars().all()
+    closed = 0
+    for alert in rows:
+        ctx = alert.context if isinstance(alert.context, dict) else {}
+        if not ctx.get("air_watch"):
+            continue
+        alert.is_resolved = True
+        alert.resolved_at = now
+        alert.context = {**ctx, "cleared_by_itself": f"over: reported more than {STALE_ALERT_HOURS} h ago"}
+        closed += 1
+    if closed:
+        await db.commit()
+        logger.info("Air watch closed %d of its alerts older than %d h", closed, STALE_ALERT_HOURS)
+    return closed
+
+
 _watch = AirWatch()
 
 
@@ -502,11 +536,15 @@ async def watch_loop() -> None:
     from app.services.scheduler_engine import get_scheduler
 
     await asyncio.sleep(30)  # let the stations settle after a start
+    closed_at = 0.0
     while True:
         try:
             if get_scheduler().is_leader:
                 async with async_session_factory() as db:
                     await _watch.run_once(db)
+                    if time.monotonic() - closed_at >= CLOSE_STALE_EVERY_SECONDS:
+                        closed_at = time.monotonic()
+                        await close_stale_alerts(db)
         except asyncio.CancelledError:
             raise
         except Exception as e:

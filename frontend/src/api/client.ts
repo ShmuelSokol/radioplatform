@@ -1,6 +1,7 @@
 import axios from 'axios';
 import { newRequestId, recordRequest } from '../lib/diagnostics';
 import { markDeleted } from '../lib/navMemory';
+import { noteOwnChange } from '../lib/liveRefresh';
 
 const API_BASE = import.meta.env.VITE_API_URL || '/api/v1';
 
@@ -18,6 +19,8 @@ apiClient.interceptors.request.use((config) => {
   // of recent calls so the two logs can be matched (see lib/diagnostics.ts).
   const rid = newRequestId();
   config.headers['X-Request-ID'] = rid;
+  // The server tells every tab about a change; this one made it and shows it already
+  if ((config.method || 'get').toLowerCase() !== 'get') noteOwnChange(rid);
   // A file upload must go as multipart. With the default JSON content type axios
   // turns a FormData into JSON and the server answers 422 (Record Spots "Upload a
   // recording" never worked). Let the browser set multipart with its boundary.

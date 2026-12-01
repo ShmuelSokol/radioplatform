@@ -791,3 +791,37 @@ async def test_items_taken_out_for_shabbos_raise_nothing_during_it(db_session):
     await db_session.commit()
     found = await AirWatch().check_station(db_session, st, now)
     assert found == []
+
+
+@pytest.mark.asyncio
+async def test_the_watchs_own_alerts_close_after_a_day_others_stay(db_session):
+    """Production showed 60 open alerts on 2026-12-01, the oldest two weeks old: moments
+    on air that were long over, hiding anything new."""
+    from sqlalchemy import select
+
+    from app.models.alert import Alert, AlertSeverity, AlertType
+
+    now = datetime.now(UTC)
+    st = await _station(db_session)
+
+    def alert(title, hours_old, context):
+        return Alert(id=uuid.uuid4(), station_id=st.id, alert_type=AlertType.PLAYBACK_GAP,
+                     severity=AlertSeverity.WARNING, title=title, message="m", context=context,
+                     created_at=now - timedelta(hours=hours_old))
+
+    db_session.add_all([
+        alert("old watch", 30, {"air_watch": "late_timed", "key": "k1"}),
+        alert("fresh watch", 5, {"air_watch": "late_timed", "key": "k2"}),
+        alert("old, made by something else", 300, {"asset_id": "x"}),
+        alert("old, no context", 300, None),
+    ])
+    await db_session.commit()
+    assert await air_watch.close_stale_alerts(db_session, now) == 1
+    rows = {a.title: a for a in (await db_session.execute(select(Alert))).scalars().all()}
+    assert rows["old watch"].is_resolved and rows["old watch"].resolved_at is not None
+    assert "24 h" in rows["old watch"].context["cleared_by_itself"]
+    assert rows["old watch"].context["key"] == "k1"
+    assert not rows["fresh watch"].is_resolved
+    assert not rows["old, made by something else"].is_resolved
+    assert not rows["old, no context"].is_resolved
+    assert await air_watch.close_stale_alerts(db_session, now) == 0
