@@ -1018,11 +1018,15 @@ async def lifespan(app: FastAPI) -> AsyncIterator[None]:
     # On-air self-check: late time checks, dead air, drift (see wiki/air-watch.md)
     from app.services.air_watch import watch_loop
     watch_task = _asyncio.get_running_loop().create_task(watch_loop())
+    # Old finished queue rows (off until QUEUE_HISTORY_KEEP_DAYS is set; services/queue_history.py)
+    from app.services.queue_history import prune_loop
+    history_task = _asyncio.get_running_loop().create_task(prune_loop())
 
     yield
 
     bug_task.cancel()
     watch_task.cancel()
+    history_task.cancel()
 
     backfill_task.cancel()
     restore_task.cancel()

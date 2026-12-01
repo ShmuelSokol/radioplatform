@@ -86,3 +86,37 @@ async def test_a_recently_used_connection_is_not_pinged():
     conn = _DbapiConn()
     await greenlet_spawn(db._ping_if_idle, conn, _Record(0.0), None)
     assert conn.driver_connection.timeout is None
+
+
+def test_new_connections_get_tcp_keepalive():
+    """A silent pooled link was forgotten on the way to the database (92 stale pings in
+    24 h, each a request that waited 5 to 7 s): keepalive probes keep it in use."""
+    import socket
+
+    class Transport:
+        def __init__(self, sock):
+            self.sock = sock
+
+        def get_extra_info(self, name):
+            return self.sock if name == "socket" else None
+
+    class Conn:
+        pass
+
+    sock = socket.socket(socket.AF_INET, socket.SOCK_STREAM)
+    try:
+        conn = Conn()
+        conn._transport = Transport(sock)
+        assert db.keep_alive(conn) is True
+        assert sock.getsockopt(socket.SOL_SOCKET, socket.SO_KEEPALIVE) == 1
+        if hasattr(socket, "TCP_KEEPIDLE"):
+            assert sock.getsockopt(socket.IPPROTO_TCP, socket.TCP_KEEPIDLE) == db.KEEPALIVE_IDLE
+            assert sock.getsockopt(socket.IPPROTO_TCP, socket.TCP_KEEPINTVL) == db.KEEPALIVE_INTERVAL
+            assert sock.getsockopt(socket.IPPROTO_TCP, socket.TCP_KEEPCNT) == db.KEEPALIVE_COUNT
+    finally:
+        sock.close()
+    # A dead link is noticed well inside the two minutes a request may reasonably wait
+    assert db.KEEPALIVE_IDLE + db.KEEPALIVE_INTERVAL * db.KEEPALIVE_COUNT <= 90
+    # A connection whose socket cannot be reached is still handed out
+    assert db.keep_alive(Conn()) is False
+    assert db.PING_TIMEOUT_SECONDS <= 2

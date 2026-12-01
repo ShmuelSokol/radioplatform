@@ -234,6 +234,8 @@ class Settings(BaseSettings):
     PLAYOUT_ENGINE_TOKEN: str = ""  # shared secret, sent both ways in X-Playout-Token
     # When true, listeners and the dashboard play the station's stream instead of the in-browser player
     PLAYOUT_STREAM_LIVE: bool = False
+    # Days of finished queue rows kept (services/queue_history.py); 0 = keep everything, no clean-up
+    QUEUE_HISTORY_KEEP_DAYS: int = 0
     # Stations whose engine is a local FM box with no inbound line, comma-separated: that
     # box's relay fetches the station's commands (playout_tunnel) and then NONE of them go
     # to PLAYOUT_ENGINE_URL. One engine per station: the box replaces the stream server's

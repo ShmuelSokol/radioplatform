@@ -32,7 +32,42 @@ SLOW_CONNECT_SECONDS = 1.0
 # a connection that ran out of time is thrown away, never handed out again.
 # Client-side timers, not server settings, so the pooler is not involved.
 COMMAND_TIMEOUT_SECONDS = 60.0
-PING_TIMEOUT_SECONDS = 5.0
+PING_TIMEOUT_SECONDS = 2.0
+
+# Pooled connections that sat idle kept dying without a word: 92 times in 24 h on
+# 2026-11-30 the ping after idle ran out of time (2 to 9 an hour, pool 1 to 3 in
+# use), and each time one request waited the whole ping time and then for a new
+# connection: /playout/{id}/started, /blackouts and /playout-status took 7.4 s.
+# Something between the app and the database forgets a link that is silent for a
+# few minutes. TCP keepalive sends a probe on a silent link every KEEPALIVE_IDLE
+# seconds, so the link is never silent that long, and one that did die is closed by
+# the kernel within KEEPALIVE_IDLE + KEEPALIVE_INTERVAL * KEEPALIVE_COUNT seconds,
+# so the ping fails at once instead of waiting. The ping's own limit came down from
+# 5 s to 2 s (a live link answers SELECT 1 in a few ms).
+KEEPALIVE_IDLE = 30
+KEEPALIVE_INTERVAL = 10
+KEEPALIVE_COUNT = 3
+
+
+def keep_alive(conn) -> bool:
+    """Switches TCP keepalive on for one asyncpg connection. False when the socket
+    cannot be reached (never a reason to refuse the connection)."""
+    import socket
+
+    try:
+        transport = getattr(conn, "_transport", None)
+        sock = transport.get_extra_info("socket") if transport is not None else None
+        if sock is None:
+            return False
+        sock.setsockopt(socket.SOL_SOCKET, socket.SO_KEEPALIVE, 1)
+        for name, value in (("TCP_KEEPIDLE", KEEPALIVE_IDLE), ("TCP_KEEPINTVL", KEEPALIVE_INTERVAL),
+                            ("TCP_KEEPCNT", KEEPALIVE_COUNT)):
+            if hasattr(socket, name):  # Linux names; macOS spells the first differently
+                sock.setsockopt(socket.IPPROTO_TCP, getattr(socket, name), value)
+        return True
+    except Exception as e:
+        logger.warning("Could not switch TCP keepalive on for a database connection: %s", e)
+        return False
 
 _POSTGRES = settings.DATABASE_URL.startswith("postgresql")
 
@@ -58,6 +93,7 @@ async def _connect(*args, **kwargs):
             )
             await asyncio.sleep(CONNECT_RETRY_WAITS[attempt])
             attempt += 1
+    keep_alive(conn)
     took = time.monotonic() - started
     if took >= SLOW_CONNECT_SECONDS:
         logger.warning(
@@ -136,7 +172,10 @@ def _ping_if_idle(dbapi_conn, connection_record, connection_proxy):
         _ping(dbapi_conn)
     except Exception as e:
         # Tells the pool to throw this connection away and hand out a fresh one.
-        logger.warning("Stale pooled database connection thrown away (%s); %s", type(e).__name__, pool_state())
+        logger.warning(
+            "Stale pooled database connection thrown away (%s) after %.0f s idle; %s",
+            type(e).__name__, time.monotonic() - idle_since, pool_state(),
+        )
         raise DisconnectionError("stale pooled connection") from e
 
 

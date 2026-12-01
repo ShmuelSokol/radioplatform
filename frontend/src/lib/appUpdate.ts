@@ -433,6 +433,8 @@ function connectSocket() {
       if (msg?.type === 'release' && msg.data) setPolicy(msg.data as ReleasePolicy);
       // Emergency alert sent, on air, ended or stopped: staff screens refetch now
       if (msg?.type === 'emergency') window.dispatchEvent(new Event('kbr-emergency-changed'));
+      // Someone changed something: this tab asks again for what it shows (lib/liveRefresh.ts)
+      if (msg?.type === 'changed' && msg.data) window.dispatchEvent(new CustomEvent('kbr-data-changed', { detail: msg.data }));
     } catch { /* ignore */ }
   };
   ws.onclose = () => {

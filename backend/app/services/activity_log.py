@@ -749,6 +749,14 @@ class ActivityMiddleware(BaseHTTPMiddleware):
             return response
         finally:
             _capture.reset(token)
+            if status < 400:
+                # Every open tab asks again for what this touched (services/change_push.py)
+                try:
+                    from app.services import change_push
+
+                    change_push.nudge(sub_path, request.headers.get("X-Request-ID"))
+                except Exception as e:
+                    logger.warning("open tabs not told about a change: %s", e)
             try:
                 self._queue_row(request, sub_path, user_id, role, body, cap, status)
             except Exception as e:
