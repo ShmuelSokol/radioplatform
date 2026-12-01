@@ -124,3 +124,15 @@ async def test_loop_removes_nothing_while_off(db_session, monkeypatch):
     await asyncio.sleep(0.3)
     task.cancel()
     assert called == [(30,)]
+
+
+def test_tidy_is_decided_by_the_table_not_by_one_run():
+    """A restart in the middle of a big clean-up leaves the last run few rows to remove;
+    the indexes are still as large as before and must still be rebuilt."""
+    from app.services.queue_history import bloated
+
+    mb = 1024 * 1024
+    assert bloated(95 * mb, 135_000)          # after the big clean-up: 700 bytes a row
+    assert not bloated(87 * mb, 1_025_000)    # before it: 85 bytes a row, nothing to gain
+    assert not bloated(13 * mb, 135_000)      # rebuilt
+    assert not bloated(5 * mb, 100)           # a small table is never worth it

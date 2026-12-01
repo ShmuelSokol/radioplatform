@@ -45,6 +45,7 @@ INGEST 2026-11-19 station-simulator.md queue page times: a hard item never moves
 INGEST 2026-12-01 live-refresh.md every signed-in change nudges all open tabs over /ws/site; tabs refetch the lists it touches (was: 60 s stale lists, 10 s queue poll, reload)
 INGEST 2026-12-01 queue-history.md queue_entries 1,025,701 rows on production (757,222 never-aired from 11-20); clean-up service off until QUEUE_HISTORY_KEEP_DAYS is set
 UPDATE 2026-12-01 live-refresh.md after the site socket reconnects every list on screen is asked for again (area '*'); the emergency banner polls every 60 s while the socket is open, 5 s while it is down (was 5 s always, from every staff tab)
+UPDATE 2026-12-01 queue-history.md the tidy step is decided by the table's index size per row, not only by rows removed in one run (a restart mid clean-up skipped it)
 INGEST 2026-12-01 known-gotchas: a tick box drawn from a server list with a plain invalidate (Stations: Protected) sends the first value again on a quick second press; useUpdateStation is optimistic now, do the same for any new one
 INGEST 2026-12-01 known-gotchas: PRs 448, 449, 474, 478 sat finished and unmerged for 11 days (each went dirty on wiki/log.md and got no CI run); re-landed together. List open PRs at the start of any review
 INGEST 2026-12-01 known-gotchas: idle pooled database links died silently 92 times in 24 h, each a request waiting 5 to 7 s; TCP keepalive on every connection (db/engine.py keep_alive), ping limit 2 s
