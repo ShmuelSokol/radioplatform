@@ -7951,5 +7951,27 @@
   "block_names": "Highest Frequncy",
   "items": "Highest Frequncy",
   "next_item": "JOEY 3 - Im Yesh Mikvah Yesh Tikvah"
+ },
+ {
+  "start_utc": "2026-12-01T07:30:31Z",
+  "start_et": "2026-12-01 02:30:31",
+  "hour_et": "2026-12-01 02:00",
+  "spots": 1,
+  "total_seconds": 14,
+  "spot_seconds": "14",
+  "block_names": "Night Mix ID",
+  "items": "Night Mix ID",
+  "next_item": "Simcha Friedman - The First Rash"
+ },
+ {
+  "start_utc": "2026-12-01T08:00:05Z",
+  "start_et": "2026-12-01 03:00:05",
+  "hour_et": "2026-12-01 03:00",
+  "spots": 1,
+  "total_seconds": 14,
+  "spot_seconds": "14",
+  "block_names": "Highest Frequncy",
+  "items": "Highest Frequncy",
+  "next_item": "Aslan Rav - Segulah   Hafkeid Alav"
  }
 ]
