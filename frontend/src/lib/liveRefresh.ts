@@ -104,6 +104,7 @@ function refresh(heads: Map<string, Set<string>>, activeToo: boolean) {
   client.invalidateQueries({
     predicate: (query) => {
       const key = query.queryKey;
+      if (heads.has('*')) return true;
       const stations = heads.get(String(key[0]));
       if (!stations) return false;
       if (stations.has('')) return true;
@@ -134,7 +135,9 @@ export function onChanged(data: ChangeNudge) {
   const rids = data.rids ?? [];
   if (rids.length && rids.every((r) => ownRequests.includes(r))) return;
   const heads = new Map<string, Set<string>>();
-  for (const head of headsFor(data.area)) heads.set(head, new Set([data.station || '']));
+  // '*': the socket was away and is back, anything may have changed meanwhile
+  if (data.area === '*') heads.set('*', new Set(['']));
+  else for (const head of headsFor(data.area)) heads.set(head, new Set([data.station || '']));
 
   const signedIn = (() => { try { return !!localStorage.getItem('access_token'); } catch { return false; } })();
   const go = () => {

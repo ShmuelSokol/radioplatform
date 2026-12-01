@@ -3,6 +3,7 @@ import { useQuery } from '@tanstack/react-query';
 import { Link, useLocation } from 'react-router-dom';
 import { getEmergencyActive } from '../../api/emergency';
 import { useAuth } from '../../hooks/useAuth';
+import { siteSocketOpen } from '../../lib/appUpdate';
 
 /** A red bar on every staff page while an emergency alert is on the air somewhere, so a
  * host or operator knows why the station is not playing what they expect. */
@@ -14,7 +15,10 @@ export default function EmergencyBanner() {
     queryKey: ['emergency-active'],
     queryFn: getEmergencyActive,
     enabled: staff,
-    refetchInterval: 5000,
+    // The socket below is what makes it show at once. While it is open this only makes
+    // sure; with it down the banner is asked for every 5 s as before. It was every 5 s
+    // from every open staff tab whatever the socket did: 17,000 requests a day a tab.
+    refetchInterval: () => (siteSocketOpen() ? 60_000 : 5_000),
     retry: false,
   });
   // Pushed over the site socket the moment an alert is sent, starts or ends (polling alone

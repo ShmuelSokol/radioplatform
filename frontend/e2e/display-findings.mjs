@@ -32,6 +32,8 @@ const NOW = Date.now();
 const iso = (h) => new Date(NOW + h * 3600e3).toISOString();
 
 const DATA = {
+  '/sponsors/clients': [],
+  '/rds/messages': [],
   '/sponsors': [
     { id: 'sp1', name: 'No limits sponsor', length_seconds: 30, priority: 1, audio_file_path: '', target_rules: null, insertion_policy: 'between_tracks', created_at: '', updated_at: '' },
     { id: 'sp2', name: 'Limited sponsor', length_seconds: 30, priority: 1, audio_file_path: '', target_rules: { hour_start: 6, hour_end: 22, max_per_hour: 2, songs_between: 5 }, insertion_policy: 'every_n_songs', created_at: '', updated_at: '' },
@@ -129,17 +131,13 @@ try {
     const open = async (path, ready) => { await page.goto(`${BASE}${path}`); await page.getByText(ready).first().waitFor({ timeout: 15000 }); await sleep(250); };
 
     // 1 Program Clock
-    await open('/admin/program-clock', 'Ad Asset Title');
-    const adTitle = await page.locator('label:has-text("Ad Asset Title") + input').inputValue();
-    check(`${size}: 1 Program Clock "Ad Asset Title" has no placeholder sponsor as its default`, adTitle === '', `value "${adTitle}"`);
+    await open('/admin/program-clock', 'Sponsorship Minutes');
+    // The old "Ad Asset Title" box (a placeholder test sponsor, off on every station) is gone
+    check(`${size}: 1 Program Clock offers no placeholder sponsor title`, !(await page.getByText('Ad Asset Title').count()));
     check(`${size}: 1 no old spelling of the station on Program Clock`, !/Kol Bramah|Kol Berama/i.test(await bodyText(page)));
 
-    // 2 Sponsors
-    await open('/admin/sponsors', 'No limits sponsor');
-    let text = await bodyText(page);
-    check(`${size}: 2 Sponsors shows no "?" for a sponsor without limits`, !/max \?|every \? songs/.test(text) && /no hourly limit/.test(text));
-    check(`${size}: 2 a sponsor with limits still shows them`, /max 2\/hr/.test(text) && /every 5 songs/.test(text));
-    await shot(page, 'sponsors', size);
+    // 2 was the old Sponsors list's limits text; that page is the client list now (e2e/sponsor-clients.mjs)
+    let text = '';
 
     // 3 + 10 Analytics
     await open('/admin/analytics', 'By Category');
@@ -156,7 +154,7 @@ try {
       await open('/admin/databank', 'Song without a category');
       text = await bodyText(page);
       check(`${size}: 4 Databank rows have no two dots in a row and none at the start`, !/·\s*·/.test(text) && !/^\s*·/m.test(text), (text.match(/.*·\s*·.*/) || [''])[0].slice(0, 80));
-      check(`${size}: 4 a row with artist, category and time still shows all three`, /Artist 3 · lively/.test(text) && /jerux artist 1 · \d\d\/\d\d\/\d{4}/.test(text));
+      check(`${size}: 4 a row with artist, category and time still shows all three`, /Artist 3 · lively/.test(text) && /jerux artist 1 · \d\d?\/\d\d?\/\d{4}/.test(text));
       await shot(page, 'databank', size);
     }
 

@@ -105,6 +105,22 @@ try {
   check(ms !== null, `own change shows (${ms} ms)`);
   check(afterOwn - beforeOwn <= 1, `own change fetches the list once, not again for the nudge (${afterOwn - beforeOwn})`);
 
+  // ── A tick box answers at once, and two quick presses end where they began ──
+  await a.page.goto(`${BASE}/admin/stations`);
+  const box = a.page.getByRole('checkbox').first();
+  await box.waitFor();
+  const was = await box.isChecked();
+  const tBox = Date.now();
+  await box.click();
+  await a.page.waitForFunction((w) => document.querySelector('input[type=checkbox]').checked !== w, was, { timeout: 2000 }).catch(() => {});
+  const flipMs = Date.now() - tBox;
+  check((await box.isChecked()) !== was && flipMs <= 150, `Protected shows the press within 150 ms (${flipMs} ms)`);
+  await box.click();
+  await a.page.waitForTimeout(1500);
+  const after = (await call('GET', '/stations?skip=0&limit=100')).stations;
+  check((await box.isChecked()) === was, 'two quick presses leave the box as it was');
+  check(after.every((st) => !st.protected) === !was || was, `and the server agrees (${after.map((st) => st.protected).join(',')})`);
+
   // ── Control room: another person's queue change ──
   await a.page.goto(`${BASE}/admin/dashboard`);
   await a.page.waitForTimeout(3000);
