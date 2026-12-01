@@ -8468,5 +8468,38 @@
   "block_names": "Weather Schedule Sponsors",
   "items": "Weather Schedule Sponsors | Weather Schedule Sponsors | Weather Schedule Sponsors | Weather Schedule Sponsors",
   "next_item": "Glatstein R. Daniel - CHANUKAH  Thanksgiving"
+ },
+ {
+  "start_utc": "2026-12-01T22:08:36Z",
+  "start_et": "2026-12-01 17:08:36",
+  "hour_et": "2026-12-01 17:00",
+  "spots": 1,
+  "total_seconds": 54,
+  "spot_seconds": "54",
+  "block_names": "Weather Schedule Sponsors",
+  "items": "Weather Schedule Sponsors",
+  "next_item": "Shloime Cohen - Kiracheim Av"
+ },
+ {
+  "start_utc": "2026-12-01T22:30:19Z",
+  "start_et": "2026-12-01 17:30:19",
+  "hour_et": "2026-12-01 17:00",
+  "spots": 3,
+  "total_seconds": 151,
+  "spot_seconds": "56 63 32",
+  "block_names": "Kol B'Ramah Sponsors",
+  "items": "Kol B'Ramah Sponsors | Kol B'Ramah Sponsors | Kol B'Ramah Sponsors",
+  "next_item": "Shirei Shabbas Pinchas Wolf - Baruch Kel Elyon"
+ },
+ {
+  "start_utc": "2026-12-01T22:59:58Z",
+  "start_et": "2026-12-01 17:59:58",
+  "hour_et": "2026-12-01 17:00",
+  "spots": 4,
+  "total_seconds": 240,
+  "spot_seconds": "85 43 83 29",
+  "block_names": "Childrens Hour",
+  "items": "Childrens Hour | Childrens Hour | Childrens Hour | Childrens Hour",
+  "next_item": "Its a Miracle - Lighting the Menorah 1"
  }
 ]
