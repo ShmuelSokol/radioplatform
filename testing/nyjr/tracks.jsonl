@@ -4138,3 +4138,6 @@
 {"start_utc": "2026-12-01T03:55:05Z", "start_epoch": 1796097305, "playlist_time": "22:55", "artist": "", "title": "Kol B'Ramah Sponsors", "raw": "22:55\tKol B'Ramah Sponsors", "logged_utc": "2026-12-01T03:56:02Z"}
 {"start_utc": "2026-12-01T03:55:30Z", "start_epoch": 1796097330, "playlist_time": "22:55", "artist": "BARUCH LEVINE Lev Chodosh", "title": "Tov Li", "raw": "22:55\tBARUCH LEVINE Lev Chodosh\tTov Li", "logged_utc": "2026-12-01T03:56:02Z"}
 {"start_utc": "2026-12-01T03:59:17Z", "start_epoch": 1796097557, "playlist_time": "22:59", "artist": "Shmorg 2  Oorah", "title": "Vetahair Libeinu   Yehudah Green", "raw": "22:59\tShmorg 2  Oorah\tVetahair Libeinu   Yehudah Green", "logged_utc": "2026-12-01T04:00:02Z"}
+{"start_utc": "2026-12-01T04:05:46Z", "start_epoch": 1796097946, "playlist_time": "23:05", "artist": "", "title": "Mesivta D'Rakia", "raw": "23:05\tMesivta D'Rakia", "logged_utc": "2026-12-01T04:06:02Z"}
+{"start_utc": "2026-12-01T04:06:29Z", "start_epoch": 1796097989, "playlist_time": "23:06", "artist": "", "title": "Mesivta D'Rakia", "raw": "23:06\tMesivta D'Rakia", "logged_utc": "2026-12-01T04:07:03Z"}
+{"start_utc": "2026-12-01T04:06:33Z", "start_epoch": 1796097993, "playlist_time": null, "artist": "23:06\tLeff Rabbi Zev\tChanukah", "title": "Tahara & Kedusha", "raw": "Tahara & Kedusha", "logged_utc": "2026-12-01T04:07:03Z"}
