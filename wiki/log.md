@@ -48,6 +48,7 @@ UPDATE 2026-12-01 live-refresh.md after the site socket reconnects every list on
 UPDATE 2026-12-01 queue-history.md the tidy step is decided by the table's index size per row, not only by rows removed in one run (a restart mid clean-up skipped it)
 INGEST 2026-12-01 queue-history.md first clean-up on production: 1,025,743 rows to 39,268, indexes 95 MB to 4 MB; about 14,700 played-never-started silence rows with future blackout times are kept on purpose
 UPDATE 2026-12-01 live-refresh.md the emergency banner's 60 s safety poll also runs in a window that is not in front (a headless or background window had none)
+INGEST 2026-12-01 operator-actions.md Play next / Insert rewrote every waiting row (0.5-1 s on production); queue_positions.make_room uses a free place or moves the smaller side; positions have holes, item on air may be at 0
 INGEST 2026-12-01 known-gotchas: a tick box drawn from a server list with a plain invalidate (Stations: Protected) sends the first value again on a quick second press; useUpdateStation is optimistic now, do the same for any new one
 INGEST 2026-12-01 known-gotchas: PRs 448, 449, 474, 478 sat finished and unmerged for 11 days (each went dirty on wiki/log.md and got no CI run); re-landed together. List open PRs at the start of any review
 INGEST 2026-12-01 known-gotchas: idle pooled database links died silently 92 times in 24 h, each a request waiting 5 to 7 s; TCP keepalive on every connection (db/engine.py keep_alive), ping limit 2 s

@@ -2381,11 +2381,6 @@ async def play_next(
         select(func.min(QueueEntry.position))
         .where(QueueEntry.station_id == station_id, QueueEntry.status == "pending")
     )).scalar()
-    await db.execute(
-        update(QueueEntry)
-        .where(QueueEntry.station_id == station_id, QueueEntry.status == "pending")
-        .values(position=QueueEntry.position + 1)
-    )
     result = await db.execute(
         select(QueueEntry)
         .where(QueueEntry.station_id == station_id, QueueEntry.status == "playing")
@@ -2395,6 +2390,9 @@ async def play_next(
     next_pos = (current.position + 1) if current else 1
     if first_waiting is not None:
         next_pos = min(next_pos, first_waiting)
+    from app.services.queue_positions import make_room
+
+    next_pos = await make_room(db, station_id, next_pos - 1)
     entry = QueueEntry(
         id=uuid.uuid4(), station_id=station_id, asset_id=body.asset_id,
         position=next_pos, status="pending", source="manual",
@@ -2950,20 +2948,14 @@ async def insert_into_queue(
             # An anchor that has already played or gone: insert at the top instead
             if anchor and anchor.status in ("pending", "playing"):
                 after_pos = anchor.position
-        await db.execute(
-            update(QueueEntry)
-            .where(
-                QueueEntry.station_id == station_id,
-                QueueEntry.status == "pending",
-                QueueEntry.position > after_pos,
-            )
-            .values(position=QueueEntry.position + len(asset_ids))
-        )
+        from app.services.queue_positions import make_room
+
+        first = await make_room(db, station_id, after_pos, len(asset_ids))
         new_ids = []
         for i, asset_id in enumerate(asset_ids):
             entry = QueueEntry(
                 id=uuid.uuid4(), station_id=station_id, asset_id=asset_id,
-                position=after_pos + 1 + i, status="pending", source="manual",
+                position=first + i, status="pending", source="manual",
             )
             db.add(entry)
             new_ids.append(str(entry.id))

@@ -120,3 +120,124 @@ async def test_a_song_change_on_a_long_queue_renumbers_in_one_statement(db_sessi
     assert [r.position for r in rows] == list(range(1, 601))
     assert rows[0].id == ids[0] and rows[0].status == "playing"
     assert [r.id for r in rows[1:]] == ids[1:]
+
+
+# ── make_room: the smaller side of the gap moves ──
+
+async def _queue(db, playing_at, waiting):
+    import uuid as _uuid
+
+    from app.models.asset import Asset
+    from app.models.queue_entry import QueueEntry
+    from app.models.station import Station
+
+    st = Station(id=_uuid.uuid4(), name=f"Room {_uuid.uuid4().hex[:6]}", timezone="America/New_York", automation_config={})
+    a = Asset(id=_uuid.uuid4(), title="Song", duration=200.0, file_path="https://cdn.example.com/s.mp3",
+              asset_type="music")
+    db.add_all([st, a])
+    rows = {}
+    if playing_at is not None:
+        rows["air"] = QueueEntry(id=_uuid.uuid4(), station_id=st.id, asset_id=a.id, position=playing_at, status="playing")
+    for i, pos in enumerate(waiting):
+        rows[f"w{i}"] = QueueEntry(id=_uuid.uuid4(), station_id=st.id, asset_id=a.id, position=pos, status="pending")
+    db.add_all(rows.values())
+    await db.flush()
+    return st, a, rows
+
+
+async def _order(db, st, new=None):
+    from sqlalchemy import select
+
+    from app.models.queue_entry import QueueEntry
+
+    got = (await db.execute(
+        select(QueueEntry).where(QueueEntry.station_id == st.id, QueueEntry.status.in_(["pending", "playing"]))
+        .order_by(QueueEntry.position)
+    )).scalars().all()
+    return got
+
+
+@pytest.mark.asyncio
+async def test_room_after_the_item_on_air_moves_only_that_item(db_session):
+    """Play next with a long queue: one row is rewritten, not every waiting row."""
+    from app.services.queue_positions import make_room
+
+    st, a, rows = await _queue(db_session, playing_at=40, waiting=range(41, 61))
+    first = await make_room(db_session, st.id, 40, 1)
+    await db_session.flush()
+    for r in rows.values():
+        await db_session.refresh(r)
+    assert first == 40
+    assert rows["air"].position == 39
+    assert [rows[f"w{i}"].position for i in range(20)] == list(range(41, 61))  # untouched
+
+
+@pytest.mark.asyncio
+async def test_room_never_puts_a_waiting_row_below_one(db_session):
+    """Right after a renumber the item on air is at 1 (or 0): the later side moves, once,
+    and leaves spare places so the inserts that follow move nothing."""
+    from sqlalchemy import event
+
+    from app.models.queue_entry import QueueEntry
+    from app.services.queue_positions import SPARE_PLACES, make_room
+    from tests.conftest import engine as test_engine
+
+    st, a, rows = await _queue(db_session, playing_at=0, waiting=range(1, 6))
+    first = await make_room(db_session, st.id, 0, 1)
+    db_session.add(QueueEntry(id=uuid.uuid4(), station_id=st.id, asset_id=a.id, position=first, status="pending"))
+    await db_session.flush()
+    for r in rows.values():
+        await db_session.refresh(r)
+    assert first == 1 + SPARE_PLACES
+    assert rows["air"].position == 0
+    assert [rows[f"w{i}"].position for i in range(5)] == [p + 1 + SPARE_PLACES for p in range(1, 6)]
+
+    writes = []
+
+    def note(conn, cursor, statement, parameters, context, executemany):
+        if statement.lstrip().upper().startswith("UPDATE"):
+            writes.append(statement)
+
+    event.listen(test_engine.sync_engine, "before_cursor_execute", note)
+    try:
+        firsts = []
+        for _ in range(5):
+            pos = await make_room(db_session, st.id, 0, 1)
+            db_session.add(QueueEntry(id=uuid.uuid4(), station_id=st.id, asset_id=a.id, position=pos, status="pending"))
+            await db_session.flush()
+            firsts.append(pos)
+    finally:
+        event.remove(test_engine.sync_engine, "before_cursor_execute", note)
+    assert firsts == [SPARE_PLACES - i for i in range(5)]  # each one ahead of the last
+    assert writes == []
+
+
+@pytest.mark.asyncio
+async def test_room_in_the_middle_keeps_the_order_and_no_two_rows_share_a_place(db_session):
+    from app.models.queue_entry import QueueEntry
+    from app.services.queue_positions import make_room
+
+    for after, n in ((12, 1), (12, 3), (28, 2), (10, 1), (30, 1)):
+        st, a, rows = await _queue(db_session, playing_at=10, waiting=range(11, 31))
+        before = [r.id for r in await _order(db_session, st)]
+        cut = sum(1 for r in rows.values() if r.position <= after)
+        first = await make_room(db_session, st.id, after, n)
+        new = [QueueEntry(id=uuid.uuid4(), station_id=st.id, asset_id=a.id, position=first + i, status="pending")
+               for i in range(n)]
+        db_session.add_all(new)
+        await db_session.flush()
+        got = await _order(db_session, st)
+        for r in got:
+            await db_session.refresh(r)
+        got = sorted(got, key=lambda r: r.position)
+        assert len({r.position for r in got}) == len(got), (after, n)
+        assert [r.id for r in got] == before[:cut] + [x.id for x in new] + before[cut:], (after, n)
+        assert all(r.position >= 1 for r in got if r.status == "pending"), (after, n)
+
+
+@pytest.mark.asyncio
+async def test_room_with_nothing_on_air_and_an_empty_queue(db_session):
+    from app.services.queue_positions import make_room
+
+    st, a, rows = await _queue(db_session, playing_at=None, waiting=[])
+    assert await make_room(db_session, st.id, 0, 2) == 1
