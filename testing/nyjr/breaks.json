@@ -7896,5 +7896,16 @@
   "block_names": "Mesivta D'Rakia | Kol B'Ramah Sponsors",
   "items": "Mesivta D'Rakia | Kol B'Ramah Sponsors | Kol B'Ramah Sponsors | Kol B'Ramah Sponsors",
   "next_item": "BARUCH LEVINE Lev Chodosh - Tov Li"
+ },
+ {
+  "start_utc": "2026-12-01T04:05:46Z",
+  "start_et": "2026-11-30 23:05:46",
+  "hour_et": "2026-11-30 23:00",
+  "spots": 2,
+  "total_seconds": 47,
+  "spot_seconds": "43 4",
+  "block_names": "Mesivta D'Rakia",
+  "items": "Mesivta D'Rakia | Mesivta D'Rakia",
+  "next_item": "23:06\tLeff Rabbi Zev\tChanukah - Tahara & Kedusha"
  }
 ]
