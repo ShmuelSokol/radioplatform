@@ -8380,5 +8380,49 @@
   "block_names": "Weather Schedule Sponsors",
   "items": "Weather Schedule Sponsors | Weather Schedule Sponsors | Weather Schedule Sponsors",
   "next_item": "DR DAVE INTRO - HOW BITACHON WORKS"
+ },
+ {
+  "start_utc": "2026-12-01T20:07:53Z",
+  "start_et": "2026-12-01 15:07:53",
+  "hour_et": "2026-12-01 15:00",
+  "spots": 1,
+  "total_seconds": 19,
+  "spot_seconds": "19",
+  "block_names": "Weather Schedule Sponsors",
+  "items": "Weather Schedule Sponsors",
+  "next_item": "Glatstein R. Daniel - CHANUKAH  KI TAVO RH"
+ },
+ {
+  "start_utc": "2026-12-01T20:11:33Z",
+  "start_et": "2026-12-01 15:11:33",
+  "hour_et": "2026-12-01 15:00",
+  "spots": 1,
+  "total_seconds": 55,
+  "spot_seconds": "55",
+  "block_names": "Weather Schedule Sponsors",
+  "items": "Weather Schedule Sponsors",
+  "next_item": "Shira Chadasha Chanukah - On Chanukah"
+ },
+ {
+  "start_utc": "2026-12-01T20:37:00Z",
+  "start_et": "2026-12-01 15:37:00",
+  "hour_et": "2026-12-01 15:00",
+  "spots": 3,
+  "total_seconds": 178,
+  "spot_seconds": "85 57 36",
+  "block_names": "Kol B'Ramah Sponsors",
+  "items": "Kol B'Ramah Sponsors | Kol B'Ramah Sponsors | Kol B'Ramah Sponsors",
+  "next_item": "15:39\tBENNY FRIEDMAN BE G'BENTSHED - Bar Papa"
+ },
+ {
+  "start_utc": "2026-12-01T21:04:17Z",
+  "start_et": "2026-12-01 16:04:17",
+  "hour_et": "2026-12-01 16:00",
+  "spots": 3,
+  "total_seconds": 137,
+  "spot_seconds": "55 63 19",
+  "block_names": "Weather Schedule Sponsors",
+  "items": "Weather Schedule Sponsors | Weather Schedule Sponsors | Weather Schedule Sponsors",
+  "next_item": "Glatstein R. Daniel - CHANUKAH  Shabbos before R  Y Engel"
  }
 ]
