@@ -250,6 +250,14 @@ async function forms(browser) {
   await page.getByRole('button', { name: 'Login' }).click();
   await page.getByText('Welcome, Test Listener!').waitFor({ timeout: 3000 }).catch(() => {});
   check(`${tag}: right PIN logs in`, await page.getByText('Welcome, Test Listener!').count() === 1 && await page.getByText('Kumzitz lover', { exact: false }).count() === 1);
+  // In a live show there is nothing to rate (the last song is not what people hear); the
+  // widget comes back when the show is over (this test rated during the show and broke
+  // when the widget was hidden there)
+  check(`${tag}: no rating widget while the live show is on`, await page.getByRole('button', { name: 'Rate 4 stars' }).count() === 0);
+  station.live.shows.length = 0;
+  const over = await timeUntil(page, `() => !document.body.innerText.includes('LIVE: Motzei Shabbos Live')`, 17000);
+  check(`${tag}: live banner goes within one 15 s poll of the show ending`, over >= 0 && over <= 16000, `${over} ms`);
+  await page.getByRole('button', { name: 'Rate 4 stars' }).waitFor({ timeout: 3000 });
   // Rate the song on air and favourite it; counts refresh
   await page.getByRole('button', { name: 'Rate 4 stars' }).click();
   await page.getByText('1 songs rated').waitFor({ timeout: 3000 }).catch(() => {});

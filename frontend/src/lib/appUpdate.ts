@@ -422,11 +422,28 @@ function reportTab(force = false) {
   try { socket.send(text); } catch { /* reconnects */ }
 }
 
+let socketWasOpen = false;
+
+/** Is the socket that brings changes at once open? Screens poll slowly while it is. */
+export function siteSocketOpen(): boolean {
+  return !!socket && socket.readyState === WebSocket.OPEN;
+}
+
 function connectSocket() {
   let ws: WebSocket;
   try { ws = new WebSocket(siteSocketUrl()); } catch { return; }
   socket = ws;
-  ws.onopen = () => { socketRetry = 1_000; reportTab(true); };
+  ws.onopen = () => {
+    socketRetry = 1_000;
+    reportTab(true);
+    // Back after a gap (a backend restart, a phone waking up): whatever was sent meanwhile
+    // was missed, so every list on screen and the emergency banner are asked for again
+    if (socketWasOpen) {
+      window.dispatchEvent(new Event('kbr-emergency-changed'));
+      window.dispatchEvent(new CustomEvent('kbr-data-changed', { detail: { area: '*' } }));
+    }
+    socketWasOpen = true;
+  };
   ws.onmessage = (event) => {
     try {
       const msg = JSON.parse(event.data);
