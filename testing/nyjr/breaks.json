@@ -9156,10 +9156,43 @@
   "start_et": "2026-12-02 16:06:20",
   "hour_et": "2026-12-02 16:00",
   "spots": 1,
-  "total_seconds": null,
-  "spot_seconds": "?",
+  "total_seconds": 55,
+  "spot_seconds": "55",
   "block_names": "Weather Schedule Sponsors",
   "items": "Weather Schedule Sponsors",
-  "next_item": ""
+  "next_item": "Taamin Beatzmecha - Oiseh Shomayim"
+ },
+ {
+  "start_utc": "2026-12-02T21:09:58Z",
+  "start_et": "2026-12-02 16:09:58",
+  "hour_et": "2026-12-02 16:00",
+  "spots": 1,
+  "total_seconds": 60,
+  "spot_seconds": "60",
+  "block_names": "CANDLES AT 4:15",
+  "items": "CANDLES AT 4:15",
+  "next_item": "Shira Chadasha Chanukah - Al Hanisim"
+ },
+ {
+  "start_utc": "2026-12-02T21:32:18Z",
+  "start_et": "2026-12-02 16:32:18",
+  "hour_et": "2026-12-02 16:00",
+  "spots": 3,
+  "total_seconds": 156,
+  "spot_seconds": "63 60 33",
+  "block_names": "Kol B'Ramah Sponsors",
+  "items": "Kol B'Ramah Sponsors | Kol B'Ramah Sponsors | Kol B'Ramah Sponsors",
+  "next_item": "Zevi Krausher - Urah"
+ },
+ {
+  "start_utc": "2026-12-02T22:03:56Z",
+  "start_et": "2026-12-02 17:03:56",
+  "hour_et": "2026-12-02 17:00",
+  "spots": 4,
+  "total_seconds": 177,
+  "spot_seconds": "17 45 67 48",
+  "block_names": "Weather Schedule Sponsors",
+  "items": "Weather Schedule Sponsors | Weather Schedule Sponsors | Weather Schedule Sponsors | Weather Schedule Sponsors",
+  "next_item": "Glatstein R. Daniel - VAYEISHEV   WITH ALL DUE RESPECT"
  }
 ]
