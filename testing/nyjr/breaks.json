@@ -8786,6 +8786,39 @@
   "spot_seconds": "?",
   "block_names": "Weather Sponsors",
   "items": "Weather Sponsors",
-  "next_item": ""
+  "next_item": " - Weather Sponsors"
+ },
+ {
+  "start_utc": "2026-12-02T12:13:14Z",
+  "start_et": "2026-12-02 07:13:14",
+  "hour_et": "2026-12-02 07:00",
+  "spots": 1,
+  "total_seconds": 42,
+  "spot_seconds": "42",
+  "block_names": "Weather Sponsors",
+  "items": "Weather Sponsors",
+  "next_item": "Miami Boys Chanukah - Al Hanisim"
+ },
+ {
+  "start_utc": "2026-12-02T13:00:00Z",
+  "start_et": "2026-12-02 08:00:00",
+  "hour_et": "2026-12-02 08:00",
+  "spots": 2,
+  "total_seconds": 137,
+  "spot_seconds": "60 77",
+  "block_names": "Weather Sponsors",
+  "items": "Weather Sponsors | Weather Sponsors",
+  "next_item": "Glatstein R. Daniel - CHANUKAH  Shabbos before R  Y Engel"
+ },
+ {
+  "start_utc": "2026-12-02T13:03:17Z",
+  "start_et": "2026-12-02 08:03:17",
+  "hour_et": "2026-12-02 08:00",
+  "spots": 2,
+  "total_seconds": 85,
+  "spot_seconds": "55 30",
+  "block_names": "Weather Sponsors",
+  "items": "Weather Sponsors | Weather Sponsors",
+  "next_item": "Beri Weber 10 Neginas - Ashrei Maskil"
  }
 ]
