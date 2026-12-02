@@ -8501,5 +8501,16 @@
   "block_names": "Childrens Hour",
   "items": "Childrens Hour | Childrens Hour | Childrens Hour | Childrens Hour",
   "next_item": "Its a Miracle - Lighting the Menorah 1"
+ },
+ {
+  "start_utc": "2026-12-02T00:00:53Z",
+  "start_et": "2026-12-01 19:00:53",
+  "hour_et": "2026-12-01 19:00",
+  "spots": 3,
+  "total_seconds": 122,
+  "spot_seconds": "11 71 40",
+  "block_names": "Krias Shema Al HaMitah",
+  "items": "Krias Shema Al HaMitah | Krias Shema Al HaMitah | Krias Shema Al HaMitah",
+  "next_item": "Cohen Rabbi Mordchai - Krias Shma al Hamitah"
  }
 ]
