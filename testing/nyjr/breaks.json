@@ -8655,5 +8655,16 @@
   "block_names": "Tikun Chatzos",
   "items": "Tikun Chatzos",
   "next_item": "Shwekey 3 - Im Eshkochech"
+ },
+ {
+  "start_utc": "2026-12-02T07:01:10Z",
+  "start_et": "2026-12-02 02:01:10",
+  "hour_et": "2026-12-02 02:00",
+  "spots": 1,
+  "total_seconds": 15,
+  "spot_seconds": "15",
+  "block_names": "Highest Frequncy",
+  "items": "Highest Frequncy",
+  "next_item": "Naftoli Kempeh  Elul - Sharei Shomayim"
  }
 ]
