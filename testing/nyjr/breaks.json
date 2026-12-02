@@ -8589,5 +8589,16 @@
   "block_names": "Mesivta D'Rakia",
   "items": "Mesivta D'Rakia | Mesivta D'Rakia | Mesivta D'Rakia",
   "next_item": "Irons R. Shmuel - Chanukah Story Part 2"
+ },
+ {
+  "start_utc": "2026-12-02T03:02:33Z",
+  "start_et": "2026-12-01 22:02:33",
+  "hour_et": "2026-12-01 22:00",
+  "spots": 5,
+  "total_seconds": null,
+  "spot_seconds": "34 62 36 17 ?",
+  "block_names": "Mesivta D'Rakia | Kol B'Ramah Sponsors",
+  "items": "Mesivta D'Rakia | Kol B'Ramah Sponsors | Kol B'Ramah Sponsors | Mesivta D'Rakia | Mesivta D'Rakia",
+  "next_item": ""
  }
 ]
