@@ -8963,5 +8963,71 @@
   "block_names": "Weather Schedule Sponsors",
   "items": "Weather Schedule Sponsors | Weather Schedule Sponsors | Weather Schedule Sponsors | Weather Schedule Sponsors",
   "next_item": "Pliskin My Father My King - 58 Waiting"
+ },
+ {
+  "start_utc": "2026-12-02T17:07:29Z",
+  "start_et": "2026-12-02 12:07:29",
+  "hour_et": "2026-12-02 12:00",
+  "spots": 1,
+  "total_seconds": 5,
+  "spot_seconds": "5",
+  "block_names": "Weather Schedule Sponsors",
+  "items": "Weather Schedule Sponsors",
+  "next_item": "Glatstein R. Daniel - CHANUKAH  Chanukah Party R A Miller"
+ },
+ {
+  "start_utc": "2026-12-02T17:09:09Z",
+  "start_et": "2026-12-02 12:09:09",
+  "hour_et": "2026-12-02 12:00",
+  "spots": 1,
+  "total_seconds": 84,
+  "spot_seconds": "84",
+  "block_names": "Weather Schedule Sponsors",
+  "items": "Weather Schedule Sponsors",
+  "next_item": "Miracles - MIracles"
+ },
+ {
+  "start_utc": "2026-12-02T17:33:35Z",
+  "start_et": "2026-12-02 12:33:35",
+  "hour_et": "2026-12-02 12:00",
+  "spots": 4,
+  "total_seconds": 182,
+  "spot_seconds": "32 52 66 32",
+  "block_names": "Kol B'Ramah Sponsors",
+  "items": "Kol B'Ramah Sponsors | Kol B'Ramah Sponsors | Kol B'Ramah Sponsors | Kol B'Ramah Sponsors",
+  "next_item": "Hooked on Chanukah - Hooked on Chanukah"
+ },
+ {
+  "start_utc": "2026-12-02T17:59:59Z",
+  "start_et": "2026-12-02 12:59:59",
+  "hour_et": "2026-12-02 12:00",
+  "spots": 2,
+  "total_seconds": 136,
+  "spot_seconds": "86 50",
+  "block_names": "Weather Schedule Sponsors",
+  "items": "Weather Schedule Sponsors | Weather Schedule Sponsors",
+  "next_item": "Rabbi Leff Fund - 518 323 0376    ID 64848"
+ },
+ {
+  "start_utc": "2026-12-02T18:03:54Z",
+  "start_et": "2026-12-02 13:03:54",
+  "hour_et": "2026-12-02 13:00",
+  "spots": 1,
+  "total_seconds": 30,
+  "spot_seconds": "30",
+  "block_names": "Weather Schedule Sponsors",
+  "items": "Weather Schedule Sponsors",
+  "next_item": "Glatstein R. Daniel - VAYEISHEV   YAAKOV WANTED TRANQUILITY"
+ },
+ {
+  "start_utc": "2026-12-02T18:06:26Z",
+  "start_et": "2026-12-02 13:06:26",
+  "hour_et": "2026-12-02 13:00",
+  "spots": 1,
+  "total_seconds": null,
+  "spot_seconds": "?",
+  "block_names": "Weather Schedule Sponsors",
+  "items": "Weather Schedule Sponsors",
+  "next_item": ""
  }
 ]
