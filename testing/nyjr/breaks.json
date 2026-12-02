@@ -9117,5 +9117,49 @@
   "block_names": "Weather Schedule Sponsors",
   "items": "Weather Schedule Sponsors",
   "next_item": "Glatstein R. Daniel - VAYEISHEV   YIBUM"
+ },
+ {
+  "start_utc": "2026-12-02T20:07:12Z",
+  "start_et": "2026-12-02 15:07:12",
+  "hour_et": "2026-12-02 15:00",
+  "spots": 1,
+  "total_seconds": 55,
+  "spot_seconds": "55",
+  "block_names": "Weather Schedule Sponsors",
+  "items": "Weather Schedule Sponsors",
+  "next_item": "Pruzbul - Ashira"
+ },
+ {
+  "start_utc": "2026-12-02T20:33:06Z",
+  "start_et": "2026-12-02 15:33:06",
+  "hour_et": "2026-12-02 15:00",
+  "spots": 3,
+  "total_seconds": 197,
+  "spot_seconds": "65 64 68",
+  "block_names": "Kol B'Ramah Sponsors",
+  "items": "Kol B'Ramah Sponsors | Kol B'Ramah Sponsors | Kol B'Ramah Sponsors",
+  "next_item": "Haim Yisrael - L'Oif Boruach"
+ },
+ {
+  "start_utc": "2026-12-02T21:00:51Z",
+  "start_et": "2026-12-02 16:00:51",
+  "hour_et": "2026-12-02 16:00",
+  "spots": 3,
+  "total_seconds": 133,
+  "spot_seconds": "17 80 36",
+  "block_names": "Weather Schedule Sponsors",
+  "items": "Weather Schedule Sponsors | Weather Schedule Sponsors | Weather Schedule Sponsors",
+  "next_item": "Glatstein R. Daniel - VAYEISHEV   REUVEN'S DILEMA"
+ },
+ {
+  "start_utc": "2026-12-02T21:06:20Z",
+  "start_et": "2026-12-02 16:06:20",
+  "hour_et": "2026-12-02 16:00",
+  "spots": 1,
+  "total_seconds": null,
+  "spot_seconds": "?",
+  "block_names": "Weather Schedule Sponsors",
+  "items": "Weather Schedule Sponsors",
+  "next_item": ""
  }
 ]
