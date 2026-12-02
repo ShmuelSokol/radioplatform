@@ -9051,5 +9051,71 @@
   "block_names": "Weather Schedule Sponsors",
   "items": "Weather Schedule Sponsors | Weather Schedule Sponsors | Weather Schedule Sponsors",
   "next_item": "Glatstein R. Daniel - VAYEISHEV   YAAKOV AND KIBUD AV VAIM"
+ },
+ {
+  "start_utc": "2026-12-02T19:06:48Z",
+  "start_et": "2026-12-02 14:06:48",
+  "hour_et": "2026-12-02 14:00",
+  "spots": 2,
+  "total_seconds": 84,
+  "spot_seconds": "30 54",
+  "block_names": "Weather Schedule Sponsors",
+  "items": "Weather Schedule Sponsors | Weather Schedule Sponsors",
+  "next_item": "8th Note - Hatav Hashimini Ohad"
+ },
+ {
+  "start_utc": "2026-12-02T19:19:59Z",
+  "start_et": "2026-12-02 14:19:59",
+  "hour_et": "2026-12-02 14:00",
+  "spots": 1,
+  "total_seconds": 57,
+  "spot_seconds": "57",
+  "block_names": "Kol B'Ramah Sponsors",
+  "items": "Kol B'Ramah Sponsors",
+  "next_item": "Shira Chadasha Chanukah - Yevonim Medley"
+ },
+ {
+  "start_utc": "2026-12-02T19:29:59Z",
+  "start_et": "2026-12-02 14:29:59",
+  "hour_et": "2026-12-02 14:00",
+  "spots": 1,
+  "total_seconds": 66,
+  "spot_seconds": "66",
+  "block_names": "Kol B'Ramah Sponsors",
+  "items": "Kol B'Ramah Sponsors",
+  "next_item": "YBC Chanukah - Haneiros"
+ },
+ {
+  "start_utc": "2026-12-02T19:38:59Z",
+  "start_et": "2026-12-02 14:38:59",
+  "hour_et": "2026-12-02 14:00",
+  "spots": 1,
+  "total_seconds": 62,
+  "spot_seconds": "62",
+  "block_names": "Kol B'Ramah Sponsors",
+  "items": "Kol B'Ramah Sponsors",
+  "next_item": "Taamin Beatzmecha - Hevai Hevai"
+ },
+ {
+  "start_utc": "2026-12-02T20:01:04Z",
+  "start_et": "2026-12-02 15:01:04",
+  "hour_et": "2026-12-02 15:00",
+  "spots": 2,
+  "total_seconds": 127,
+  "spot_seconds": "56 71",
+  "block_names": "Weather Schedule Sponsors",
+  "items": "Weather Schedule Sponsors | Weather Schedule Sponsors",
+  "next_item": "DR DAVE INTRO - HOW BITACHON WORKS"
+ },
+ {
+  "start_utc": "2026-12-02T20:05:55Z",
+  "start_et": "2026-12-02 15:05:55",
+  "hour_et": "2026-12-02 15:00",
+  "spots": 1,
+  "total_seconds": 19,
+  "spot_seconds": "19",
+  "block_names": "Weather Schedule Sponsors",
+  "items": "Weather Schedule Sponsors",
+  "next_item": "Glatstein R. Daniel - VAYEISHEV   YIBUM"
  }
 ]
