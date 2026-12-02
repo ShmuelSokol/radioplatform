@@ -8732,5 +8732,27 @@
   "block_names": "Rain Forest | Highest Frequncy",
   "items": "Rain Forest | Highest Frequncy",
   "next_item": "YANUKA - CLOSE TO HASHEM"
+ },
+ {
+  "start_utc": "2026-12-02T10:32:55Z",
+  "start_et": "2026-12-02 05:32:55",
+  "hour_et": "2026-12-02 05:00",
+  "spots": 2,
+  "total_seconds": 60,
+  "spot_seconds": "15 45",
+  "block_names": "Kol B'Ramah  WMDI  107.9  Lakewood",
+  "items": "Kol B'Ramah  WMDI  107.9  Lakewood | Kol B'Ramah  WMDI  107.9  Lakewood",
+  "next_item": "5:33\tNakai - Red Wind"
+ },
+ {
+  "start_utc": "2026-12-02T11:00:00Z",
+  "start_et": "2026-12-02 06:00:00",
+  "hour_et": "2026-12-02 06:00",
+  "spots": 2,
+  "total_seconds": 70,
+  "spot_seconds": "65 5",
+  "block_names": "Weather Sponsors",
+  "items": "Weather Sponsors | Weather Sponsors",
+  "next_item": "Sruly Bornstein - Arachin 15"
  }
 ]
