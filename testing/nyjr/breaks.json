@@ -8633,5 +8633,27 @@
   "block_names": "107.9  Kol  B'Ramah  Lakewood",
   "items": "107.9  Kol  B'Ramah  Lakewood",
   "next_item": "Shlomo at Dr Ritchies - 4 Sanzer Coffee Story"
+ },
+ {
+  "start_utc": "2026-12-02T05:32:14Z",
+  "start_et": "2026-12-02 00:32:14",
+  "hour_et": "2026-12-02 00:00",
+  "spots": 1,
+  "total_seconds": 29,
+  "spot_seconds": "29",
+  "block_names": "107.9  Kol  B'Ramah  Lakewood",
+  "items": "107.9  Kol  B'Ramah  Lakewood",
+  "next_item": "Ohad   Oh ! - Veyachon Am"
+ },
+ {
+  "start_utc": "2026-12-02T06:03:49Z",
+  "start_et": "2026-12-02 01:03:49",
+  "hour_et": "2026-12-02 01:00",
+  "spots": 1,
+  "total_seconds": 29,
+  "spot_seconds": "29",
+  "block_names": "Tikun Chatzos",
+  "items": "Tikun Chatzos",
+  "next_item": "Shwekey 3 - Im Eshkochech"
  }
 ]
