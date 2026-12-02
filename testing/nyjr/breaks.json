@@ -8539,11 +8539,55 @@
   "start_utc": "2026-12-02T01:03:07Z",
   "start_et": "2026-12-01 20:03:07",
   "hour_et": "2026-12-01 20:00",
-  "spots": 5,
-  "total_seconds": null,
-  "spot_seconds": "11 54 60 55 ?",
+  "spots": 6,
+  "total_seconds": 267,
+  "spot_seconds": "11 54 60 55 65 22",
   "block_names": "More Stories for Kids | Kol B'Ramah Sponsors | Weather Schedule Sponsors",
-  "items": "More Stories for Kids | Kol B'Ramah Sponsors | Kol B'Ramah Sponsors | Weather Schedule Sponsors | Weather Schedule Sponsors",
-  "next_item": ""
+  "items": "More Stories for Kids | Kol B'Ramah Sponsors | Kol B'Ramah Sponsors | Weather Schedule Sponsors | Weather Schedule Sponsors | Weather Schedule Sponsors",
+  "next_item": "Glatstein R. Daniel - CHANUKAH  7 to 8  R. Z P Frank"
+ },
+ {
+  "start_utc": "2026-12-02T01:09:45Z",
+  "start_et": "2026-12-01 20:09:45",
+  "hour_et": "2026-12-01 20:00",
+  "spots": 1,
+  "total_seconds": 30,
+  "spot_seconds": "30",
+  "block_names": "Weather Schedule Sponsors",
+  "items": "Weather Schedule Sponsors",
+  "next_item": "Shlomo Simcha Ani Kan - Ner Dolek"
+ },
+ {
+  "start_utc": "2026-12-02T01:30:23Z",
+  "start_et": "2026-12-01 20:30:23",
+  "hour_et": "2026-12-01 20:00",
+  "spots": 2,
+  "total_seconds": 67,
+  "spot_seconds": "59 8",
+  "block_names": "Kol B'Ramah Sponsors",
+  "items": "Kol B'Ramah Sponsors | Kol B'Ramah Sponsors",
+  "next_item": "Irons R. Shmuel - Chanukah Story Part 1"
+ },
+ {
+  "start_utc": "2026-12-02T01:52:12Z",
+  "start_et": "2026-12-01 20:52:12",
+  "hour_et": "2026-12-01 20:00",
+  "spots": 2,
+  "total_seconds": 124,
+  "spot_seconds": "59 65",
+  "block_names": "Kol B'Ramah Sponsors",
+  "items": "Kol B'Ramah Sponsors | Kol B'Ramah Sponsors",
+  "next_item": "KEMPEH NAFTOLI - Makom B'Gan Eden"
+ },
+ {
+  "start_utc": "2026-12-02T01:59:58Z",
+  "start_et": "2026-12-01 20:59:58",
+  "hour_et": "2026-12-01 20:00",
+  "spots": 3,
+  "total_seconds": 177,
+  "spot_seconds": "78 92 7",
+  "block_names": "Mesivta D'Rakia",
+  "items": "Mesivta D'Rakia | Mesivta D'Rakia | Mesivta D'Rakia",
+  "next_item": "Irons R. Shmuel - Chanukah Story Part 2"
  }
 ]
