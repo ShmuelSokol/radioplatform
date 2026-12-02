@@ -8710,5 +8710,27 @@
   "block_names": "Highest Frequncy",
   "items": "Highest Frequncy",
   "next_item": "4:03\tCall Of The Mountain\tMizmor L'david - Carlebach"
+ },
+ {
+  "start_utc": "2026-12-02T09:30:35Z",
+  "start_et": "2026-12-02 04:30:35",
+  "hour_et": "2026-12-02 04:00",
+  "spots": 1,
+  "total_seconds": 14,
+  "spot_seconds": "14",
+  "block_names": "Night Mix ID",
+  "items": "Night Mix ID",
+  "next_item": "Shimon Rappaport - Wait For Me"
+ },
+ {
+  "start_utc": "2026-12-02T09:56:48Z",
+  "start_et": "2026-12-02 04:56:48",
+  "hour_et": "2026-12-02 04:00",
+  "spots": 2,
+  "total_seconds": 256,
+  "spot_seconds": "242 14",
+  "block_names": "Rain Forest | Highest Frequncy",
+  "items": "Rain Forest | Highest Frequncy",
+  "next_item": "YANUKA - CLOSE TO HASHEM"
  }
 ]
