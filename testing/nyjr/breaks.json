@@ -8941,5 +8941,27 @@
   "block_names": "Weather Sponsors",
   "items": "Weather Sponsors",
   "next_item": "Shloimy Daskel  K'dei - Brider"
+ },
+ {
+  "start_utc": "2026-12-02T16:32:08Z",
+  "start_et": "2026-12-02 11:32:08",
+  "hour_et": "2026-12-02 11:00",
+  "spots": 3,
+  "total_seconds": 172,
+  "spot_seconds": "65 70 37",
+  "block_names": "Kol B'Ramah Sponsors",
+  "items": "Kol B'Ramah Sponsors | Kol B'Ramah Sponsors | Kol B'Ramah Sponsors",
+  "next_item": "Nochum Stark - Hinei Ma Tov"
+ },
+ {
+  "start_utc": "2026-12-02T17:03:46Z",
+  "start_et": "2026-12-02 12:03:46",
+  "hour_et": "2026-12-02 12:00",
+  "spots": 4,
+  "total_seconds": 163,
+  "spot_seconds": "22 71 48 22",
+  "block_names": "Weather Schedule Sponsors",
+  "items": "Weather Schedule Sponsors | Weather Schedule Sponsors | Weather Schedule Sponsors | Weather Schedule Sponsors",
+  "next_item": "Pliskin My Father My King - 58 Waiting"
  }
 ]
