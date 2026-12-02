@@ -8666,5 +8666,27 @@
   "block_names": "Highest Frequncy",
   "items": "Highest Frequncy",
   "next_item": "Naftoli Kempeh  Elul - Sharei Shomayim"
+ },
+ {
+  "start_utc": "2026-12-02T07:36:04Z",
+  "start_et": "2026-12-02 02:36:04",
+  "hour_et": "2026-12-02 02:00",
+  "spots": 1,
+  "total_seconds": 15,
+  "spot_seconds": "15",
+  "block_names": "Night Mix ID",
+  "items": "Night Mix ID",
+  "next_item": "Baruch Levine Padushka - Shalom Rov"
+ },
+ {
+  "start_utc": "2026-12-02T08:00:29Z",
+  "start_et": "2026-12-02 03:00:29",
+  "hour_et": "2026-12-02 03:00",
+  "spots": 1,
+  "total_seconds": 14,
+  "spot_seconds": "14",
+  "block_names": "Highest Frequncy",
+  "items": "Highest Frequncy",
+  "next_item": "Aslan Rav - Segulah   Hafkeid Alav"
  }
 ]
