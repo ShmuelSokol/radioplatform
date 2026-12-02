@@ -9194,5 +9194,38 @@
   "block_names": "Weather Schedule Sponsors",
   "items": "Weather Schedule Sponsors | Weather Schedule Sponsors | Weather Schedule Sponsors | Weather Schedule Sponsors",
   "next_item": "Glatstein R. Daniel - VAYEISHEV   WITH ALL DUE RESPECT"
+ },
+ {
+  "start_utc": "2026-12-02T22:09:42Z",
+  "start_et": "2026-12-02 17:09:42",
+  "hour_et": "2026-12-02 17:00",
+  "spots": 1,
+  "total_seconds": 55,
+  "spot_seconds": "55",
+  "block_names": "Weather Schedule Sponsors",
+  "items": "Weather Schedule Sponsors",
+  "next_item": "Eli Marcus  Yogati - Sos Tosis"
+ },
+ {
+  "start_utc": "2026-12-02T22:30:07Z",
+  "start_et": "2026-12-02 17:30:07",
+  "hour_et": "2026-12-02 17:00",
+  "spots": 3,
+  "total_seconds": 174,
+  "spot_seconds": "57 64 53",
+  "block_names": "Kol B'Ramah Sponsors",
+  "items": "Kol B'Ramah Sponsors | Kol B'Ramah Sponsors | Kol B'Ramah Sponsors",
+  "next_item": "Shwekey Musica - Tefilat HaShlah"
+ },
+ {
+  "start_utc": "2026-12-02T22:59:58Z",
+  "start_et": "2026-12-02 17:59:58",
+  "hour_et": "2026-12-02 17:00",
+  "spots": 4,
+  "total_seconds": 264,
+  "spot_seconds": "89 73 18 84",
+  "block_names": "Childrens Hour",
+  "items": "Childrens Hour | Childrens Hour | Childrens Hour | Childrens Hour",
+  "next_item": "UNCLE MOISHY CHANUKAH NEW - FEEL THE SIMCHA"
  }
 ]
