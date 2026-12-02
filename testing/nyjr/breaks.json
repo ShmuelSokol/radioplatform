@@ -8611,5 +8611,27 @@
   "block_names": "Mesivta D'Rakia | Kol B'Ramah Sponsors",
   "items": "Mesivta D'Rakia | Kol B'Ramah Sponsors | Kol B'Ramah Sponsors | Mesivta D'Rakia | Mesivta D'Rakia",
   "next_item": "GLATSTEIN R, DANIEL - CHANUKAH   RETURN OF SHECHINAH"
+ },
+ {
+  "start_utc": "2026-12-02T04:43:04Z",
+  "start_et": "2026-12-01 23:43:04",
+  "hour_et": "2026-12-01 23:00",
+  "spots": 3,
+  "total_seconds": 130,
+  "spot_seconds": "40 36 54",
+  "block_names": "Mesivta D'Rakia | Kol B'Ramah Sponsors",
+  "items": "Mesivta D'Rakia | Kol B'Ramah Sponsors | Kol B'Ramah Sponsors",
+  "next_item": "Weber   One Heart - Vesimloch"
+ },
+ {
+  "start_utc": "2026-12-02T05:06:02Z",
+  "start_et": "2026-12-02 00:06:02",
+  "hour_et": "2026-12-02 00:00",
+  "spots": 1,
+  "total_seconds": 30,
+  "spot_seconds": "30",
+  "block_names": "107.9  Kol  B'Ramah  Lakewood",
+  "items": "107.9  Kol  B'Ramah  Lakewood",
+  "next_item": "Shlomo at Dr Ritchies - 4 Sanzer Coffee Story"
  }
 ]
