@@ -9024,10 +9024,32 @@
   "start_et": "2026-12-02 13:06:26",
   "hour_et": "2026-12-02 13:00",
   "spots": 1,
-  "total_seconds": null,
-  "spot_seconds": "?",
+  "total_seconds": 55,
+  "spot_seconds": "55",
   "block_names": "Weather Schedule Sponsors",
   "items": "Weather Schedule Sponsors",
-  "next_item": ""
+  "next_item": "13:07\tV'Havienu - Mi Yidmeh"
+ },
+ {
+  "start_utc": "2026-12-02T18:38:33Z",
+  "start_et": "2026-12-02 13:38:33",
+  "hour_et": "2026-12-02 13:00",
+  "spots": 4,
+  "total_seconds": 179,
+  "spot_seconds": "30 85 31 33",
+  "block_names": "Kol B'Ramah Sponsors",
+  "items": "Kol B'Ramah Sponsors | Kol B'Ramah Sponsors | Kol B'Ramah Sponsors | Kol B'Ramah Sponsors",
+  "next_item": "Shlock Rock - My Menorah"
+ },
+ {
+  "start_utc": "2026-12-02T19:01:03Z",
+  "start_et": "2026-12-02 14:01:03",
+  "hour_et": "2026-12-02 14:00",
+  "spots": 3,
+  "total_seconds": 159,
+  "spot_seconds": "56 86 17",
+  "block_names": "Weather Schedule Sponsors",
+  "items": "Weather Schedule Sponsors | Weather Schedule Sponsors | Weather Schedule Sponsors",
+  "next_item": "Glatstein R. Daniel - VAYEISHEV   YAAKOV AND KIBUD AV VAIM"
  }
 ]
