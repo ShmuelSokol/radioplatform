@@ -8754,5 +8754,38 @@
   "block_names": "Weather Sponsors",
   "items": "Weather Sponsors | Weather Sponsors",
   "next_item": "Sruly Bornstein - Arachin 15"
+ },
+ {
+  "start_utc": "2026-12-02T11:57:47Z",
+  "start_et": "2026-12-02 06:57:47",
+  "hour_et": "2026-12-02 06:00",
+  "spots": 1,
+  "total_seconds": 5,
+  "spot_seconds": "5",
+  "block_names": "Weather Sponsors",
+  "items": "Weather Sponsors",
+  "next_item": "DOVID LOWY - Hu Yigal"
+ },
+ {
+  "start_utc": "2026-12-02T12:00:00Z",
+  "start_et": "2026-12-02 07:00:00",
+  "hour_et": "2026-12-02 07:00",
+  "spots": 1,
+  "total_seconds": 64,
+  "spot_seconds": "64",
+  "block_names": "Weather Sponsors",
+  "items": "Weather Sponsors",
+  "next_item": "Kosman R. Mishna - Eruvin 7"
+ },
+ {
+  "start_utc": "2026-12-02T12:01:04Z",
+  "start_et": "2026-12-02 07:01:04",
+  "hour_et": "2026-12-02 07:00",
+  "spots": 1,
+  "total_seconds": null,
+  "spot_seconds": "?",
+  "block_names": "Weather Sponsors",
+  "items": "Weather Sponsors",
+  "next_item": ""
  }
 ]
