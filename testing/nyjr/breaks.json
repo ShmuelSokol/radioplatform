@@ -8688,5 +8688,27 @@
   "block_names": "Highest Frequncy",
   "items": "Highest Frequncy",
   "next_item": "Aslan Rav - Segulah   Hafkeid Alav"
+ },
+ {
+  "start_utc": "2026-12-02T08:38:01Z",
+  "start_et": "2026-12-02 03:38:01",
+  "hour_et": "2026-12-02 03:00",
+  "spots": 1,
+  "total_seconds": 15,
+  "spot_seconds": "15",
+  "block_names": "Night Mix ID",
+  "items": "Night Mix ID",
+  "next_item": "Windjana - Wisdom Keepers"
+ },
+ {
+  "start_utc": "2026-12-02T09:02:49Z",
+  "start_et": "2026-12-02 04:02:49",
+  "hour_et": "2026-12-02 04:00",
+  "spots": 1,
+  "total_seconds": 14,
+  "spot_seconds": "14",
+  "block_names": "Highest Frequncy",
+  "items": "Highest Frequncy",
+  "next_item": "4:03\tCall Of The Mountain\tMizmor L'david - Carlebach"
  }
 ]
