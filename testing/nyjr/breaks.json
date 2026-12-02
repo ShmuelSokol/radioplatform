@@ -8820,5 +8820,27 @@
   "block_names": "Weather Sponsors",
   "items": "Weather Sponsors | Weather Sponsors",
   "next_item": "Beri Weber 10 Neginas - Ashrei Maskil"
+ },
+ {
+  "start_utc": "2026-12-02T13:30:26Z",
+  "start_et": "2026-12-02 08:30:26",
+  "hour_et": "2026-12-02 08:00",
+  "spots": 4,
+  "total_seconds": 242,
+  "spot_seconds": "46 53 78 65",
+  "block_names": "Sponsors",
+  "items": "Sponsors | Sponsors | Sponsors | Sponsors",
+  "next_item": "BENNY CHANUKAH - Chanukah Again"
+ },
+ {
+  "start_utc": "2026-12-02T13:59:59Z",
+  "start_et": "2026-12-02 08:59:59",
+  "hour_et": "2026-12-02 08:00",
+  "spots": 3,
+  "total_seconds": 143,
+  "spot_seconds": "74 65 4",
+  "block_names": "Weather Sponsors",
+  "items": "Weather Sponsors | Weather Sponsors | Weather Sponsors",
+  "next_item": "9:02\tUpgrades - 69  Self Mastery"
  }
 ]
