@@ -9436,5 +9436,27 @@
   "block_names": "Highest Frequncy",
   "items": "Highest Frequncy",
   "next_item": "Call Of The Mountain - Greek Misirlu"
+ },
+ {
+  "start_utc": "2026-12-03T09:30:14Z",
+  "start_et": "2026-12-03 04:30:14",
+  "hour_et": "2026-12-03 04:00",
+  "spots": 1,
+  "total_seconds": 14,
+  "spot_seconds": "14",
+  "block_names": "Night Mix ID",
+  "items": "Night Mix ID",
+  "next_item": "4:30\tNakai - Red Wind"
+ },
+ {
+  "start_utc": "2026-12-03T10:04:08Z",
+  "start_et": "2026-12-03 05:04:08",
+  "hour_et": "2026-12-03 05:00",
+  "spots": 1,
+  "total_seconds": 14,
+  "spot_seconds": "14",
+  "block_names": "Highest Frequncy",
+  "items": "Highest Frequncy",
+  "next_item": "5:04\tNakai - Sunrise"
  }
 ]
