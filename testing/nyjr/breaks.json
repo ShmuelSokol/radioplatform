@@ -9579,5 +9579,49 @@
   "block_names": "Weather Sponsors",
   "items": "Weather Sponsors",
   "next_item": "Glatstein R. Daniel - CHANUKAH  Thanksgiving"
+ },
+ {
+  "start_utc": "2026-12-03T14:10:58Z",
+  "start_et": "2026-12-03 09:10:58",
+  "hour_et": "2026-12-03 09:00",
+  "spots": 2,
+  "total_seconds": 84,
+  "spot_seconds": "54 30",
+  "block_names": "Weather Sponsors",
+  "items": "Weather Sponsors | Weather Sponsors",
+  "next_item": "9:12\tEmes - L'shaim Shamayim"
+ },
+ {
+  "start_utc": "2026-12-03T14:30:48Z",
+  "start_et": "2026-12-03 09:30:48",
+  "hour_et": "2026-12-03 09:00",
+  "spots": 5,
+  "total_seconds": 243,
+  "spot_seconds": "56 32 67 58 30",
+  "block_names": "Kol B'Ramah Sponsors",
+  "items": "Kol B'Ramah Sponsors | Kol B'Ramah Sponsors | Kol B'Ramah Sponsors | Kol B'Ramah Sponsors | Kol B'Ramah Sponsors",
+  "next_item": "9:34\tLev Tahor - Watch Over Me"
+ },
+ {
+  "start_utc": "2026-12-03T15:00:27Z",
+  "start_et": "2026-12-03 10:00:27",
+  "hour_et": "2026-12-03 10:00",
+  "spots": 3,
+  "total_seconds": 149,
+  "spot_seconds": "67 49 33",
+  "block_names": "Weather Sponsors",
+  "items": "Weather Sponsors | Weather Sponsors | Weather Sponsors",
+  "next_item": "DR DAVE INTRO - HOW BITACHON WORKS"
+ },
+ {
+  "start_utc": "2026-12-03T15:05:18Z",
+  "start_et": "2026-12-03 10:05:18",
+  "hour_et": "2026-12-03 10:00",
+  "spots": 1,
+  "total_seconds": 19,
+  "spot_seconds": "19",
+  "block_names": "Weather Sponsors",
+  "items": "Weather Sponsors",
+  "next_item": "Glatstein R. Daniel - CHANUKAH  R Gamliel Rabinowitz"
  }
 ]
