@@ -9370,5 +9370,16 @@
   "block_names": "Tikun Chatzos",
   "items": "Tikun Chatzos",
   "next_item": "Shalsheles Jr  2 - Im Escacheich Yerushalayim"
+ },
+ {
+  "start_utc": "2026-12-03T07:05:50Z",
+  "start_et": "2026-12-03 02:05:50",
+  "hour_et": "2026-12-03 02:00",
+  "spots": 1,
+  "total_seconds": null,
+  "spot_seconds": "?",
+  "block_names": "Highest Frequncy",
+  "items": "Highest Frequncy",
+  "next_item": ""
  }
 ]
