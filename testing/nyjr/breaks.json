@@ -9915,10 +9915,32 @@
   "start_et": "2026-12-03 17:05:35",
   "hour_et": "2026-12-03 17:00",
   "spots": 1,
-  "total_seconds": null,
-  "spot_seconds": "?",
+  "total_seconds": 55,
+  "spot_seconds": "55",
   "block_names": "Weather Schedule Sponsors",
   "items": "Weather Schedule Sponsors",
-  "next_item": ""
+  "next_item": "Hooked on Chanukah - Haneiros"
+ },
+ {
+  "start_utc": "2026-12-03T22:28:38Z",
+  "start_et": "2026-12-03 17:28:38",
+  "hour_et": "2026-12-03 17:00",
+  "spots": 4,
+  "total_seconds": 187,
+  "spot_seconds": "30 64 63 30",
+  "block_names": "Kol B'Ramah Sponsors",
+  "items": "Kol B'Ramah Sponsors | Kol B'Ramah Sponsors | Kol B'Ramah Sponsors | Kol B'Ramah Sponsors",
+  "next_item": "17:31\tShlomo Katz - Od Yishama"
+ },
+ {
+  "start_utc": "2026-12-03T22:59:59Z",
+  "start_et": "2026-12-03 17:59:59",
+  "hour_et": "2026-12-03 17:00",
+  "spots": 5,
+  "total_seconds": 278,
+  "spot_seconds": "66 58 69 56 29",
+  "block_names": "Childrens Hour",
+  "items": "Childrens Hour | Childrens Hour | Childrens Hour | Childrens Hour | Childrens Hour",
+  "next_item": "Juravel  More Chanukah - 1"
  }
 ]
