@@ -9513,5 +9513,38 @@
   "block_names": "Weather Sponsors",
   "items": "Weather Sponsors | Weather Sponsors",
   "next_item": "Kosman R. Mishna - Eruvin 8a"
+ },
+ {
+  "start_utc": "2026-12-03T12:09:05Z",
+  "start_et": "2026-12-03 07:09:05",
+  "hour_et": "2026-12-03 07:00",
+  "spots": 1,
+  "total_seconds": 42,
+  "spot_seconds": "42",
+  "block_names": "Weather Sponsors",
+  "items": "Weather Sponsors",
+  "next_item": "NYBC Emes Chanukah - Chanukah"
+ },
+ {
+  "start_utc": "2026-12-03T13:00:00Z",
+  "start_et": "2026-12-03 08:00:00",
+  "hour_et": "2026-12-03 08:00",
+  "spots": 2,
+  "total_seconds": 126,
+  "spot_seconds": "71 55",
+  "block_names": "Weather Sponsors",
+  "items": "Weather Sponsors | Weather Sponsors",
+  "next_item": "Glatstein R. Daniel - VAYEISHEV   WITH ALL DUE RESPECT"
+ },
+ {
+  "start_utc": "2026-12-03T13:04:55Z",
+  "start_et": "2026-12-03 08:04:55",
+  "hour_et": "2026-12-03 08:00",
+  "spots": 2,
+  "total_seconds": null,
+  "spot_seconds": "55 ?",
+  "block_names": "Weather Sponsors",
+  "items": "Weather Sponsors | Weather Sponsors",
+  "next_item": ""
  }
 ]
