@@ -9662,10 +9662,32 @@
   "start_et": "2026-12-03 11:06:15",
   "hour_et": "2026-12-03 11:00",
   "spots": 1,
-  "total_seconds": null,
-  "spot_seconds": "?",
+  "total_seconds": 73,
+  "spot_seconds": "73",
   "block_names": "Weather Sponsors",
   "items": "Weather Sponsors",
-  "next_item": ""
+  "next_item": "GERTNER  ADEI AD - Freilechen Shabbos   Sruly Green"
+ },
+ {
+  "start_utc": "2026-12-03T16:31:55Z",
+  "start_et": "2026-12-03 11:31:55",
+  "hour_et": "2026-12-03 11:00",
+  "spots": 4,
+  "total_seconds": 185,
+  "spot_seconds": "33 38 80 34",
+  "block_names": "Kol B'Ramah Sponsors",
+  "items": "Kol B'Ramah Sponsors | Kol B'Ramah Sponsors | Kol B'Ramah Sponsors | Kol B'Ramah Sponsors",
+  "next_item": "Shira Chadasha Chanukah - On Chanukah"
+ },
+ {
+  "start_utc": "2026-12-03T17:02:48Z",
+  "start_et": "2026-12-03 12:02:48",
+  "hour_et": "2026-12-03 12:00",
+  "spots": 4,
+  "total_seconds": 183,
+  "spot_seconds": "11 67 59 46",
+  "block_names": "Weather Schedule Sponsors",
+  "items": "Weather Schedule Sponsors | Weather Schedule Sponsors | Weather Schedule Sponsors | Weather Schedule Sponsors",
+  "next_item": "Pliskin R. Zeleg Encourage - Encourage 8"
  }
 ]
