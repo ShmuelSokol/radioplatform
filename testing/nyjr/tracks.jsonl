@@ -4963,3 +4963,8 @@
 {"start_utc": "2026-12-03T10:59:56Z", "start_epoch": 1796295596, "playlist_time": "6:00", "artist": "", "title": "Weather Sponsors", "raw": "6:00\tWeather Sponsors", "logged_utc": "2026-12-03T11:00:03Z"}
 {"start_utc": "2026-12-03T11:01:12Z", "start_epoch": 1796295672, "playlist_time": "6:01", "artist": "", "title": "Weather Sponsors", "raw": "6:01\tWeather Sponsors", "logged_utc": "2026-12-03T11:02:03Z"}
 {"start_utc": "2026-12-03T11:01:18Z", "start_epoch": 1796295678, "playlist_time": "6:01", "artist": "Sruly Bornstein", "title": "Arachin 16", "raw": "6:01\tSruly Bornstein\tArachin 16", "logged_utc": "2026-12-03T11:02:03Z"}
+{"start_utc": "2026-12-03T11:57:41Z", "start_epoch": 1796299061, "playlist_time": "6:57", "artist": "", "title": "Weather Sponsors", "raw": "6:57\tWeather Sponsors", "logged_utc": "2026-12-03T11:58:03Z"}
+{"start_utc": "2026-12-03T11:57:46Z", "start_epoch": 1796299066, "playlist_time": "6:57", "artist": "Shloime Taussig   5 Kolos", "title": "B'chesed Uv'rachmim", "raw": "6:57\tShloime Taussig   5 Kolos\tB'chesed Uv'rachmim", "logged_utc": "2026-12-03T11:58:03Z"}
+{"start_utc": "2026-12-03T11:59:56Z", "start_epoch": 1796299196, "playlist_time": "7:00", "artist": "", "title": "Weather Sponsors", "raw": "7:00\tWeather Sponsors", "logged_utc": "2026-12-03T12:00:03Z"}
+{"start_utc": "2026-12-03T12:01:03Z", "start_epoch": 1796299263, "playlist_time": "7:01", "artist": "", "title": "Weather Sponsors", "raw": "7:01\tWeather Sponsors", "logged_utc": "2026-12-03T12:02:03Z"}
+{"start_utc": "2026-12-03T12:01:11Z", "start_epoch": 1796299271, "playlist_time": "7:01", "artist": "Kosman R. Mishna", "title": "Eruvin 8a", "raw": "7:01\tKosman R. Mishna\tEruvin 8a", "logged_utc": "2026-12-03T12:02:03Z"}
