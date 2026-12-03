@@ -9227,5 +9227,16 @@
   "block_names": "Childrens Hour",
   "items": "Childrens Hour | Childrens Hour | Childrens Hour | Childrens Hour",
   "next_item": "UNCLE MOISHY CHANUKAH NEW - FEEL THE SIMCHA"
+ },
+ {
+  "start_utc": "2026-12-03T00:02:09Z",
+  "start_et": "2026-12-02 19:02:09",
+  "hour_et": "2026-12-02 19:00",
+  "spots": 3,
+  "total_seconds": 130,
+  "spot_seconds": "56 63 11",
+  "block_names": "Krias Shema Al HaMitah",
+  "items": "Krias Shema Al HaMitah | Krias Shema Al HaMitah | Krias Shema Al HaMitah",
+  "next_item": "Cohen Rabbi Mordchai - Krias Shma al Hamitah"
  }
 ]
