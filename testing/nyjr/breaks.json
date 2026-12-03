@@ -9623,5 +9623,49 @@
   "block_names": "Weather Sponsors",
   "items": "Weather Sponsors",
   "next_item": "Glatstein R. Daniel - CHANUKAH  R Gamliel Rabinowitz"
+ },
+ {
+  "start_utc": "2026-12-03T15:09:19Z",
+  "start_et": "2026-12-03 10:09:19",
+  "hour_et": "2026-12-03 10:00",
+  "spots": 1,
+  "total_seconds": 54,
+  "spot_seconds": "54",
+  "block_names": "Weather Sponsors",
+  "items": "Weather Sponsors",
+  "next_item": "Shwekey Kolot - Osim Teshuvah"
+ },
+ {
+  "start_utc": "2026-12-03T15:29:18Z",
+  "start_et": "2026-12-03 10:29:18",
+  "hour_et": "2026-12-03 10:00",
+  "spots": 4,
+  "total_seconds": 230,
+  "spot_seconds": "82 27 65 56",
+  "block_names": "Kol B'Ramah Sponsors",
+  "items": "Kol B'Ramah Sponsors | Kol B'Ramah Sponsors | Kol B'Ramah Sponsors | Kol B'Ramah Sponsors",
+  "next_item": "Shades of Green - Reggae"
+ },
+ {
+  "start_utc": "2026-12-03T15:59:59Z",
+  "start_et": "2026-12-03 10:59:59",
+  "hour_et": "2026-12-03 10:00",
+  "spots": 2,
+  "total_seconds": 124,
+  "spot_seconds": "67 57",
+  "block_names": "Weather Sponsors",
+  "items": "Weather Sponsors | Weather Sponsors",
+  "next_item": "Ask Rabbi Leff - Chametz Sell"
+ },
+ {
+  "start_utc": "2026-12-03T16:06:15Z",
+  "start_et": "2026-12-03 11:06:15",
+  "hour_et": "2026-12-03 11:00",
+  "spots": 1,
+  "total_seconds": null,
+  "spot_seconds": "?",
+  "block_names": "Weather Sponsors",
+  "items": "Weather Sponsors",
+  "next_item": ""
  }
 ]
