@@ -9265,11 +9265,44 @@
   "start_utc": "2026-12-03T01:03:43Z",
   "start_et": "2026-12-02 20:03:43",
   "hour_et": "2026-12-02 20:00",
-  "spots": 6,
-  "total_seconds": null,
-  "spot_seconds": "12 33 31 54 17 ?",
+  "spots": 7,
+  "total_seconds": 241,
+  "spot_seconds": "12 33 31 54 17 82 12",
   "block_names": "More Stories for Kids | Kol B'Ramah Sponsors | Weather Schedule Sponsors",
-  "items": "More Stories for Kids | Kol B'Ramah Sponsors | Kol B'Ramah Sponsors | Kol B'Ramah Sponsors | Weather Schedule Sponsors | Weather Schedule Sponsors",
-  "next_item": ""
+  "items": "More Stories for Kids | Kol B'Ramah Sponsors | Kol B'Ramah Sponsors | Kol B'Ramah Sponsors | Weather Schedule Sponsors | Weather Schedule Sponsors | Weather Schedule Sponsors",
+  "next_item": "Glatstein R. Daniel - VAYEISHEV   CRYING OF YAAKOV"
+ },
+ {
+  "start_utc": "2026-12-03T01:10:09Z",
+  "start_et": "2026-12-02 20:10:09",
+  "hour_et": "2026-12-02 20:00",
+  "spots": 1,
+  "total_seconds": 30,
+  "spot_seconds": "30",
+  "block_names": "Weather Schedule Sponsors",
+  "items": "Weather Schedule Sponsors",
+  "next_item": "MI LI  TISHLER - Al Tazveinu"
+ },
+ {
+  "start_utc": "2026-12-03T01:31:08Z",
+  "start_et": "2026-12-02 20:31:08",
+  "hour_et": "2026-12-02 20:00",
+  "spots": 3,
+  "total_seconds": 166,
+  "spot_seconds": "62 65 39",
+  "block_names": "Kol B'Ramah Sponsors",
+  "items": "Kol B'Ramah Sponsors | Kol B'Ramah Sponsors | Kol B'Ramah Sponsors",
+  "next_item": "Kempeh  Moshiach - Kehoda Ato"
+ },
+ {
+  "start_utc": "2026-12-03T01:59:58Z",
+  "start_et": "2026-12-02 20:59:58",
+  "hour_et": "2026-12-02 20:00",
+  "spots": 3,
+  "total_seconds": 153,
+  "spot_seconds": "62 84 7",
+  "block_names": "Mesivta D'Rakia",
+  "items": "Mesivta D'Rakia | Mesivta D'Rakia | Mesivta D'Rakia",
+  "next_item": "Krohn, Rabbi Pesach - Chanukah   Elevation & Growth"
  }
 ]
