@@ -9376,10 +9376,32 @@
   "start_et": "2026-12-03 02:05:50",
   "hour_et": "2026-12-03 02:00",
   "spots": 1,
-  "total_seconds": null,
-  "spot_seconds": "?",
+  "total_seconds": 14,
+  "spot_seconds": "14",
   "block_names": "Highest Frequncy",
   "items": "Highest Frequncy",
-  "next_item": ""
+  "next_item": "Hasc 26 - Kochavim"
+ },
+ {
+  "start_utc": "2026-12-03T07:32:54Z",
+  "start_et": "2026-12-03 02:32:54",
+  "hour_et": "2026-12-03 02:00",
+  "spots": 1,
+  "total_seconds": 14,
+  "spot_seconds": "14",
+  "block_names": "Night Mix ID",
+  "items": "Night Mix ID",
+  "next_item": "GERTNER  ADEI AD - Nachas & Money    Yossi Green"
+ },
+ {
+  "start_utc": "2026-12-03T08:02:53Z",
+  "start_et": "2026-12-03 03:02:53",
+  "hour_et": "2026-12-03 03:00",
+  "spots": 1,
+  "total_seconds": 14,
+  "spot_seconds": "14",
+  "block_names": "Highest Frequncy",
+  "items": "Highest Frequncy",
+  "next_item": "Aslan Rav - Segulah   Hafkeid Alav"
  }
 ]
