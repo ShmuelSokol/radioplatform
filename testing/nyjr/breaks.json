@@ -9541,10 +9541,43 @@
   "start_et": "2026-12-03 08:04:55",
   "hour_et": "2026-12-03 08:00",
   "spots": 2,
-  "total_seconds": null,
-  "spot_seconds": "55 ?",
+  "total_seconds": 85,
+  "spot_seconds": "55 30",
   "block_names": "Weather Sponsors",
   "items": "Weather Sponsors | Weather Sponsors",
-  "next_item": ""
+  "next_item": "Shalsheles 7 - Ki Mitzion"
+ },
+ {
+  "start_utc": "2026-12-03T13:36:09Z",
+  "start_et": "2026-12-03 08:36:09",
+  "hour_et": "2026-12-03 08:00",
+  "spots": 4,
+  "total_seconds": 236,
+  "spot_seconds": "57 62 54 63",
+  "block_names": "Sponsors",
+  "items": "Sponsors | Sponsors | Sponsors | Sponsors",
+  "next_item": "Miami Boys Chanukah - Festival of Lights"
+ },
+ {
+  "start_utc": "2026-12-03T14:00:00Z",
+  "start_et": "2026-12-03 09:00:00",
+  "hour_et": "2026-12-03 09:00",
+  "spots": 3,
+  "total_seconds": 150,
+  "spot_seconds": "67 79 4",
+  "block_names": "Weather Sponsors",
+  "items": "Weather Sponsors | Weather Sponsors | Weather Sponsors",
+  "next_item": "9:02\tPliskin R. Zeleg\t05 - Overcoming Nature"
+ },
+ {
+  "start_utc": "2026-12-03T14:06:48Z",
+  "start_et": "2026-12-03 09:06:48",
+  "hour_et": "2026-12-03 09:00",
+  "spots": 1,
+  "total_seconds": 5,
+  "spot_seconds": "5",
+  "block_names": "Weather Sponsors",
+  "items": "Weather Sponsors",
+  "next_item": "Glatstein R. Daniel - CHANUKAH  Thanksgiving"
  }
 ]
