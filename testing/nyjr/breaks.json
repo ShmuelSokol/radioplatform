@@ -9403,5 +9403,38 @@
   "block_names": "Highest Frequncy",
   "items": "Highest Frequncy",
   "next_item": "Aslan Rav - Segulah   Hafkeid Alav"
+ },
+ {
+  "start_utc": "2026-12-03T08:13:55Z",
+  "start_et": "2026-12-03 03:13:55",
+  "hour_et": "2026-12-03 03:00",
+  "spots": 1,
+  "total_seconds": 241,
+  "spot_seconds": "241",
+  "block_names": "Rain Forest",
+  "items": "Rain Forest",
+  "next_item": "3:17\tNakai - Red Wind"
+ },
+ {
+  "start_utc": "2026-12-03T08:33:55Z",
+  "start_et": "2026-12-03 03:33:55",
+  "hour_et": "2026-12-03 03:00",
+  "spots": 1,
+  "total_seconds": 14,
+  "spot_seconds": "14",
+  "block_names": "Night Mix ID",
+  "items": "Night Mix ID",
+  "next_item": "Mariner - Ghost Ships"
+ },
+ {
+  "start_utc": "2026-12-03T09:05:23Z",
+  "start_et": "2026-12-03 04:05:23",
+  "hour_et": "2026-12-03 04:00",
+  "spots": 1,
+  "total_seconds": 15,
+  "spot_seconds": "15",
+  "block_names": "Highest Frequncy",
+  "items": "Highest Frequncy",
+  "next_item": "Call Of The Mountain - Greek Misirlu"
  }
 ]
