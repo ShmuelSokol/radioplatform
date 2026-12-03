@@ -9744,5 +9744,38 @@
   "block_names": "Weather Schedule Sponsors",
   "items": "Weather Schedule Sponsors",
   "next_item": "Glatstein R. Daniel - VAYEISHEV   YAAKOV AND KIBUD AV VAIM"
+ },
+ {
+  "start_utc": "2026-12-03T18:07:51Z",
+  "start_et": "2026-12-03 13:07:51",
+  "hour_et": "2026-12-03 13:00",
+  "spots": 1,
+  "total_seconds": 54,
+  "spot_seconds": "54",
+  "block_names": "Weather Schedule Sponsors",
+  "items": "Weather Schedule Sponsors",
+  "next_item": "Chanukah - Kol Rina"
+ },
+ {
+  "start_utc": "2026-12-03T18:32:25Z",
+  "start_et": "2026-12-03 13:32:25",
+  "hour_et": "2026-12-03 13:00",
+  "spots": 4,
+  "total_seconds": 187,
+  "spot_seconds": "65 38 53 31",
+  "block_names": "Kol B'Ramah Sponsors",
+  "items": "Kol B'Ramah Sponsors | Kol B'Ramah Sponsors | Kol B'Ramah Sponsors | Kol B'Ramah Sponsors",
+  "next_item": "Md SCHWARTZ - Nissim Bazman Hazeh"
+ },
+ {
+  "start_utc": "2026-12-03T19:01:49Z",
+  "start_et": "2026-12-03 14:01:49",
+  "hour_et": "2026-12-03 14:00",
+  "spots": 4,
+  "total_seconds": 163,
+  "spot_seconds": "11 72 54 26",
+  "block_names": "Weather Schedule Sponsors",
+  "items": "Weather Schedule Sponsors | Weather Schedule Sponsors | Weather Schedule Sponsors | Weather Schedule Sponsors",
+  "next_item": "Glatstein R. Daniel - VAYEISHEV   REUVEN'S DILEMA"
  }
 ]
