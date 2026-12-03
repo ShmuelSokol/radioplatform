@@ -9689,5 +9689,60 @@
   "block_names": "Weather Schedule Sponsors",
   "items": "Weather Schedule Sponsors | Weather Schedule Sponsors | Weather Schedule Sponsors | Weather Schedule Sponsors",
   "next_item": "Pliskin R. Zeleg Encourage - Encourage 8"
+ },
+ {
+  "start_utc": "2026-12-03T17:07:56Z",
+  "start_et": "2026-12-03 12:07:56",
+  "hour_et": "2026-12-03 12:00",
+  "spots": 1,
+  "total_seconds": 5,
+  "spot_seconds": "5",
+  "block_names": "Weather Schedule Sponsors",
+  "items": "Weather Schedule Sponsors",
+  "next_item": "Glatstein R. Daniel - CHANUKAH  Great Name in the World"
+ },
+ {
+  "start_utc": "2026-12-03T17:10:01Z",
+  "start_et": "2026-12-03 12:10:01",
+  "hour_et": "2026-12-03 12:00",
+  "spots": 1,
+  "total_seconds": 85,
+  "spot_seconds": "85",
+  "block_names": "Weather Schedule Sponsors",
+  "items": "Weather Schedule Sponsors",
+  "next_item": "Miami Boys Chanukah - Chanukah"
+ },
+ {
+  "start_utc": "2026-12-03T17:34:10Z",
+  "start_et": "2026-12-03 12:34:10",
+  "hour_et": "2026-12-03 12:00",
+  "spots": 4,
+  "total_seconds": 207,
+  "spot_seconds": "60 62 53 32",
+  "block_names": "Kol B'Ramah Sponsors",
+  "items": "Kol B'Ramah Sponsors | Kol B'Ramah Sponsors | Kol B'Ramah Sponsors | Kol B'Ramah Sponsors",
+  "next_item": "Maoz Tzur Mix - Maoz Tzur Mix"
+ },
+ {
+  "start_utc": "2026-12-03T18:00:03Z",
+  "start_et": "2026-12-03 13:00:03",
+  "hour_et": "2026-12-03 13:00",
+  "spots": 3,
+  "total_seconds": 153,
+  "spot_seconds": "67 60 26",
+  "block_names": "Weather Schedule Sponsors",
+  "items": "Weather Schedule Sponsors | Weather Schedule Sponsors | Weather Schedule Sponsors",
+  "next_item": "Rabbi Leff Fund - 518 323 0376    ID 64848"
+ },
+ {
+  "start_utc": "2026-12-03T18:04:15Z",
+  "start_et": "2026-12-03 13:04:15",
+  "hour_et": "2026-12-03 13:00",
+  "spots": 1,
+  "total_seconds": 30,
+  "spot_seconds": "30",
+  "block_names": "Weather Schedule Sponsors",
+  "items": "Weather Schedule Sponsors",
+  "next_item": "Glatstein R. Daniel - VAYEISHEV   YAAKOV AND KIBUD AV VAIM"
  }
 ]
