@@ -9337,5 +9337,38 @@
   "block_names": "Mesivta D'Rakia | Kol B'Ramah Sponsors",
   "items": "Mesivta D'Rakia | Kol B'Ramah Sponsors | Kol B'Ramah Sponsors | Kol B'Ramah Sponsors | Mesivta D'Rakia | Mesivta D'Rakia",
   "next_item": "Glatstein R. Daniel - CHANUKAH  A Kiss from HaShem"
+ },
+ {
+  "start_utc": "2026-12-03T05:12:31Z",
+  "start_et": "2026-12-03 00:12:31",
+  "hour_et": "2026-12-03 00:00",
+  "spots": 4,
+  "total_seconds": 154,
+  "spot_seconds": "39 63 23 29",
+  "block_names": "Mesivta D'Rakia | Kol B'Ramah Sponsors | 107.9  Kol  B'Ramah  Lakewood",
+  "items": "Mesivta D'Rakia | Kol B'Ramah Sponsors | Kol B'Ramah Sponsors | 107.9  Kol  B'Ramah  Lakewood",
+  "next_item": "Shlomo at Dr Ritchies - 3 Chanukah Torah"
+ },
+ {
+  "start_utc": "2026-12-03T05:53:41Z",
+  "start_et": "2026-12-03 00:53:41",
+  "hour_et": "2026-12-03 00:00",
+  "spots": 1,
+  "total_seconds": 30,
+  "spot_seconds": "30",
+  "block_names": "107.9  Kol  B'Ramah  Lakewood",
+  "items": "107.9  Kol  B'Ramah  Lakewood",
+  "next_item": "Kempeh  Moshiach - Ki Heharim"
+ },
+ {
+  "start_utc": "2026-12-03T06:00:00Z",
+  "start_et": "2026-12-03 01:00:00",
+  "hour_et": "2026-12-03 01:00",
+  "spots": 1,
+  "total_seconds": 28,
+  "spot_seconds": "28",
+  "block_names": "Tikun Chatzos",
+  "items": "Tikun Chatzos",
+  "next_item": "Shalsheles Jr  2 - Im Escacheich Yerushalayim"
  }
 ]
