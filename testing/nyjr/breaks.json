@@ -9458,5 +9458,38 @@
   "block_names": "Highest Frequncy",
   "items": "Highest Frequncy",
   "next_item": "5:04\tNakai - Sunrise"
+ },
+ {
+  "start_utc": "2026-12-03T10:37:41Z",
+  "start_et": "2026-12-03 05:37:41",
+  "hour_et": "2026-12-03 05:00",
+  "spots": 1,
+  "total_seconds": 71,
+  "spot_seconds": "71",
+  "block_names": "Kol B'Ramah  WMDI  107.9  Lakewood",
+  "items": "Kol B'Ramah  WMDI  107.9  Lakewood",
+  "next_item": "YANUKA - SHADOW OF YOUR WINGS"
+ },
+ {
+  "start_utc": "2026-12-03T10:52:16Z",
+  "start_et": "2026-12-03 05:52:16",
+  "hour_et": "2026-12-03 05:00",
+  "spots": 1,
+  "total_seconds": 234,
+  "spot_seconds": "234",
+  "block_names": "Rain Forest",
+  "items": "Rain Forest",
+  "next_item": "5:56\tNakai - Kamui"
+ },
+ {
+  "start_utc": "2026-12-03T10:59:56Z",
+  "start_et": "2026-12-03 05:59:56",
+  "hour_et": "2026-12-03 05:00",
+  "spots": 2,
+  "total_seconds": 82,
+  "spot_seconds": "76 6",
+  "block_names": "Weather Sponsors",
+  "items": "Weather Sponsors | Weather Sponsors",
+  "next_item": "Sruly Bornstein - Arachin 16"
  }
 ]
