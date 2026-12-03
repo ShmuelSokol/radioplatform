@@ -9777,5 +9777,71 @@
   "block_names": "Weather Schedule Sponsors",
   "items": "Weather Schedule Sponsors | Weather Schedule Sponsors | Weather Schedule Sponsors | Weather Schedule Sponsors",
   "next_item": "Glatstein R. Daniel - VAYEISHEV   REUVEN'S DILEMA"
+ },
+ {
+  "start_utc": "2026-12-03T19:07:48Z",
+  "start_et": "2026-12-03 14:07:48",
+  "hour_et": "2026-12-03 14:00",
+  "spots": 2,
+  "total_seconds": 84,
+  "spot_seconds": "30 54",
+  "block_names": "Weather Schedule Sponsors",
+  "items": "Weather Schedule Sponsors | Weather Schedule Sponsors",
+  "next_item": "Fried Chanukah - HaNeiros Hallelu"
+ },
+ {
+  "start_utc": "2026-12-03T19:19:59Z",
+  "start_et": "2026-12-03 14:19:59",
+  "hour_et": "2026-12-03 14:00",
+  "spots": 1,
+  "total_seconds": 85,
+  "spot_seconds": "85",
+  "block_names": "Kol B'Ramah Sponsors",
+  "items": "Kol B'Ramah Sponsors",
+  "next_item": "Baruch Levine   Kumzitz - Shema Koleinu"
+ },
+ {
+  "start_utc": "2026-12-03T19:29:59Z",
+  "start_et": "2026-12-03 14:29:59",
+  "hour_et": "2026-12-03 14:00",
+  "spots": 1,
+  "total_seconds": 61,
+  "spot_seconds": "61",
+  "block_names": "Kol B'Ramah Sponsors",
+  "items": "Kol B'Ramah Sponsors",
+  "next_item": "A Maccabeats Hanukkah - Hanerot Hallalu"
+ },
+ {
+  "start_utc": "2026-12-03T19:39:04Z",
+  "start_et": "2026-12-03 14:39:04",
+  "hour_et": "2026-12-03 14:00",
+  "spots": 1,
+  "total_seconds": 66,
+  "spot_seconds": "66",
+  "block_names": "Kol B'Ramah Sponsors",
+  "items": "Kol B'Ramah Sponsors",
+  "next_item": "LONDON SCHOOL OF JEWISH MUSIC - L'CHU BONIM"
+ },
+ {
+  "start_utc": "2026-12-03T20:01:41Z",
+  "start_et": "2026-12-03 15:01:41",
+  "hour_et": "2026-12-03 15:00",
+  "spots": 3,
+  "total_seconds": 155,
+  "spot_seconds": "67 35 53",
+  "block_names": "Weather Schedule Sponsors",
+  "items": "Weather Schedule Sponsors | Weather Schedule Sponsors | Weather Schedule Sponsors",
+  "next_item": "DR DAVE INTRO - HOW BITACHON WORKS"
+ },
+ {
+  "start_utc": "2026-12-03T20:06:51Z",
+  "start_et": "2026-12-03 15:06:51",
+  "hour_et": "2026-12-03 15:00",
+  "spots": 1,
+  "total_seconds": null,
+  "spot_seconds": "?",
+  "block_names": "Weather Schedule Sponsors",
+  "items": "Weather Schedule Sponsors",
+  "next_item": ""
  }
 ]
