@@ -9304,5 +9304,27 @@
   "block_names": "Mesivta D'Rakia",
   "items": "Mesivta D'Rakia | Mesivta D'Rakia | Mesivta D'Rakia",
   "next_item": "Krohn, Rabbi Pesach - Chanukah   Elevation & Growth"
+ },
+ {
+  "start_utc": "2026-12-03T02:51:42Z",
+  "start_et": "2026-12-02 21:51:42",
+  "hour_et": "2026-12-02 21:00",
+  "spots": 3,
+  "total_seconds": 133,
+  "spot_seconds": "36 62 35",
+  "block_names": "Mesivta D'Rakia | Kol B'Ramah Sponsors",
+  "items": "Mesivta D'Rakia | Kol B'Ramah Sponsors | Kol B'Ramah Sponsors",
+  "next_item": "GERTNER  ADEI AD - Ir Shel Zahav"
+ },
+ {
+  "start_utc": "2026-12-03T02:59:58Z",
+  "start_et": "2026-12-02 21:59:58",
+  "hour_et": "2026-12-02 21:00",
+  "spots": 3,
+  "total_seconds": 151,
+  "spot_seconds": "62 85 4",
+  "block_names": "Mesivta D'Rakia",
+  "items": "Mesivta D'Rakia | Mesivta D'Rakia | Mesivta D'Rakia",
+  "next_item": "Tatz R. Akiva - 358 chanukah miracles before and after"
  }
 ]
