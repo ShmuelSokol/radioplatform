@@ -10525,5 +10525,49 @@
   "block_names": "Weather Schedule Sponsors",
   "items": "Weather Schedule Sponsors",
   "next_item": "Glatstein R. Daniel - CHANUKAH  Thanksgiving"
+ },
+ {
+  "start_utc": "2026-12-04T20:10:29Z",
+  "start_et": "2026-12-04 15:10:29",
+  "hour_et": "2026-12-04 15:00",
+  "spots": 1,
+  "total_seconds": 55,
+  "spot_seconds": "55",
+  "block_names": "Weather Schedule Sponsors",
+  "items": "Weather Schedule Sponsors",
+  "next_item": "Secret of Shabbas - Mein"
+ },
+ {
+  "start_utc": "2026-12-04T20:35:04Z",
+  "start_et": "2026-12-04 15:35:04",
+  "hour_et": "2026-12-04 15:00",
+  "spots": 1,
+  "total_seconds": 63,
+  "spot_seconds": "63",
+  "block_names": "Kol B'Ramah Sponsors",
+  "items": "Kol B'Ramah Sponsors",
+  "next_item": "Shachar - Yom Shabbason"
+ },
+ {
+  "start_utc": "2026-12-04T21:01:57Z",
+  "start_et": "2026-12-04 16:01:57",
+  "hour_et": "2026-12-04 16:00",
+  "spots": 2,
+  "total_seconds": 130,
+  "spot_seconds": "17 113",
+  "block_names": "Weather Schedule Sponsors",
+  "items": "Weather Schedule Sponsors | Weather Schedule Sponsors",
+  "next_item": "Glatstein R. Daniel - VAYEISHEV   TAMAR  ER"
+ },
+ {
+  "start_utc": "2026-12-04T21:06:38Z",
+  "start_et": "2026-12-04 16:06:38",
+  "hour_et": "2026-12-04 16:00",
+  "spots": 1,
+  "total_seconds": null,
+  "spot_seconds": "?",
+  "block_names": "Weather Schedule Sponsors",
+  "items": "Weather Schedule Sponsors",
+  "next_item": ""
  }
 ]
