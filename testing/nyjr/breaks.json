@@ -10371,5 +10371,60 @@
   "block_names": "Weather Schedule Sponsors",
   "items": "Weather Schedule Sponsors | Weather Schedule Sponsors | Weather Schedule Sponsors | Weather Schedule Sponsors",
   "next_item": "Pliskin My Father My King - 12 Kindness with Words"
+ },
+ {
+  "start_utc": "2026-12-04T17:08:14Z",
+  "start_et": "2026-12-04 12:08:14",
+  "hour_et": "2026-12-04 12:00",
+  "spots": 1,
+  "total_seconds": 4,
+  "spot_seconds": "4",
+  "block_names": "Weather Schedule Sponsors",
+  "items": "Weather Schedule Sponsors",
+  "next_item": "12:08\tGlatstein R. Daniel\tCHANUKAH  24 - 25"
+ },
+ {
+  "start_utc": "2026-12-04T17:09:51Z",
+  "start_et": "2026-12-04 12:09:51",
+  "hour_et": "2026-12-04 12:00",
+  "spots": 2,
+  "total_seconds": 85,
+  "spot_seconds": "30 55",
+  "block_names": "Weather Schedule Sponsors",
+  "items": "Weather Schedule Sponsors | Weather Schedule Sponsors",
+  "next_item": "L'Chaim Tisch 4 - Lo Taivoshi"
+ },
+ {
+  "start_utc": "2026-12-04T17:31:14Z",
+  "start_et": "2026-12-04 12:31:14",
+  "hour_et": "2026-12-04 12:00",
+  "spots": 4,
+  "total_seconds": 207,
+  "spot_seconds": "67 70 31 39",
+  "block_names": "Kol B'Ramah Sponsors",
+  "items": "Kol B'Ramah Sponsors | Kol B'Ramah Sponsors | Kol B'Ramah Sponsors | Kol B'Ramah Sponsors",
+  "next_item": "Miracles - Miracles  instrumental"
+ },
+ {
+  "start_utc": "2026-12-04T17:59:59Z",
+  "start_et": "2026-12-04 12:59:59",
+  "hour_et": "2026-12-04 12:00",
+  "spots": 2,
+  "total_seconds": 200,
+  "spot_seconds": "125 75",
+  "block_names": "Weather Schedule Sponsors",
+  "items": "Weather Schedule Sponsors | Weather Schedule Sponsors",
+  "next_item": "Rabbi Leff Fund - 518 323 0376    ID 64848"
+ },
+ {
+  "start_utc": "2026-12-04T18:04:59Z",
+  "start_et": "2026-12-04 13:04:59",
+  "hour_et": "2026-12-04 13:00",
+  "spots": 2,
+  "total_seconds": 30,
+  "spot_seconds": "0 30",
+  "block_names": "Weather Schedule Sponsors",
+  "items": "Weather Schedule Sponsors | Weather Schedule Sponsors",
+  "next_item": "Glatstein R. Daniel - CHANUKAH  HIP"
  }
 ]
