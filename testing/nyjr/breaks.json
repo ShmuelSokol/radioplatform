@@ -10107,5 +10107,27 @@
   "block_names": "Highest Frequncy",
   "items": "Highest Frequncy",
   "next_item": "Aslan Rav - Segulah   Hafkeid Alav"
+ },
+ {
+  "start_utc": "2026-12-04T08:30:55Z",
+  "start_et": "2026-12-04 03:30:55",
+  "hour_et": "2026-12-04 03:00",
+  "spots": 1,
+  "total_seconds": 14,
+  "spot_seconds": "14",
+  "block_names": "Night Mix ID",
+  "items": "Night Mix ID",
+  "next_item": "Kakadu - Floodplain"
+ },
+ {
+  "start_utc": "2026-12-04T09:00:58Z",
+  "start_et": "2026-12-04 04:00:58",
+  "hour_et": "2026-12-04 04:00",
+  "spots": 1,
+  "total_seconds": 14,
+  "spot_seconds": "14",
+  "block_names": "Highest Frequncy",
+  "items": "Highest Frequncy",
+  "next_item": "Shimon Rappaport - Wait For Me"
  }
 ]
