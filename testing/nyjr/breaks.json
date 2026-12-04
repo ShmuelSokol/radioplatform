@@ -10564,10 +10564,21 @@
   "start_et": "2026-12-04 16:06:38",
   "hour_et": "2026-12-04 16:00",
   "spots": 1,
-  "total_seconds": null,
-  "spot_seconds": "?",
+  "total_seconds": 55,
+  "spot_seconds": "55",
   "block_names": "Weather Schedule Sponsors",
   "items": "Weather Schedule Sponsors",
+  "next_item": "Shloimy Daskal  Poseach - HaShabbos"
+ },
+ {
+  "start_utc": "2026-12-04T21:07:59Z",
+  "start_et": "2026-12-04 16:07:59",
+  "hour_et": "2026-12-04 16:00",
+  "spots": 3,
+  "total_seconds": null,
+  "spot_seconds": "304 469 ?",
+  "block_names": "CANDLES AT 4:13",
+  "items": "CANDLES AT 4:13 | CANDLES AT 4:13 | CANDLES AT 4:13",
   "next_item": ""
  }
 ]
