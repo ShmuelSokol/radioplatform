@@ -9942,5 +9942,16 @@
   "block_names": "Childrens Hour",
   "items": "Childrens Hour | Childrens Hour | Childrens Hour | Childrens Hour | Childrens Hour",
   "next_item": "Juravel  More Chanukah - 1"
+ },
+ {
+  "start_utc": "2026-12-04T00:00:26Z",
+  "start_et": "2026-12-03 19:00:26",
+  "hour_et": "2026-12-03 19:00",
+  "spots": 3,
+  "total_seconds": 143,
+  "spot_seconds": "67 35 41",
+  "block_names": "Krias Shema Al HaMitah",
+  "items": "Krias Shema Al HaMitah | Krias Shema Al HaMitah | Krias Shema Al HaMitah",
+  "next_item": "Cohen Rabbi Mordchai - Krias Shma al Hamitah"
  }
 ]
