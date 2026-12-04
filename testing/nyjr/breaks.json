@@ -10052,5 +10052,27 @@
   "block_names": "107.9  Kol  B'Ramah  Lakewood",
   "items": "107.9  Kol  B'Ramah  Lakewood",
   "next_item": "Shlomo at Dr Ritchies - 15 Yeshua Yaakov Story Pesach"
+ },
+ {
+  "start_utc": "2026-12-04T05:20:32Z",
+  "start_et": "2026-12-04 00:20:32",
+  "hour_et": "2026-12-04 00:00",
+  "spots": 1,
+  "total_seconds": 29,
+  "spot_seconds": "29",
+  "block_names": "107.9  Kol  B'Ramah  Lakewood",
+  "items": "107.9  Kol  B'Ramah  Lakewood",
+  "next_item": "DAVID SCHWARTZ - Ah Gutten Shabbos"
+ },
+ {
+  "start_utc": "2026-12-04T06:00:13Z",
+  "start_et": "2026-12-04 01:00:13",
+  "hour_et": "2026-12-04 01:00",
+  "spots": 1,
+  "total_seconds": 29,
+  "spot_seconds": "29",
+  "block_names": "Tikun Chatzos",
+  "items": "Tikun Chatzos",
+  "next_item": "1:00\tShwekey - Im Eshcochaich"
  }
 ]
