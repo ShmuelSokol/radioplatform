@@ -10151,5 +10151,38 @@
   "block_names": "Rain Forest",
   "items": "Rain Forest",
   "next_item": "4:52\tNakai - Night Forest"
+ },
+ {
+  "start_utc": "2026-12-04T10:07:13Z",
+  "start_et": "2026-12-04 05:07:13",
+  "hour_et": "2026-12-04 05:00",
+  "spots": 1,
+  "total_seconds": 14,
+  "spot_seconds": "14",
+  "block_names": "Highest Frequncy",
+  "items": "Highest Frequncy",
+  "next_item": "Rainforest Magic - One Spirit"
+ },
+ {
+  "start_utc": "2026-12-04T10:31:56Z",
+  "start_et": "2026-12-04 05:31:56",
+  "hour_et": "2026-12-04 05:00",
+  "spots": 2,
+  "total_seconds": 127,
+  "spot_seconds": "14 113",
+  "block_names": "Kol B'Ramah  WMDI  107.9  Lakewood",
+  "items": "Kol B'Ramah  WMDI  107.9  Lakewood | Kol B'Ramah  WMDI  107.9  Lakewood",
+  "next_item": "Call Of The Mountain - Bar Yochai"
+ },
+ {
+  "start_utc": "2026-12-04T10:59:56Z",
+  "start_et": "2026-12-04 05:59:56",
+  "hour_et": "2026-12-04 05:00",
+  "spots": 2,
+  "total_seconds": 139,
+  "spot_seconds": "133 6",
+  "block_names": "Weather Sponsors",
+  "items": "Weather Sponsors | Weather Sponsors",
+  "next_item": "Sruly Bornstein - Arachin 17"
  }
 ]
