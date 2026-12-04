@@ -10129,5 +10129,27 @@
   "block_names": "Highest Frequncy",
   "items": "Highest Frequncy",
   "next_item": "Shimon Rappaport - Wait For Me"
+ },
+ {
+  "start_utc": "2026-12-04T09:34:15Z",
+  "start_et": "2026-12-04 04:34:15",
+  "hour_et": "2026-12-04 04:00",
+  "spots": 1,
+  "total_seconds": 14,
+  "spot_seconds": "14",
+  "block_names": "Night Mix ID",
+  "items": "Night Mix ID",
+  "next_item": "Yair Dalal - Trance"
+ },
+ {
+  "start_utc": "2026-12-04T09:48:22Z",
+  "start_et": "2026-12-04 04:48:22",
+  "hour_et": "2026-12-04 04:00",
+  "spots": 1,
+  "total_seconds": 235,
+  "spot_seconds": "235",
+  "block_names": "Rain Forest",
+  "items": "Rain Forest",
+  "next_item": "4:52\tNakai - Night Forest"
  }
 ]
