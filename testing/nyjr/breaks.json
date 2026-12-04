@@ -10195,5 +10195,38 @@
   "block_names": "Weather Sponsors",
   "items": "Weather Sponsors | Weather Sponsors",
   "next_item": "Kosman R. Mishna - Eruvin 8b"
+ },
+ {
+  "start_utc": "2026-12-04T12:12:04Z",
+  "start_et": "2026-12-04 07:12:04",
+  "hour_et": "2026-12-04 07:00",
+  "spots": 1,
+  "total_seconds": 42,
+  "spot_seconds": "42",
+  "block_names": "Weather Sponsors",
+  "items": "Weather Sponsors",
+  "next_item": "Shapiro Bros - aishes chayil"
+ },
+ {
+  "start_utc": "2026-12-04T12:59:56Z",
+  "start_et": "2026-12-04 07:59:56",
+  "hour_et": "2026-12-04 07:00",
+  "spots": 2,
+  "total_seconds": 213,
+  "spot_seconds": "125 88",
+  "block_names": "Weather Sponsors",
+  "items": "Weather Sponsors | Weather Sponsors",
+  "next_item": "Glatstein R. Daniel - CHANUKAH  Yevonim Avnei Nezer 2"
+ },
+ {
+  "start_utc": "2026-12-04T13:05:35Z",
+  "start_et": "2026-12-04 08:05:35",
+  "hour_et": "2026-12-04 08:00",
+  "spots": 2,
+  "total_seconds": 84,
+  "spot_seconds": "55 29",
+  "block_names": "Weather Sponsors",
+  "items": "Weather Sponsors | Weather Sponsors",
+  "next_item": "L'chaim Tisch - Mizmor L'david"
  }
 ]
