@@ -10030,5 +10030,16 @@
   "block_names": "Mesivta D'Rakia",
   "items": "Mesivta D'Rakia | Mesivta D'Rakia | Mesivta D'Rakia | Mesivta D'Rakia",
   "next_item": "21:05\tWagensberg Rabbi Abba\tChanukah - Vayeishev 2"
+ },
+ {
+  "start_utc": "2026-12-04T02:28:17Z",
+  "start_et": "2026-12-03 21:28:17",
+  "hour_et": "2026-12-03 21:00",
+  "spots": 1,
+  "total_seconds": null,
+  "spot_seconds": "?",
+  "block_names": "DJ",
+  "items": "DJ",
+  "next_item": ""
  }
 ]
