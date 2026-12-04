@@ -10464,11 +10464,66 @@
   "start_utc": "2026-12-04T19:06:54Z",
   "start_et": "2026-12-04 14:06:54",
   "hour_et": "2026-12-04 14:00",
+  "spots": 2,
+  "total_seconds": 85,
+  "spot_seconds": "31 54",
+  "block_names": "Weather Schedule Sponsors",
+  "items": "Weather Schedule Sponsors | Weather Schedule Sponsors",
+  "next_item": "14:08\tMoshav Band - Shabbas"
+ },
+ {
+  "start_utc": "2026-12-04T19:19:59Z",
+  "start_et": "2026-12-04 14:19:59",
+  "hour_et": "2026-12-04 14:00",
   "spots": 1,
-  "total_seconds": null,
-  "spot_seconds": "?",
+  "total_seconds": 91,
+  "spot_seconds": "91",
+  "block_names": "Kol B'Ramah Sponsors",
+  "items": "Kol B'Ramah Sponsors",
+  "next_item": "Kumzing 2  All Star - Ka Ribon Alam"
+ },
+ {
+  "start_utc": "2026-12-04T19:29:59Z",
+  "start_et": "2026-12-04 14:29:59",
+  "hour_et": "2026-12-04 14:00",
+  "spots": 2,
+  "total_seconds": 95,
+  "spot_seconds": "64 31",
+  "block_names": "Kol B'Ramah Sponsors",
+  "items": "Kol B'Ramah Sponsors | Kol B'Ramah Sponsors",
+  "next_item": "14:31\tScharf and Sons - Elokai Dilay"
+ },
+ {
+  "start_utc": "2026-12-04T19:38:59Z",
+  "start_et": "2026-12-04 14:38:59",
+  "hour_et": "2026-12-04 14:00",
+  "spots": 2,
+  "total_seconds": 108,
+  "spot_seconds": "85 23",
+  "block_names": "Kol B'Ramah Sponsors",
+  "items": "Kol B'Ramah Sponsors | Kol B'Ramah Sponsors",
+  "next_item": "NYBC 2 - Gan Eden"
+ },
+ {
+  "start_utc": "2026-12-04T20:00:44Z",
+  "start_et": "2026-12-04 15:00:44",
+  "hour_et": "2026-12-04 15:00",
+  "spots": 3,
+  "total_seconds": 209,
+  "spot_seconds": "18 78 113",
+  "block_names": "Weather Schedule Sponsors",
+  "items": "Weather Schedule Sponsors | Weather Schedule Sponsors | Weather Schedule Sponsors",
+  "next_item": "DR DAVE INTRO - HOW BITACHON WORKS"
+ },
+ {
+  "start_utc": "2026-12-04T20:06:06Z",
+  "start_et": "2026-12-04 15:06:06",
+  "hour_et": "2026-12-04 15:00",
+  "spots": 1,
+  "total_seconds": 19,
+  "spot_seconds": "19",
   "block_names": "Weather Schedule Sponsors",
   "items": "Weather Schedule Sponsors",
-  "next_item": ""
+  "next_item": "Glatstein R. Daniel - CHANUKAH  Thanksgiving"
  }
 ]
