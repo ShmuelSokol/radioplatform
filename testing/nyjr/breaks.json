@@ -10256,10 +10256,43 @@
   "start_et": "2026-12-04 09:06:58",
   "hour_et": "2026-12-04 09:00",
   "spots": 1,
-  "total_seconds": null,
-  "spot_seconds": "?",
+  "total_seconds": 5,
+  "spot_seconds": "5",
   "block_names": "Weather Sponsors",
   "items": "Weather Sponsors",
-  "next_item": ""
+  "next_item": "Glatstein R. Daniel - CHANUKAH  192 Hours Teshuvah"
+ },
+ {
+  "start_utc": "2026-12-04T14:08:50Z",
+  "start_et": "2026-12-04 09:08:50",
+  "hour_et": "2026-12-04 09:00",
+  "spots": 2,
+  "total_seconds": 84,
+  "spot_seconds": "54 30",
+  "block_names": "Weather Sponsors",
+  "items": "Weather Sponsors | Weather Sponsors",
+  "next_item": "Yehudah  Higher and Higher - Boiee Visholoim"
+ },
+ {
+  "start_utc": "2026-12-04T14:32:24Z",
+  "start_et": "2026-12-04 09:32:24",
+  "hour_et": "2026-12-04 09:00",
+  "spots": 5,
+  "total_seconds": 359,
+  "spot_seconds": "113 70 53 69 54",
+  "block_names": "Kol B'Ramah Sponsors",
+  "items": "Kol B'Ramah Sponsors | Kol B'Ramah Sponsors | Kol B'Ramah Sponsors | Kol B'Ramah Sponsors | Kol B'Ramah Sponsors",
+  "next_item": "YBC Chanukah - Those Were the Nights"
+ },
+ {
+  "start_utc": "2026-12-04T15:02:54Z",
+  "start_et": "2026-12-04 10:02:54",
+  "hour_et": "2026-12-04 10:00",
+  "spots": 5,
+  "total_seconds": 235,
+  "spot_seconds": "11 114 16 67 27",
+  "block_names": "Weather Sponsors",
+  "items": "Weather Sponsors | Weather Sponsors | Weather Sponsors | Weather Sponsors | Weather Sponsors",
+  "next_item": "DR DAVE INTRO - HOW BITACHON WORKS"
  }
 ]
