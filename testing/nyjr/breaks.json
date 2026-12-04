@@ -10426,5 +10426,49 @@
   "block_names": "Weather Schedule Sponsors",
   "items": "Weather Schedule Sponsors | Weather Schedule Sponsors",
   "next_item": "Glatstein R. Daniel - CHANUKAH  HIP"
+ },
+ {
+  "start_utc": "2026-12-04T18:10:05Z",
+  "start_et": "2026-12-04 13:10:05",
+  "hour_et": "2026-12-04 13:00",
+  "spots": 1,
+  "total_seconds": 55,
+  "spot_seconds": "55",
+  "block_names": "Weather Schedule Sponsors",
+  "items": "Weather Schedule Sponsors",
+  "next_item": "Regesh Gold - shalom aleichem 1"
+ },
+ {
+  "start_utc": "2026-12-04T18:32:08Z",
+  "start_et": "2026-12-04 13:32:08",
+  "hour_et": "2026-12-04 13:00",
+  "spots": 5,
+  "total_seconds": 279,
+  "spot_seconds": "63 59 60 64 33",
+  "block_names": "Kol B'Ramah Sponsors",
+  "items": "Kol B'Ramah Sponsors | Kol B'Ramah Sponsors | Kol B'Ramah Sponsors | Kol B'Ramah Sponsors | Kol B'Ramah Sponsors",
+  "next_item": "13:36\tL'Maancha - Eishes Chayil."
+ },
+ {
+  "start_utc": "2026-12-04T19:00:01Z",
+  "start_et": "2026-12-04 14:00:01",
+  "hour_et": "2026-12-04 14:00",
+  "spots": 4,
+  "total_seconds": 293,
+  "spot_seconds": "88 120 56 29",
+  "block_names": "Weather Schedule Sponsors",
+  "items": "Weather Schedule Sponsors | Weather Schedule Sponsors | Weather Schedule Sponsors | Weather Schedule Sponsors",
+  "next_item": "Glatstein R. Daniel - CHANUKAH  Great Name in the World"
+ },
+ {
+  "start_utc": "2026-12-04T19:06:54Z",
+  "start_et": "2026-12-04 14:06:54",
+  "hour_et": "2026-12-04 14:00",
+  "spots": 1,
+  "total_seconds": null,
+  "spot_seconds": "?",
+  "block_names": "Weather Schedule Sponsors",
+  "items": "Weather Schedule Sponsors",
+  "next_item": ""
  }
 ]
