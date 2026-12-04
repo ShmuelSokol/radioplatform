@@ -10040,6 +10040,17 @@
   "spot_seconds": "?",
   "block_names": "DJ",
   "items": "DJ",
-  "next_item": ""
+  "next_item": "Ungar Shmueli - Lekuvid Shabbos"
+ },
+ {
+  "start_utc": "2026-12-04T05:04:11Z",
+  "start_et": "2026-12-04 00:04:11",
+  "hour_et": "2026-12-04 00:00",
+  "spots": 1,
+  "total_seconds": 30,
+  "spot_seconds": "30",
+  "block_names": "107.9  Kol  B'Ramah  Lakewood",
+  "items": "107.9  Kol  B'Ramah  Lakewood",
+  "next_item": "Shlomo at Dr Ritchies - 15 Yeshua Yaakov Story Pesach"
  }
 ]
