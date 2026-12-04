@@ -10294,5 +10294,60 @@
   "block_names": "Weather Sponsors",
   "items": "Weather Sponsors | Weather Sponsors | Weather Sponsors | Weather Sponsors | Weather Sponsors",
   "next_item": "DR DAVE INTRO - HOW BITACHON WORKS"
+ },
+ {
+  "start_utc": "2026-12-04T15:09:36Z",
+  "start_et": "2026-12-04 10:09:36",
+  "hour_et": "2026-12-04 10:00",
+  "spots": 1,
+  "total_seconds": 19,
+  "spot_seconds": "19",
+  "block_names": "Weather Sponsors",
+  "items": "Weather Sponsors",
+  "next_item": "Glatstein R. Daniel - CHANUKAH  8 56 24 R YH Sonnenfeld"
+ },
+ {
+  "start_utc": "2026-12-04T15:11:03Z",
+  "start_et": "2026-12-04 10:11:03",
+  "hour_et": "2026-12-04 10:00",
+  "spots": 1,
+  "total_seconds": 54,
+  "spot_seconds": "54",
+  "block_names": "Weather Sponsors",
+  "items": "Weather Sponsors",
+  "next_item": "Miami Boys Choir  Standup - The Shabbos Candles"
+ },
+ {
+  "start_utc": "2026-12-04T15:29:24Z",
+  "start_et": "2026-12-04 10:29:24",
+  "hour_et": "2026-12-04 10:00",
+  "spots": 4,
+  "total_seconds": 303,
+  "spot_seconds": "141 34 65 63",
+  "block_names": "Kol B'Ramah Sponsors",
+  "items": "Kol B'Ramah Sponsors | Kol B'Ramah Sponsors | Kol B'Ramah Sponsors | Kol B'Ramah Sponsors",
+  "next_item": "BENNY FRIEDMAN BE G'BENTSHED - Be Gebentched!"
+ },
+ {
+  "start_utc": "2026-12-04T16:00:00Z",
+  "start_et": "2026-12-04 11:00:00",
+  "hour_et": "2026-12-04 11:00",
+  "spots": 3,
+  "total_seconds": 235,
+  "spot_seconds": "124 75 36",
+  "block_names": "Weather Sponsors",
+  "items": "Weather Sponsors | Weather Sponsors | Weather Sponsors",
+  "next_item": "Ask Rabbi Leff  Kosher - Bugs 2 Bodek"
+ },
+ {
+  "start_utc": "2026-12-04T16:06:13Z",
+  "start_et": "2026-12-04 11:06:13",
+  "hour_et": "2026-12-04 11:00",
+  "spots": 1,
+  "total_seconds": null,
+  "spot_seconds": "?",
+  "block_names": "Weather Sponsors",
+  "items": "Weather Sponsors",
+  "next_item": ""
  }
 ]
