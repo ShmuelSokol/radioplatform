@@ -10344,10 +10344,32 @@
   "start_et": "2026-12-04 11:06:13",
   "hour_et": "2026-12-04 11:00",
   "spots": 1,
-  "total_seconds": null,
-  "spot_seconds": "?",
+  "total_seconds": 74,
+  "spot_seconds": "74",
   "block_names": "Weather Sponsors",
   "items": "Weather Sponsors",
-  "next_item": ""
+  "next_item": "11:07\tAri Goldwag - Kah Ribon"
+ },
+ {
+  "start_utc": "2026-12-04T16:30:01Z",
+  "start_et": "2026-12-04 11:30:01",
+  "hour_et": "2026-12-04 11:00",
+  "spots": 3,
+  "total_seconds": 214,
+  "spot_seconds": "85 60 69",
+  "block_names": "Kol B'Ramah Sponsors",
+  "items": "Kol B'Ramah Sponsors | Kol B'Ramah Sponsors | Kol B'Ramah Sponsors",
+  "next_item": "Friedman  Yesh Tikvah - Shalom Aleichem"
+ },
+ {
+  "start_utc": "2026-12-04T17:02:28Z",
+  "start_et": "2026-12-04 12:02:28",
+  "hour_et": "2026-12-04 12:00",
+  "spots": 4,
+  "total_seconds": 238,
+  "spot_seconds": "136 28 53 21",
+  "block_names": "Weather Schedule Sponsors",
+  "items": "Weather Schedule Sponsors | Weather Schedule Sponsors | Weather Schedule Sponsors | Weather Schedule Sponsors",
+  "next_item": "Pliskin My Father My King - 12 Kindness with Words"
  }
 ]
