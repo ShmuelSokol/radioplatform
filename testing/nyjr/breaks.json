@@ -9975,5 +9975,60 @@
   "block_names": "More Stories for Kids",
   "items": "More Stories for Kids | More Stories for Kids",
   "next_item": "Kosman R. Mishna - Eruvin 5b"
+ },
+ {
+  "start_utc": "2026-12-04T01:07:23Z",
+  "start_et": "2026-12-03 20:07:23",
+  "hour_et": "2026-12-03 20:00",
+  "spots": 5,
+  "total_seconds": 236,
+  "spot_seconds": "12 31 66 73 54",
+  "block_names": "More Stories for Kids | Kol B'Ramah Sponsors | Weather Schedule Sponsors",
+  "items": "More Stories for Kids | Kol B'Ramah Sponsors | Kol B'Ramah Sponsors | Weather Schedule Sponsors | Weather Schedule Sponsors",
+  "next_item": "Glatstein R. Daniel - CHANUKAH  BiZman HaZeh"
+ },
+ {
+  "start_utc": "2026-12-04T01:15:41Z",
+  "start_et": "2026-12-03 20:15:41",
+  "hour_et": "2026-12-03 20:00",
+  "spots": 2,
+  "total_seconds": 49,
+  "spot_seconds": "19 30",
+  "block_names": "Weather Schedule Sponsors",
+  "items": "Weather Schedule Sponsors | Weather Schedule Sponsors",
+  "next_item": "Shalom   Dovid Moskovits - Bring Us Shalom"
+ },
+ {
+  "start_utc": "2026-12-04T01:27:58Z",
+  "start_et": "2026-12-03 20:27:58",
+  "hour_et": "2026-12-03 20:00",
+  "spots": 2,
+  "total_seconds": 77,
+  "spot_seconds": "69 8",
+  "block_names": "Kol B'Ramah Sponsors",
+  "items": "Kol B'Ramah Sponsors | Kol B'Ramah Sponsors",
+  "next_item": "20:29\tWagensberg Rabbi Abba\tChanukah - Vayeishev 1"
+ },
+ {
+  "start_utc": "2026-12-04T01:56:04Z",
+  "start_et": "2026-12-03 20:56:04",
+  "hour_et": "2026-12-03 20:00",
+  "spots": 2,
+  "total_seconds": 104,
+  "spot_seconds": "72 32",
+  "block_names": "Kol B'Ramah Sponsors",
+  "items": "Kol B'Ramah Sponsors | Kol B'Ramah Sponsors",
+  "next_item": "YONI Z  AHAVA - Boee"
+ },
+ {
+  "start_utc": "2026-12-04T02:02:54Z",
+  "start_et": "2026-12-03 21:02:54",
+  "hour_et": "2026-12-03 21:00",
+  "spots": 4,
+  "total_seconds": 146,
+  "spot_seconds": "18 56 63 9",
+  "block_names": "Mesivta D'Rakia",
+  "items": "Mesivta D'Rakia | Mesivta D'Rakia | Mesivta D'Rakia | Mesivta D'Rakia",
+  "next_item": "21:05\tWagensberg Rabbi Abba\tChanukah - Vayeishev 2"
  }
 ]
