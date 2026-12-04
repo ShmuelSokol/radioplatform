@@ -10074,5 +10074,38 @@
   "block_names": "Tikun Chatzos",
   "items": "Tikun Chatzos",
   "next_item": "1:00\tShwekey - Im Eshcochaich"
+ },
+ {
+  "start_utc": "2026-12-04T07:06:48Z",
+  "start_et": "2026-12-04 02:06:48",
+  "hour_et": "2026-12-04 02:00",
+  "spots": 1,
+  "total_seconds": 14,
+  "spot_seconds": "14",
+  "block_names": "Highest Frequncy",
+  "items": "Highest Frequncy",
+  "next_item": "2:07\tYeshiva Boys Choir - Kel Hahodos"
+ },
+ {
+  "start_utc": "2026-12-04T07:35:21Z",
+  "start_et": "2026-12-04 02:35:21",
+  "hour_et": "2026-12-04 02:00",
+  "spots": 1,
+  "total_seconds": 14,
+  "spot_seconds": "14",
+  "block_names": "Night Mix ID",
+  "items": "Night Mix ID",
+  "next_item": "KEMPEH  SHABBOS - Menucha V'simcha"
+ },
+ {
+  "start_utc": "2026-12-04T08:03:53Z",
+  "start_et": "2026-12-04 03:03:53",
+  "hour_et": "2026-12-04 03:00",
+  "spots": 1,
+  "total_seconds": 14,
+  "spot_seconds": "14",
+  "block_names": "Highest Frequncy",
+  "items": "Highest Frequncy",
+  "next_item": "Aslan Rav - Segulah   Hafkeid Alav"
  }
 ]
