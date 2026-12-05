@@ -10591,5 +10591,27 @@
   "block_names": "107.9  Kol  B'Ramah  Lakewood",
   "items": "107.9  Kol  B'Ramah  Lakewood",
   "next_item": "Lipa Schmeltzer  Keinehora - Have Faith."
+ },
+ {
+  "start_utc": "2026-12-05T22:44:01Z",
+  "start_et": "2026-12-05 17:44:01",
+  "hour_et": "2026-12-05 17:00",
+  "spots": 1,
+  "total_seconds": 119,
+  "spot_seconds": "119",
+  "block_names": "Kol B'Ramah Sponsors",
+  "items": "Kol B'Ramah Sponsors",
+  "next_item": "8th Day   All You Got - Didan"
+ },
+ {
+  "start_utc": "2026-12-05T22:59:59Z",
+  "start_et": "2026-12-05 17:59:59",
+  "hour_et": "2026-12-05 17:00",
+  "spots": 2,
+  "total_seconds": 196,
+  "spot_seconds": "77 119",
+  "block_names": "Childrens Hour",
+  "items": "Childrens Hour | Childrens Hour",
+  "next_item": "MICHA GAMMERMAN - CHANUKAH MEDLEY"
  }
 ]
