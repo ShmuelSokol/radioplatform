@@ -5517,3 +5517,7 @@
 {"start_utc": "2026-12-04T21:07:59Z", "start_epoch": 1796418479, "playlist_time": "16:08", "artist": "", "title": "CANDLES AT 4:13", "raw": "16:08\tCANDLES AT 4:13", "logged_utc": "2026-12-04T21:08:03Z"}
 {"start_utc": "2026-12-04T21:13:03Z", "start_epoch": 1796418783, "playlist_time": "16:13", "artist": "", "title": "CANDLES AT 4:13", "raw": "16:13\tCANDLES AT 4:13", "logged_utc": "2026-12-04T21:14:04Z"}
 {"start_utc": "2026-12-04T21:20:52Z", "start_epoch": 1796419252, "playlist_time": "16:20", "artist": "", "title": "CANDLES AT 4:13", "raw": "16:20\tCANDLES AT 4:13", "logged_utc": "2026-12-04T21:21:03Z"}
+{"start_utc": "2026-12-05T15:52:00Z", "start_epoch": 1796485920, "playlist_time": "0:17", "artist": "", "title": "107.9  Kol  B'Ramah  Lakewood", "raw": "0:17\t107.9  Kol  B'Ramah  Lakewood", "logged_utc": "2026-12-05T15:52:02Z"}
+{"start_utc": "2026-12-05T15:55:48Z", "start_epoch": 1796486148, "playlist_time": "10:55", "artist": "Lipa Schmeltzer  Keinehora", "title": "Have Faith.", "raw": "10:55\tLipa Schmeltzer  Keinehora\tHave Faith.", "logged_utc": "2026-12-05T15:56:02Z"}
+{"start_utc": "2026-12-05T16:00:19Z", "start_epoch": 1796486419, "playlist_time": "11:00", "artist": "No Words", "title": "Shalom Aleichem", "raw": "11:00\tNo Words\tShalom Aleichem", "logged_utc": "2026-12-05T16:01:02Z"}
+{"start_utc": "2026-12-05T16:06:51Z", "start_epoch": 1796486811, "playlist_time": "11:06", "artist": "Oorah   Shmorg 5", "title": "Am Echod", "raw": "11:06\tOorah   Shmorg 5\tAm Echod", "logged_utc": "2026-12-05T16:07:05Z"}
