@@ -10579,6 +10579,17 @@
   "spot_seconds": "304 469 ?",
   "block_names": "CANDLES AT 4:13",
   "items": "CANDLES AT 4:13 | CANDLES AT 4:13 | CANDLES AT 4:13",
-  "next_item": ""
+  "next_item": " - 107.9  Kol  B'Ramah  Lakewood"
+ },
+ {
+  "start_utc": "2026-12-05T15:52:00Z",
+  "start_et": "2026-12-05 10:52:00",
+  "hour_et": "2026-12-05 10:00",
+  "spots": 1,
+  "total_seconds": 228,
+  "spot_seconds": "228",
+  "block_names": "107.9  Kol  B'Ramah  Lakewood",
+  "items": "107.9  Kol  B'Ramah  Lakewood",
+  "next_item": "Lipa Schmeltzer  Keinehora - Have Faith."
  }
 ]
