@@ -10976,5 +10976,60 @@
   "block_names": "Weather Sponsors",
   "items": "Weather Sponsors | Weather Sponsors | Weather Sponsors",
   "next_item": "DR DAVE INTRO - HOW BITACHON WORKS"
+ },
+ {
+  "start_utc": "2026-12-06T15:07:04Z",
+  "start_et": "2026-12-06 10:07:04",
+  "hour_et": "2026-12-06 10:00",
+  "spots": 1,
+  "total_seconds": 19,
+  "spot_seconds": "19",
+  "block_names": "Weather Sponsors",
+  "items": "Weather Sponsors",
+  "next_item": "Glatstein R. Daniel - CHANUKAH  Great Name in the World"
+ },
+ {
+  "start_utc": "2026-12-06T15:09:24Z",
+  "start_et": "2026-12-06 10:09:24",
+  "hour_et": "2026-12-06 10:00",
+  "spots": 1,
+  "total_seconds": 54,
+  "spot_seconds": "54",
+  "block_names": "Weather Sponsors",
+  "items": "Weather Sponsors",
+  "next_item": "10:10\tLev Tahor - Shiras Halev"
+ },
+ {
+  "start_utc": "2026-12-06T15:31:21Z",
+  "start_et": "2026-12-06 10:31:21",
+  "hour_et": "2026-12-06 10:00",
+  "spots": 4,
+  "total_seconds": 206,
+  "spot_seconds": "52 92 30 32",
+  "block_names": "Kol B'Ramah Sponsors",
+  "items": "Kol B'Ramah Sponsors | Kol B'Ramah Sponsors | Kol B'Ramah Sponsors | Kol B'Ramah Sponsors",
+  "next_item": "Miami Boys Chanukah - Chanukah"
+ },
+ {
+  "start_utc": "2026-12-06T15:59:56Z",
+  "start_et": "2026-12-06 10:59:56",
+  "hour_et": "2026-12-06 10:00",
+  "spots": 3,
+  "total_seconds": 149,
+  "spot_seconds": "63 81 5",
+  "block_names": "Weather Sponsors",
+  "items": "Weather Sponsors | Weather Sponsors | Weather Sponsors",
+  "next_item": "Ask Rabbi Leff - Deeper Kavanah"
+ },
+ {
+  "start_utc": "2026-12-06T16:04:33Z",
+  "start_et": "2026-12-06 11:04:33",
+  "hour_et": "2026-12-06 11:00",
+  "spots": 1,
+  "total_seconds": 74,
+  "spot_seconds": "74",
+  "block_names": "Weather Sponsors",
+  "items": "Weather Sponsors",
+  "next_item": "Hooked on Chanukah - Hooked on Chanukah"
  }
 ]
