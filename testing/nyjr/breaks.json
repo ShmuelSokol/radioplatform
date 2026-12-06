@@ -11207,5 +11207,49 @@
   "block_names": "Weather Schedule Sponsors",
   "items": "Weather Schedule Sponsors | Weather Schedule Sponsors | Weather Schedule Sponsors",
   "next_item": "DR DAVE INTRO - HOW BITACHON WORKS"
+ },
+ {
+  "start_utc": "2026-12-06T20:08:30Z",
+  "start_et": "2026-12-06 15:08:30",
+  "hour_et": "2026-12-06 15:00",
+  "spots": 1,
+  "total_seconds": 19,
+  "spot_seconds": "19",
+  "block_names": "Weather Schedule Sponsors",
+  "items": "Weather Schedule Sponsors",
+  "next_item": "15:08\tGlatstein R. Daniel\tCHANUKAH  24 - 25"
+ },
+ {
+  "start_utc": "2026-12-06T20:10:22Z",
+  "start_et": "2026-12-06 15:10:22",
+  "hour_et": "2026-12-06 15:00",
+  "spots": 1,
+  "total_seconds": 55,
+  "spot_seconds": "55",
+  "block_names": "Weather Schedule Sponsors",
+  "items": "Weather Schedule Sponsors",
+  "next_item": "Taussig 2 - Gam Ki Ailech"
+ },
+ {
+  "start_utc": "2026-12-06T20:36:00Z",
+  "start_et": "2026-12-06 15:36:00",
+  "hour_et": "2026-12-06 15:00",
+  "spots": 2,
+  "total_seconds": 138,
+  "spot_seconds": "76 62",
+  "block_names": "Kol B'Ramah Sponsors",
+  "items": "Kol B'Ramah Sponsors | Kol B'Ramah Sponsors",
+  "next_item": "Shmuly Schneider - Chasoif"
+ },
+ {
+  "start_utc": "2026-12-06T21:03:16Z",
+  "start_et": "2026-12-06 16:03:16",
+  "hour_et": "2026-12-06 16:00",
+  "spots": 3,
+  "total_seconds": 156,
+  "spot_seconds": "68 54 34",
+  "block_names": "Weather Schedule Sponsors",
+  "items": "Weather Schedule Sponsors | Weather Schedule Sponsors | Weather Schedule Sponsors",
+  "next_item": "Glatstein R. Daniel - CHANUKAH  Yevonim Avnei Nezer 2"
  }
 ]
