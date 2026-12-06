@@ -10635,5 +10635,38 @@
   "block_names": "Krias Shema Al HaMitah",
   "items": "Krias Shema Al HaMitah | Krias Shema Al HaMitah | Krias Shema Al HaMitah | Krias Shema Al HaMitah",
   "next_item": "NYBC Emes Chanukah - Spin That Dreidel"
+ },
+ {
+  "start_utc": "2026-12-06T00:12:12Z",
+  "start_et": "2026-12-05 19:12:12",
+  "hour_et": "2026-12-05 19:00",
+  "spots": 3,
+  "total_seconds": 141,
+  "spot_seconds": "62 53 26",
+  "block_names": "More Stories for Kids | Kol B'Ramah Sponsors",
+  "items": "More Stories for Kids | Kol B'Ramah Sponsors | Kol B'Ramah Sponsors",
+  "next_item": "Goldman Chanukah - Sheasah Nissim"
+ },
+ {
+  "start_utc": "2026-12-06T00:50:03Z",
+  "start_et": "2026-12-05 19:50:03",
+  "hour_et": "2026-12-05 19:00",
+  "spots": 1,
+  "total_seconds": 60,
+  "spot_seconds": "60",
+  "block_names": "Kol B'Ramah Sponsors",
+  "items": "Kol B'Ramah Sponsors",
+  "next_item": "EITAN KATZ  TERUMAH - MEAIN OLAM HABAH"
+ },
+ {
+  "start_utc": "2026-12-06T00:59:59Z",
+  "start_et": "2026-12-05 19:59:59",
+  "hour_et": "2026-12-05 19:00",
+  "spots": 3,
+  "total_seconds": 158,
+  "spot_seconds": "94 34 30",
+  "block_names": "Weather Schedule Sponsors",
+  "items": "Weather Schedule Sponsors | Weather Schedule Sponsors | Weather Schedule Sponsors",
+  "next_item": "Chanukah USA complete 52 - Chanukah USA"
  }
 ]
