@@ -10948,11 +10948,33 @@
   "start_utc": "2026-12-06T14:06:54Z",
   "start_et": "2026-12-06 09:06:54",
   "hour_et": "2026-12-06 09:00",
-  "spots": 1,
-  "total_seconds": null,
-  "spot_seconds": "?",
+  "spots": 2,
+  "total_seconds": 84,
+  "spot_seconds": "55 29",
   "block_names": "Weather Sponsors",
-  "items": "Weather Sponsors",
-  "next_item": ""
+  "items": "Weather Sponsors | Weather Sponsors",
+  "next_item": "Daskel Shloimy  Dance - Simcha"
+ },
+ {
+  "start_utc": "2026-12-06T14:35:11Z",
+  "start_et": "2026-12-06 09:35:11",
+  "hour_et": "2026-12-06 09:00",
+  "spots": 4,
+  "total_seconds": 236,
+  "spot_seconds": "52 72 58 54",
+  "block_names": "Kol B'Ramah Sponsors",
+  "items": "Kol B'Ramah Sponsors | Kol B'Ramah Sponsors | Kol B'Ramah Sponsors | Kol B'Ramah Sponsors",
+  "next_item": "Ari Boiangiu - Home for Shabbas"
+ },
+ {
+  "start_utc": "2026-12-06T15:01:29Z",
+  "start_et": "2026-12-06 10:01:29",
+  "hour_et": "2026-12-06 10:00",
+  "spots": 3,
+  "total_seconds": 139,
+  "spot_seconds": "63 44 32",
+  "block_names": "Weather Sponsors",
+  "items": "Weather Sponsors | Weather Sponsors | Weather Sponsors",
+  "next_item": "DR DAVE INTRO - HOW BITACHON WORKS"
  }
 ]
