@@ -11108,5 +11108,49 @@
   "block_names": "Weather Schedule Sponsors",
   "items": "Weather Schedule Sponsors",
   "next_item": "GLATSTEIN R, DANIEL - MIKETZ  3 BEN ISH CHAI"
+ },
+ {
+  "start_utc": "2026-12-06T18:07:50Z",
+  "start_et": "2026-12-06 13:07:50",
+  "hour_et": "2026-12-06 13:00",
+  "spots": 1,
+  "total_seconds": 54,
+  "spot_seconds": "54",
+  "block_names": "Weather Schedule Sponsors",
+  "items": "Weather Schedule Sponsors",
+  "next_item": "Yitzy Spinner - Neshoma"
+ },
+ {
+  "start_utc": "2026-12-06T18:30:26Z",
+  "start_et": "2026-12-06 13:30:26",
+  "hour_et": "2026-12-06 13:00",
+  "spots": 2,
+  "total_seconds": 64,
+  "spot_seconds": "34 30",
+  "block_names": "Kol B'Ramah Sponsors",
+  "items": "Kol B'Ramah Sponsors | Kol B'Ramah Sponsors",
+  "next_item": "RAV YERACHMIEL. MILLSTEIN - PARNOSSA K'HALACHA 15"
+ },
+ {
+  "start_utc": "2026-12-06T18:32:54Z",
+  "start_et": "2026-12-06 13:32:54",
+  "hour_et": "2026-12-06 13:00",
+  "spots": 3,
+  "total_seconds": 106,
+  "spot_seconds": "39 35 32",
+  "block_names": "Kol B'Ramah Sponsors",
+  "items": "Kol B'Ramah Sponsors | Kol B'Ramah Sponsors | Kol B'Ramah Sponsors",
+  "next_item": "Leiner   Home - SHANAT OR"
+ },
+ {
+  "start_utc": "2026-12-06T19:02:38Z",
+  "start_et": "2026-12-06 14:02:38",
+  "hour_et": "2026-12-06 14:00",
+  "spots": 4,
+  "total_seconds": 160,
+  "spot_seconds": "63 50 32 15",
+  "block_names": "Weather Schedule Sponsors",
+  "items": "Weather Schedule Sponsors | Weather Schedule Sponsors | Weather Schedule Sponsors | Weather Schedule Sponsors",
+  "next_item": "Glatstein R. Daniel - CHANUKAH  HIP"
  }
 ]
