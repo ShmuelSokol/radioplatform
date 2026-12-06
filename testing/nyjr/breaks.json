@@ -11284,5 +11284,38 @@
   "block_names": "Weather Schedule Sponsors",
   "items": "Weather Schedule Sponsors | Weather Schedule Sponsors | Weather Schedule Sponsors",
   "next_item": "Glatstein R. Daniel - VAYEISHEV   REUVEN'S DILEMA"
+ },
+ {
+  "start_utc": "2026-12-06T22:08:39Z",
+  "start_et": "2026-12-06 17:08:39",
+  "hour_et": "2026-12-06 17:00",
+  "spots": 1,
+  "total_seconds": 55,
+  "spot_seconds": "55",
+  "block_names": "Weather Schedule Sponsors",
+  "items": "Weather Schedule Sponsors",
+  "next_item": "Yitzy Spinner - Peeha"
+ },
+ {
+  "start_utc": "2026-12-06T22:29:54Z",
+  "start_et": "2026-12-06 17:29:54",
+  "hour_et": "2026-12-06 17:00",
+  "spots": 3,
+  "total_seconds": 150,
+  "spot_seconds": "28 60 62",
+  "block_names": "Kol B'Ramah Sponsors",
+  "items": "Kol B'Ramah Sponsors | Kol B'Ramah Sponsors | Kol B'Ramah Sponsors",
+  "next_item": "17:32\tShmuel Brazil - Ezkerah"
+ },
+ {
+  "start_utc": "2026-12-06T22:59:59Z",
+  "start_et": "2026-12-06 17:59:59",
+  "hour_et": "2026-12-06 17:00",
+  "spots": 4,
+  "total_seconds": 258,
+  "spot_seconds": "62 97 70 29",
+  "block_names": "Childrens Hour",
+  "items": "Childrens Hour | Childrens Hour | Childrens Hour | Childrens Hour",
+  "next_item": "Reb Alter  Chanukah - Dreidel 3"
  }
 ]
