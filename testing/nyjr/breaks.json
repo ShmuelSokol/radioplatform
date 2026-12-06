@@ -11152,5 +11152,60 @@
   "block_names": "Weather Schedule Sponsors",
   "items": "Weather Schedule Sponsors | Weather Schedule Sponsors | Weather Schedule Sponsors | Weather Schedule Sponsors",
   "next_item": "Glatstein R. Daniel - CHANUKAH  HIP"
+ },
+ {
+  "start_utc": "2026-12-06T19:09:54Z",
+  "start_et": "2026-12-06 14:09:54",
+  "hour_et": "2026-12-06 14:00",
+  "spots": 2,
+  "total_seconds": 85,
+  "spot_seconds": "30 55",
+  "block_names": "Weather Schedule Sponsors",
+  "items": "Weather Schedule Sponsors | Weather Schedule Sponsors",
+  "next_item": "Maoz Tzur Mix - Maoz Tzur Mix"
+ },
+ {
+  "start_utc": "2026-12-06T19:19:59Z",
+  "start_et": "2026-12-06 14:19:59",
+  "hour_et": "2026-12-06 14:00",
+  "spots": 1,
+  "total_seconds": 56,
+  "spot_seconds": "56",
+  "block_names": "Kol B'Ramah Sponsors",
+  "items": "Kol B'Ramah Sponsors",
+  "next_item": "Shira Chadasha Chanukah - Yevonim Medley"
+ },
+ {
+  "start_utc": "2026-12-06T19:30:00Z",
+  "start_et": "2026-12-06 14:30:00",
+  "hour_et": "2026-12-06 14:00",
+  "spots": 1,
+  "total_seconds": 65,
+  "spot_seconds": "65",
+  "block_names": "Kol B'Ramah Sponsors",
+  "items": "Kol B'Ramah Sponsors",
+  "next_item": "Goldwag  Am Echad - Hashem Is Always There"
+ },
+ {
+  "start_utc": "2026-12-06T19:38:59Z",
+  "start_et": "2026-12-06 14:38:59",
+  "hour_et": "2026-12-06 14:00",
+  "spots": 1,
+  "total_seconds": 63,
+  "spot_seconds": "63",
+  "block_names": "Kol B'Ramah Sponsors",
+  "items": "Kol B'Ramah Sponsors",
+  "next_item": "Hooked on Chanukah - Maoz Tzur"
+ },
+ {
+  "start_utc": "2026-12-06T20:03:37Z",
+  "start_et": "2026-12-06 15:03:37",
+  "hour_et": "2026-12-06 15:00",
+  "spots": 3,
+  "total_seconds": 138,
+  "spot_seconds": "62 28 48",
+  "block_names": "Weather Schedule Sponsors",
+  "items": "Weather Schedule Sponsors | Weather Schedule Sponsors | Weather Schedule Sponsors",
+  "next_item": "DR DAVE INTRO - HOW BITACHON WORKS"
  }
 ]
