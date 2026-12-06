@@ -10668,5 +10668,27 @@
   "block_names": "Weather Schedule Sponsors",
   "items": "Weather Schedule Sponsors | Weather Schedule Sponsors | Weather Schedule Sponsors",
   "next_item": "Chanukah USA complete 52 - Chanukah USA"
+ },
+ {
+  "start_utc": "2026-12-06T01:55:02Z",
+  "start_et": "2026-12-05 20:55:02",
+  "hour_et": "2026-12-05 20:00",
+  "spots": 5,
+  "total_seconds": 254,
+  "spot_seconds": "30 30 105 36 53",
+  "block_names": "Weather Schedule Sponsors | Kol B'Ramah Sponsors",
+  "items": "Weather Schedule Sponsors | Kol B'Ramah Sponsors | Kol B'Ramah Sponsors | Kol B'Ramah Sponsors | Kol B'Ramah Sponsors",
+  "next_item": "JOEY 3 - Costa Rica Niggun"
+ },
+ {
+  "start_utc": "2026-12-06T02:02:42Z",
+  "start_et": "2026-12-05 21:02:42",
+  "hour_et": "2026-12-05 21:00",
+  "spots": 3,
+  "total_seconds": 171,
+  "spot_seconds": "17 77 77",
+  "block_names": "Mesivta D'Rakia",
+  "items": "Mesivta D'Rakia | Mesivta D'Rakia | Mesivta D'Rakia",
+  "next_item": "Stauber Shimmie - Chankah Album"
  }
 ]
