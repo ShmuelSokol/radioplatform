@@ -10833,5 +10833,27 @@
   "block_names": "Highest Frequncy",
   "items": "Highest Frequncy",
   "next_item": "5:00\tEyal Sela - Troll In The Desert"
+ },
+ {
+  "start_utc": "2026-12-06T10:35:55Z",
+  "start_et": "2026-12-06 05:35:55",
+  "hour_et": "2026-12-06 05:00",
+  "spots": 2,
+  "total_seconds": 66,
+  "spot_seconds": "15 51",
+  "block_names": "Kol B'Ramah  WMDI  107.9  Lakewood",
+  "items": "Kol B'Ramah  WMDI  107.9  Lakewood | Kol B'Ramah  WMDI  107.9  Lakewood",
+  "next_item": "Rainforest Magic - Living Galleries"
+ },
+ {
+  "start_utc": "2026-12-06T10:59:57Z",
+  "start_et": "2026-12-06 05:59:57",
+  "hour_et": "2026-12-06 05:00",
+  "spots": 2,
+  "total_seconds": 77,
+  "spot_seconds": "71 6",
+  "block_names": "Weather Sponsors",
+  "items": "Weather Sponsors | Weather Sponsors",
+  "next_item": "Sruly Bornstein - Arachin 18"
  }
 ]
