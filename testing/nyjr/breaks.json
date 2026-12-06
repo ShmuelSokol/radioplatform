@@ -11251,5 +11251,38 @@
   "block_names": "Weather Schedule Sponsors",
   "items": "Weather Schedule Sponsors | Weather Schedule Sponsors | Weather Schedule Sponsors",
   "next_item": "Glatstein R. Daniel - CHANUKAH  Yevonim Avnei Nezer 2"
+ },
+ {
+  "start_utc": "2026-12-06T21:07:59Z",
+  "start_et": "2026-12-06 16:07:59",
+  "hour_et": "2026-12-06 16:00",
+  "spots": 2,
+  "total_seconds": 39,
+  "spot_seconds": "5 34",
+  "block_names": "Weather Schedule Sponsors | CANDLES AT 4:13",
+  "items": "Weather Schedule Sponsors | CANDLES AT 4:13",
+  "next_item": "Md SCHWARTZ - Nissim Bazman Hazeh"
+ },
+ {
+  "start_utc": "2026-12-06T21:28:19Z",
+  "start_et": "2026-12-06 16:28:19",
+  "hour_et": "2026-12-06 16:00",
+  "spots": 3,
+  "total_seconds": 158,
+  "spot_seconds": "64 59 35",
+  "block_names": "Kol B'Ramah Sponsors",
+  "items": "Kol B'Ramah Sponsors | Kol B'Ramah Sponsors | Kol B'Ramah Sponsors",
+  "next_item": "Yeedle - Ana Bekoach"
+ },
+ {
+  "start_utc": "2026-12-06T22:02:09Z",
+  "start_et": "2026-12-06 17:02:09",
+  "hour_et": "2026-12-06 17:00",
+  "spots": 3,
+  "total_seconds": 195,
+  "spot_seconds": "68 54 73",
+  "block_names": "Weather Schedule Sponsors",
+  "items": "Weather Schedule Sponsors | Weather Schedule Sponsors | Weather Schedule Sponsors",
+  "next_item": "Glatstein R. Daniel - VAYEISHEV   REUVEN'S DILEMA"
  }
 ]
