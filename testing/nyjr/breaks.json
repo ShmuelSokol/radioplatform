@@ -10734,5 +10734,27 @@
   "block_names": "107.9  Kol  B'Ramah  Lakewood",
   "items": "107.9  Kol  B'Ramah  Lakewood",
   "next_item": "Goldman Chanukah - Haneros Halelu"
+ },
+ {
+  "start_utc": "2026-12-06T06:07:08Z",
+  "start_et": "2026-12-06 01:07:08",
+  "hour_et": "2026-12-06 01:00",
+  "spots": 1,
+  "total_seconds": 28,
+  "spot_seconds": "28",
+  "block_names": "Tikun Chatzos",
+  "items": "Tikun Chatzos",
+  "next_item": "1:07\tLand of Your Soul - Al Naharos Bavel"
+ },
+ {
+  "start_utc": "2026-12-06T07:00:35Z",
+  "start_et": "2026-12-06 02:00:35",
+  "hour_et": "2026-12-06 02:00",
+  "spots": 1,
+  "total_seconds": 15,
+  "spot_seconds": "15",
+  "block_names": "Highest Frequncy",
+  "items": "Highest Frequncy",
+  "next_item": "NYBC 3 - B'ahava"
  }
 ]
