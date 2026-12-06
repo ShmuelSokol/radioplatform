@@ -10800,5 +10800,38 @@
   "block_names": "Highest Frequncy",
   "items": "Highest Frequncy",
   "next_item": "Call Of The Mountain - Shaffers Niggun"
+ },
+ {
+  "start_utc": "2026-12-06T09:36:14Z",
+  "start_et": "2026-12-06 04:36:14",
+  "hour_et": "2026-12-06 04:00",
+  "spots": 1,
+  "total_seconds": 14,
+  "spot_seconds": "14",
+  "block_names": "Night Mix ID",
+  "items": "Night Mix ID",
+  "next_item": "Winjana - Leaving"
+ },
+ {
+  "start_utc": "2026-12-06T09:47:28Z",
+  "start_et": "2026-12-06 04:47:28",
+  "hour_et": "2026-12-06 04:00",
+  "spots": 1,
+  "total_seconds": 244,
+  "spot_seconds": "244",
+  "block_names": "Rain Forest",
+  "items": "Rain Forest",
+  "next_item": "4:51\tNakai - Kamui"
+ },
+ {
+  "start_utc": "2026-12-06T10:00:22Z",
+  "start_et": "2026-12-06 05:00:22",
+  "hour_et": "2026-12-06 05:00",
+  "spots": 1,
+  "total_seconds": 14,
+  "spot_seconds": "14",
+  "block_names": "Highest Frequncy",
+  "items": "Highest Frequncy",
+  "next_item": "5:00\tEyal Sela - Troll In The Desert"
  }
 ]
