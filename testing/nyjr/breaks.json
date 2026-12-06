@@ -11053,5 +11053,60 @@
   "block_names": "Weather Schedule Sponsors",
   "items": "Weather Schedule Sponsors | Weather Schedule Sponsors | Weather Schedule Sponsors",
   "next_item": "Pliskin My Father My King - 16 Dispair to Hope"
+ },
+ {
+  "start_utc": "2026-12-06T17:08:57Z",
+  "start_et": "2026-12-06 12:08:57",
+  "hour_et": "2026-12-06 12:00",
+  "spots": 1,
+  "total_seconds": 5,
+  "spot_seconds": "5",
+  "block_names": "Weather Schedule Sponsors",
+  "items": "Weather Schedule Sponsors",
+  "next_item": "Glatstein R. Daniel - CHANUKAH  Shabbos before R  Y Engel"
+ },
+ {
+  "start_utc": "2026-12-06T17:10:02Z",
+  "start_et": "2026-12-06 12:10:02",
+  "hour_et": "2026-12-06 12:00",
+  "spots": 1,
+  "total_seconds": 85,
+  "spot_seconds": "85",
+  "block_names": "Weather Schedule Sponsors",
+  "items": "Weather Schedule Sponsors",
+  "next_item": "Shalsheles Jr - Ivdu"
+ },
+ {
+  "start_utc": "2026-12-06T17:31:01Z",
+  "start_et": "2026-12-06 12:31:01",
+  "hour_et": "2026-12-06 12:00",
+  "spots": 3,
+  "total_seconds": 185,
+  "spot_seconds": "62 61 62",
+  "block_names": "Kol B'Ramah Sponsors",
+  "items": "Kol B'Ramah Sponsors | Kol B'Ramah Sponsors | Kol B'Ramah Sponsors",
+  "next_item": "Miami Boys Choir  Ut Ut - Ut Ut"
+ },
+ {
+  "start_utc": "2026-12-06T18:00:00Z",
+  "start_et": "2026-12-06 13:00:00",
+  "hour_et": "2026-12-06 13:00",
+  "spots": 3,
+  "total_seconds": 140,
+  "spot_seconds": "62 63 15",
+  "block_names": "Weather Schedule Sponsors",
+  "items": "Weather Schedule Sponsors | Weather Schedule Sponsors | Weather Schedule Sponsors",
+  "next_item": "Rabbi Leff Fund - 518 323 0376    ID 64848"
+ },
+ {
+  "start_utc": "2026-12-06T18:04:00Z",
+  "start_et": "2026-12-06 13:04:00",
+  "hour_et": "2026-12-06 13:00",
+  "spots": 1,
+  "total_seconds": 29,
+  "spot_seconds": "29",
+  "block_names": "Weather Schedule Sponsors",
+  "items": "Weather Schedule Sponsors",
+  "next_item": "GLATSTEIN R, DANIEL - MIKETZ  3 BEN ISH CHAI"
  }
 ]
