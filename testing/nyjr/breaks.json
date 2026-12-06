@@ -10855,5 +10855,27 @@
   "block_names": "Weather Sponsors",
   "items": "Weather Sponsors | Weather Sponsors",
   "next_item": "Sruly Bornstein - Arachin 18"
+ },
+ {
+  "start_utc": "2026-12-06T11:58:50Z",
+  "start_et": "2026-12-06 06:58:50",
+  "hour_et": "2026-12-06 06:00",
+  "spots": 1,
+  "total_seconds": 5,
+  "spot_seconds": "5",
+  "block_names": "Weather Sponsors",
+  "items": "Weather Sponsors",
+  "next_item": "Yoel Weiss - V'haya"
+ },
+ {
+  "start_utc": "2026-12-06T11:59:57Z",
+  "start_et": "2026-12-06 06:59:57",
+  "hour_et": "2026-12-06 06:00",
+  "spots": 2,
+  "total_seconds": 71,
+  "spot_seconds": "63 8",
+  "block_names": "Weather Sponsors",
+  "items": "Weather Sponsors | Weather Sponsors",
+  "next_item": "Kosman R. Mishna - Eruvin 9"
  }
 ]
