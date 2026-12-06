@@ -10613,5 +10613,27 @@
   "block_names": "Childrens Hour",
   "items": "Childrens Hour | Childrens Hour",
   "next_item": "MICHA GAMMERMAN - CHANUKAH MEDLEY"
+ },
+ {
+  "start_utc": "2026-12-05T23:31:10Z",
+  "start_et": "2026-12-05 18:31:10",
+  "hour_et": "2026-12-05 18:00",
+  "spots": 1,
+  "total_seconds": 76,
+  "spot_seconds": "76",
+  "block_names": "Kol B'Ramah Sponsors",
+  "items": "Kol B'Ramah Sponsors",
+  "next_item": "Leiner  Kol Hakavod - Harbei Nachat."
+ },
+ {
+  "start_utc": "2026-12-06T00:00:53Z",
+  "start_et": "2026-12-05 19:00:53",
+  "hour_et": "2026-12-05 19:00",
+  "spots": 4,
+  "total_seconds": 164,
+  "spot_seconds": "18 85 31 30",
+  "block_names": "Krias Shema Al HaMitah",
+  "items": "Krias Shema Al HaMitah | Krias Shema Al HaMitah | Krias Shema Al HaMitah | Krias Shema Al HaMitah",
+  "next_item": "NYBC Emes Chanukah - Spin That Dreidel"
  }
 ]
