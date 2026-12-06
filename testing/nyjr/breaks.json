@@ -11031,5 +11031,27 @@
   "block_names": "Weather Sponsors",
   "items": "Weather Sponsors",
   "next_item": "Hooked on Chanukah - Hooked on Chanukah"
+ },
+ {
+  "start_utc": "2026-12-06T16:32:01Z",
+  "start_et": "2026-12-06 11:32:01",
+  "hour_et": "2026-12-06 11:00",
+  "spots": 3,
+  "total_seconds": 165,
+  "spot_seconds": "90 32 43",
+  "block_names": "Kol B'Ramah Sponsors",
+  "items": "Kol B'Ramah Sponsors | Kol B'Ramah Sponsors | Kol B'Ramah Sponsors",
+  "next_item": "EITAN KATZ  TERUMAH - LULEI"
+ },
+ {
+  "start_utc": "2026-12-06T17:04:09Z",
+  "start_et": "2026-12-06 12:04:09",
+  "hour_et": "2026-12-06 12:00",
+  "spots": 3,
+  "total_seconds": 146,
+  "spot_seconds": "74 52 20",
+  "block_names": "Weather Schedule Sponsors",
+  "items": "Weather Schedule Sponsors | Weather Schedule Sponsors | Weather Schedule Sponsors",
+  "next_item": "Pliskin My Father My King - 16 Dispair to Hope"
  }
 ]
