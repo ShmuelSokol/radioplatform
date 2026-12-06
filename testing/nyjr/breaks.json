@@ -10756,5 +10756,27 @@
   "block_names": "Highest Frequncy",
   "items": "Highest Frequncy",
   "next_item": "NYBC 3 - B'ahava"
+ },
+ {
+  "start_utc": "2026-12-06T07:33:03Z",
+  "start_et": "2026-12-06 02:33:03",
+  "hour_et": "2026-12-06 02:00",
+  "spots": 1,
+  "total_seconds": 15,
+  "spot_seconds": "15",
+  "block_names": "Night Mix ID",
+  "items": "Night Mix ID",
+  "next_item": "Shmuly Schneider - Liros Bunim"
+ },
+ {
+  "start_utc": "2026-12-06T08:01:34Z",
+  "start_et": "2026-12-06 03:01:34",
+  "hour_et": "2026-12-06 03:00",
+  "spots": 1,
+  "total_seconds": 14,
+  "spot_seconds": "14",
+  "block_names": "Highest Frequncy",
+  "items": "Highest Frequncy",
+  "next_item": "Aslan Rav - Segulah   Hafkeid Alav"
  }
 ]
