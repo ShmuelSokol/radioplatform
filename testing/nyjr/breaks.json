@@ -11840,10 +11840,65 @@
   "start_et": "2026-12-07 14:06:26",
   "hour_et": "2026-12-07 14:00",
   "spots": 1,
-  "total_seconds": null,
-  "spot_seconds": "?",
+  "total_seconds": 84,
+  "spot_seconds": "84",
   "block_names": "Weather Schedule Sponsors",
   "items": "Weather Schedule Sponsors",
-  "next_item": ""
+  "next_item": "Birchos Avicha - Teshuva"
+ },
+ {
+  "start_utc": "2026-12-07T19:20:00Z",
+  "start_et": "2026-12-07 14:20:00",
+  "hour_et": "2026-12-07 14:00",
+  "spots": 1,
+  "total_seconds": 53,
+  "spot_seconds": "53",
+  "block_names": "Kol B'Ramah Sponsors",
+  "items": "Kol B'Ramah Sponsors",
+  "next_item": "14:20\tOorah - Geulah"
+ },
+ {
+  "start_utc": "2026-12-07T19:30:00Z",
+  "start_et": "2026-12-07 14:30:00",
+  "hour_et": "2026-12-07 14:00",
+  "spots": 1,
+  "total_seconds": 64,
+  "spot_seconds": "64",
+  "block_names": "Kol B'Ramah Sponsors",
+  "items": "Kol B'Ramah Sponsors",
+  "next_item": "Naftoli Kempeh  Ana Eilech - Emecha Ami"
+ },
+ {
+  "start_utc": "2026-12-07T19:39:00Z",
+  "start_et": "2026-12-07 14:39:00",
+  "hour_et": "2026-12-07 14:00",
+  "spots": 1,
+  "total_seconds": 66,
+  "spot_seconds": "66",
+  "block_names": "Kol B'Ramah Sponsors",
+  "items": "Kol B'Ramah Sponsors",
+  "next_item": "Benny Friedman - No Lyrics"
+ },
+ {
+  "start_utc": "2026-12-07T20:01:10Z",
+  "start_et": "2026-12-07 15:01:10",
+  "hour_et": "2026-12-07 15:00",
+  "spots": 3,
+  "total_seconds": 136,
+  "spot_seconds": "55 65 16",
+  "block_names": "Weather Schedule Sponsors",
+  "items": "Weather Schedule Sponsors | Weather Schedule Sponsors | Weather Schedule Sponsors",
+  "next_item": "DR DAVE INTRO - HOW BITACHON WORKS"
+ },
+ {
+  "start_utc": "2026-12-07T20:06:14Z",
+  "start_et": "2026-12-07 15:06:14",
+  "hour_et": "2026-12-07 15:00",
+  "spots": 1,
+  "total_seconds": 19,
+  "spot_seconds": "19",
+  "block_names": "Weather Schedule Sponsors",
+  "items": "Weather Schedule Sponsors",
+  "next_item": "GLATSTEIN R, DANIEL - MIKETZ  SOURCES"
  }
 ]
