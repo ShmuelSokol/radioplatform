@@ -11636,5 +11636,49 @@
   "block_names": "Weather Sponsors",
   "items": "Weather Sponsors",
   "next_item": "Glatstein R. Daniel - VAYEISHEV   YAAKOV AND KIBUD AV VAIM"
+ },
+ {
+  "start_utc": "2026-12-07T14:07:42Z",
+  "start_et": "2026-12-07 09:07:42",
+  "hour_et": "2026-12-07 09:00",
+  "spots": 2,
+  "total_seconds": 84,
+  "spot_seconds": "54 30",
+  "block_names": "Weather Sponsors",
+  "items": "Weather Sponsors | Weather Sponsors",
+  "next_item": "Project Relax - Piah pascha"
+ },
+ {
+  "start_utc": "2026-12-07T14:34:54Z",
+  "start_et": "2026-12-07 09:34:54",
+  "hour_et": "2026-12-07 09:00",
+  "spots": 4,
+  "total_seconds": 224,
+  "spot_seconds": "44 39 59 82",
+  "block_names": "Kol B'Ramah Sponsors",
+  "items": "Kol B'Ramah Sponsors | Kol B'Ramah Sponsors | Kol B'Ramah Sponsors | Kol B'Ramah Sponsors",
+  "next_item": "YBC Chanukah - Maoz Tzur"
+ },
+ {
+  "start_utc": "2026-12-07T15:01:52Z",
+  "start_et": "2026-12-07 10:01:52",
+  "hour_et": "2026-12-07 10:00",
+  "spots": 3,
+  "total_seconds": 143,
+  "spot_seconds": "11 61 71",
+  "block_names": "Weather Sponsors",
+  "items": "Weather Sponsors | Weather Sponsors | Weather Sponsors",
+  "next_item": "DR DAVE INTRO - HOW BITACHON WORKS"
+ },
+ {
+  "start_utc": "2026-12-07T15:06:59Z",
+  "start_et": "2026-12-07 10:06:59",
+  "hour_et": "2026-12-07 10:00",
+  "spots": 1,
+  "total_seconds": null,
+  "spot_seconds": "?",
+  "block_names": "Weather Sponsors",
+  "items": "Weather Sponsors",
+  "next_item": ""
  }
 ]
