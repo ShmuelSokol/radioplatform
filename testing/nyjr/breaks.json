@@ -11526,5 +11526,38 @@
   "block_names": "Night Mix ID",
   "items": "Night Mix ID",
   "next_item": "Uluru - Above with Eagles"
+ },
+ {
+  "start_utc": "2026-12-07T10:07:48Z",
+  "start_et": "2026-12-07 05:07:48",
+  "hour_et": "2026-12-07 05:00",
+  "spots": 1,
+  "total_seconds": 14,
+  "spot_seconds": "14",
+  "block_names": "Highest Frequncy",
+  "items": "Highest Frequncy",
+  "next_item": "5:08\tEyal Sela - Edom Mount Slow"
+ },
+ {
+  "start_utc": "2026-12-07T10:35:52Z",
+  "start_et": "2026-12-07 05:35:52",
+  "hour_et": "2026-12-07 05:00",
+  "spots": 3,
+  "total_seconds": 302,
+  "spot_seconds": "15 44 243",
+  "block_names": "Kol B'Ramah  WMDI  107.9  Lakewood | Rain Forest",
+  "items": "Kol B'Ramah  WMDI  107.9  Lakewood | Kol B'Ramah  WMDI  107.9  Lakewood | Rain Forest",
+  "next_item": "Kakadu - Shapes of Mystery."
+ },
+ {
+  "start_utc": "2026-12-07T10:59:57Z",
+  "start_et": "2026-12-07 05:59:57",
+  "hour_et": "2026-12-07 05:00",
+  "spots": 2,
+  "total_seconds": 70,
+  "spot_seconds": "64 6",
+  "block_names": "Weather Sponsors",
+  "items": "Weather Sponsors | Weather Sponsors",
+  "next_item": "Sruly Bornstein - Arachin 19"
  }
 ]
