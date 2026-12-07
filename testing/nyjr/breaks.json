@@ -11675,10 +11675,54 @@
   "start_et": "2026-12-07 10:06:59",
   "hour_et": "2026-12-07 10:00",
   "spots": 1,
-  "total_seconds": null,
-  "spot_seconds": "?",
+  "total_seconds": 19,
+  "spot_seconds": "19",
   "block_names": "Weather Sponsors",
   "items": "Weather Sponsors",
-  "next_item": ""
+  "next_item": "Glatstein R. Daniel - VAYEISHEV   YOSEF  BAKER WILL DIE"
+ },
+ {
+  "start_utc": "2026-12-07T15:09:35Z",
+  "start_et": "2026-12-07 10:09:35",
+  "hour_et": "2026-12-07 10:00",
+  "spots": 1,
+  "total_seconds": 54,
+  "spot_seconds": "54",
+  "block_names": "Weather Sponsors",
+  "items": "Weather Sponsors",
+  "next_item": "Waldner Shauly - Siman Tov"
+ },
+ {
+  "start_utc": "2026-12-07T15:31:52Z",
+  "start_et": "2026-12-07 10:31:52",
+  "hour_et": "2026-12-07 10:00",
+  "spots": 4,
+  "total_seconds": 175,
+  "spot_seconds": "44 33 62 36",
+  "block_names": "Kol B'Ramah Sponsors",
+  "items": "Kol B'Ramah Sponsors | Kol B'Ramah Sponsors | Kol B'Ramah Sponsors | Kol B'Ramah Sponsors",
+  "next_item": "Yoel Weiss - Esa Einai"
+ },
+ {
+  "start_utc": "2026-12-07T15:59:56Z",
+  "start_et": "2026-12-07 10:59:56",
+  "hour_et": "2026-12-07 10:00",
+  "spots": 3,
+  "total_seconds": 140,
+  "spot_seconds": "73 63 4",
+  "block_names": "Weather Sponsors",
+  "items": "Weather Sponsors | Weather Sponsors | Weather Sponsors",
+  "next_item": "Ask Rabbi Leff  Kosher - Badatz Cholov Yisroel"
+ },
+ {
+  "start_utc": "2026-12-07T16:05:04Z",
+  "start_et": "2026-12-07 11:05:04",
+  "hour_et": "2026-12-07 11:00",
+  "spots": 1,
+  "total_seconds": 74,
+  "spot_seconds": "74",
+  "block_names": "Weather Sponsors",
+  "items": "Weather Sponsors",
+  "next_item": "11:06\tPerek Shira - Alenu"
  }
 ]
