@@ -11933,5 +11933,49 @@
   "block_names": "Weather Schedule Sponsors",
   "items": "Weather Schedule Sponsors | Weather Schedule Sponsors | Weather Schedule Sponsors | Weather Schedule Sponsors",
   "next_item": "Glatstein R. Daniel - VAYEISHEV   WITH ALL DUE RESPECT"
+ },
+ {
+  "start_utc": "2026-12-07T21:09:15Z",
+  "start_et": "2026-12-07 16:09:15",
+  "hour_et": "2026-12-07 16:00",
+  "spots": 2,
+  "total_seconds": 88,
+  "spot_seconds": "54 34",
+  "block_names": "Weather Schedule Sponsors | CANDLES AT 4:13",
+  "items": "Weather Schedule Sponsors | CANDLES AT 4:13",
+  "next_item": "BENNY FRIEDMAN BE G'BENTSHED - Boogie Woogie Go Mishoogie"
+ },
+ {
+  "start_utc": "2026-12-07T21:28:00Z",
+  "start_et": "2026-12-07 16:28:00",
+  "hour_et": "2026-12-07 16:00",
+  "spots": 3,
+  "total_seconds": 165,
+  "spot_seconds": "71 59 35",
+  "block_names": "Kol B'Ramah Sponsors",
+  "items": "Kol B'Ramah Sponsors | Kol B'Ramah Sponsors | Kol B'Ramah Sponsors",
+  "next_item": "Shulem Lemmer - K'sheulu Moshe"
+ },
+ {
+  "start_utc": "2026-12-07T22:01:26Z",
+  "start_et": "2026-12-07 17:01:26",
+  "hour_et": "2026-12-07 17:00",
+  "spots": 4,
+  "total_seconds": 189,
+  "spot_seconds": "62 53 44 30",
+  "block_names": "Weather Schedule Sponsors",
+  "items": "Weather Schedule Sponsors | Weather Schedule Sponsors | Weather Schedule Sponsors | Weather Schedule Sponsors",
+  "next_item": "Glatstein R. Daniel - CHANUKAH  192 Hours Teshuvah"
+ },
+ {
+  "start_utc": "2026-12-07T22:06:21Z",
+  "start_et": "2026-12-07 17:06:21",
+  "hour_et": "2026-12-07 17:00",
+  "spots": 1,
+  "total_seconds": null,
+  "spot_seconds": "?",
+  "block_names": "Weather Schedule Sponsors",
+  "items": "Weather Schedule Sponsors",
+  "next_item": ""
  }
 ]
