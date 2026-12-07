@@ -11460,5 +11460,27 @@
   "block_names": "Highest Frequncy",
   "items": "Highest Frequncy",
   "next_item": "2:03\tLaufer - Atah Hu"
+ },
+ {
+  "start_utc": "2026-12-07T07:35:27Z",
+  "start_et": "2026-12-07 02:35:27",
+  "hour_et": "2026-12-07 02:00",
+  "spots": 1,
+  "total_seconds": 13,
+  "spot_seconds": "13",
+  "block_names": "Night Mix ID",
+  "items": "Night Mix ID",
+  "next_item": "JOEY 3 - Hakol Meito"
+ },
+ {
+  "start_utc": "2026-12-07T08:04:54Z",
+  "start_et": "2026-12-07 03:04:54",
+  "hour_et": "2026-12-07 03:00",
+  "spots": 1,
+  "total_seconds": 14,
+  "spot_seconds": "14",
+  "block_names": "Highest Frequncy",
+  "items": "Highest Frequncy",
+  "next_item": "Aslan Rav - Segulah   Hafkeid Alav"
  }
 ]
