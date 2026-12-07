@@ -11570,5 +11570,38 @@
   "block_names": "Weather Sponsors",
   "items": "Weather Sponsors | Weather Sponsors",
   "next_item": "Kosman R. Mishna - Eruvin 10a"
+ },
+ {
+  "start_utc": "2026-12-07T12:10:46Z",
+  "start_et": "2026-12-07 07:10:46",
+  "hour_et": "2026-12-07 07:00",
+  "spots": 2,
+  "total_seconds": 41,
+  "spot_seconds": "12 29",
+  "block_names": "Weather Sponsors",
+  "items": "Weather Sponsors | Weather Sponsors",
+  "next_item": "Goldwag  Yesh Li Hakol - Pitzchu"
+ },
+ {
+  "start_utc": "2026-12-07T12:59:57Z",
+  "start_et": "2026-12-07 07:59:57",
+  "hour_et": "2026-12-07 07:00",
+  "spots": 2,
+  "total_seconds": 142,
+  "spot_seconds": "76 66",
+  "block_names": "Weather Sponsors",
+  "items": "Weather Sponsors | Weather Sponsors",
+  "next_item": "GLATSTEIN R, DANIEL - MIKETZ   NILE  ?"
+ },
+ {
+  "start_utc": "2026-12-07T13:05:17Z",
+  "start_et": "2026-12-07 08:05:17",
+  "hour_et": "2026-12-07 08:00",
+  "spots": 2,
+  "total_seconds": 84,
+  "spot_seconds": "55 29",
+  "block_names": "Weather Sponsors",
+  "items": "Weather Sponsors | Weather Sponsors",
+  "next_item": "NYBC Emes Chanukah - Spin That Dreidel"
  }
 ]
