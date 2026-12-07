@@ -11328,5 +11328,27 @@
   "block_names": "Krias Shema Al HaMitah",
   "items": "Krias Shema Al HaMitah | Krias Shema Al HaMitah | Krias Shema Al HaMitah",
   "next_item": "Cohen Rabbi Mordchai - Krias Shma al Hamitah"
+ },
+ {
+  "start_utc": "2026-12-07T00:10:03Z",
+  "start_et": "2026-12-06 19:10:03",
+  "hour_et": "2026-12-06 19:00",
+  "spots": 3,
+  "total_seconds": 103,
+  "spot_seconds": "39 34 30",
+  "block_names": "Krias Shema Al HaMitah | More Stories for Kids",
+  "items": "Krias Shema Al HaMitah | More Stories for Kids | More Stories for Kids",
+  "next_item": "Chanuka once upon a story - Chanuka once upon a story  50min"
+ },
+ {
+  "start_utc": "2026-12-07T01:01:19Z",
+  "start_et": "2026-12-06 20:01:19",
+  "hour_et": "2026-12-06 20:00",
+  "spots": 2,
+  "total_seconds": 50,
+  "spot_seconds": "43 7",
+  "block_names": "More Stories for Kids",
+  "items": "More Stories for Kids | More Stories for Kids",
+  "next_item": "Kosman R. Mishna - Eruvin 3b"
  }
 ]
