@@ -11724,5 +11724,27 @@
   "block_names": "Weather Sponsors",
   "items": "Weather Sponsors",
   "next_item": "11:06\tPerek Shira - Alenu"
+ },
+ {
+  "start_utc": "2026-12-07T16:32:32Z",
+  "start_et": "2026-12-07 11:32:32",
+  "hour_et": "2026-12-07 11:00",
+  "spots": 4,
+  "total_seconds": 181,
+  "spot_seconds": "28 58 66 29",
+  "block_names": "Kol B'Ramah Sponsors",
+  "items": "Kol B'Ramah Sponsors | Kol B'Ramah Sponsors | Kol B'Ramah Sponsors | Kol B'Ramah Sponsors",
+  "next_item": "Chanukah - Pitchu Li"
+ },
+ {
+  "start_utc": "2026-12-07T17:02:08Z",
+  "start_et": "2026-12-07 12:02:08",
+  "hour_et": "2026-12-07 12:00",
+  "spots": 3,
+  "total_seconds": 166,
+  "spot_seconds": "66 63 37",
+  "block_names": "Weather Schedule Sponsors",
+  "items": "Weather Schedule Sponsors | Weather Schedule Sponsors | Weather Schedule Sponsors",
+  "next_item": "Pliskin My Father My King - 15 Changing"
  }
 ]
