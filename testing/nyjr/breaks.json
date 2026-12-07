@@ -11746,5 +11746,71 @@
   "block_names": "Weather Schedule Sponsors",
   "items": "Weather Schedule Sponsors | Weather Schedule Sponsors | Weather Schedule Sponsors",
   "next_item": "Pliskin My Father My King - 15 Changing"
+ },
+ {
+  "start_utc": "2026-12-07T17:07:10Z",
+  "start_et": "2026-12-07 12:07:10",
+  "hour_et": "2026-12-07 12:00",
+  "spots": 1,
+  "total_seconds": 5,
+  "spot_seconds": "5",
+  "block_names": "Weather Schedule Sponsors",
+  "items": "Weather Schedule Sponsors",
+  "next_item": "Glatstein R. Daniel - CHANUKAH  7 to 8  R. Z P Frank"
+ },
+ {
+  "start_utc": "2026-12-07T17:09:26Z",
+  "start_et": "2026-12-07 12:09:26",
+  "hour_et": "2026-12-07 12:00",
+  "spots": 2,
+  "total_seconds": 85,
+  "spot_seconds": "30 55",
+  "block_names": "Weather Schedule Sponsors",
+  "items": "Weather Schedule Sponsors | Weather Schedule Sponsors",
+  "next_item": "Heshy Schwartz - Vhaya Bayom Hahu"
+ },
+ {
+  "start_utc": "2026-12-07T17:36:31Z",
+  "start_et": "2026-12-07 12:36:31",
+  "hour_et": "2026-12-07 12:00",
+  "spots": 3,
+  "total_seconds": 156,
+  "spot_seconds": "33 60 63",
+  "block_names": "Kol B'Ramah Sponsors",
+  "items": "Kol B'Ramah Sponsors | Kol B'Ramah Sponsors | Kol B'Ramah Sponsors",
+  "next_item": "Goldwag  Am Echad - Rak Hu"
+ },
+ {
+  "start_utc": "2026-12-07T17:59:56Z",
+  "start_et": "2026-12-07 12:59:56",
+  "hour_et": "2026-12-07 12:00",
+  "spots": 2,
+  "total_seconds": 134,
+  "spot_seconds": "88 46",
+  "block_names": "Weather Schedule Sponsors",
+  "items": "Weather Schedule Sponsors | Weather Schedule Sponsors",
+  "next_item": "Rabbi Leff Fund - 518 323 0376    ID 64848"
+ },
+ {
+  "start_utc": "2026-12-07T18:03:49Z",
+  "start_et": "2026-12-07 13:03:49",
+  "hour_et": "2026-12-07 13:00",
+  "spots": 1,
+  "total_seconds": 30,
+  "spot_seconds": "30",
+  "block_names": "Weather Schedule Sponsors",
+  "items": "Weather Schedule Sponsors",
+  "next_item": "Glatstein R. Daniel - VAYEISHEV   YAAKOV WANTED TRANQUILITY"
+ },
+ {
+  "start_utc": "2026-12-07T18:06:21Z",
+  "start_et": "2026-12-07 13:06:21",
+  "hour_et": "2026-12-07 13:00",
+  "spots": 1,
+  "total_seconds": null,
+  "spot_seconds": "?",
+  "block_names": "Weather Schedule Sponsors",
+  "items": "Weather Schedule Sponsors",
+  "next_item": ""
  }
 ]
