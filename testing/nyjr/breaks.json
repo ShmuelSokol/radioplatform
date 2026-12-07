@@ -11504,5 +11504,27 @@
   "block_names": "Rain Forest",
   "items": "Rain Forest",
   "next_item": "YANUKA - LORD OF THE SEA"
+ },
+ {
+  "start_utc": "2026-12-07T09:07:45Z",
+  "start_et": "2026-12-07 04:07:45",
+  "hour_et": "2026-12-07 04:00",
+  "spots": 1,
+  "total_seconds": 14,
+  "spot_seconds": "14",
+  "block_names": "Highest Frequncy",
+  "items": "Highest Frequncy",
+  "next_item": "Curtis - Rebirth"
+ },
+ {
+  "start_utc": "2026-12-07T09:31:45Z",
+  "start_et": "2026-12-07 04:31:45",
+  "hour_et": "2026-12-07 04:00",
+  "spots": 1,
+  "total_seconds": 14,
+  "spot_seconds": "14",
+  "block_names": "Night Mix ID",
+  "items": "Night Mix ID",
+  "next_item": "Uluru - Above with Eagles"
  }
 ]
