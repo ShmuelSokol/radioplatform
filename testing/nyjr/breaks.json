@@ -11317,5 +11317,16 @@
   "block_names": "Childrens Hour",
   "items": "Childrens Hour | Childrens Hour | Childrens Hour | Childrens Hour",
   "next_item": "Reb Alter  Chanukah - Dreidel 3"
+ },
+ {
+  "start_utc": "2026-12-07T00:00:08Z",
+  "start_et": "2026-12-06 19:00:08",
+  "hour_et": "2026-12-06 19:00",
+  "spots": 3,
+  "total_seconds": 170,
+  "spot_seconds": "63 66 41",
+  "block_names": "Krias Shema Al HaMitah",
+  "items": "Krias Shema Al HaMitah | Krias Shema Al HaMitah | Krias Shema Al HaMitah",
+  "next_item": "Cohen Rabbi Mordchai - Krias Shma al Hamitah"
  }
 ]
