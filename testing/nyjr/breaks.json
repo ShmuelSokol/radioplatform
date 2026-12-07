@@ -11350,5 +11350,60 @@
   "block_names": "More Stories for Kids",
   "items": "More Stories for Kids | More Stories for Kids",
   "next_item": "Kosman R. Mishna - Eruvin 3b"
+ },
+ {
+  "start_utc": "2026-12-07T01:12:04Z",
+  "start_et": "2026-12-06 20:12:04",
+  "hour_et": "2026-12-06 20:00",
+  "spots": 6,
+  "total_seconds": 239,
+  "spot_seconds": "12 54 35 17 85 36",
+  "block_names": "More Stories for Kids | Kol B'Ramah Sponsors | Weather Schedule Sponsors",
+  "items": "More Stories for Kids | Kol B'Ramah Sponsors | Kol B'Ramah Sponsors | Weather Schedule Sponsors | Weather Schedule Sponsors | Weather Schedule Sponsors",
+  "next_item": "Glatstein R. Daniel - CHANUKAH  Thanksgiving"
+ },
+ {
+  "start_utc": "2026-12-07T01:20:08Z",
+  "start_et": "2026-12-06 20:20:08",
+  "hour_et": "2026-12-06 20:00",
+  "spots": 1,
+  "total_seconds": 29,
+  "spot_seconds": "29",
+  "block_names": "Weather Schedule Sponsors",
+  "items": "Weather Schedule Sponsors",
+  "next_item": "Shwekey  Cry No More - Lo Yaavod"
+ },
+ {
+  "start_utc": "2026-12-07T01:27:59Z",
+  "start_et": "2026-12-06 20:27:59",
+  "hour_et": "2026-12-06 20:00",
+  "spots": 1,
+  "total_seconds": 83,
+  "spot_seconds": "83",
+  "block_names": "Kol B'Ramah Sponsors",
+  "items": "Kol B'Ramah Sponsors",
+  "next_item": "Benny Friedman   Light - I'm a Jew and I'm Proud"
+ },
+ {
+  "start_utc": "2026-12-07T01:33:31Z",
+  "start_et": "2026-12-06 20:33:31",
+  "hour_et": "2026-12-06 20:00",
+  "spots": 2,
+  "total_seconds": 98,
+  "spot_seconds": "36 62",
+  "block_names": "Kol B'Ramah Sponsors",
+  "items": "Kol B'Ramah Sponsors | Kol B'Ramah Sponsors",
+  "next_item": "SHWEKEY  Toast to Life - Hamalach"
+ },
+ {
+  "start_utc": "2026-12-07T02:03:32Z",
+  "start_et": "2026-12-06 21:03:32",
+  "hour_et": "2026-12-06 21:00",
+  "spots": 4,
+  "total_seconds": 154,
+  "spot_seconds": "69 39 38 8",
+  "block_names": "Mesivta D'Rakia",
+  "items": "Mesivta D'Rakia | Mesivta D'Rakia | Mesivta D'Rakia | Mesivta D'Rakia",
+  "next_item": "Krohn R. Pesach - Amazing Stories"
  }
 ]
