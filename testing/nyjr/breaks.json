@@ -12252,5 +12252,71 @@
   "block_names": "Weather Sponsors",
   "items": "Weather Sponsors | Weather Sponsors",
   "next_item": "Kosman R. Mishna - Eruvin 10b"
+ },
+ {
+  "start_utc": "2026-12-08T13:12:38Z",
+  "start_et": "2026-12-08 08:12:38",
+  "hour_et": "2026-12-08 08:00",
+  "spots": 4,
+  "total_seconds": 178,
+  "spot_seconds": "42 55 50 31",
+  "block_names": "Weather Sponsors",
+  "items": "Weather Sponsors | Weather Sponsors | Weather Sponsors | Weather Sponsors",
+  "next_item": "GLATSTEIN R, DANIEL - MIKETZ  3 BEN ISH CHAI"
+ },
+ {
+  "start_utc": "2026-12-08T13:18:57Z",
+  "start_et": "2026-12-08 08:18:57",
+  "hour_et": "2026-12-08 08:00",
+  "spots": 1,
+  "total_seconds": 84,
+  "spot_seconds": "84",
+  "block_names": "Weather Sponsors",
+  "items": "Weather Sponsors",
+  "next_item": "Eitan Katz  Unplugged 3 - Ki Malachav"
+ },
+ {
+  "start_utc": "2026-12-08T13:35:02Z",
+  "start_et": "2026-12-08 08:35:02",
+  "hour_et": "2026-12-08 08:00",
+  "spots": 4,
+  "total_seconds": 260,
+  "spot_seconds": "83 33 79 65",
+  "block_names": "Sponsors",
+  "items": "Sponsors | Sponsors | Sponsors | Sponsors",
+  "next_item": "Kempeh  Moshiach - Cholas Ahava"
+ },
+ {
+  "start_utc": "2026-12-08T13:59:57Z",
+  "start_et": "2026-12-08 08:59:57",
+  "hour_et": "2026-12-08 08:00",
+  "spots": 3,
+  "total_seconds": 142,
+  "spot_seconds": "73 66 3",
+  "block_names": "Weather Sponsors",
+  "items": "Weather Sponsors | Weather Sponsors | Weather Sponsors",
+  "next_item": "Pliskin My Father My King - 86  Choose Your Words"
+ },
+ {
+  "start_utc": "2026-12-08T14:03:52Z",
+  "start_et": "2026-12-08 09:03:52",
+  "hour_et": "2026-12-08 09:00",
+  "spots": 1,
+  "total_seconds": 5,
+  "spot_seconds": "5",
+  "block_names": "Weather Sponsors",
+  "items": "Weather Sponsors",
+  "next_item": "Glatstein R. Daniel - CHANUKAH  8 56 24 R YH Sonnenfeld"
+ },
+ {
+  "start_utc": "2026-12-08T14:05:05Z",
+  "start_et": "2026-12-08 09:05:05",
+  "hour_et": "2026-12-08 09:00",
+  "spots": 2,
+  "total_seconds": 85,
+  "spot_seconds": "55 30",
+  "block_names": "Weather Sponsors",
+  "items": "Weather Sponsors | Weather Sponsors",
+  "next_item": "Aish 2 - Mah Tovu"
  }
 ]
