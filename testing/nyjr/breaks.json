@@ -12109,5 +12109,27 @@
   "block_names": "Mesivta D'Rakia | Kol B'Ramah Sponsors",
   "items": "Mesivta D'Rakia | Kol B'Ramah Sponsors | Kol B'Ramah Sponsors | Mesivta D'Rakia | Mesivta D'Rakia",
   "next_item": "Leff Rabbi Zev - Chanukah The Greek"
+ },
+ {
+  "start_utc": "2026-12-08T04:53:41Z",
+  "start_et": "2026-12-07 23:53:41",
+  "hour_et": "2026-12-07 23:00",
+  "spots": 3,
+  "total_seconds": 143,
+  "spot_seconds": "46 34 63",
+  "block_names": "Mesivta D'Rakia | Kol B'Ramah Sponsors",
+  "items": "Mesivta D'Rakia | Kol B'Ramah Sponsors | Kol B'Ramah Sponsors",
+  "next_item": "MI LI  TISHLER - Ata Hu"
+ },
+ {
+  "start_utc": "2026-12-08T05:06:41Z",
+  "start_et": "2026-12-08 00:06:41",
+  "hour_et": "2026-12-08 00:00",
+  "spots": 1,
+  "total_seconds": null,
+  "spot_seconds": "?",
+  "block_names": "107.9  Kol  B'Ramah  Lakewood",
+  "items": "107.9  Kol  B'Ramah  Lakewood",
+  "next_item": ""
  }
 ]
