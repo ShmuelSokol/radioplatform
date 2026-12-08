@@ -11999,5 +11999,16 @@
   "block_names": "Childrens Hour",
   "items": "Childrens Hour | Childrens Hour | Childrens Hour | Childrens Hour",
   "next_item": "Miraculous Menorah - 1 Miraculous Menorah"
+ },
+ {
+  "start_utc": "2026-12-08T00:01:09Z",
+  "start_et": "2026-12-07 19:01:09",
+  "hour_et": "2026-12-07 19:00",
+  "spots": 3,
+  "total_seconds": 150,
+  "spot_seconds": "55 84 11",
+  "block_names": "Krias Shema Al HaMitah",
+  "items": "Krias Shema Al HaMitah | Krias Shema Al HaMitah | Krias Shema Al HaMitah",
+  "next_item": "Cohen Rabbi Mordchai - Krias Shma al Hamitah"
  }
 ]
