@@ -12153,5 +12153,27 @@
   "block_names": "Highest Frequncy",
   "items": "Highest Frequncy",
   "next_item": "GERTNER  ADEI AD - Hoshieinu  . Yossi Green"
+ },
+ {
+  "start_utc": "2026-12-08T07:31:05Z",
+  "start_et": "2026-12-08 02:31:05",
+  "hour_et": "2026-12-08 02:00",
+  "spots": 1,
+  "total_seconds": 14,
+  "spot_seconds": "14",
+  "block_names": "Night Mix ID",
+  "items": "Night Mix ID",
+  "next_item": "2:31\tShoshanna - 5"
+ },
+ {
+  "start_utc": "2026-12-08T08:03:39Z",
+  "start_et": "2026-12-08 03:03:39",
+  "hour_et": "2026-12-08 03:00",
+  "spots": 1,
+  "total_seconds": 14,
+  "spot_seconds": "14",
+  "block_names": "Highest Frequncy",
+  "items": "Highest Frequncy",
+  "next_item": "Aslan Rav - Segulah   Hafkeid Alav"
  }
 ]
