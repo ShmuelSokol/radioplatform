@@ -12318,5 +12318,38 @@
   "block_names": "Weather Sponsors",
   "items": "Weather Sponsors | Weather Sponsors",
   "next_item": "Aish 2 - Mah Tovu"
+ },
+ {
+  "start_utc": "2026-12-08T14:31:23Z",
+  "start_et": "2026-12-08 09:31:23",
+  "hour_et": "2026-12-08 09:00",
+  "spots": 4,
+  "total_seconds": 208,
+  "spot_seconds": "45 70 61 32",
+  "block_names": "Kol B'Ramah Sponsors",
+  "items": "Kol B'Ramah Sponsors | Kol B'Ramah Sponsors | Kol B'Ramah Sponsors | Kol B'Ramah Sponsors",
+  "next_item": "Werdyger  Ashira - Doros"
+ },
+ {
+  "start_utc": "2026-12-08T15:01:04Z",
+  "start_et": "2026-12-08 10:01:04",
+  "hour_et": "2026-12-08 10:00",
+  "spots": 2,
+  "total_seconds": 131,
+  "spot_seconds": "55 76",
+  "block_names": "Weather Sponsors",
+  "items": "Weather Sponsors | Weather Sponsors",
+  "next_item": "DR DAVE INTRO - HOW BITACHON WORKS"
+ },
+ {
+  "start_utc": "2026-12-08T15:05:58Z",
+  "start_et": "2026-12-08 10:05:58",
+  "hour_et": "2026-12-08 10:00",
+  "spots": 1,
+  "total_seconds": 20,
+  "spot_seconds": "20",
+  "block_names": "Weather Sponsors",
+  "items": "Weather Sponsors",
+  "next_item": "Glatstein R. Daniel - VAYEISHEV   HEI ADDED TO YOSEF"
  }
 ]
