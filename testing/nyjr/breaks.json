@@ -12351,5 +12351,38 @@
   "block_names": "Weather Sponsors",
   "items": "Weather Sponsors",
   "next_item": "Glatstein R. Daniel - VAYEISHEV   HEI ADDED TO YOSEF"
+ },
+ {
+  "start_utc": "2026-12-08T15:08:54Z",
+  "start_et": "2026-12-08 10:08:54",
+  "hour_et": "2026-12-08 10:00",
+  "spots": 1,
+  "total_seconds": 54,
+  "spot_seconds": "54",
+  "block_names": "Weather Sponsors",
+  "items": "Weather Sponsors",
+  "next_item": "Friedman  Yesh Tikvah - B'Sheim Hashem"
+ },
+ {
+  "start_utc": "2026-12-08T15:31:17Z",
+  "start_et": "2026-12-08 10:31:17",
+  "hour_et": "2026-12-08 10:00",
+  "spots": 4,
+  "total_seconds": 197,
+  "spot_seconds": "84 30 60 23",
+  "block_names": "Kol B'Ramah Sponsors",
+  "items": "Kol B'Ramah Sponsors | Kol B'Ramah Sponsors | Kol B'Ramah Sponsors | Kol B'Ramah Sponsors",
+  "next_item": "Shalsheles Jr 2 - Ma Tovu"
+ },
+ {
+  "start_utc": "2026-12-08T15:59:57Z",
+  "start_et": "2026-12-08 10:59:57",
+  "hour_et": "2026-12-08 10:00",
+  "spots": 3,
+  "total_seconds": 140,
+  "spot_seconds": "72 64 4",
+  "block_names": "Weather Sponsors",
+  "items": "Weather Sponsors | Weather Sponsors | Weather Sponsors",
+  "next_item": "Ask Rabbi Leff - Techeilis"
  }
 ]
