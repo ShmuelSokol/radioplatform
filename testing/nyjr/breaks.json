@@ -12461,5 +12461,38 @@
   "block_names": "Weather Schedule Sponsors",
   "items": "Weather Schedule Sponsors",
   "next_item": "Glatstein R. Daniel - CHANUKAH  R Gamliel Rabinowitz"
+ },
+ {
+  "start_utc": "2026-12-08T18:08:14Z",
+  "start_et": "2026-12-08 13:08:14",
+  "hour_et": "2026-12-08 13:00",
+  "spots": 1,
+  "total_seconds": 54,
+  "spot_seconds": "54",
+  "block_names": "Weather Schedule Sponsors",
+  "items": "Weather Schedule Sponsors",
+  "next_item": "Chanukah - Al Hanisim"
+ },
+ {
+  "start_utc": "2026-12-08T18:33:13Z",
+  "start_et": "2026-12-08 13:33:13",
+  "hour_et": "2026-12-08 13:00",
+  "spots": 2,
+  "total_seconds": 138,
+  "spot_seconds": "65 73",
+  "block_names": "Kol B'Ramah Sponsors",
+  "items": "Kol B'Ramah Sponsors | Kol B'Ramah Sponsors",
+  "next_item": "Chanukah - Yevonim Borocov"
+ },
+ {
+  "start_utc": "2026-12-08T19:01:18Z",
+  "start_et": "2026-12-08 14:01:18",
+  "hour_et": "2026-12-08 14:00",
+  "spots": 3,
+  "total_seconds": 164,
+  "spot_seconds": "55 51 58",
+  "block_names": "Weather Schedule Sponsors",
+  "items": "Weather Schedule Sponsors | Weather Schedule Sponsors | Weather Schedule Sponsors",
+  "next_item": "Glatstein R. Daniel - CHANUKAH  BiZman HaZeh"
  }
 ]
