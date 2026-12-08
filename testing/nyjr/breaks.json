@@ -12384,5 +12384,38 @@
   "block_names": "Weather Sponsors",
   "items": "Weather Sponsors | Weather Sponsors | Weather Sponsors",
   "next_item": "Ask Rabbi Leff - Techeilis"
+ },
+ {
+  "start_utc": "2026-12-08T16:08:12Z",
+  "start_et": "2026-12-08 11:08:12",
+  "hour_et": "2026-12-08 11:00",
+  "spots": 1,
+  "total_seconds": 74,
+  "spot_seconds": "74",
+  "block_names": "Weather Sponsors",
+  "items": "Weather Sponsors",
+  "next_item": "11:09\tNYBC 2\tM - R - A - C - L - E."
+ },
+ {
+  "start_utc": "2026-12-08T16:30:06Z",
+  "start_et": "2026-12-08 11:30:06",
+  "hour_et": "2026-12-08 11:00",
+  "spots": 3,
+  "total_seconds": 162,
+  "spot_seconds": "54 61 47",
+  "block_names": "Kol B'Ramah Sponsors",
+  "items": "Kol B'Ramah Sponsors | Kol B'Ramah Sponsors | Kol B'Ramah Sponsors",
+  "next_item": "Ungar Shmueli - Torah"
+ },
+ {
+  "start_utc": "2026-12-08T17:00:46Z",
+  "start_et": "2026-12-08 12:00:46",
+  "hour_et": "2026-12-08 12:00",
+  "spots": 4,
+  "total_seconds": 179,
+  "spot_seconds": "11 89 30 49",
+  "block_names": "Weather Schedule Sponsors",
+  "items": "Weather Schedule Sponsors | Weather Schedule Sponsors | Weather Schedule Sponsors | Weather Schedule Sponsors",
+  "next_item": "12:03\tPliskin R. Zeleg\t41 - Act the way you wish to be"
  }
 ]
