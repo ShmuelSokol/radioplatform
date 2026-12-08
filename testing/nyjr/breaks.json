@@ -12637,5 +12637,27 @@
   "block_names": "Weather Schedule Sponsors",
   "items": "Weather Schedule Sponsors",
   "next_item": "Maoz Tzur Mix - Maoz Tzur Mix"
+ },
+ {
+  "start_utc": "2026-12-08T22:28:39Z",
+  "start_et": "2026-12-08 17:28:39",
+  "hour_et": "2026-12-08 17:00",
+  "spots": 3,
+  "total_seconds": 155,
+  "spot_seconds": "33 60 62",
+  "block_names": "Kol B'Ramah Sponsors",
+  "items": "Kol B'Ramah Sponsors | Kol B'Ramah Sponsors | Kol B'Ramah Sponsors",
+  "next_item": "Shua Kessin - Yicholin Litaken"
+ },
+ {
+  "start_utc": "2026-12-08T23:00:00Z",
+  "start_et": "2026-12-08 18:00:00",
+  "hour_et": "2026-12-08 18:00",
+  "spots": 4,
+  "total_seconds": 264,
+  "spot_seconds": "108 43 29 84",
+  "block_names": "Childrens Hour",
+  "items": "Childrens Hour | Childrens Hour | Childrens Hour | Childrens Hour",
+  "next_item": "Its a Miracle - Lighting the Menorah 1"
  }
 ]
