@@ -12065,5 +12065,27 @@
   "block_names": "Weather Schedule Sponsors",
   "items": "Weather Schedule Sponsors",
   "next_item": "Joey Newcome Freilach - Heiligeh Rabbi Lefkowitz"
+ },
+ {
+  "start_utc": "2026-12-08T01:31:40Z",
+  "start_et": "2026-12-07 20:31:40",
+  "hour_et": "2026-12-07 20:00",
+  "spots": 4,
+  "total_seconds": 204,
+  "spot_seconds": "29 54 58 63",
+  "block_names": "Kol B'Ramah Sponsors",
+  "items": "Kol B'Ramah Sponsors | Kol B'Ramah Sponsors | Kol B'Ramah Sponsors | Kol B'Ramah Sponsors",
+  "next_item": "Hooked on Chanukah - Brochos"
+ },
+ {
+  "start_utc": "2026-12-08T01:59:59Z",
+  "start_et": "2026-12-07 20:59:59",
+  "hour_et": "2026-12-07 20:00",
+  "spots": 3,
+  "total_seconds": 159,
+  "spot_seconds": "62 86 11",
+  "block_names": "Mesivta D'Rakia",
+  "items": "Mesivta D'Rakia | Mesivta D'Rakia | Mesivta D'Rakia",
+  "next_item": "Weinberger MordechaI - CALL IN  718 298 2011 Dec. 7, 2026"
  }
 ]
