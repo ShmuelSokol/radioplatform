@@ -12197,5 +12197,27 @@
   "block_names": "Highest Frequncy",
   "items": "Highest Frequncy",
   "next_item": "YANUKA - LORD OF THE SEA"
+ },
+ {
+  "start_utc": "2026-12-08T09:41:00Z",
+  "start_et": "2026-12-08 04:41:00",
+  "hour_et": "2026-12-08 04:00",
+  "spots": 1,
+  "total_seconds": 14,
+  "spot_seconds": "14",
+  "block_names": "Night Mix ID",
+  "items": "Night Mix ID",
+  "next_item": "Mariner - Eventide."
+ },
+ {
+  "start_utc": "2026-12-08T10:01:28Z",
+  "start_et": "2026-12-08 05:01:28",
+  "hour_et": "2026-12-08 05:00",
+  "spots": 1,
+  "total_seconds": 14,
+  "spot_seconds": "14",
+  "block_names": "Highest Frequncy",
+  "items": "Highest Frequncy",
+  "next_item": "5:01\tNakai - Red Wind"
  }
 ]
