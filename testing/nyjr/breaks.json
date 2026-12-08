@@ -12494,5 +12494,60 @@
   "block_names": "Weather Schedule Sponsors",
   "items": "Weather Schedule Sponsors | Weather Schedule Sponsors | Weather Schedule Sponsors",
   "next_item": "Glatstein R. Daniel - CHANUKAH  BiZman HaZeh"
+ },
+ {
+  "start_utc": "2026-12-08T19:08:24Z",
+  "start_et": "2026-12-08 14:08:24",
+  "hour_et": "2026-12-08 14:00",
+  "spots": 1,
+  "total_seconds": 84,
+  "spot_seconds": "84",
+  "block_names": "Weather Schedule Sponsors",
+  "items": "Weather Schedule Sponsors",
+  "next_item": "Goldman Chanukah - Sheasah Nissim"
+ },
+ {
+  "start_utc": "2026-12-08T19:19:56Z",
+  "start_et": "2026-12-08 14:19:56",
+  "hour_et": "2026-12-08 14:00",
+  "spots": 1,
+  "total_seconds": 54,
+  "spot_seconds": "54",
+  "block_names": "Kol B'Ramah Sponsors",
+  "items": "Kol B'Ramah Sponsors",
+  "next_item": "YBC Chanukah - Chanukah Medley"
+ },
+ {
+  "start_utc": "2026-12-08T19:29:56Z",
+  "start_et": "2026-12-08 14:29:56",
+  "hour_et": "2026-12-08 14:00",
+  "spots": 1,
+  "total_seconds": 67,
+  "spot_seconds": "67",
+  "block_names": "Kol B'Ramah Sponsors",
+  "items": "Kol B'Ramah Sponsors",
+  "next_item": "Chanukah - V'Aher Kain Miami"
+ },
+ {
+  "start_utc": "2026-12-08T19:39:00Z",
+  "start_et": "2026-12-08 14:39:00",
+  "hour_et": "2026-12-08 14:00",
+  "spots": 1,
+  "total_seconds": 59,
+  "spot_seconds": "59",
+  "block_names": "Kol B'Ramah Sponsors",
+  "items": "Kol B'Ramah Sponsors",
+  "next_item": "Shlock Rock - My Menorah"
+ },
+ {
+  "start_utc": "2026-12-08T20:01:51Z",
+  "start_et": "2026-12-08 15:01:51",
+  "hour_et": "2026-12-08 15:00",
+  "spots": 3,
+  "total_seconds": 148,
+  "spot_seconds": "11 78 59",
+  "block_names": "Weather Schedule Sponsors",
+  "items": "Weather Schedule Sponsors | Weather Schedule Sponsors | Weather Schedule Sponsors",
+  "next_item": "DR DAVE INTRO - HOW BITACHON WORKS"
  }
 ]
