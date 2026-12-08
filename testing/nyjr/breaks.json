@@ -12010,5 +12010,60 @@
   "block_names": "Krias Shema Al HaMitah",
   "items": "Krias Shema Al HaMitah | Krias Shema Al HaMitah | Krias Shema Al HaMitah",
   "next_item": "Cohen Rabbi Mordchai - Krias Shma al Hamitah"
+ },
+ {
+  "start_utc": "2026-12-08T00:10:44Z",
+  "start_et": "2026-12-07 19:10:44",
+  "hour_et": "2026-12-07 19:00",
+  "spots": 2,
+  "total_seconds": 103,
+  "spot_seconds": "40 63",
+  "block_names": "Krias Shema Al HaMitah | More Stories for Kids",
+  "items": "Krias Shema Al HaMitah | More Stories for Kids",
+  "next_item": "19:12\tAdventures in the Beit HaMikdash\tGolden Menorah Chanukah - Part 1    18"
+ },
+ {
+  "start_utc": "2026-12-08T00:49:32Z",
+  "start_et": "2026-12-07 19:49:32",
+  "hour_et": "2026-12-07 19:00",
+  "spots": 2,
+  "total_seconds": 50,
+  "spot_seconds": "43 7",
+  "block_names": "More Stories for Kids",
+  "items": "More Stories for Kids | More Stories for Kids",
+  "next_item": "Kosman R. Mishna - Eruvin 5a"
+ },
+ {
+  "start_utc": "2026-12-08T00:57:22Z",
+  "start_et": "2026-12-07 19:57:22",
+  "hour_et": "2026-12-07 19:00",
+  "spots": 3,
+  "total_seconds": 109,
+  "spot_seconds": "12 34 63",
+  "block_names": "More Stories for Kids | Kol B'Ramah Sponsors",
+  "items": "More Stories for Kids | Kol B'Ramah Sponsors | Kol B'Ramah Sponsors",
+  "next_item": "My Siddur - Modeh Ani Medley 4"
+ },
+ {
+  "start_utc": "2026-12-08T00:59:59Z",
+  "start_et": "2026-12-07 19:59:59",
+  "hour_et": "2026-12-07 19:00",
+  "spots": 3,
+  "total_seconds": 131,
+  "spot_seconds": "62 58 11",
+  "block_names": "Weather Schedule Sponsors",
+  "items": "Weather Schedule Sponsors | Weather Schedule Sponsors | Weather Schedule Sponsors",
+  "next_item": "Glatstein R. Daniel - CHANUKAH  Thanksgiving"
+ },
+ {
+  "start_utc": "2026-12-08T01:06:14Z",
+  "start_et": "2026-12-07 20:06:14",
+  "hour_et": "2026-12-07 20:00",
+  "spots": 1,
+  "total_seconds": 30,
+  "spot_seconds": "30",
+  "block_names": "Weather Schedule Sponsors",
+  "items": "Weather Schedule Sponsors",
+  "next_item": "Joey Newcome Freilach - Heiligeh Rabbi Lefkowitz"
  }
 ]
