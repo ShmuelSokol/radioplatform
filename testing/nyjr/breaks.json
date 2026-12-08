@@ -12549,5 +12549,49 @@
   "block_names": "Weather Schedule Sponsors",
   "items": "Weather Schedule Sponsors | Weather Schedule Sponsors | Weather Schedule Sponsors",
   "next_item": "DR DAVE INTRO - HOW BITACHON WORKS"
+ },
+ {
+  "start_utc": "2026-12-08T20:07:35Z",
+  "start_et": "2026-12-08 15:07:35",
+  "hour_et": "2026-12-08 15:00",
+  "spots": 1,
+  "total_seconds": 19,
+  "spot_seconds": "19",
+  "block_names": "Weather Schedule Sponsors",
+  "items": "Weather Schedule Sponsors",
+  "next_item": "GLATSTEIN R, DANIEL - MIKETZ  SOURCES"
+ },
+ {
+  "start_utc": "2026-12-08T20:09:30Z",
+  "start_et": "2026-12-08 15:09:30",
+  "hour_et": "2026-12-08 15:00",
+  "spots": 1,
+  "total_seconds": 55,
+  "spot_seconds": "55",
+  "block_names": "Weather Schedule Sponsors",
+  "items": "Weather Schedule Sponsors",
+  "next_item": "FREEDMAN ELISHA - YEVANIM"
+ },
+ {
+  "start_utc": "2026-12-08T20:34:50Z",
+  "start_et": "2026-12-08 15:34:50",
+  "hour_et": "2026-12-08 15:00",
+  "spots": 3,
+  "total_seconds": 152,
+  "spot_seconds": "36 51 65",
+  "block_names": "Kol B'Ramah Sponsors",
+  "items": "Kol B'Ramah Sponsors | Kol B'Ramah Sponsors | Kol B'Ramah Sponsors",
+  "next_item": "Goldman Chanukah - Zachor Chasdo"
+ },
+ {
+  "start_utc": "2026-12-08T21:02:04Z",
+  "start_et": "2026-12-08 16:02:04",
+  "hour_et": "2026-12-08 16:00",
+  "spots": 3,
+  "total_seconds": 180,
+  "spot_seconds": "62 70 48",
+  "block_names": "Weather Schedule Sponsors",
+  "items": "Weather Schedule Sponsors | Weather Schedule Sponsors | Weather Schedule Sponsors",
+  "next_item": "Glatstein R. Daniel - CHANUKAH  24 25 R Y Emden"
  }
 ]
