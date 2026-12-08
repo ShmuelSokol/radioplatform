@@ -12126,10 +12126,21 @@
   "start_et": "2026-12-08 00:06:41",
   "hour_et": "2026-12-08 00:00",
   "spots": 1,
-  "total_seconds": null,
-  "spot_seconds": "?",
+  "total_seconds": 30,
+  "spot_seconds": "30",
   "block_names": "107.9  Kol  B'Ramah  Lakewood",
   "items": "107.9  Kol  B'Ramah  Lakewood",
-  "next_item": ""
+  "next_item": "Shlomo at Dr Ritchies - 2 Ishbitz Torah"
+ },
+ {
+  "start_utc": "2026-12-08T06:02:48Z",
+  "start_et": "2026-12-08 01:02:48",
+  "hour_et": "2026-12-08 01:00",
+  "spots": 2,
+  "total_seconds": 58,
+  "spot_seconds": "30 28",
+  "block_names": "107.9  Kol  B'Ramah  Lakewood | Tikun Chatzos",
+  "items": "107.9  Kol  B'Ramah  Lakewood | Tikun Chatzos",
+  "next_item": "1:03\tLand of Your Soul - Im Eshkachech."
  }
 ]
