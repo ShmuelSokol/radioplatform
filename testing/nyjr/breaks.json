@@ -12417,5 +12417,49 @@
   "block_names": "Weather Schedule Sponsors",
   "items": "Weather Schedule Sponsors | Weather Schedule Sponsors | Weather Schedule Sponsors | Weather Schedule Sponsors",
   "next_item": "12:03\tPliskin R. Zeleg\t41 - Act the way you wish to be"
+ },
+ {
+  "start_utc": "2026-12-08T17:07:10Z",
+  "start_et": "2026-12-08 12:07:10",
+  "hour_et": "2026-12-08 12:00",
+  "spots": 1,
+  "total_seconds": 4,
+  "spot_seconds": "4",
+  "block_names": "Weather Schedule Sponsors",
+  "items": "Weather Schedule Sponsors",
+  "next_item": "Glatstein R. Daniel - CHANUKAH  192 Hours Teshuvah"
+ },
+ {
+  "start_utc": "2026-12-08T17:09:01Z",
+  "start_et": "2026-12-08 12:09:01",
+  "hour_et": "2026-12-08 12:00",
+  "spots": 1,
+  "total_seconds": 84,
+  "spot_seconds": "84",
+  "block_names": "Weather Schedule Sponsors",
+  "items": "Weather Schedule Sponsors",
+  "next_item": "Chanukah - Al Hanisim"
+ },
+ {
+  "start_utc": "2026-12-08T17:59:56Z",
+  "start_et": "2026-12-08 12:59:56",
+  "hour_et": "2026-12-08 12:00",
+  "spots": 2,
+  "total_seconds": 147,
+  "spot_seconds": "86 61",
+  "block_names": "Weather Schedule Sponsors",
+  "items": "Weather Schedule Sponsors | Weather Schedule Sponsors",
+  "next_item": "Rabbi Leff Fund - 518 323 0376    ID 64848"
+ },
+ {
+  "start_utc": "2026-12-08T18:04:02Z",
+  "start_et": "2026-12-08 13:04:02",
+  "hour_et": "2026-12-08 13:00",
+  "spots": 1,
+  "total_seconds": 30,
+  "spot_seconds": "30",
+  "block_names": "Weather Schedule Sponsors",
+  "items": "Weather Schedule Sponsors",
+  "next_item": "Glatstein R. Daniel - CHANUKAH  R Gamliel Rabinowitz"
  }
 ]
