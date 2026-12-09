@@ -13297,5 +13297,49 @@
   "block_names": "Weather Schedule Sponsors",
   "items": "Weather Schedule Sponsors | Weather Schedule Sponsors | Weather Schedule Sponsors | Weather Schedule Sponsors",
   "next_item": "16:05\tGlatstein R. Daniel\tCHANUKAH  24 - 25"
+ },
+ {
+  "start_utc": "2026-12-09T21:07:24Z",
+  "start_et": "2026-12-09 16:07:24",
+  "hour_et": "2026-12-09 16:00",
+  "spots": 1,
+  "total_seconds": 55,
+  "spot_seconds": "55",
+  "block_names": "Weather Schedule Sponsors",
+  "items": "Weather Schedule Sponsors",
+  "next_item": "Lipa Schmeltzer  Keinehora - Chalom"
+ },
+ {
+  "start_utc": "2026-12-09T21:29:01Z",
+  "start_et": "2026-12-09 16:29:01",
+  "hour_et": "2026-12-09 16:00",
+  "spots": 3,
+  "total_seconds": 200,
+  "spot_seconds": "62 59 79",
+  "block_names": "Kol B'Ramah Sponsors",
+  "items": "Kol B'Ramah Sponsors | Kol B'Ramah Sponsors | Kol B'Ramah Sponsors",
+  "next_item": "The New Project X - Mit Simcha"
+ },
+ {
+  "start_utc": "2026-12-09T22:00:57Z",
+  "start_et": "2026-12-09 17:00:57",
+  "hour_et": "2026-12-09 17:00",
+  "spots": 4,
+  "total_seconds": 176,
+  "spot_seconds": "17 50 61 48",
+  "block_names": "Weather Schedule Sponsors",
+  "items": "Weather Schedule Sponsors | Weather Schedule Sponsors | Weather Schedule Sponsors | Weather Schedule Sponsors",
+  "next_item": "Glatstein R. Daniel - VAYEISHEV   YIBUM"
+ },
+ {
+  "start_utc": "2026-12-09T22:04:50Z",
+  "start_et": "2026-12-09 17:04:50",
+  "hour_et": "2026-12-09 17:00",
+  "spots": 1,
+  "total_seconds": 55,
+  "spot_seconds": "55",
+  "block_names": "Weather Schedule Sponsors",
+  "items": "Weather Schedule Sponsors",
+  "next_item": "Veroba Gershon - Bayom Hahu   Ari Goldwag"
  }
 ]
