@@ -12714,5 +12714,49 @@
   "block_names": "Weather Schedule Sponsors",
   "items": "Weather Schedule Sponsors",
   "next_item": "Simcha Jacoby - Yismechi."
+ },
+ {
+  "start_utc": "2026-12-09T01:30:27Z",
+  "start_et": "2026-12-08 20:30:27",
+  "hour_et": "2026-12-08 20:00",
+  "spots": 3,
+  "total_seconds": 129,
+  "spot_seconds": "35 64 30",
+  "block_names": "Kol B'Ramah Sponsors",
+  "items": "Kol B'Ramah Sponsors | Kol B'Ramah Sponsors | Kol B'Ramah Sponsors",
+  "next_item": "SHALSHELES RECONNECT - Shir Hamalos"
+ },
+ {
+  "start_utc": "2026-12-09T01:36:59Z",
+  "start_et": "2026-12-08 20:36:59",
+  "hour_et": "2026-12-08 20:00",
+  "spots": 2,
+  "total_seconds": 91,
+  "spot_seconds": "84 7",
+  "block_names": "Kol B'Ramah Sponsors",
+  "items": "Kol B'Ramah Sponsors | Kol B'Ramah Sponsors",
+  "next_item": "Irons R. Shmuel - Chanukah Story Part 1"
+ },
+ {
+  "start_utc": "2026-12-09T01:59:13Z",
+  "start_et": "2026-12-08 20:59:13",
+  "hour_et": "2026-12-08 20:00",
+  "spots": 1,
+  "total_seconds": 3,
+  "spot_seconds": "3",
+  "block_names": "Kol B'Ramah Sponsors",
+  "items": "Kol B'Ramah Sponsors",
+  "next_item": "Lipa Faith - L'olam"
+ },
+ {
+  "start_utc": "2026-12-09T02:02:37Z",
+  "start_et": "2026-12-08 21:02:37",
+  "hour_et": "2026-12-08 21:00",
+  "spots": 4,
+  "total_seconds": 167,
+  "spot_seconds": "62 23 74 8",
+  "block_names": "Mesivta D'Rakia",
+  "items": "Mesivta D'Rakia | Mesivta D'Rakia | Mesivta D'Rakia | Mesivta D'Rakia",
+  "next_item": "Irons R. Shmuel - Chanukah Story Part 2"
  }
 ]
