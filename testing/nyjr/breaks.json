@@ -13247,11 +13247,55 @@
   "start_utc": "2026-12-09T20:04:57Z",
   "start_et": "2026-12-09 15:04:57",
   "hour_et": "2026-12-09 15:00",
-  "spots": 2,
-  "total_seconds": null,
-  "spot_seconds": "61 ?",
+  "spots": 3,
+  "total_seconds": 143,
+  "spot_seconds": "61 64 18",
   "block_names": "Weather Schedule Sponsors",
-  "items": "Weather Schedule Sponsors | Weather Schedule Sponsors",
-  "next_item": ""
+  "items": "Weather Schedule Sponsors | Weather Schedule Sponsors | Weather Schedule Sponsors",
+  "next_item": "DR DAVE INTRO - HOW BITACHON WORKS"
+ },
+ {
+  "start_utc": "2026-12-09T20:10:08Z",
+  "start_et": "2026-12-09 15:10:08",
+  "hour_et": "2026-12-09 15:00",
+  "spots": 1,
+  "total_seconds": 19,
+  "spot_seconds": "19",
+  "block_names": "Weather Schedule Sponsors",
+  "items": "Weather Schedule Sponsors",
+  "next_item": "Glatstein R. Daniel - VAYEISHEV   TAMAR  ER"
+ },
+ {
+  "start_utc": "2026-12-09T20:12:58Z",
+  "start_et": "2026-12-09 15:12:58",
+  "hour_et": "2026-12-09 15:00",
+  "spots": 1,
+  "total_seconds": 54,
+  "spot_seconds": "54",
+  "block_names": "Weather Schedule Sponsors",
+  "items": "Weather Schedule Sponsors",
+  "next_item": "Mendy Wald - Al Eileh"
+ },
+ {
+  "start_utc": "2026-12-09T20:33:51Z",
+  "start_et": "2026-12-09 15:33:51",
+  "hour_et": "2026-12-09 15:00",
+  "spots": 3,
+  "total_seconds": 153,
+  "spot_seconds": "37 51 65",
+  "block_names": "Kol B'Ramah Sponsors",
+  "items": "Kol B'Ramah Sponsors | Kol B'Ramah Sponsors | Kol B'Ramah Sponsors",
+  "next_item": "Shirei Shabbas Dovid Gabay - Niranino"
+ },
+ {
+  "start_utc": "2026-12-09T21:02:56Z",
+  "start_et": "2026-12-09 16:02:56",
+  "hour_et": "2026-12-09 16:00",
+  "spots": 4,
+  "total_seconds": 175,
+  "spot_seconds": "17 50 71 37",
+  "block_names": "Weather Schedule Sponsors",
+  "items": "Weather Schedule Sponsors | Weather Schedule Sponsors | Weather Schedule Sponsors | Weather Schedule Sponsors",
+  "next_item": "16:05\tGlatstein R. Daniel\tCHANUKAH  24 - 25"
  }
 ]
