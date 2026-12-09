@@ -117,6 +117,9 @@ class Stack:
         self.slow_backend = 0.0
         # true = the backend cannot be reached from the engine (every call answers 502)
         self.backend_down = False
+        # true = only the engine's start reports fail (Cloudflare 522, as on Dec 4 2026)
+        self.started_down = False
+        self.started_refused = 0
         # true = the backend's commands do not reach the engine (with backend_down: no line at all)
         self.control_down = False
         # the local FM box's relay (infra/local/kbr_relay.py) when run with --local-box
@@ -323,6 +326,15 @@ class Stack:
                 if stack.backend_down:
                     data = b"backend down (harness)"
                     self.send_response(502)
+                    self.send_header("Content-Type", "text/plain")
+                    self.send_header("Content-Length", str(len(data)))
+                    self.end_headers()
+                    self.wfile.write(data)
+                    return
+                if method == "POST" and self.path.rstrip("/").endswith("/started") and stack.started_down:
+                    stack.started_refused += 1
+                    data = b"error code: 522"
+                    self.send_response(522)
                     self.send_header("Content-Type", "text/plain")
                     self.send_header("Content-Length", str(len(data)))
                     self.end_headers()
@@ -3080,6 +3092,55 @@ async def sc_backend_unreachable(h: Harness) -> None:
             f"the site shows what started after the return ({st.asset.title if st else None})")
 
 
+async def sc_start_reports_resent(h: Harness) -> None:
+    """Dec 4 2026 ~2:58-3:00 AM ET: the line from the stream server to the backend broke
+    for about 2 minutes (Cloudflare 522). Both engines aired the 3:00 items on time, but
+    their start reports were lost: the play log showed Main's time check and weather as
+    skipped. Here every start report fails across a hard time check and the song after
+    it; once the line is back the engine sends them again, in order, with the times they
+    really went on air."""
+    from app.models.queue_entry import aired_from
+
+    name = "start_reports_resent"
+    await wait_music(h)
+    due = at(20)
+    ids = await h.queue([("time", {"preempt_at": due, "timing_mode": "hard", "source": "auto"}),
+                         ("weather", {"preempt_at": due, "timing_mode": "hard", "source": "auto"})])
+    h.stack.started_refused = 0
+    h.stack.started_down = True
+    try:
+        await asyncio.sleep(max(0.0, due.timestamp() - time.time()) + 40)
+    finally:
+        h.stack.started_down = False
+    back = time.time()
+    h.check(name, h.stack.started_refused >= 3,
+            f"start reports refused while the line was down: {h.stack.started_refused}")
+    await asyncio.sleep(15)  # the engine tries again every 10 s at most
+    rows = {e.id: e for e in await h.rows()}
+    for eid, item in zip(ids, ("time", "weather")):
+        e = rows.get(eid)
+        ok = e is not None and e.status in ("played", "playing") and e.started_at is not None
+        h.check(name, ok, f"{item}: recorded as aired after the line came back ({e.status if e else None})")
+        if ok and item == "time":
+            late = aired_from(e).timestamp() - due.timestamp()
+            h.check(name, abs(late) <= 1.5, f"time check recorded at its real start ({late:+.1f} s from due)")
+    from sqlalchemy import select
+
+    from app.db.engine import async_session_factory
+    from app.models.play_log import PlayLog
+
+    async with async_session_factory() as db:
+        logged = (await db.execute(select(PlayLog.asset_id, PlayLog.start_utc).where(
+            PlayLog.station_id == STATION_ID, PlayLog.start_utc >= due - timedelta(seconds=5)))).all()
+    got = {a for a, _ in logged}
+    h.check(name, h.assets["time"] in got and h.assets["weather"] in got,
+            f"play log has the time check and weather ({len(logged)} rows since the time check)")
+    songs = [e for e in await h.rows() if e.asset and e.asset.asset_type == "music" and e.started_at
+             and due.timestamp() < e.started_at.timestamp() < back]
+    h.check(name, bool(songs), f"the song after the weather, started during the outage, is recorded "
+            f"({[e.asset.title for e in songs]})")
+
+
 def _control_raw(path: str, data: bytes, token: str = TOKEN, method: str = "POST") -> tuple[int, bytes]:
     """A call to the engine's control port with exactly this body (or none)."""
     req = urllib.request.Request(f"http://127.0.0.1:{CONTROL_PORT}{path}", method=method,
@@ -5347,6 +5408,7 @@ SCENARIOS = {
     "music_not_ready_after_timed": sc_music_not_ready_after_timed,
     "short_item_6s_before_slow_file": lambda h: sc_short_item_before_slow_file(h, "announce", 9.0),
     "backend_unreachable": sc_backend_unreachable,
+    "start_reports_resent": sc_start_reports_resent,
     "local_box_commands": sc_local_box_commands,
     "local_box_offline": sc_local_box_offline,
     "local_box_power_loss": sc_local_box_power_loss,

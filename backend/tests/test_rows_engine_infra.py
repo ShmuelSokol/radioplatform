@@ -81,13 +81,26 @@ def test_start_report_dedupe():
     assert rep.index("send_started(m)") > rep.index("elsif entry != last_reported() then")
 
 
-def test_start_report_failure_is_only_logged():
-    """V1-14: the POST runs in its own thread inside try/catch: a backend that is down is
-    logged, nothing retried; the next /next carries `given` so the backend reconciles."""
+def test_a_failed_start_report_is_kept_and_sent_again():
+    """V1-14, changed 2026-12-09: Dec 4 ~2:58-3:00 AM ET the line to the backend broke for
+    two minutes and the 3:00 time check's and weather's start reports were lost (the play
+    log showed them skipped). A report the backend does not take (no answer, or a 5xx such
+    as Cloudflare's 522) is kept, in order, and sent again with the time it went on air:
+    "kept" (believed with its own time), all but the newest "more" (no page flicker). A
+    refusal (403, 409) is not sent again. Sending runs in its own thread, one at a time."""
     liq = _liq()
-    rep = _block(liq, "def report_to_backend(entry, lane, title) =")
-    assert "try" in rep and 'log.important("started: backend unreachable: #{err}")' in rep
-    assert "thread.run(fast=false, post)" in rep
+    rep = _block(liq, "def report_to_backend(entry, lane, title, asset) =")
+    assert "item = {entry=entry, lane=lane, title=title, asset=asset, at=time()}" in rep
+    assert "started_backlog := list.append(waiting, [item])" in rep
+    assert "thread.run(fast=false, send_started_backlog)" in rep
+    send = _block(liq, "def rec send_started_backlog() =")
+    assert "at=r.at" in send and "kept=kept, more=kept and more, asset_id=r.asset" in send
+    assert "resp.status_code >= 500" in send and "catch err do" in send
+    assert "thread.run(fast=false, delay=wait, send_started_backlog)" in send
+    # only a taken or refused report leaves the backlog, oldest first
+    assert send.index('if outcome == "again" then') < send.index("started_backlog := list.tl(started_backlog())")
+    assert "started_backlog_max = 300" in liq
+    assert 'report_to_backend(entry, lane, m["title"], m["kbr_asset"])' in liq
     assert "?given=#{handed}" in _asks(liq)
 
 

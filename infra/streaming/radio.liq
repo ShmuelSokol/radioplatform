@@ -1057,17 +1057,79 @@ log.important("sound: #{processing} processing" ^ (if processing == "light" then
 radio = if processing == "light" then light_sound(radio) else broadcast_sound(radio) end
 
 # ── Tell the backend what really went on air ─────────────────────────────────
-def report_to_backend(entry, lane, title) =
-  payload = json.stringify({entry_id=entry, lane=lane, title=title, at=time()})
-  def post() =
-    try
-      ignore(http.post(headers=auth_headers, timeout=8., data=payload,
-                       "#{backend_url}/playout/#{station_id}/started"))
-    catch err do
-      log.important("started: backend unreachable: #{err}")
+# Start reports are sent one at a time, in order. One the backend did not take (no
+# answer, or a 5xx such as Cloudflare's 522) is kept and sent again, with the time it
+# really went on air, once the backend answers. Dec 4 2026 ~2:58-3:00 AM ET the line to
+# the backend broke for about 2 minutes: both engines aired their 3:00 items on time,
+# but the reports were lost, so the play log showed Main's time check and weather as
+# skipped and the site did not know what was on air. A resent report goes as "kept"
+# (believed with its own time, as a local FM box's) and all but the newest as "more"
+# (recorded without telling the pages, so they do not flick through the backlog).
+started_backlog = ref([])
+started_sending = ref(false)
+started_failed = ref(false)
+# A long outage keeps at most this many (the oldest go first): a day of short items
+started_backlog_max = 300
+started_retry = ref(2.)
+
+def rec send_started_backlog() =
+  items = started_backlog()
+  if items == [] then
+    started_sending := false
+  else
+    r = list.hd(default={entry="", lane="", title="", asset="", at=0.}, items)
+    kept = started_failed()
+    more = list.length(items) > 1
+    payload = json.stringify({entry_id=r.entry, lane=r.lane, title=r.title, at=r.at,
+                              kept=kept, more=kept and more, asset_id=r.asset})
+    outcome =
+      try
+        resp = http.post(headers=auth_headers, timeout=8., data=payload,
+                         "#{backend_url}/playout/#{station_id}/started")
+        if resp.status_code == 200 then "taken"
+        elsif resp.status_code >= 500 or resp.status_code == 429 then
+          log.important("started: backend answered #{resp.status_code}; kept to send again")
+          "again"
+        else
+          # Refused (403 token, 409 another engine): sending it again would not help
+          log.important("started: backend refused the report (#{resp.status_code}); not sent again")
+          "refused"
+        end
+      catch err do
+        log.important("started: backend unreachable: #{err}; kept to send again")
+        "again"
+      end
+    if outcome == "again" then
+      started_failed := true
+      wait = started_retry()
+      # 2, 4, 8, then every 10 s: a blip's reports are in within seconds of its end
+      started_retry := if wait * 2. > 10. then 10. else wait * 2. end
+      thread.run(fast=false, delay=wait, send_started_backlog)
+    else
+      if kept then log.important("started: kept report for #{r.entry} (#{time() - r.at} s ago) #{outcome}") end
+      started_backlog := list.tl(started_backlog())
+      if started_backlog() == [] then
+        started_failed := false
+        started_retry := 2.
+      end
+      send_started_backlog()
     end
   end
-  thread.run(fast=false, post)
+end
+
+def report_to_backend(entry, lane, title, asset) =
+  item = {entry=entry, lane=lane, title=title, asset=asset, at=time()}
+  waiting = started_backlog()
+  if list.length(waiting) >= started_backlog_max then
+    log.important("started: #{list.length(waiting)} reports kept; the oldest is dropped")
+    started_backlog := list.append(list.tl(waiting), [item])
+  else
+    started_backlog := list.append(waiting, [item])
+  end
+  if not started_sending() then
+    started_sending := true
+    thread.run(fast=false, send_started_backlog)
+  end
 end
 
 # The emergency folder fills itself: a copy of each song that aired (the newest 40), so
@@ -1207,7 +1269,7 @@ def send_started(m) =
       title = m["title"]
       def confirm() =
         if emergency_seq() == seq and on_air_lane() == "emergency" and not main.is_ready() and not timed.is_ready() then
-          report_to_backend("", "emergency", title)
+          report_to_backend("", "emergency", title, "")
         else
           log.important("started: a moment of the emergency lane, the music is back; not reported")
         end
@@ -1215,7 +1277,7 @@ def send_started(m) =
       thread.run(delay=emergency_confirm, confirm)
     else
       emergency_seq := emergency_seq() + 1
-      report_to_backend(entry, lane, m["title"])
+      report_to_backend(entry, lane, m["title"], m["kbr_asset"])
     end
     if lane == "main" and m["kbr_kind"] == "music" then keep_for_emergency(m["filename"], m["kbr_asset"]) end
   end
