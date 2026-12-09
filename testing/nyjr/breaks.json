@@ -13165,5 +13165,38 @@
   "block_names": "Weather Schedule Sponsors",
   "items": "Weather Schedule Sponsors",
   "next_item": "Glatstein R. Daniel - VAYEISHEV   WITH ALL DUE RESPECT"
+ },
+ {
+  "start_utc": "2026-12-09T18:07:17Z",
+  "start_et": "2026-12-09 13:07:17",
+  "hour_et": "2026-12-09 13:00",
+  "spots": 1,
+  "total_seconds": 55,
+  "spot_seconds": "55",
+  "block_names": "Weather Schedule Sponsors",
+  "items": "Weather Schedule Sponsors",
+  "next_item": "Shalsheles Jr  2 - Im Escacheich Yerushalayim"
+ },
+ {
+  "start_utc": "2026-12-09T18:32:38Z",
+  "start_et": "2026-12-09 13:32:38",
+  "hour_et": "2026-12-09 13:00",
+  "spots": 3,
+  "total_seconds": 138,
+  "spot_seconds": "34 66 38",
+  "block_names": "Kol B'Ramah Sponsors",
+  "items": "Kol B'Ramah Sponsors | Kol B'Ramah Sponsors | Kol B'Ramah Sponsors",
+  "next_item": "Hooked on Chanukah - Brochos"
+ },
+ {
+  "start_utc": "2026-12-09T19:02:17Z",
+  "start_et": "2026-12-09 14:02:17",
+  "hour_et": "2026-12-09 14:00",
+  "spots": 3,
+  "total_seconds": 160,
+  "spot_seconds": "62 50 48",
+  "block_names": "Weather Schedule Sponsors",
+  "items": "Weather Schedule Sponsors | Weather Schedule Sponsors | Weather Schedule Sponsors",
+  "next_item": "Glatstein R. Daniel - VAYEISHEV   REUVEN'S DILEMA"
  }
 ]
