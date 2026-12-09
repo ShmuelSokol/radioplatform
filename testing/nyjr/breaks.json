@@ -13341,5 +13341,27 @@
   "block_names": "Weather Schedule Sponsors",
   "items": "Weather Schedule Sponsors",
   "next_item": "Veroba Gershon - Bayom Hahu   Ari Goldwag"
+ },
+ {
+  "start_utc": "2026-12-09T22:29:31Z",
+  "start_et": "2026-12-09 17:29:31",
+  "hour_et": "2026-12-09 17:00",
+  "spots": 3,
+  "total_seconds": 155,
+  "spot_seconds": "33 59 63",
+  "block_names": "Kol B'Ramah Sponsors",
+  "items": "Kol B'Ramah Sponsors | Kol B'Ramah Sponsors | Kol B'Ramah Sponsors",
+  "next_item": "Layl Shishi - Hatov"
+ },
+ {
+  "start_utc": "2026-12-09T22:59:59Z",
+  "start_et": "2026-12-09 17:59:59",
+  "hour_et": "2026-12-09 17:00",
+  "spots": 4,
+  "total_seconds": 260,
+  "spot_seconds": "61 96 74 29",
+  "block_names": "Childrens Hour",
+  "items": "Childrens Hour | Childrens Hour | Childrens Hour | Childrens Hour",
+  "next_item": "UNCLE MOISHY CHANUKAH NEW - FEEL THE SIMCHA"
  }
 ]
