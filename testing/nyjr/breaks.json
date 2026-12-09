@@ -12659,5 +12659,60 @@
   "block_names": "Childrens Hour",
   "items": "Childrens Hour | Childrens Hour | Childrens Hour | Childrens Hour",
   "next_item": "Its a Miracle - Lighting the Menorah 1"
+ },
+ {
+  "start_utc": "2026-12-09T00:07:44Z",
+  "start_et": "2026-12-08 19:07:44",
+  "hour_et": "2026-12-08 19:00",
+  "spots": 3,
+  "total_seconds": 131,
+  "spot_seconds": "55 35 41",
+  "block_names": "Krias Shema Al HaMitah",
+  "items": "Krias Shema Al HaMitah | Krias Shema Al HaMitah | Krias Shema Al HaMitah",
+  "next_item": "Cohen Rabbi Mordchai - Krias Shma al Hamitah"
+ },
+ {
+  "start_utc": "2026-12-09T00:17:00Z",
+  "start_et": "2026-12-08 19:17:00",
+  "hour_et": "2026-12-08 19:00",
+  "spots": 3,
+  "total_seconds": 115,
+  "spot_seconds": "51 34 30",
+  "block_names": "Krias Shema Al HaMitah | More Stories for Kids",
+  "items": "Krias Shema Al HaMitah | More Stories for Kids | More Stories for Kids",
+  "next_item": "Schachter  R. Fischel - Chanukah Story Part 1"
+ },
+ {
+  "start_utc": "2026-12-09T00:47:50Z",
+  "start_et": "2026-12-08 19:47:50",
+  "hour_et": "2026-12-08 19:00",
+  "spots": 2,
+  "total_seconds": 50,
+  "spot_seconds": "43 7",
+  "block_names": "More Stories for Kids",
+  "items": "More Stories for Kids | More Stories for Kids",
+  "next_item": "Kosman R. Mishna - Eruvin 4b"
+ },
+ {
+  "start_utc": "2026-12-09T00:58:20Z",
+  "start_et": "2026-12-08 19:58:20",
+  "hour_et": "2026-12-08 19:00",
+  "spots": 7,
+  "total_seconds": 247,
+  "spot_seconds": "12 54 34 5 62 58 22",
+  "block_names": "More Stories for Kids | Kol B'Ramah Sponsors | Weather Schedule Sponsors",
+  "items": "More Stories for Kids | Kol B'Ramah Sponsors | Kol B'Ramah Sponsors | Kol B'Ramah Sponsors | Weather Schedule Sponsors | Weather Schedule Sponsors | Weather Schedule Sponsors",
+  "next_item": "Glatstein R. Daniel - VAYEISHEV   CRYING OF YAAKOV"
+ },
+ {
+  "start_utc": "2026-12-09T01:04:53Z",
+  "start_et": "2026-12-08 20:04:53",
+  "hour_et": "2026-12-08 20:00",
+  "spots": 1,
+  "total_seconds": 29,
+  "spot_seconds": "29",
+  "block_names": "Weather Schedule Sponsors",
+  "items": "Weather Schedule Sponsors",
+  "next_item": "Simcha Jacoby - Yismechi."
  }
 ]
