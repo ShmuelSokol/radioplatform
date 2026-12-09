@@ -441,7 +441,8 @@ def test_quick_steps_have_task_queues_the_backend_calls_cannot_fill():
     fast = int(re.search(r"settings\.scheduler\.fast_queues\s*:=\s*(\d+)", liq).group(1))
     generic = int(re.search(r"settings\.scheduler\.generic_queues\s*:=\s*(\d+)", liq).group(1))
     assert fast >= 4 and generic >= 4
-    assert "thread.run(fast=false, post)" in liq
+    assert "thread.run(fast=false, send_started_backlog)" in liq
+    assert "thread.run(fast=false, delay=wait, send_started_backlog)" in liq
     assert "thread.run.recurrent(fast=false, delay=5., fun () -> begin\n    send_hello()" in liq
 
 

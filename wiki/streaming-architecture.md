@@ -20,7 +20,8 @@ the engine owns the clock.
 - **Engine asks** `GET /api/v1/playout/{station}/next?given=<ids>` when it needs a track. It
   keeps one track pre-loaded. `given` is the last few entry ids it was handed, newest first:
   the backend never hands those out again, and closes older ones still shown as pending (their
-  start report was lost while the backend was down). This is what prevents a replay after an
+  start report was lost while the backend was down; since 2026-12-09 the engine sends a lost
+  start report again, see "A lost start report is sent again"). This is what prevents a replay after an
   outage, and it means the "what has the engine got" memory lives in the engine, not in a
   backend process.
 - **Engine tells** `POST /playout/{station}/started` when a track really goes on air. Only this
@@ -538,3 +539,9 @@ Sun 2026-11-29 the database stopped answering from 9:47 AM to 3:32 PM ET. Both e
 ## A slow-loading hourly group is taken, not retried (2026-12-01)
 
 The engine answers a `/timed` only once the file is downloaded. The hourly group goes over 45 s ahead and its files often take longer than the 4 s wait: Railway logged "Playout engine /timed: no answer after 4 s" 13 times on 2026-11-30, all at hh:59:19-27, while every time check started on its second. Each pass handed the group over again (harmless: the engine ignores an id it holds). Now a hand-over at least `SLOW_TIMED_OK_AHEAD` (10 s) before its time counts "still loading" as taken, like Next's timed hand-over (`slow_is_ok`), and that line is logged at info; a hand-over at or after its time still needs a real answer and is retried and alerted. A group that never loads is caught by air watch at its time. Engine command log lines now name the station.
+
+## A lost start report is sent again (2026-12-09)
+
+Dec 4 2026 ~2:58-3:00 AM ET the line from the stream server to the backend failed for about 2 minutes (one call got Cloudflare's 522 at 3:00:15). Both engines aired the 3:00 items on time, but `report_to_backend` only logged a failed POST (and ignored a 5xx answer altogether), so the play log showed Main's 3 AM time check and weather as skipped and sponsors' missed plays would count such items too.
+
+Now `radio.liq` keeps every start report in `started_backlog` and `send_started_backlog` sends them one at a time, oldest first, each with `at` = when it went on air. No answer, a 5xx or 429 keeps it and tries again after 2, 4, 8, then every 10 s; a 403/409 (refused) drops it. Once one has failed, the backlog goes as `kept: true` (believed with its own time, the local FM box's rule, up to 15 days) and all but the newest with `more: true` (recorded quietly, no now-playing flicker); the newest brings the pages up to date. At most 300 are kept (oldest dropped). It does not use `/started-batch`: that also sets aside the site's timed rows before the last report, which is right for a box that ran alone for days and wrong for a droplet engine after a blip. Harness `start_reports_resent` (every `/started` answered 522 across a hard time check and weather, then back: both recorded as played, time check at its real second, play log rows, the song after them recorded). Reaches production with the next engine update (setup.sh, at a quiet time).
