@@ -13198,5 +13198,60 @@
   "block_names": "Weather Schedule Sponsors",
   "items": "Weather Schedule Sponsors | Weather Schedule Sponsors | Weather Schedule Sponsors",
   "next_item": "Glatstein R. Daniel - VAYEISHEV   REUVEN'S DILEMA"
+ },
+ {
+  "start_utc": "2026-12-09T19:08:13Z",
+  "start_et": "2026-12-09 14:08:13",
+  "hour_et": "2026-12-09 14:00",
+  "spots": 1,
+  "total_seconds": 84,
+  "spot_seconds": "84",
+  "block_names": "Weather Schedule Sponsors",
+  "items": "Weather Schedule Sponsors",
+  "next_item": "14:09\tV'Havienu - HaNeshamah Lach"
+ },
+ {
+  "start_utc": "2026-12-09T19:19:57Z",
+  "start_et": "2026-12-09 14:19:57",
+  "hour_et": "2026-12-09 14:00",
+  "spots": 1,
+  "total_seconds": 53,
+  "spot_seconds": "53",
+  "block_names": "Kol B'Ramah Sponsors",
+  "items": "Kol B'Ramah Sponsors",
+  "next_item": "Yonatan Razel - Nachpesa"
+ },
+ {
+  "start_utc": "2026-12-09T19:29:57Z",
+  "start_et": "2026-12-09 14:29:57",
+  "hour_et": "2026-12-09 14:00",
+  "spots": 1,
+  "total_seconds": 66,
+  "spot_seconds": "66",
+  "block_names": "Kol B'Ramah Sponsors",
+  "items": "Kol B'Ramah Sponsors",
+  "next_item": "Shira Chadasha Chanukah - Chanukah"
+ },
+ {
+  "start_utc": "2026-12-09T19:38:57Z",
+  "start_et": "2026-12-09 14:38:57",
+  "hour_et": "2026-12-09 14:00",
+  "spots": 1,
+  "total_seconds": 58,
+  "spot_seconds": "58",
+  "block_names": "Kol B'Ramah Sponsors",
+  "items": "Kol B'Ramah Sponsors",
+  "next_item": "Silberstein 2 - Yaaleh"
+ },
+ {
+  "start_utc": "2026-12-09T20:04:57Z",
+  "start_et": "2026-12-09 15:04:57",
+  "hour_et": "2026-12-09 15:00",
+  "spots": 2,
+  "total_seconds": null,
+  "spot_seconds": "61 ?",
+  "block_names": "Weather Schedule Sponsors",
+  "items": "Weather Schedule Sponsors | Weather Schedule Sponsors",
+  "next_item": ""
  }
 ]
