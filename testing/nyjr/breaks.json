@@ -12780,5 +12780,38 @@
   "block_names": "Mesivta D'Rakia | Kol B'Ramah Sponsors",
   "items": "Mesivta D'Rakia | Kol B'Ramah Sponsors | Kol B'Ramah Sponsors | Mesivta D'Rakia | Mesivta D'Rakia",
   "next_item": "Glatstein R. Daniel - CHANUKAH  Footsteps of the Tarmudai"
+ },
+ {
+  "start_utc": "2026-12-09T05:08:35Z",
+  "start_et": "2026-12-09 00:08:35",
+  "hour_et": "2026-12-09 00:00",
+  "spots": 4,
+  "total_seconds": 164,
+  "spot_seconds": "39 63 33 29",
+  "block_names": "Mesivta D'Rakia | Kol B'Ramah Sponsors | 107.9  Kol  B'Ramah  Lakewood",
+  "items": "Mesivta D'Rakia | Kol B'Ramah Sponsors | Kol B'Ramah Sponsors | 107.9  Kol  B'Ramah  Lakewood",
+  "next_item": "Shlomo at Dr Ritchies - 9 Asher Boro"
+ },
+ {
+  "start_utc": "2026-12-09T05:57:48Z",
+  "start_et": "2026-12-09 00:57:48",
+  "hour_et": "2026-12-09 00:00",
+  "spots": 1,
+  "total_seconds": 30,
+  "spot_seconds": "30",
+  "block_names": "107.9  Kol  B'Ramah  Lakewood",
+  "items": "107.9  Kol  B'Ramah  Lakewood",
+  "next_item": "PINTER - HANEIROS"
+ },
+ {
+  "start_utc": "2026-12-09T06:01:11Z",
+  "start_et": "2026-12-09 01:01:11",
+  "hour_et": "2026-12-09 01:00",
+  "spots": 1,
+  "total_seconds": 28,
+  "spot_seconds": "28",
+  "block_names": "Tikun Chatzos",
+  "items": "Tikun Chatzos",
+  "next_item": "Shwekey 3 - Im Eshkochech"
  }
 ]
