@@ -13682,5 +13682,38 @@
   "block_names": "Weather Sponsors",
   "items": "Weather Sponsors",
   "next_item": "Glatstein R. Daniel - CHANUKAH  Yevonim Avnei Nezer 2"
+ },
+ {
+  "start_utc": "2026-12-10T14:07:55Z",
+  "start_et": "2026-12-10 09:07:55",
+  "hour_et": "2026-12-10 09:00",
+  "spots": 2,
+  "total_seconds": 84,
+  "spot_seconds": "54 30",
+  "block_names": "Weather Sponsors",
+  "items": "Weather Sponsors | Weather Sponsors",
+  "next_item": "Ari Samet & Ancii - Parentches"
+ },
+ {
+  "start_utc": "2026-12-10T14:32:18Z",
+  "start_et": "2026-12-10 09:32:18",
+  "hour_et": "2026-12-10 09:00",
+  "spots": 4,
+  "total_seconds": 217,
+  "spot_seconds": "53 71 61 32",
+  "block_names": "Kol B'Ramah Sponsors",
+  "items": "Kol B'Ramah Sponsors | Kol B'Ramah Sponsors | Kol B'Ramah Sponsors | Kol B'Ramah Sponsors",
+  "next_item": "Udi Ullman - Kayol Taarog"
+ },
+ {
+  "start_utc": "2026-12-10T15:04:39Z",
+  "start_et": "2026-12-10 10:04:39",
+  "hour_et": "2026-12-10 10:00",
+  "spots": 3,
+  "total_seconds": 140,
+  "spot_seconds": "64 17 59",
+  "block_names": "Weather Sponsors",
+  "items": "Weather Sponsors | Weather Sponsors | Weather Sponsors",
+  "next_item": "DR DAVE INTRO - HOW BITACHON WORKS"
  }
 ]
