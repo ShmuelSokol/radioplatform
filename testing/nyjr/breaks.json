@@ -13363,5 +13363,38 @@
   "block_names": "Childrens Hour",
   "items": "Childrens Hour | Childrens Hour | Childrens Hour | Childrens Hour",
   "next_item": "UNCLE MOISHY CHANUKAH NEW - FEEL THE SIMCHA"
+ },
+ {
+  "start_utc": "2026-12-10T00:11:46Z",
+  "start_et": "2026-12-09 19:11:46",
+  "hour_et": "2026-12-09 19:00",
+  "spots": 3,
+  "total_seconds": 137,
+  "spot_seconds": "61 35 41",
+  "block_names": "Krias Shema Al HaMitah",
+  "items": "Krias Shema Al HaMitah | Krias Shema Al HaMitah | Krias Shema Al HaMitah",
+  "next_item": "Cohen Rabbi Mordchai - Krias Shma al Hamitah"
+ },
+ {
+  "start_utc": "2026-12-10T00:21:08Z",
+  "start_et": "2026-12-09 19:21:08",
+  "hour_et": "2026-12-09 19:00",
+  "spots": 3,
+  "total_seconds": 105,
+  "spot_seconds": "40 35 30",
+  "block_names": "Krias Shema Al HaMitah | More Stories for Kids",
+  "items": "Krias Shema Al HaMitah | More Stories for Kids | More Stories for Kids",
+  "next_item": "Schachter  R. Fischel - Chanukah Story Part 3"
+ },
+ {
+  "start_utc": "2026-12-10T00:56:34Z",
+  "start_et": "2026-12-09 19:56:34",
+  "hour_et": "2026-12-09 19:00",
+  "spots": 2,
+  "total_seconds": 50,
+  "spot_seconds": "43 7",
+  "block_names": "More Stories for Kids",
+  "items": "More Stories for Kids | More Stories for Kids",
+  "next_item": "Kosman R. Mishna - Eruvin 4a"
  }
 ]
