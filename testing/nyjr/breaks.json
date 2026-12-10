@@ -13715,5 +13715,49 @@
   "block_names": "Weather Sponsors",
   "items": "Weather Sponsors | Weather Sponsors | Weather Sponsors",
   "next_item": "DR DAVE INTRO - HOW BITACHON WORKS"
+ },
+ {
+  "start_utc": "2026-12-10T15:08:53Z",
+  "start_et": "2026-12-10 10:08:53",
+  "hour_et": "2026-12-10 10:00",
+  "spots": 1,
+  "total_seconds": 18,
+  "spot_seconds": "18",
+  "block_names": "Weather Sponsors",
+  "items": "Weather Sponsors",
+  "next_item": "Glatstein R. Daniel - VAYEISHEV   REMEZ TO CHANUKAH"
+ },
+ {
+  "start_utc": "2026-12-10T15:10:08Z",
+  "start_et": "2026-12-10 10:10:08",
+  "hour_et": "2026-12-10 10:00",
+  "spots": 1,
+  "total_seconds": 54,
+  "spot_seconds": "54",
+  "block_names": "Weather Sponsors",
+  "items": "Weather Sponsors",
+  "next_item": "Gertner  Imagine - Imagine"
+ },
+ {
+  "start_utc": "2026-12-10T15:30:29Z",
+  "start_et": "2026-12-10 10:30:29",
+  "hour_et": "2026-12-10 10:00",
+  "spots": 4,
+  "total_seconds": 205,
+  "spot_seconds": "38 53 63 51",
+  "block_names": "Kol B'Ramah Sponsors",
+  "items": "Kol B'Ramah Sponsors | Kol B'Ramah Sponsors | Kol B'Ramah Sponsors | Kol B'Ramah Sponsors",
+  "next_item": "Yoel Weiss - Brothers"
+ },
+ {
+  "start_utc": "2026-12-10T15:59:57Z",
+  "start_et": "2026-12-10 10:59:57",
+  "hour_et": "2026-12-10 10:00",
+  "spots": 3,
+  "total_seconds": 149,
+  "spot_seconds": "64 81 4",
+  "block_names": "Weather Sponsors",
+  "items": "Weather Sponsors | Weather Sponsors | Weather Sponsors",
+  "next_item": "Ask Rabbi Leff - Ribono Shel Olam"
  }
 ]
