@@ -13451,5 +13451,16 @@
   "block_names": "Mesivta D'Rakia",
   "items": "Mesivta D'Rakia | Mesivta D'Rakia | Mesivta D'Rakia",
   "next_item": "Krohn R. Pesach - CHANUKAH New Light Growth"
+ },
+ {
+  "start_utc": "2026-12-10T03:02:30Z",
+  "start_et": "2026-12-09 22:02:30",
+  "hour_et": "2026-12-09 22:00",
+  "spots": 6,
+  "total_seconds": 268,
+  "spot_seconds": "36 58 33 22 84 35",
+  "block_names": "Mesivta D'Rakia | Kol B'Ramah Sponsors",
+  "items": "Mesivta D'Rakia | Kol B'Ramah Sponsors | Kol B'Ramah Sponsors | Mesivta D'Rakia | Mesivta D'Rakia | Mesivta D'Rakia",
+  "next_item": "22:06\tTatz R. Akiva\t355 teves - Dan"
  }
 ]
