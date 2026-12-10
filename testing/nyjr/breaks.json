@@ -13649,5 +13649,38 @@
   "block_names": "Weather Sponsors",
   "items": "Weather Sponsors | Weather Sponsors",
   "next_item": "Eli Marcus  Yogati - Chelek Sheli"
+ },
+ {
+  "start_utc": "2026-12-10T13:34:47Z",
+  "start_et": "2026-12-10 08:34:47",
+  "hour_et": "2026-12-10 08:00",
+  "spots": 5,
+  "total_seconds": 269,
+  "spot_seconds": "53 39 86 26 65",
+  "block_names": "Sponsors",
+  "items": "Sponsors | Sponsors | Sponsors | Sponsors | Sponsors",
+  "next_item": "Project Relax - Rannenu."
+ },
+ {
+  "start_utc": "2026-12-10T13:59:57Z",
+  "start_et": "2026-12-10 08:59:57",
+  "hour_et": "2026-12-10 08:00",
+  "spots": 3,
+  "total_seconds": 151,
+  "spot_seconds": "65 82 4",
+  "block_names": "Weather Sponsors",
+  "items": "Weather Sponsors | Weather Sponsors | Weather Sponsors",
+  "next_item": "9:02\tPliskin R. Zeleg\t52 - How long does it take?"
+ },
+ {
+  "start_utc": "2026-12-10T14:05:42Z",
+  "start_et": "2026-12-10 09:05:42",
+  "hour_et": "2026-12-10 09:00",
+  "spots": 1,
+  "total_seconds": 6,
+  "spot_seconds": "6",
+  "block_names": "Weather Sponsors",
+  "items": "Weather Sponsors",
+  "next_item": "Glatstein R. Daniel - CHANUKAH  Yevonim Avnei Nezer 2"
  }
 ]
