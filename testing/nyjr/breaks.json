@@ -13396,5 +13396,60 @@
   "block_names": "More Stories for Kids",
   "items": "More Stories for Kids | More Stories for Kids",
   "next_item": "Kosman R. Mishna - Eruvin 4a"
+ },
+ {
+  "start_utc": "2026-12-10T01:08:44Z",
+  "start_et": "2026-12-09 20:08:44",
+  "hour_et": "2026-12-09 20:00",
+  "spots": 7,
+  "total_seconds": 267,
+  "spot_seconds": "12 25 63 29 17 50 71",
+  "block_names": "More Stories for Kids | Kol B'Ramah Sponsors | Weather Schedule Sponsors",
+  "items": "More Stories for Kids | Kol B'Ramah Sponsors | Kol B'Ramah Sponsors | Kol B'Ramah Sponsors | Weather Schedule Sponsors | Weather Schedule Sponsors | Weather Schedule Sponsors",
+  "next_item": "GLATSTEIN R, DANIEL - MIKETZ  SOURCES"
+ },
+ {
+  "start_utc": "2026-12-10T01:14:46Z",
+  "start_et": "2026-12-09 20:14:46",
+  "hour_et": "2026-12-09 20:00",
+  "spots": 1,
+  "total_seconds": 30,
+  "spot_seconds": "30",
+  "block_names": "Weather Schedule Sponsors",
+  "items": "Weather Schedule Sponsors",
+  "next_item": "Shulem Lemmer - Di Besta Zach"
+ },
+ {
+  "start_utc": "2026-12-10T01:33:48Z",
+  "start_et": "2026-12-09 20:33:48",
+  "hour_et": "2026-12-09 20:00",
+  "spots": 3,
+  "total_seconds": 129,
+  "spot_seconds": "36 63 30",
+  "block_names": "Kol B'Ramah Sponsors",
+  "items": "Kol B'Ramah Sponsors | Kol B'Ramah Sponsors | Kol B'Ramah Sponsors",
+  "next_item": "The Lipa Experience - Oy Chanukah"
+ },
+ {
+  "start_utc": "2026-12-10T01:36:59Z",
+  "start_et": "2026-12-09 20:36:59",
+  "hour_et": "2026-12-09 20:00",
+  "spots": 1,
+  "total_seconds": 84,
+  "spot_seconds": "84",
+  "block_names": "Kol B'Ramah Sponsors",
+  "items": "Kol B'Ramah Sponsors",
+  "next_item": "WEBER  KORBAN - B CHOL EIS"
+ },
+ {
+  "start_utc": "2026-12-10T02:03:20Z",
+  "start_et": "2026-12-09 21:03:20",
+  "hour_et": "2026-12-09 21:00",
+  "spots": 3,
+  "total_seconds": 162,
+  "spot_seconds": "68 50 44",
+  "block_names": "Mesivta D'Rakia",
+  "items": "Mesivta D'Rakia | Mesivta D'Rakia | Mesivta D'Rakia",
+  "next_item": "Krohn R. Pesach - CHANUKAH New Light Growth"
  }
 ]
