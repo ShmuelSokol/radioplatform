@@ -13930,8 +13930,52 @@
   "start_et": "2026-12-10 15:04:35",
   "hour_et": "2026-12-10 15:00",
   "spots": 3,
+  "total_seconds": 154,
+  "spot_seconds": "64 33 57",
+  "block_names": "Weather Schedule Sponsors",
+  "items": "Weather Schedule Sponsors | Weather Schedule Sponsors | Weather Schedule Sponsors",
+  "next_item": "DR DAVE INTRO - HOW BITACHON WORKS"
+ },
+ {
+  "start_utc": "2026-12-10T20:09:26Z",
+  "start_et": "2026-12-10 15:09:26",
+  "hour_et": "2026-12-10 15:00",
+  "spots": 1,
+  "total_seconds": 19,
+  "spot_seconds": "19",
+  "block_names": "Weather Schedule Sponsors",
+  "items": "Weather Schedule Sponsors",
+  "next_item": "GLATSTEIN R, DANIEL - MIKETZ  3 BEN ISH CHAI"
+ },
+ {
+  "start_utc": "2026-12-10T20:13:05Z",
+  "start_et": "2026-12-10 15:13:05",
+  "hour_et": "2026-12-10 15:00",
+  "spots": 1,
+  "total_seconds": 55,
+  "spot_seconds": "55",
+  "block_names": "Weather Schedule Sponsors",
+  "items": "Weather Schedule Sponsors",
+  "next_item": "Shalsheles - Avinu Malkeinu"
+ },
+ {
+  "start_utc": "2026-12-10T20:34:28Z",
+  "start_et": "2026-12-10 15:34:28",
+  "hour_et": "2026-12-10 15:00",
+  "spots": 3,
+  "total_seconds": 152,
+  "spot_seconds": "36 84 32",
+  "block_names": "Kol B'Ramah Sponsors",
+  "items": "Kol B'Ramah Sponsors | Kol B'Ramah Sponsors | Kol B'Ramah Sponsors",
+  "next_item": "Benny Friedman  Kol Haneshama - Todah"
+ },
+ {
+  "start_utc": "2026-12-10T21:04:01Z",
+  "start_et": "2026-12-10 16:04:01",
+  "hour_et": "2026-12-10 16:00",
+  "spots": 3,
   "total_seconds": null,
-  "spot_seconds": "64 33 ?",
+  "spot_seconds": "71 70 ?",
   "block_names": "Weather Schedule Sponsors",
   "items": "Weather Schedule Sponsors | Weather Schedule Sponsors | Weather Schedule Sponsors",
   "next_item": ""
