@@ -14007,10 +14007,43 @@
   "start_et": "2026-12-10 17:04:11",
   "hour_et": "2026-12-10 17:00",
   "spots": 3,
-  "total_seconds": null,
-  "spot_seconds": "71 60 ?",
+  "total_seconds": 187,
+  "spot_seconds": "71 60 56",
   "block_names": "Weather Schedule Sponsors",
   "items": "Weather Schedule Sponsors | Weather Schedule Sponsors | Weather Schedule Sponsors",
-  "next_item": ""
+  "next_item": "Glatstein R. Daniel - VAYEISHEV   YOSEF  BAKER WILL DIE"
+ },
+ {
+  "start_utc": "2026-12-10T22:09:34Z",
+  "start_et": "2026-12-10 17:09:34",
+  "hour_et": "2026-12-10 17:00",
+  "spots": 1,
+  "total_seconds": 55,
+  "spot_seconds": "55",
+  "block_names": "Weather Schedule Sponsors",
+  "items": "Weather Schedule Sponsors",
+  "next_item": "Shwekey 1 - Chasoif"
+ },
+ {
+  "start_utc": "2026-12-10T22:28:54Z",
+  "start_et": "2026-12-10 17:28:54",
+  "hour_et": "2026-12-10 17:00",
+  "spots": 4,
+  "total_seconds": 156,
+  "spot_seconds": "33 60 33 30",
+  "block_names": "Kol B'Ramah Sponsors",
+  "items": "Kol B'Ramah Sponsors | Kol B'Ramah Sponsors | Kol B'Ramah Sponsors | Kol B'Ramah Sponsors",
+  "next_item": "Joey Newcome Freilach - Niggun Peshischa"
+ },
+ {
+  "start_utc": "2026-12-10T23:00:00Z",
+  "start_et": "2026-12-10 18:00:00",
+  "hour_et": "2026-12-10 18:00",
+  "spots": 5,
+  "total_seconds": 271,
+  "spot_seconds": "64 96 26 55 30",
+  "block_names": "Childrens Hour",
+  "items": "Childrens Hour | Childrens Hour | Childrens Hour | Childrens Hour | Childrens Hour",
+  "next_item": "Reb Alter Lecha Dodi - Candy Song 10"
  }
 ]
