@@ -13528,5 +13528,38 @@
   "block_names": "Highest Frequncy",
   "items": "Highest Frequncy",
   "next_item": "Aslan Rav - Segulah   Hafkeid Alav"
+ },
+ {
+  "start_utc": "2026-12-10T08:14:18Z",
+  "start_et": "2026-12-10 03:14:18",
+  "hour_et": "2026-12-10 03:00",
+  "spots": 1,
+  "total_seconds": 244,
+  "spot_seconds": "244",
+  "block_names": "Rain Forest",
+  "items": "Rain Forest",
+  "next_item": "3:18\tNakai - Sunrise II"
+ },
+ {
+  "start_utc": "2026-12-10T08:35:42Z",
+  "start_et": "2026-12-10 03:35:42",
+  "hour_et": "2026-12-10 03:00",
+  "spots": 1,
+  "total_seconds": 14,
+  "spot_seconds": "14",
+  "block_names": "Night Mix ID",
+  "items": "Night Mix ID",
+  "next_item": "Mariner - Voyage"
+ },
+ {
+  "start_utc": "2026-12-10T09:04:54Z",
+  "start_et": "2026-12-10 04:04:54",
+  "hour_et": "2026-12-10 04:00",
+  "spots": 1,
+  "total_seconds": 15,
+  "spot_seconds": "15",
+  "block_names": "Highest Frequncy",
+  "items": "Highest Frequncy",
+  "next_item": "4:05\tNakai - Cloud Temple"
  }
 ]
