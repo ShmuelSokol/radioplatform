@@ -13759,5 +13759,38 @@
   "block_names": "Weather Sponsors",
   "items": "Weather Sponsors | Weather Sponsors | Weather Sponsors",
   "next_item": "Ask Rabbi Leff - Ribono Shel Olam"
+ },
+ {
+  "start_utc": "2026-12-10T16:08:06Z",
+  "start_et": "2026-12-10 11:08:06",
+  "hour_et": "2026-12-10 11:00",
+  "spots": 1,
+  "total_seconds": 74,
+  "spot_seconds": "74",
+  "block_names": "Weather Sponsors",
+  "items": "Weather Sponsors",
+  "next_item": "BARUCH LEVINE Lev Chodosh - Yehiyu Leratzon"
+ },
+ {
+  "start_utc": "2026-12-10T16:35:36Z",
+  "start_et": "2026-12-10 11:35:36",
+  "hour_et": "2026-12-10 11:00",
+  "spots": 3,
+  "total_seconds": 162,
+  "spot_seconds": "54 31 77",
+  "block_names": "Kol B'Ramah Sponsors",
+  "items": "Kol B'Ramah Sponsors | Kol B'Ramah Sponsors | Kol B'Ramah Sponsors",
+  "next_item": "Hooked on Chanukah - Al Hanissim"
+ },
+ {
+  "start_utc": "2026-12-10T17:01:51Z",
+  "start_et": "2026-12-10 12:01:51",
+  "hour_et": "2026-12-10 12:00",
+  "spots": 4,
+  "total_seconds": 186,
+  "spot_seconds": "11 64 64 47",
+  "block_names": "Weather Schedule Sponsors",
+  "items": "Weather Schedule Sponsors | Weather Schedule Sponsors | Weather Schedule Sponsors | Weather Schedule Sponsors",
+  "next_item": "12:04\tPliskin R. Zeleg\t02 - Dousing the Fire"
  }
 ]
