@@ -4,6 +4,8 @@
 
 `queue_replenish_service.py` pre-schedules announcements 48 hours ahead using `preempt_at` timestamps on queue entries.
 
+**A report made after its hours were queued (2026-12-10).** KBR Jerusalem's weather aired once between 11-20 and 12-10: its daily report was made only the evening before, so every hour was queued (48 h ahead) with its time check alone, and an hour counted as done once its time check was queued. Now each pass of `_schedule_hourly_announcements` adds the day's report (`find_weather_spot_asset`, the station's region) behind the time check (and Omer count) of any hh:00, and of any :30 on a half-hourly weather station, that has a time check queued by this pass and no weather in its group (a block's weather counts), on stations with `weather_enabled`, and not within `LATE_WEATHER_MARGIN` (2 min) of airing. Rest of the group keeps its order (`_after_hour_items`). Stations whose blocks replace the hourly pass are not covered: a block occurrence queued while its weather item had nothing to play stays without it. Test: `tests/test_late_weather_report.py`.
+
 ## Slot types
 
 | Time | Type | Preempt | Source |

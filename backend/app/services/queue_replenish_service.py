@@ -41,6 +41,9 @@ TOP_UP_SLACK_SECONDS = 20 * 60.0
 
 TARGET_QUEUE_SECONDS = 604800  # 7 days
 DEFAULT_DURATION = 180  # 3 minutes fallback
+# A weather report found late is added only to time checks due later than this: the
+# engine is handed a timed group 45 s ahead, and a group about to start stays as it is
+LATE_WEATHER_MARGIN = timedelta(minutes=2)
 MAX_ADS_PER_RUN = 504  # 7 days × 24h × 3 quarter-hour slots
 
 
@@ -1391,6 +1394,7 @@ class QueueReplenishService:
             return
 
         from app.services.weather_spot_service import (
+            find_weather_spot_asset,
             get_or_create_weather_spot_assets,
             slot_key_for,
             station_weather_region,
@@ -1436,6 +1440,13 @@ class QueueReplenishService:
             and (source != "block" or category in ("time_announcement", "weather_spot"))
         ]
         existing_preempts = {at for at, _ in existing_rows}
+        # Minutes whose group already has a weather report (any source, a block's too),
+        # and minutes whose time check this pass queued (not a block's)
+        weather_at = {_norm(at) for at, category, _ in rows if at and category == "weather_spot"}
+        own_checks = {
+            _norm(at) for at, category, source in rows
+            if at and category == "time_announcement" and source != "block"
+        }
         # A half hour that already has its weather can still lack its time check
         # (switched on later, or the clip recorded later)
         timed_checks = {at for at, category in existing_rows if category == "time_announcement"}
@@ -1459,6 +1470,29 @@ class QueueReplenishService:
             return any(b.covers(at) for b in blackouts)
 
         hours_scheduled = 0
+        # A report made after its hours were queued (48 h ahead) is added behind their
+        # time checks: KBR Jerusalem's report is made the evening before, so from
+        # 2026-11-20 every hour was queued with no weather and none was ever added
+        late_weather_on = bool(self.automation_config.get("weather_enabled"))
+        late_cutoff = now + LATE_WEATHER_MARGIN
+        day_weather: dict[str, Asset | None] = {}
+        late_added = 0
+
+        async def add_late_weather(at: datetime, hour_mark: datetime) -> None:
+            nonlocal late_added
+            if not late_weather_on or at <= late_cutoff or at in weather_at or at not in own_checks or off_air(at):
+                return
+            day = slot_key_for(hour_mark, zone).split("T")[0]
+            if day not in day_weather:
+                day_weather[day] = await find_weather_spot_asset(self.db, day, region)
+            weather = day_weather[day]
+            if weather is None:
+                return
+            entry = self._timed_entry(weather, at, timing_for(at))
+            await self._after_hour_items(at, entry)
+            weather_at.add(at)
+            late_added += 1
+
         # The hour that has already begun still owes its :30. Only coming hours were
         # walked, and a :30 is made with its hour, so nothing made it when the hour's
         # own start was never a coming hour of a fill: after a Yom Tov longer than the
@@ -1496,6 +1530,9 @@ class QueueReplenishService:
                         added.append(self._timed_entry(weather, half_boundary, timing_for(half_boundary)))
                 await self._put_first(half_boundary, added)
                 logger.info("Scheduled :30 time check for %s", half_boundary.isoformat())
+            await add_late_weather(hour_boundary, hour_boundary)
+            if half_ok and half_hour_weather:
+                await add_late_weather(half_boundary, hour_boundary)
             if not need_hour and not need_half:
                 continue
 
@@ -1526,6 +1563,9 @@ class QueueReplenishService:
                 )
                 logger.info("Scheduled :30 weather for %s", half_boundary.isoformat())
 
+        if late_added:
+            logger.info("Station %s: weather added to %d time checks queued before their report existed",
+                        self.station_id, late_added)
         logger.info("Scheduled hourly announcements for %d hours", hours_scheduled)
 
     async def _schedule_omer_counts(self) -> None:
@@ -1621,6 +1661,37 @@ class QueueReplenishService:
         times = [e for e, c in others if c == "time_announcement"]
         rest = [e for e, c in others if c != "time_announcement"]
         order = times + [entry] + rest
+        slots = sorted(e.position for e, _ in group)
+        for e, position in zip(order, slots):
+            e.position = position
+        await self.db.flush()
+
+    async def _after_hour_items(self, at: datetime, entry: QueueEntry) -> None:
+        """Put a late weather report where the hourly pass puts weather: after the
+        group's time check and Omer count, before everything else due at `at` (a
+        block, sponsorships, the station ID). The group's positions are handed out
+        again; positions outside it are not touched."""
+        from app.services.omer_count import CATEGORY as OMER
+
+        await self.db.flush()
+        group = (
+            await self.db.execute(
+                select(QueueEntry, Asset.category)
+                .join(Asset, Asset.id == QueueEntry.asset_id)
+                .where(
+                    QueueEntry.station_id == self.station_id,
+                    QueueEntry.status == "pending",
+                    QueueEntry.preempt_at == at,
+                )
+                .order_by(QueueEntry.position)
+            )
+        ).all()
+        others = [(e, c) for e, c in group if e.id != entry.id]
+        if not others:
+            return
+        lead = [e for e, c in others if c in ("time_announcement", OMER)]
+        rest = [e for e, c in others if c not in ("time_announcement", OMER)]
+        order = lead + [entry] + rest
         slots = sorted(e.position for e, _ in group)
         for e, position in zip(order, slots):
             e.position = position
