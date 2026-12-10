@@ -13974,8 +13974,41 @@
   "start_et": "2026-12-10 16:04:01",
   "hour_et": "2026-12-10 16:00",
   "spots": 3,
+  "total_seconds": 186,
+  "spot_seconds": "71 70 45",
+  "block_names": "Weather Schedule Sponsors",
+  "items": "Weather Schedule Sponsors | Weather Schedule Sponsors | Weather Schedule Sponsors",
+  "next_item": "GLATSTEIN R, DANIEL - MIKETZ  ROGETCHOVER TO R ELCHANAN"
+ },
+ {
+  "start_utc": "2026-12-10T21:09:08Z",
+  "start_et": "2026-12-10 16:09:08",
+  "hour_et": "2026-12-10 16:00",
+  "spots": 1,
+  "total_seconds": 54,
+  "spot_seconds": "54",
+  "block_names": "Weather Schedule Sponsors",
+  "items": "Weather Schedule Sponsors",
+  "next_item": "16:10\tLand of Your Soul - The Barditchever Nigun."
+ },
+ {
+  "start_utc": "2026-12-10T21:30:42Z",
+  "start_et": "2026-12-10 16:30:42",
+  "hour_et": "2026-12-10 16:00",
+  "spots": 4,
+  "total_seconds": 200,
+  "spot_seconds": "30 63 81 26",
+  "block_names": "Kol B'Ramah Sponsors",
+  "items": "Kol B'Ramah Sponsors | Kol B'Ramah Sponsors | Kol B'Ramah Sponsors | Kol B'Ramah Sponsors",
+  "next_item": "Goldwag  Am Echad - Min Haolam"
+ },
+ {
+  "start_utc": "2026-12-10T22:04:11Z",
+  "start_et": "2026-12-10 17:04:11",
+  "hour_et": "2026-12-10 17:00",
+  "spots": 3,
   "total_seconds": null,
-  "spot_seconds": "71 70 ?",
+  "spot_seconds": "71 60 ?",
   "block_names": "Weather Schedule Sponsors",
   "items": "Weather Schedule Sponsors | Weather Schedule Sponsors | Weather Schedule Sponsors",
   "next_item": ""
