@@ -13792,5 +13792,60 @@
   "block_names": "Weather Schedule Sponsors",
   "items": "Weather Schedule Sponsors | Weather Schedule Sponsors | Weather Schedule Sponsors | Weather Schedule Sponsors",
   "next_item": "12:04\tPliskin R. Zeleg\t02 - Dousing the Fire"
+ },
+ {
+  "start_utc": "2026-12-10T17:08:50Z",
+  "start_et": "2026-12-10 12:08:50",
+  "hour_et": "2026-12-10 12:00",
+  "spots": 1,
+  "total_seconds": 4,
+  "spot_seconds": "4",
+  "block_names": "Weather Schedule Sponsors",
+  "items": "Weather Schedule Sponsors",
+  "next_item": "Glatstein R. Daniel - CHANUKAH  HIP"
+ },
+ {
+  "start_utc": "2026-12-10T17:13:31Z",
+  "start_et": "2026-12-10 12:13:31",
+  "hour_et": "2026-12-10 12:00",
+  "spots": 2,
+  "total_seconds": 84,
+  "spot_seconds": "29 55",
+  "block_names": "Weather Schedule Sponsors",
+  "items": "Weather Schedule Sponsors | Weather Schedule Sponsors",
+  "next_item": "YBC Chanukah - Al Hanisim"
+ },
+ {
+  "start_utc": "2026-12-10T17:34:09Z",
+  "start_et": "2026-12-10 12:34:09",
+  "hour_et": "2026-12-10 12:00",
+  "spots": 2,
+  "total_seconds": 124,
+  "spot_seconds": "61 63",
+  "block_names": "Kol B'Ramah Sponsors",
+  "items": "Kol B'Ramah Sponsors | Kol B'Ramah Sponsors",
+  "next_item": "A Maccabeats Hanukkah - Maoz Tzur"
+ },
+ {
+  "start_utc": "2026-12-10T17:59:57Z",
+  "start_et": "2026-12-10 12:59:57",
+  "hour_et": "2026-12-10 12:00",
+  "spots": 3,
+  "total_seconds": 152,
+  "spot_seconds": "64 62 26",
+  "block_names": "Weather Schedule Sponsors",
+  "items": "Weather Schedule Sponsors | Weather Schedule Sponsors | Weather Schedule Sponsors",
+  "next_item": "Rabbi Leff Fund - 518 323 0376    ID 64848"
+ },
+ {
+  "start_utc": "2026-12-10T18:04:09Z",
+  "start_et": "2026-12-10 13:04:09",
+  "hour_et": "2026-12-10 13:00",
+  "spots": 1,
+  "total_seconds": 30,
+  "spot_seconds": "30",
+  "block_names": "Weather Schedule Sponsors",
+  "items": "Weather Schedule Sponsors",
+  "next_item": "GLATSTEIN R, DANIEL - MIKETZ  YOSEF REMAINS YOSEF"
  }
 ]
