@@ -13616,5 +13616,38 @@
   "block_names": "Weather Sponsors",
   "items": "Weather Sponsors | Weather Sponsors",
   "next_item": "Kosman R. Mishna - Eruvin 8a"
+ },
+ {
+  "start_utc": "2026-12-10T12:10:13Z",
+  "start_et": "2026-12-10 07:10:13",
+  "hour_et": "2026-12-10 07:00",
+  "spots": 1,
+  "total_seconds": 42,
+  "spot_seconds": "42",
+  "block_names": "Weather Sponsors",
+  "items": "Weather Sponsors",
+  "next_item": "Sandy Shmuely - Adon Olam"
+ },
+ {
+  "start_utc": "2026-12-10T12:59:57Z",
+  "start_et": "2026-12-10 07:59:57",
+  "hour_et": "2026-12-10 07:00",
+  "spots": 2,
+  "total_seconds": 149,
+  "spot_seconds": "69 80",
+  "block_names": "Weather Sponsors",
+  "items": "Weather Sponsors | Weather Sponsors",
+  "next_item": "Glatstein R. Daniel - VAYEISHEV   YAAKOV WANTED TRANQUILITY"
+ },
+ {
+  "start_utc": "2026-12-10T13:04:28Z",
+  "start_et": "2026-12-10 08:04:28",
+  "hour_et": "2026-12-10 08:00",
+  "spots": 2,
+  "total_seconds": 85,
+  "spot_seconds": "55 30",
+  "block_names": "Weather Sponsors",
+  "items": "Weather Sponsors | Weather Sponsors",
+  "next_item": "Eli Marcus  Yogati - Chelek Sheli"
  }
 ]
