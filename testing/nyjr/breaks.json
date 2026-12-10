@@ -13891,5 +13891,49 @@
   "block_names": "Weather Schedule Sponsors",
   "items": "Weather Schedule Sponsors",
   "next_item": "Baruch Levine   Kumzitz - Shema Koleinu."
+ },
+ {
+  "start_utc": "2026-12-10T19:19:56Z",
+  "start_et": "2026-12-10 14:19:56",
+  "hour_et": "2026-12-10 14:00",
+  "spots": 1,
+  "total_seconds": 54,
+  "spot_seconds": "54",
+  "block_names": "Kol B'Ramah Sponsors",
+  "items": "Kol B'Ramah Sponsors",
+  "next_item": "14:20\tShwekey - Birshus"
+ },
+ {
+  "start_utc": "2026-12-10T19:29:56Z",
+  "start_et": "2026-12-10 14:29:56",
+  "hour_et": "2026-12-10 14:00",
+  "spots": 1,
+  "total_seconds": 67,
+  "spot_seconds": "67",
+  "block_names": "Kol B'Ramah Sponsors",
+  "items": "Kol B'Ramah Sponsors",
+  "next_item": "Ophie Nat - Ki Mitzion"
+ },
+ {
+  "start_utc": "2026-12-10T19:38:56Z",
+  "start_et": "2026-12-10 14:38:56",
+  "hour_et": "2026-12-10 14:00",
+  "spots": 1,
+  "total_seconds": 59,
+  "spot_seconds": "59",
+  "block_names": "Kol B'Ramah Sponsors",
+  "items": "Kol B'Ramah Sponsors",
+  "next_item": "Shlomo Simcha Ani Kan - Bnei Aliyah"
+ },
+ {
+  "start_utc": "2026-12-10T20:04:35Z",
+  "start_et": "2026-12-10 15:04:35",
+  "hour_et": "2026-12-10 15:00",
+  "spots": 3,
+  "total_seconds": null,
+  "spot_seconds": "64 33 ?",
+  "block_names": "Weather Schedule Sponsors",
+  "items": "Weather Schedule Sponsors | Weather Schedule Sponsors | Weather Schedule Sponsors",
+  "next_item": ""
  }
 ]
