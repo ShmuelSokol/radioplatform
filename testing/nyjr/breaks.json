@@ -13847,5 +13847,49 @@
   "block_names": "Weather Schedule Sponsors",
   "items": "Weather Schedule Sponsors",
   "next_item": "GLATSTEIN R, DANIEL - MIKETZ  YOSEF REMAINS YOSEF"
+ },
+ {
+  "start_utc": "2026-12-10T18:07:08Z",
+  "start_et": "2026-12-10 13:07:08",
+  "hour_et": "2026-12-10 13:00",
+  "spots": 1,
+  "total_seconds": 55,
+  "spot_seconds": "55",
+  "block_names": "Weather Schedule Sponsors",
+  "items": "Weather Schedule Sponsors",
+  "next_item": "Yehuda!   Rak Likayeim Mitzvos - Veha'arev"
+ },
+ {
+  "start_utc": "2026-12-10T18:31:52Z",
+  "start_et": "2026-12-10 13:31:52",
+  "hour_et": "2026-12-10 13:00",
+  "spots": 3,
+  "total_seconds": 139,
+  "spot_seconds": "35 30 74",
+  "block_names": "Kol B'Ramah Sponsors",
+  "items": "Kol B'Ramah Sponsors | Kol B'Ramah Sponsors | Kol B'Ramah Sponsors",
+  "next_item": "Hooked on Chanukah - Hooked on Chanukah"
+ },
+ {
+  "start_utc": "2026-12-10T19:00:24Z",
+  "start_et": "2026-12-10 14:00:24",
+  "hour_et": "2026-12-10 14:00",
+  "spots": 3,
+  "total_seconds": 171,
+  "spot_seconds": "64 51 56",
+  "block_names": "Weather Schedule Sponsors",
+  "items": "Weather Schedule Sponsors | Weather Schedule Sponsors | Weather Schedule Sponsors",
+  "next_item": "Glatstein R. Daniel - CHANUKAH  Great Name in the World"
+ },
+ {
+  "start_utc": "2026-12-10T19:05:15Z",
+  "start_et": "2026-12-10 14:05:15",
+  "hour_et": "2026-12-10 14:00",
+  "spots": 1,
+  "total_seconds": 85,
+  "spot_seconds": "85",
+  "block_names": "Weather Schedule Sponsors",
+  "items": "Weather Schedule Sponsors",
+  "next_item": "Baruch Levine   Kumzitz - Shema Koleinu."
  }
 ]
