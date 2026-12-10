@@ -7209,3 +7209,6 @@
 {"start_utc": "2026-12-10T10:59:58Z", "start_epoch": 1796900398, "playlist_time": "6:00", "artist": "", "title": "Weather Sponsors", "raw": "6:00\tWeather Sponsors", "logged_utc": "2026-12-10T11:00:03Z"}
 {"start_utc": "2026-12-10T11:01:10Z", "start_epoch": 1796900470, "playlist_time": "6:01", "artist": "", "title": "Weather Sponsors", "raw": "6:01\tWeather Sponsors", "logged_utc": "2026-12-10T11:02:03Z"}
 {"start_utc": "2026-12-10T11:01:16Z", "start_epoch": 1796900476, "playlist_time": "6:01", "artist": "Sruly Bornstein", "title": "Arachin 23", "raw": "6:01\tSruly Bornstein\tArachin 23", "logged_utc": "2026-12-10T11:02:03Z"}
+{"start_utc": "2026-12-10T12:01:02Z", "start_epoch": 1796904062, "playlist_time": "7:01", "artist": "", "title": "Weather Sponsors", "raw": "7:01\tWeather Sponsors", "logged_utc": "2026-12-10T12:01:02Z"}
+{"start_utc": "2026-12-10T12:02:11Z", "start_epoch": 1796904131, "playlist_time": "7:02", "artist": "", "title": "Weather Sponsors", "raw": "7:02\tWeather Sponsors", "logged_utc": "2026-12-10T12:03:02Z"}
+{"start_utc": "2026-12-10T12:02:19Z", "start_epoch": 1796904139, "playlist_time": "7:02", "artist": "Kosman R. Mishna", "title": "Eruvin 8a", "raw": "7:02\tKosman R. Mishna\tEruvin 8a", "logged_utc": "2026-12-10T12:03:02Z"}
