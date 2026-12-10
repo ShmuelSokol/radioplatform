@@ -13506,5 +13506,27 @@
   "block_names": "Highest Frequncy",
   "items": "Highest Frequncy",
   "next_item": "2:06\tMP - Al Shlosha"
+ },
+ {
+  "start_utc": "2026-12-10T07:30:27Z",
+  "start_et": "2026-12-10 02:30:27",
+  "hour_et": "2026-12-10 02:00",
+  "spots": 1,
+  "total_seconds": 14,
+  "spot_seconds": "14",
+  "block_names": "Night Mix ID",
+  "items": "Night Mix ID",
+  "next_item": "Shades of Green - Salsa"
+ },
+ {
+  "start_utc": "2026-12-10T08:03:16Z",
+  "start_et": "2026-12-10 03:03:16",
+  "hour_et": "2026-12-10 03:00",
+  "spots": 1,
+  "total_seconds": 14,
+  "spot_seconds": "14",
+  "block_names": "Highest Frequncy",
+  "items": "Highest Frequncy",
+  "next_item": "Aslan Rav - Segulah   Hafkeid Alav"
  }
 ]
