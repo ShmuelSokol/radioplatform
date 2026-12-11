@@ -14144,5 +14144,16 @@
   "block_names": "Mesivta D'Rakia",
   "items": "Mesivta D'Rakia",
   "next_item": "Glatstein, R. Daniel - CHANUKAH  SHABBOS"
+ },
+ {
+  "start_utc": "2026-12-11T06:02:52Z",
+  "start_et": "2026-12-11 01:02:52",
+  "hour_et": "2026-12-11 01:00",
+  "spots": 5,
+  "total_seconds": 164,
+  "spot_seconds": "9 30 33 62 30",
+  "block_names": "Mesivta D'Rakia | Kol B'Ramah Sponsors | 107.9  Kol  B'Ramah  Lakewood",
+  "items": "Mesivta D'Rakia | Mesivta D'Rakia | Kol B'Ramah Sponsors | Kol B'Ramah Sponsors | 107.9  Kol  B'Ramah  Lakewood",
+  "next_item": "Shlomo at Dr Ritchies - 8 nigun"
  }
 ]
