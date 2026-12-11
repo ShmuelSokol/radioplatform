@@ -14683,5 +14683,16 @@
   "block_names": "Weather Schedule Sponsors",
   "items": "Weather Schedule Sponsors",
   "next_item": "Glantz Yehuda - Aniim Zemirot"
+ },
+ {
+  "start_utc": "2026-12-11T21:07:57Z",
+  "start_et": "2026-12-11 16:07:57",
+  "hour_et": "2026-12-11 16:00",
+  "spots": 3,
+  "total_seconds": null,
+  "spot_seconds": "301 370 ?",
+  "block_names": "CANDLES AT 4:13",
+  "items": "CANDLES AT 4:13 | CANDLES AT 4:13 | CANDLES AT 4:13",
+  "next_item": ""
  }
 ]
