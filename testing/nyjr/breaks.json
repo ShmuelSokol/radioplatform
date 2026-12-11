@@ -14116,11 +14116,11 @@
   "start_utc": "2026-12-11T03:05:45Z",
   "start_et": "2026-12-10 22:05:45",
   "hour_et": "2026-12-10 22:00",
-  "spots": 2,
-  "total_seconds": null,
-  "spot_seconds": "35 ?",
+  "spots": 7,
+  "total_seconds": 271,
+  "spot_seconds": "35 59 33 17 53 70 4",
   "block_names": "Mesivta D'Rakia | Kol B'Ramah Sponsors",
-  "items": "Mesivta D'Rakia | Kol B'Ramah Sponsors",
-  "next_item": ""
+  "items": "Mesivta D'Rakia | Kol B'Ramah Sponsors | Kol B'Ramah Sponsors | Mesivta D'Rakia | Mesivta D'Rakia | Mesivta D'Rakia | Mesivta D'Rakia",
+  "next_item": "Frand R. Yissocher - Vayeishev  Chanukah   Full Bechira or not  2010"
  }
 ]
