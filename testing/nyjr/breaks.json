@@ -14155,5 +14155,27 @@
   "block_names": "Mesivta D'Rakia | Kol B'Ramah Sponsors | 107.9  Kol  B'Ramah  Lakewood",
   "items": "Mesivta D'Rakia | Mesivta D'Rakia | Kol B'Ramah Sponsors | Kol B'Ramah Sponsors | 107.9  Kol  B'Ramah  Lakewood",
   "next_item": "Shlomo at Dr Ritchies - 8 nigun"
+ },
+ {
+  "start_utc": "2026-12-11T06:47:42Z",
+  "start_et": "2026-12-11 01:47:42",
+  "hour_et": "2026-12-11 01:00",
+  "spots": 2,
+  "total_seconds": 58,
+  "spot_seconds": "30 28",
+  "block_names": "107.9  Kol  B'Ramah  Lakewood | Tikun Chatzos",
+  "items": "107.9  Kol  B'Ramah  Lakewood | Tikun Chatzos",
+  "next_item": "1:48\tShwekey - Im Eshcochaich"
+ },
+ {
+  "start_utc": "2026-12-11T07:00:59Z",
+  "start_et": "2026-12-11 02:00:59",
+  "hour_et": "2026-12-11 02:00",
+  "spots": 1,
+  "total_seconds": 15,
+  "spot_seconds": "15",
+  "block_names": "Highest Frequncy",
+  "items": "Highest Frequncy",
+  "next_item": "Mendy Wax - l'cha dodi"
  }
 ]
