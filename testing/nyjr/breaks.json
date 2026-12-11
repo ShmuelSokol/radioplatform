@@ -14105,11 +14105,22 @@
   "start_utc": "2026-12-11T02:03:40Z",
   "start_et": "2026-12-10 21:03:40",
   "hour_et": "2026-12-10 21:00",
-  "spots": 5,
-  "total_seconds": null,
-  "spot_seconds": "40 64 30 17 ?",
+  "spots": 7,
+  "total_seconds": 287,
+  "spot_seconds": "40 64 30 17 53 75 8",
   "block_names": "Kol B'Ramah Sponsors | Mesivta D'Rakia",
-  "items": "Kol B'Ramah Sponsors | Kol B'Ramah Sponsors | Kol B'Ramah Sponsors | Mesivta D'Rakia | Mesivta D'Rakia",
+  "items": "Kol B'Ramah Sponsors | Kol B'Ramah Sponsors | Kol B'Ramah Sponsors | Mesivta D'Rakia | Mesivta D'Rakia | Mesivta D'Rakia | Mesivta D'Rakia",
+  "next_item": "Wagensberg Rabbi Abba - CHANUKAH   MIKETZ 2"
+ },
+ {
+  "start_utc": "2026-12-11T03:05:45Z",
+  "start_et": "2026-12-10 22:05:45",
+  "hour_et": "2026-12-10 22:00",
+  "spots": 2,
+  "total_seconds": null,
+  "spot_seconds": "35 ?",
+  "block_names": "Mesivta D'Rakia | Kol B'Ramah Sponsors",
+  "items": "Mesivta D'Rakia | Kol B'Ramah Sponsors",
   "next_item": ""
  }
 ]
