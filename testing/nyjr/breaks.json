@@ -14408,5 +14408,49 @@
   "block_names": "Weather Sponsors",
   "items": "Weather Sponsors | Weather Sponsors | Weather Sponsors",
   "next_item": "DR DAVE INTRO - HOW BITACHON WORKS"
+ },
+ {
+  "start_utc": "2026-12-11T15:09:09Z",
+  "start_et": "2026-12-11 10:09:09",
+  "hour_et": "2026-12-11 10:00",
+  "spots": 1,
+  "total_seconds": 19,
+  "spot_seconds": "19",
+  "block_names": "Weather Sponsors",
+  "items": "Weather Sponsors",
+  "next_item": "Glatstein R. Daniel - CHANUKAH  Thanksgiving"
+ },
+ {
+  "start_utc": "2026-12-11T15:13:32Z",
+  "start_et": "2026-12-11 10:13:32",
+  "hour_et": "2026-12-11 10:00",
+  "spots": 1,
+  "total_seconds": 55,
+  "spot_seconds": "55",
+  "block_names": "Weather Sponsors",
+  "items": "Weather Sponsors",
+  "next_item": "Simply Tsfat  Fresh Air - L'cha Dodi"
+ },
+ {
+  "start_utc": "2026-12-11T15:30:55Z",
+  "start_et": "2026-12-11 10:30:55",
+  "hour_et": "2026-12-11 10:00",
+  "spots": 6,
+  "total_seconds": 366,
+  "spot_seconds": "53 31 127 39 53 63",
+  "block_names": "Kol B'Ramah Sponsors",
+  "items": "Kol B'Ramah Sponsors | Kol B'Ramah Sponsors | Kol B'Ramah Sponsors | Kol B'Ramah Sponsors | Kol B'Ramah Sponsors | Kol B'Ramah Sponsors",
+  "next_item": "Tischler Moshe - Hayom"
+ },
+ {
+  "start_utc": "2026-12-11T15:59:57Z",
+  "start_et": "2026-12-11 10:59:57",
+  "hour_et": "2026-12-11 10:00",
+  "spots": 3,
+  "total_seconds": 229,
+  "spot_seconds": "138 50 41",
+  "block_names": "Weather Sponsors",
+  "items": "Weather Sponsors | Weather Sponsors | Weather Sponsors",
+  "next_item": "Ask Rabbi Leff  Kosher - Starbucks"
  }
 ]
