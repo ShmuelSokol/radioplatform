@@ -14309,5 +14309,38 @@
   "block_names": "Weather Sponsors",
   "items": "Weather Sponsors | Weather Sponsors",
   "next_item": "Kosman R. Mishna - Eruvin 8b"
+ },
+ {
+  "start_utc": "2026-12-11T12:11:10Z",
+  "start_et": "2026-12-11 07:11:10",
+  "hour_et": "2026-12-11 07:00",
+  "spots": 1,
+  "total_seconds": 42,
+  "spot_seconds": "42",
+  "block_names": "Weather Sponsors",
+  "items": "Weather Sponsors",
+  "next_item": "Sfardi - Lcha Dodi"
+ },
+ {
+  "start_utc": "2026-12-11T12:59:58Z",
+  "start_et": "2026-12-11 07:59:58",
+  "hour_et": "2026-12-11 07:00",
+  "spots": 3,
+  "total_seconds": 218,
+  "spot_seconds": "138 49 31",
+  "block_names": "Weather Sponsors",
+  "items": "Weather Sponsors | Weather Sponsors | Weather Sponsors",
+  "next_item": "Glatstein R. Daniel - CHANUKAH  Shabbos before R  Y Engel"
+ },
+ {
+  "start_utc": "2026-12-11T13:04:36Z",
+  "start_et": "2026-12-11 08:04:36",
+  "hour_et": "2026-12-11 08:00",
+  "spots": 2,
+  "total_seconds": 85,
+  "spot_seconds": "55 30",
+  "block_names": "Weather Sponsors",
+  "items": "Weather Sponsors | Weather Sponsors",
+  "next_item": "Miami Boys Choir  Yershalayim - Shabbas"
  }
 ]
