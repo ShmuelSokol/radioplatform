@@ -14298,5 +14298,16 @@
   "block_names": "Weather Sponsors",
   "items": "Weather Sponsors | Weather Sponsors",
   "next_item": "Sruly Bornstein - Arachin 24"
+ },
+ {
+  "start_utc": "2026-12-11T12:00:08Z",
+  "start_et": "2026-12-11 07:00:08",
+  "hour_et": "2026-12-11 07:00",
+  "spots": 2,
+  "total_seconds": 151,
+  "spot_seconds": "143 8",
+  "block_names": "Weather Sponsors",
+  "items": "Weather Sponsors | Weather Sponsors",
+  "next_item": "Kosman R. Mishna - Eruvin 8b"
  }
 ]
