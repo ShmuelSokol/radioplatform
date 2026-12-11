@@ -14628,5 +14628,60 @@
   "block_names": "Weather Schedule Sponsors",
   "items": "Weather Schedule Sponsors | Weather Schedule Sponsors",
   "next_item": "DR DAVE INTRO - HOW BITACHON WORKS"
+ },
+ {
+  "start_utc": "2026-12-11T20:08:03Z",
+  "start_et": "2026-12-11 15:08:03",
+  "hour_et": "2026-12-11 15:00",
+  "spots": 1,
+  "total_seconds": 19,
+  "spot_seconds": "19",
+  "block_names": "Weather Schedule Sponsors",
+  "items": "Weather Schedule Sponsors",
+  "next_item": "Glatstein R. Daniel - CHANUKAH  Mincha before Candles"
+ },
+ {
+  "start_utc": "2026-12-11T20:11:06Z",
+  "start_et": "2026-12-11 15:11:06",
+  "hour_et": "2026-12-11 15:00",
+  "spots": 1,
+  "total_seconds": 55,
+  "spot_seconds": "55",
+  "block_names": "Weather Schedule Sponsors",
+  "items": "Weather Schedule Sponsors",
+  "next_item": "15:12\tLev Tahor - Gut Shabbas"
+ },
+ {
+  "start_utc": "2026-12-11T20:41:31Z",
+  "start_et": "2026-12-11 15:41:31",
+  "hour_et": "2026-12-11 15:00",
+  "spots": 1,
+  "total_seconds": 32,
+  "spot_seconds": "32",
+  "block_names": "Kol B'Ramah Sponsors",
+  "items": "Kol B'Ramah Sponsors",
+  "next_item": "Oneg - Yedid Nefesh"
+ },
+ {
+  "start_utc": "2026-12-11T21:00:57Z",
+  "start_et": "2026-12-11 16:00:57",
+  "hour_et": "2026-12-11 16:00",
+  "spots": 1,
+  "total_seconds": 144,
+  "spot_seconds": "144",
+  "block_names": "Weather Schedule Sponsors",
+  "items": "Weather Schedule Sponsors",
+  "next_item": "GLATSTEIN R, DANIEL - MIKETZ  SOURCES"
+ },
+ {
+  "start_utc": "2026-12-11T21:04:57Z",
+  "start_et": "2026-12-11 16:04:57",
+  "hour_et": "2026-12-11 16:00",
+  "spots": 1,
+  "total_seconds": 54,
+  "spot_seconds": "54",
+  "block_names": "Weather Schedule Sponsors",
+  "items": "Weather Schedule Sponsors",
+  "next_item": "Glantz Yehuda - Aniim Zemirot"
  }
 ]
