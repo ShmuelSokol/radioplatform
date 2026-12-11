@@ -14364,5 +14364,49 @@
   "block_names": "Weather Sponsors",
   "items": "Weather Sponsors | Weather Sponsors | Weather Sponsors",
   "next_item": "9:03\tPliskin R. Zeleg\t50 - Focus Exersize the Great Four"
+ },
+ {
+  "start_utc": "2026-12-11T14:07:23Z",
+  "start_et": "2026-12-11 09:07:23",
+  "hour_et": "2026-12-11 09:00",
+  "spots": 1,
+  "total_seconds": 5,
+  "spot_seconds": "5",
+  "block_names": "Weather Sponsors",
+  "items": "Weather Sponsors",
+  "next_item": "Glatstein R. Daniel - CHANUKAH  KI TAVO RH"
+ },
+ {
+  "start_utc": "2026-12-11T14:10:50Z",
+  "start_et": "2026-12-11 09:10:50",
+  "hour_et": "2026-12-11 09:00",
+  "spots": 2,
+  "total_seconds": 84,
+  "spot_seconds": "54 30",
+  "block_names": "Weather Sponsors",
+  "items": "Weather Sponsors | Weather Sponsors",
+  "next_item": "9:12\tEli Chait - Yismichu."
+ },
+ {
+  "start_utc": "2026-12-11T14:33:08Z",
+  "start_et": "2026-12-11 09:33:08",
+  "hour_et": "2026-12-11 09:00",
+  "spots": 5,
+  "total_seconds": 334,
+  "spot_seconds": "127 63 65 56 23",
+  "block_names": "Kol B'Ramah Sponsors",
+  "items": "Kol B'Ramah Sponsors | Kol B'Ramah Sponsors | Kol B'Ramah Sponsors | Kol B'Ramah Sponsors | Kol B'Ramah Sponsors",
+  "next_item": "Ariel Tzur - Yeshuat Hashem"
+ },
+ {
+  "start_utc": "2026-12-11T15:03:07Z",
+  "start_et": "2026-12-11 10:03:07",
+  "hour_et": "2026-12-11 10:00",
+  "spots": 3,
+  "total_seconds": 220,
+  "spot_seconds": "138 50 32",
+  "block_names": "Weather Sponsors",
+  "items": "Weather Sponsors | Weather Sponsors | Weather Sponsors",
+  "next_item": "DR DAVE INTRO - HOW BITACHON WORKS"
  }
 ]
