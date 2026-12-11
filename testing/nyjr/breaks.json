@@ -14342,5 +14342,27 @@
   "block_names": "Weather Sponsors",
   "items": "Weather Sponsors | Weather Sponsors",
   "next_item": "Miami Boys Choir  Yershalayim - Shabbas"
+ },
+ {
+  "start_utc": "2026-12-11T13:34:02Z",
+  "start_et": "2026-12-11 08:34:02",
+  "hour_et": "2026-12-11 08:00",
+  "spots": 5,
+  "total_seconds": 366,
+  "spot_seconds": "127 61 77 35 66",
+  "block_names": "Sponsors",
+  "items": "Sponsors | Sponsors | Sponsors | Sponsors | Sponsors",
+  "next_item": "Eitan Katz  Unplugged 3 - Vesim Chelkeinu"
+ },
+ {
+  "start_utc": "2026-12-11T13:59:58Z",
+  "start_et": "2026-12-11 08:59:58",
+  "hour_et": "2026-12-11 08:00",
+  "spots": 3,
+  "total_seconds": 222,
+  "spot_seconds": "138 48 36",
+  "block_names": "Weather Sponsors",
+  "items": "Weather Sponsors | Weather Sponsors | Weather Sponsors",
+  "next_item": "9:03\tPliskin R. Zeleg\t50 - Focus Exersize the Great Four"
  }
 ]
