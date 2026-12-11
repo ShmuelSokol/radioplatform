@@ -14540,5 +14540,38 @@
   "block_names": "Weather Schedule Sponsors",
   "items": "Weather Schedule Sponsors",
   "next_item": "Glatstein R. Daniel - CHANUKAH  HIP"
+ },
+ {
+  "start_utc": "2026-12-11T18:10:36Z",
+  "start_et": "2026-12-11 13:10:36",
+  "hour_et": "2026-12-11 13:00",
+  "spots": 1,
+  "total_seconds": 55,
+  "spot_seconds": "55",
+  "block_names": "Weather Schedule Sponsors",
+  "items": "Weather Schedule Sponsors",
+  "next_item": "Weber Berry - Shabbas"
+ },
+ {
+  "start_utc": "2026-12-11T18:31:41Z",
+  "start_et": "2026-12-11 13:31:41",
+  "hour_et": "2026-12-11 13:00",
+  "spots": 4,
+  "total_seconds": 215,
+  "spot_seconds": "32 65 65 53",
+  "block_names": "Kol B'Ramah Sponsors",
+  "items": "Kol B'Ramah Sponsors | Kol B'Ramah Sponsors | Kol B'Ramah Sponsors | Kol B'Ramah Sponsors",
+  "next_item": "Ari Samet & Anciil - Parenches"
+ },
+ {
+  "start_utc": "2026-12-11T19:02:17Z",
+  "start_et": "2026-12-11 14:02:17",
+  "hour_et": "2026-12-11 14:00",
+  "spots": 3,
+  "total_seconds": null,
+  "spot_seconds": "88 133 ?",
+  "block_names": "Weather Schedule Sponsors",
+  "items": "Weather Schedule Sponsors | Weather Schedule Sponsors | Weather Schedule Sponsors",
+  "next_item": ""
  }
 ]
