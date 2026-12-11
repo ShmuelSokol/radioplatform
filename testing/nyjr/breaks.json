@@ -14452,5 +14452,38 @@
   "block_names": "Weather Sponsors",
   "items": "Weather Sponsors | Weather Sponsors | Weather Sponsors",
   "next_item": "Ask Rabbi Leff  Kosher - Starbucks"
+ },
+ {
+  "start_utc": "2026-12-11T16:08:01Z",
+  "start_et": "2026-12-11 11:08:01",
+  "hour_et": "2026-12-11 11:00",
+  "spots": 1,
+  "total_seconds": 74,
+  "spot_seconds": "74",
+  "block_names": "Weather Sponsors",
+  "items": "Weather Sponsors",
+  "next_item": "Kumzing 2  All Star - Shalom Aleichem"
+ },
+ {
+  "start_utc": "2026-12-11T16:30:18Z",
+  "start_et": "2026-12-11 11:30:18",
+  "hour_et": "2026-12-11 11:00",
+  "spots": 4,
+  "total_seconds": 224,
+  "spot_seconds": "74 32 61 57",
+  "block_names": "Kol B'Ramah Sponsors",
+  "items": "Kol B'Ramah Sponsors | Kol B'Ramah Sponsors | Kol B'Ramah Sponsors | Kol B'Ramah Sponsors",
+  "next_item": "Dovid Gabay  Eretz Yisroel - Veyizku."
+ },
+ {
+  "start_utc": "2026-12-11T17:03:46Z",
+  "start_et": "2026-12-11 12:03:46",
+  "hour_et": "2026-12-11 12:00",
+  "spots": 3,
+  "total_seconds": null,
+  "spot_seconds": "12 138 ?",
+  "block_names": "Weather Schedule Sponsors",
+  "items": "Weather Schedule Sponsors | Weather Schedule Sponsors | Weather Schedule Sponsors",
+  "next_item": ""
  }
 ]
