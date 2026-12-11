@@ -14567,11 +14567,66 @@
   "start_utc": "2026-12-11T19:02:17Z",
   "start_et": "2026-12-11 14:02:17",
   "hour_et": "2026-12-11 14:00",
-  "spots": 3,
-  "total_seconds": null,
-  "spot_seconds": "88 133 ?",
+  "spots": 4,
+  "total_seconds": 325,
+  "spot_seconds": "88 133 74 30",
   "block_names": "Weather Schedule Sponsors",
-  "items": "Weather Schedule Sponsors | Weather Schedule Sponsors | Weather Schedule Sponsors",
-  "next_item": ""
+  "items": "Weather Schedule Sponsors | Weather Schedule Sponsors | Weather Schedule Sponsors | Weather Schedule Sponsors",
+  "next_item": "Glatstein R. Daniel - CHANUKAH  R Gamliel Rabinowitz"
+ },
+ {
+  "start_utc": "2026-12-11T19:11:24Z",
+  "start_et": "2026-12-11 14:11:24",
+  "hour_et": "2026-12-11 14:00",
+  "spots": 1,
+  "total_seconds": 84,
+  "spot_seconds": "84",
+  "block_names": "Weather Schedule Sponsors",
+  "items": "Weather Schedule Sponsors",
+  "next_item": "Naftoli Kempeh - Shalom Aleichem"
+ },
+ {
+  "start_utc": "2026-12-11T19:19:57Z",
+  "start_et": "2026-12-11 14:19:57",
+  "hour_et": "2026-12-11 14:00",
+  "spots": 1,
+  "total_seconds": 70,
+  "spot_seconds": "70",
+  "block_names": "Kol B'Ramah Sponsors",
+  "items": "Kol B'Ramah Sponsors",
+  "next_item": "Shabbas in Viznitz - Yismachu B'malchuscha"
+ },
+ {
+  "start_utc": "2026-12-11T19:29:57Z",
+  "start_et": "2026-12-11 14:29:57",
+  "hour_et": "2026-12-11 14:00",
+  "spots": 1,
+  "total_seconds": 71,
+  "spot_seconds": "71",
+  "block_names": "Kol B'Ramah Sponsors",
+  "items": "Kol B'Ramah Sponsors",
+  "next_item": "Regesh - Mizmorshir"
+ },
+ {
+  "start_utc": "2026-12-11T19:38:57Z",
+  "start_et": "2026-12-11 14:38:57",
+  "hour_et": "2026-12-11 14:00",
+  "spots": 1,
+  "total_seconds": 63,
+  "spot_seconds": "63",
+  "block_names": "Kol B'Ramah Sponsors",
+  "items": "Kol B'Ramah Sponsors",
+  "next_item": "Motty Steinmetz - Ki Simachtani"
+ },
+ {
+  "start_utc": "2026-12-11T20:01:37Z",
+  "start_et": "2026-12-11 15:01:37",
+  "hour_et": "2026-12-11 15:00",
+  "spots": 2,
+  "total_seconds": 222,
+  "spot_seconds": "95 127",
+  "block_names": "Weather Schedule Sponsors",
+  "items": "Weather Schedule Sponsors | Weather Schedule Sponsors",
+  "next_item": "DR DAVE INTRO - HOW BITACHON WORKS"
  }
 ]
