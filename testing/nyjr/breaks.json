@@ -14067,5 +14067,49 @@
   "block_names": "Krias Shema Al HaMitah | More Stories for Kids",
   "items": "Krias Shema Al HaMitah | Krias Shema Al HaMitah | More Stories for Kids | More Stories for Kids",
   "next_item": "Schachter  R. Fischel - Chanukah Story Part 1"
+ },
+ {
+  "start_utc": "2026-12-11T01:12:06Z",
+  "start_et": "2026-12-10 20:12:06",
+  "hour_et": "2026-12-10 20:00",
+  "spots": 1,
+  "total_seconds": 50,
+  "spot_seconds": "50",
+  "block_names": "More Stories for Kids",
+  "items": "More Stories for Kids",
+  "next_item": "Kosman R. Mishna - Eruvin 5b"
+ },
+ {
+  "start_utc": "2026-12-11T01:20:03Z",
+  "start_et": "2026-12-10 20:20:03",
+  "hour_et": "2026-12-10 20:00",
+  "spots": 5,
+  "total_seconds": 258,
+  "spot_seconds": "12 54 63 70 59",
+  "block_names": "More Stories for Kids | Kol B'Ramah Sponsors | Weather Schedule Sponsors",
+  "items": "More Stories for Kids | Kol B'Ramah Sponsors | Kol B'Ramah Sponsors | Weather Schedule Sponsors | Weather Schedule Sponsors",
+  "next_item": "Glatstein R. Daniel - CHANUKAH  24 25 R Y Emden"
+ },
+ {
+  "start_utc": "2026-12-11T01:29:06Z",
+  "start_et": "2026-12-10 20:29:06",
+  "hour_et": "2026-12-10 20:00",
+  "spots": 4,
+  "total_seconds": 142,
+  "spot_seconds": "50 29 54 9",
+  "block_names": "Weather Schedule Sponsors | Kol B'Ramah Sponsors",
+  "items": "Weather Schedule Sponsors | Kol B'Ramah Sponsors | Kol B'Ramah Sponsors | Kol B'Ramah Sponsors",
+  "next_item": "Wagensberg Rabbi Abba - CHANUKAH   MIKETZ 1"
+ },
+ {
+  "start_utc": "2026-12-11T02:03:40Z",
+  "start_et": "2026-12-10 21:03:40",
+  "hour_et": "2026-12-10 21:00",
+  "spots": 5,
+  "total_seconds": null,
+  "spot_seconds": "40 64 30 17 ?",
+  "block_names": "Kol B'Ramah Sponsors | Mesivta D'Rakia",
+  "items": "Kol B'Ramah Sponsors | Kol B'Ramah Sponsors | Kol B'Ramah Sponsors | Mesivta D'Rakia | Mesivta D'Rakia",
+  "next_item": ""
  }
 ]
