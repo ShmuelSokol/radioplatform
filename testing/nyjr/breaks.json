@@ -14479,11 +14479,66 @@
   "start_utc": "2026-12-11T17:03:46Z",
   "start_et": "2026-12-11 12:03:46",
   "hour_et": "2026-12-11 12:00",
+  "spots": 5,
+  "total_seconds": 260,
+  "spot_seconds": "12 138 61 45 4",
+  "block_names": "Weather Schedule Sponsors",
+  "items": "Weather Schedule Sponsors | Weather Schedule Sponsors | Weather Schedule Sponsors | Weather Schedule Sponsors | Weather Schedule Sponsors",
+  "next_item": "12:08\tUpgrades - 65  Partners in Growth"
+ },
+ {
+  "start_utc": "2026-12-11T17:11:13Z",
+  "start_et": "2026-12-11 12:11:13",
+  "hour_et": "2026-12-11 12:00",
+  "spots": 1,
+  "total_seconds": 4,
+  "spot_seconds": "4",
+  "block_names": "Weather Schedule Sponsors",
+  "items": "Weather Schedule Sponsors",
+  "next_item": "Glatstein R. Daniel - CHANUKAH  Great Name in the World"
+ },
+ {
+  "start_utc": "2026-12-11T17:13:17Z",
+  "start_et": "2026-12-11 12:13:17",
+  "hour_et": "2026-12-11 12:00",
+  "spots": 1,
+  "total_seconds": 85,
+  "spot_seconds": "85",
+  "block_names": "Weather Schedule Sponsors",
+  "items": "Weather Schedule Sponsors",
+  "next_item": "Shabbas in Viznitz - L'cha Dodi"
+ },
+ {
+  "start_utc": "2026-12-11T17:30:43Z",
+  "start_et": "2026-12-11 12:30:43",
+  "hour_et": "2026-12-11 12:00",
+  "spots": 5,
+  "total_seconds": 252,
+  "spot_seconds": "33 88 32 67 32",
+  "block_names": "Kol B'Ramah Sponsors",
+  "items": "Kol B'Ramah Sponsors | Kol B'Ramah Sponsors | Kol B'Ramah Sponsors | Kol B'Ramah Sponsors | Kol B'Ramah Sponsors",
+  "next_item": "Eli Marcus - Shevach"
+ },
+ {
+  "start_utc": "2026-12-11T17:59:57Z",
+  "start_et": "2026-12-11 12:59:57",
+  "hour_et": "2026-12-11 12:00",
   "spots": 3,
-  "total_seconds": null,
-  "spot_seconds": "12 138 ?",
+  "total_seconds": 234,
+  "spot_seconds": "138 42 54",
   "block_names": "Weather Schedule Sponsors",
   "items": "Weather Schedule Sponsors | Weather Schedule Sponsors | Weather Schedule Sponsors",
-  "next_item": ""
+  "next_item": "Rabbi Leff Fund - 518 323 0376    ID 64848"
+ },
+ {
+  "start_utc": "2026-12-11T18:05:30Z",
+  "start_et": "2026-12-11 13:05:30",
+  "hour_et": "2026-12-11 13:00",
+  "spots": 1,
+  "total_seconds": 30,
+  "spot_seconds": "30",
+  "block_names": "Weather Schedule Sponsors",
+  "items": "Weather Schedule Sponsors",
+  "next_item": "Glatstein R. Daniel - CHANUKAH  HIP"
  }
 ]
