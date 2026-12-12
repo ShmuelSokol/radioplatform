@@ -7764,3 +7764,7 @@
 {"start_utc": "2026-12-11T21:07:57Z", "start_epoch": 1797023277, "playlist_time": "16:08", "artist": "", "title": "CANDLES AT 4:13", "raw": "16:08\tCANDLES AT 4:13", "logged_utc": "2026-12-11T21:08:03Z"}
 {"start_utc": "2026-12-11T21:12:58Z", "start_epoch": 1797023578, "playlist_time": "16:13", "artist": "", "title": "CANDLES AT 4:13", "raw": "16:13\tCANDLES AT 4:13", "logged_utc": "2026-12-11T21:13:03Z"}
 {"start_utc": "2026-12-11T21:19:08Z", "start_epoch": 1797023948, "playlist_time": "16:19", "artist": "", "title": "CANDLES AT 4:13", "raw": "16:19\tCANDLES AT 4:13", "logged_utc": "2026-12-11T21:20:03Z"}
+{"start_utc": "2026-12-12T15:52:59Z", "start_epoch": 1797090779, "playlist_time": "0:20", "artist": "", "title": "107.9  Kol  B'Ramah  Lakewood", "raw": "0:20\t107.9  Kol  B'Ramah  Lakewood", "logged_utc": "2026-12-12T15:53:02Z"}
+{"start_utc": "2026-12-12T15:53:34Z", "start_epoch": 1797090814, "playlist_time": "10:53", "artist": "Shades of  Green 2", "title": "Shades of Chant", "raw": "10:53\tShades of  Green 2\tShades of Chant", "logged_utc": "2026-12-12T15:54:02Z"}
+{"start_utc": "2026-12-12T16:00:13Z", "start_epoch": 1797091213, "playlist_time": "11:00", "artist": "Gad Elbaz", "title": "El Adon", "raw": "11:00\tGad Elbaz\tEl Adon", "logged_utc": "2026-12-12T16:01:02Z"}
+{"start_utc": "2026-12-12T16:05:01Z", "start_epoch": 1797091501, "playlist_time": "11:05", "artist": "Yoely Greenfeld", "title": "U'vayoim Simchaschem", "raw": "11:05\tYoely Greenfeld\tU'vayoim Simchaschem", "logged_utc": "2026-12-12T16:05:02Z"}
