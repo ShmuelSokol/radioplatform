@@ -14705,5 +14705,16 @@
   "block_names": "107.9  Kol  B'Ramah  Lakewood",
   "items": "107.9  Kol  B'Ramah  Lakewood",
   "next_item": "Shades of  Green 2 - Shades of Chant"
+ },
+ {
+  "start_utc": "2026-12-12T22:59:56Z",
+  "start_et": "2026-12-12 17:59:56",
+  "hour_et": "2026-12-12 17:00",
+  "spots": 2,
+  "total_seconds": 132,
+  "spot_seconds": "75 57",
+  "block_names": "Childrens Hour",
+  "items": "Childrens Hour | Childrens Hour",
+  "next_item": "Gabbay - Eucalpyptus Wood"
  }
 ]
