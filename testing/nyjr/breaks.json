@@ -14693,6 +14693,17 @@
   "spot_seconds": "301 370 ?",
   "block_names": "CANDLES AT 4:13",
   "items": "CANDLES AT 4:13 | CANDLES AT 4:13 | CANDLES AT 4:13",
-  "next_item": ""
+  "next_item": " - 107.9  Kol  B'Ramah  Lakewood"
+ },
+ {
+  "start_utc": "2026-12-12T15:52:59Z",
+  "start_et": "2026-12-12 10:52:59",
+  "hour_et": "2026-12-12 10:00",
+  "spots": 1,
+  "total_seconds": 35,
+  "spot_seconds": "35",
+  "block_names": "107.9  Kol  B'Ramah  Lakewood",
+  "items": "107.9  Kol  B'Ramah  Lakewood",
+  "next_item": "Shades of  Green 2 - Shades of Chant"
  }
 ]
