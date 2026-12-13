@@ -14947,5 +14947,27 @@
   "block_names": "Highest Frequncy",
   "items": "Highest Frequncy",
   "next_item": "5:00\tNakai - Kamui"
+ },
+ {
+  "start_utc": "2026-12-13T10:33:48Z",
+  "start_et": "2026-12-13 05:33:48",
+  "hour_et": "2026-12-13 05:00",
+  "spots": 2,
+  "total_seconds": 72,
+  "spot_seconds": "14 58",
+  "block_names": "Kol B'Ramah  WMDI  107.9  Lakewood",
+  "items": "Kol B'Ramah  WMDI  107.9  Lakewood | Kol B'Ramah  WMDI  107.9  Lakewood",
+  "next_item": "5:35\tNakai - Night Forest"
+ },
+ {
+  "start_utc": "2026-12-13T10:59:58Z",
+  "start_et": "2026-12-13 05:59:58",
+  "hour_et": "2026-12-13 05:00",
+  "spots": 2,
+  "total_seconds": 83,
+  "spot_seconds": "78 5",
+  "block_names": "Weather Sponsors",
+  "items": "Weather Sponsors | Weather Sponsors",
+  "next_item": "Sruly Bornstein - Arachin 25"
  }
 ]
