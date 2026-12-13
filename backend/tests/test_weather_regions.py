@@ -127,3 +127,30 @@ async def test_region_must_be_simple(client: AsyncClient, auth_headers: dict):
     p1, p2, p3 = _patches()
     with p1, p2, p3:
         assert (await _put(client, auth_headers, "../etc")).status_code == 422
+
+
+@pytest.mark.asyncio
+async def test_an_upload_tops_up_the_regions_stations_at_once(
+    client: AsyncClient, auth_headers: dict, db_session: AsyncSession, monkeypatch
+):
+    """KBR Jerusalem 2026-12-11: the day's report arrived minutes before the 5 AM time
+    check, which aired without weather because nothing refilled the queue until the
+    next song change. An upload now tops up every station of its region right away."""
+    from app.api.v1 import queue as queue_module
+
+    jm = Station(id=uuid.uuid4(), name="KBR Jerusalem", timezone="Asia/Jerusalem",
+                 automation_config={"weather_enabled": True, "weather_region": "jerusalem"})
+    lk = Station(id=uuid.uuid4(), name="Kol B'ramah Main", timezone="America/New_York",
+                 automation_config={"weather_enabled": True})
+    db_session.add_all([jm, lk])
+    await db_session.commit()
+
+    topped: list = []
+    monkeypatch.setattr(queue_module, "_replenish_soon", lambda sid, **k: topped.append(str(sid)))
+    p1, p2, p3 = _patches()
+    with p1, p2, p3:
+        assert (await _put(client, auth_headers, "jerusalem")).status_code == 200
+        assert topped == [str(jm.id)]
+        topped.clear()
+        assert (await _put(client, auth_headers)).status_code == 200
+        assert topped == [str(lk.id)]

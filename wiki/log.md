@@ -551,3 +551,4 @@ INGEST 2026-11-19 view-only-screens.md Program Clock: rule days are 0=Monday lik
 UPDATE 2026-11-19 rds-feed.md, sponsor-accounts.md Sponsor radio text on the sponsor screens (client page tab, RDS set / not set badge on the list and in the booking window); a contract's recording counts as the sponsor's spot for the RDS takeover whatever its library type
 INGEST 2026-12-01 streaming-architecture.md hourly /timed group: slow load (engine answers after download) counted as taken while >=10 s ahead, info not warning; engine command logs name the station
 INGEST 2026-12-10 hourly-slots.md late weather: hours queued 48 h ahead before the day's report existed never got weather (Jerusalem 11-20..12-10); hourly pass now adds it behind the time check
+INGEST 2026-12-13 hourly-slots.md weather upload now tops up its region's stations at once (Jerusalem 12-11 05:00 missed a report uploaded 3 min before)
