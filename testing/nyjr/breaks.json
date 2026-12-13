@@ -14870,5 +14870,27 @@
   "block_names": "Highest Frequncy",
   "items": "Highest Frequncy",
   "next_item": "Pruzbul - Yizkireim"
+ },
+ {
+  "start_utc": "2026-12-13T07:33:16Z",
+  "start_et": "2026-12-13 02:33:16",
+  "hour_et": "2026-12-13 02:00",
+  "spots": 1,
+  "total_seconds": 14,
+  "spot_seconds": "14",
+  "block_names": "Night Mix ID",
+  "items": "Night Mix ID",
+  "next_item": "Goldman Chanukah - Maoz Tzur"
+ },
+ {
+  "start_utc": "2026-12-13T08:06:54Z",
+  "start_et": "2026-12-13 03:06:54",
+  "hour_et": "2026-12-13 03:00",
+  "spots": 1,
+  "total_seconds": null,
+  "spot_seconds": "?",
+  "block_names": "Highest Frequncy",
+  "items": "Highest Frequncy",
+  "next_item": ""
  }
 ]
