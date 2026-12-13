@@ -15057,5 +15057,27 @@
   "block_names": "Weather Sponsors",
   "items": "Weather Sponsors",
   "next_item": "Glatstein R. Daniel - VAYIGASH   GOSHNAH  1ST THINGS FIRST"
+ },
+ {
+  "start_utc": "2026-12-13T14:07:09Z",
+  "start_et": "2026-12-13 09:07:09",
+  "hour_et": "2026-12-13 09:00",
+  "spots": 2,
+  "total_seconds": 84,
+  "spot_seconds": "55 29",
+  "block_names": "Weather Sponsors",
+  "items": "Weather Sponsors | Weather Sponsors",
+  "next_item": "Baruch Levine Padushka - Aneini"
+ },
+ {
+  "start_utc": "2026-12-13T14:33:55Z",
+  "start_et": "2026-12-13 09:33:55",
+  "hour_et": "2026-12-13 09:00",
+  "spots": 5,
+  "total_seconds": 223,
+  "spot_seconds": "58 36 30 67 32",
+  "block_names": "Kol B'Ramah Sponsors",
+  "items": "Kol B'Ramah Sponsors | Kol B'Ramah Sponsors | Kol B'Ramah Sponsors | Kol B'Ramah Sponsors | Kol B'Ramah Sponsors",
+  "next_item": "9:37\tPerek Shira - Lechu Neranina"
  }
 ]
