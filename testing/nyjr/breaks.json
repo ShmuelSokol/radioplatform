@@ -14991,5 +14991,38 @@
   "block_names": "Weather Sponsors",
   "items": "Weather Sponsors | Weather Sponsors",
   "next_item": "Kosman R. Mishna - Eruvin 9"
+ },
+ {
+  "start_utc": "2026-12-13T12:08:20Z",
+  "start_et": "2026-12-13 07:08:20",
+  "hour_et": "2026-12-13 07:00",
+  "spots": 1,
+  "total_seconds": 42,
+  "spot_seconds": "42",
+  "block_names": "Weather Sponsors",
+  "items": "Weather Sponsors",
+  "next_item": "Shabbason - Shloimys Shabbos Party"
+ },
+ {
+  "start_utc": "2026-12-13T12:59:58Z",
+  "start_et": "2026-12-13 07:59:58",
+  "hour_et": "2026-12-13 07:00",
+  "spots": 2,
+  "total_seconds": 122,
+  "spot_seconds": "73 49",
+  "block_names": "Weather Sponsors",
+  "items": "Weather Sponsors | Weather Sponsors",
+  "next_item": "Glatstein R. Daniel - VAYIGASH   YOSEF CRIES ON BROTHERS"
+ },
+ {
+  "start_utc": "2026-12-13T13:03:42Z",
+  "start_et": "2026-12-13 08:03:42",
+  "hour_et": "2026-12-13 08:00",
+  "spots": 2,
+  "total_seconds": 85,
+  "spot_seconds": "55 30",
+  "block_names": "Weather Sponsors",
+  "items": "Weather Sponsors | Weather Sponsors",
+  "next_item": "Weber Berry - Chazak"
  }
 ]
