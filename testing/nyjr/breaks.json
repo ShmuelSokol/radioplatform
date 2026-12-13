@@ -14738,5 +14738,49 @@
   "block_names": "Krias Shema Al HaMitah",
   "items": "Krias Shema Al HaMitah | Krias Shema Al HaMitah | Krias Shema Al HaMitah",
   "next_item": "19:05\tGuitar Soulo - Chadesh"
+ },
+ {
+  "start_utc": "2026-12-13T00:10:34Z",
+  "start_et": "2026-12-12 19:10:34",
+  "hour_et": "2026-12-12 19:00",
+  "spots": 1,
+  "total_seconds": 33,
+  "spot_seconds": "33",
+  "block_names": "More Stories for Kids",
+  "items": "More Stories for Kids",
+  "next_item": "Magical Middos - Magical Middos Episode 1"
+ },
+ {
+  "start_utc": "2026-12-13T00:43:38Z",
+  "start_et": "2026-12-12 19:43:38",
+  "hour_et": "2026-12-12 19:00",
+  "spots": 2,
+  "total_seconds": 63,
+  "spot_seconds": "35 28",
+  "block_names": "Kol B'Ramah Sponsors",
+  "items": "Kol B'Ramah Sponsors | Kol B'Ramah Sponsors",
+  "next_item": "Gabay - Avinu"
+ },
+ {
+  "start_utc": "2026-12-13T00:51:03Z",
+  "start_et": "2026-12-12 19:51:03",
+  "hour_et": "2026-12-12 19:00",
+  "spots": 1,
+  "total_seconds": 62,
+  "spot_seconds": "62",
+  "block_names": "Kol B'Ramah Sponsors",
+  "items": "Kol B'Ramah Sponsors",
+  "next_item": "19:52\tMP - Al Yisroel Shalom"
+ },
+ {
+  "start_utc": "2026-12-13T01:00:00Z",
+  "start_et": "2026-12-12 20:00:00",
+  "hour_et": "2026-12-12 20:00",
+  "spots": 2,
+  "total_seconds": 130,
+  "spot_seconds": "74 56",
+  "block_names": "Weather Schedule Sponsors",
+  "items": "Weather Schedule Sponsors | Weather Schedule Sponsors",
+  "next_item": "Rebee Hill  Berel and the Berel - Berel and the Berel  Part 1"
  }
 ]
