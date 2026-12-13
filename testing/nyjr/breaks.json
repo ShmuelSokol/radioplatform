@@ -15228,10 +15228,43 @@
   "start_et": "2026-12-13 13:06:31",
   "hour_et": "2026-12-13 13:00",
   "spots": 1,
-  "total_seconds": null,
-  "spot_seconds": "?",
+  "total_seconds": 55,
+  "spot_seconds": "55",
   "block_names": "Weather Schedule Sponsors",
   "items": "Weather Schedule Sponsors",
-  "next_item": ""
+  "next_item": "Weber Berry - Yehi Ratzon"
+ },
+ {
+  "start_utc": "2026-12-13T18:33:13Z",
+  "start_et": "2026-12-13 13:33:13",
+  "hour_et": "2026-12-13 13:00",
+  "spots": 1,
+  "total_seconds": 32,
+  "spot_seconds": "32",
+  "block_names": "Kol B'Ramah Sponsors",
+  "items": "Kol B'Ramah Sponsors",
+  "next_item": "RAV YERACHMIEL. MILLSTEIN - PARNOSSA K'HALACHA 2"
+ },
+ {
+  "start_utc": "2026-12-13T18:34:24Z",
+  "start_et": "2026-12-13 13:34:24",
+  "hour_et": "2026-12-13 13:00",
+  "spots": 2,
+  "total_seconds": 92,
+  "spot_seconds": "36 56",
+  "block_names": "Kol B'Ramah Sponsors",
+  "items": "Kol B'Ramah Sponsors | Kol B'Ramah Sponsors",
+  "next_item": "BARUCH LEVINE Lev Chodosh - Hillel Omer"
+ },
+ {
+  "start_utc": "2026-12-13T19:04:01Z",
+  "start_et": "2026-12-13 14:04:01",
+  "hour_et": "2026-12-13 14:00",
+  "spots": 3,
+  "total_seconds": 171,
+  "spot_seconds": "69 56 46",
+  "block_names": "Weather Schedule Sponsors",
+  "items": "Weather Schedule Sponsors | Weather Schedule Sponsors | Weather Schedule Sponsors",
+  "next_item": "Glatstein R. Daniel - VAYIGASH  Shelah  1st Kedusha"
  }
 ]
