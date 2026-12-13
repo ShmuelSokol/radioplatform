@@ -14815,5 +14815,16 @@
   "block_names": "Kol B'Ramah Sponsors",
   "items": "Kol B'Ramah Sponsors",
   "next_item": "21:47\tBloch - Shabbas"
+ },
+ {
+  "start_utc": "2026-12-13T03:07:29Z",
+  "start_et": "2026-12-12 22:07:29",
+  "hour_et": "2026-12-12 22:00",
+  "spots": 2,
+  "total_seconds": 106,
+  "spot_seconds": "75 31",
+  "block_names": "Mesivta D'Rakia",
+  "items": "Mesivta D'Rakia | Mesivta D'Rakia",
+  "next_item": "22:09\tWEINBERGER INTRO 718 - Intro"
  }
 ]
