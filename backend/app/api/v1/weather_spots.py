@@ -98,7 +98,25 @@ async def upload_weather_spot(
         )
     except ValueError as e:
         raise HTTPException(422, str(e))
-    return _to_response(spot_date, asset, replaced)
+    response = _to_response(spot_date, asset, replaced)
+    await db.commit()
+    await _top_up_region_stations(db, _region(region))
+    return response
+
+
+async def _top_up_region_stations(db: AsyncSession, region: str) -> None:
+    """A report uploaded after its hours were queued reaches them at once, not at
+    the next song change: the refill adds it to time checks already queued
+    (KBR Jerusalem 2026-12-11: its 5 AM time check was queued minutes before
+    that day's report arrived and aired without weather)."""
+    from sqlalchemy import select
+
+    from app.api.v1.queue import _replenish_soon
+
+    stations = (await db.execute(select(Station).where(Station.is_active == True))).scalars().all()  # noqa: E712
+    for st in stations:
+        if station_weather_region(st.automation_config) == region:
+            _replenish_soon(st.id)
 
 
 async def _check_region_stations(db: AsyncSession, user: User, region: str, default_is_fallback: bool) -> None:

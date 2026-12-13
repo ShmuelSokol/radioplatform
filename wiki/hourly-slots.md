@@ -6,6 +6,8 @@
 
 **A report made after its hours were queued (2026-12-10).** KBR Jerusalem's weather aired once between 11-20 and 12-10: its daily report was made only the evening before, so every hour was queued (48 h ahead) with its time check alone, and an hour counted as done once its time check was queued. Now each pass of `_schedule_hourly_announcements` adds the day's report (`find_weather_spot_asset`, the station's region) behind the time check (and Omer count) of any hh:00, and of any :30 on a half-hourly weather station, that has a time check queued by this pass and no weather in its group (a block's weather counts), on stations with `weather_enabled`, and not within `LATE_WEATHER_MARGIN` (2 min) of airing. Rest of the group keeps its order (`_after_hour_items`). Stations whose blocks replace the hourly pass are not covered: a block occurrence queued while its weather item had nothing to play stays without it. Test: `tests/test_late_weather_report.py`.
 
+**The top-up runs at upload (2026-12-13).** On an engine station the hourly pass runs at each song start, so a report uploaded minutes before an hour could miss it (KBR Jerusalem 12-11: report uploaded 04:57 Jerusalem, its 05:00 time check aired without weather; the 00:00-04:30 hours aired before any report existed, which only making reports ahead fixes). `PUT /weather-spots/{date}` now commits and calls `_replenish_soon` for every active station of the report's region. Test: `test_an_upload_tops_up_the_regions_stations_at_once` in `tests/test_weather_regions.py`.
+
 ## Slot types
 
 | Time | Type | Preempt | Source |
