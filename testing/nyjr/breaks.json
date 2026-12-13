@@ -14969,5 +14969,27 @@
   "block_names": "Weather Sponsors",
   "items": "Weather Sponsors | Weather Sponsors",
   "next_item": "Sruly Bornstein - Arachin 25"
+ },
+ {
+  "start_utc": "2026-12-13T11:59:43Z",
+  "start_et": "2026-12-13 06:59:43",
+  "hour_et": "2026-12-13 06:00",
+  "spots": 1,
+  "total_seconds": 5,
+  "spot_seconds": "5",
+  "block_names": "Weather Sponsors",
+  "items": "Weather Sponsors",
+  "next_item": "LONDON SCHOOL OF JEWISH MUSIC - OSHIRAH"
+ },
+ {
+  "start_utc": "2026-12-13T11:59:58Z",
+  "start_et": "2026-12-13 06:59:58",
+  "hour_et": "2026-12-13 06:00",
+  "spots": 2,
+  "total_seconds": 78,
+  "spot_seconds": "69 9",
+  "block_names": "Weather Sponsors",
+  "items": "Weather Sponsors | Weather Sponsors",
+  "next_item": "Kosman R. Mishna - Eruvin 9"
  }
 ]
