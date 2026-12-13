@@ -14887,10 +14887,32 @@
   "start_et": "2026-12-13 03:06:54",
   "hour_et": "2026-12-13 03:00",
   "spots": 1,
-  "total_seconds": null,
-  "spot_seconds": "?",
+  "total_seconds": 14,
+  "spot_seconds": "14",
   "block_names": "Highest Frequncy",
   "items": "Highest Frequncy",
-  "next_item": ""
+  "next_item": "Aslan Rav - Segulah   Hafkeid Alav"
+ },
+ {
+  "start_utc": "2026-12-13T08:30:51Z",
+  "start_et": "2026-12-13 03:30:51",
+  "hour_et": "2026-12-13 03:00",
+  "spots": 1,
+  "total_seconds": 14,
+  "spot_seconds": "14",
+  "block_names": "Night Mix ID",
+  "items": "Night Mix ID",
+  "next_item": "Kakadu - Shapes of Mystery."
+ },
+ {
+  "start_utc": "2026-12-13T09:06:37Z",
+  "start_et": "2026-12-13 04:06:37",
+  "hour_et": "2026-12-13 04:00",
+  "spots": 1,
+  "total_seconds": 14,
+  "spot_seconds": "14",
+  "block_names": "Highest Frequncy",
+  "items": "Highest Frequncy",
+  "next_item": "4:06\tNakai - Red Wind"
  }
 ]
