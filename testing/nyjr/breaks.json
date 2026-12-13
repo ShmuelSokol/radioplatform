@@ -15365,5 +15365,38 @@
   "block_names": "Weather Schedule Sponsors",
   "items": "Weather Schedule Sponsors | Weather Schedule Sponsors | Weather Schedule Sponsors",
   "next_item": "Glatstein R. Daniel - VAYIGASH  NOW I CAN DIE"
+ },
+ {
+  "start_utc": "2026-12-13T21:10:44Z",
+  "start_et": "2026-12-13 16:10:44",
+  "hour_et": "2026-12-13 16:00",
+  "spots": 2,
+  "total_seconds": 87,
+  "spot_seconds": "54 33",
+  "block_names": "Weather Schedule Sponsors | CANDLES AT 4:15",
+  "items": "Weather Schedule Sponsors | CANDLES AT 4:15",
+  "next_item": "GERSHON VEROBA MAN TO MAN - Al Tirah"
+ },
+ {
+  "start_utc": "2026-12-13T21:34:14Z",
+  "start_et": "2026-12-13 16:34:14",
+  "hour_et": "2026-12-13 16:00",
+  "spots": 3,
+  "total_seconds": 186,
+  "spot_seconds": "59 63 64",
+  "block_names": "Kol B'Ramah Sponsors",
+  "items": "Kol B'Ramah Sponsors | Kol B'Ramah Sponsors | Kol B'Ramah Sponsors",
+  "next_item": "Yoni Z - Mi Adir"
+ },
+ {
+  "start_utc": "2026-12-13T22:03:08Z",
+  "start_et": "2026-12-13 17:03:08",
+  "hour_et": "2026-12-13 17:00",
+  "spots": 3,
+  "total_seconds": 182,
+  "spot_seconds": "76 33 73",
+  "block_names": "Weather Schedule Sponsors",
+  "items": "Weather Schedule Sponsors | Weather Schedule Sponsors | Weather Schedule Sponsors",
+  "next_item": "Glatstein R. Daniel - VAYIGASH  YOSEF IS ALIVE ...  RAV.."
  }
 ]
