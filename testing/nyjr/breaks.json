@@ -15079,5 +15079,60 @@
   "block_names": "Kol B'Ramah Sponsors",
   "items": "Kol B'Ramah Sponsors | Kol B'Ramah Sponsors | Kol B'Ramah Sponsors | Kol B'Ramah Sponsors | Kol B'Ramah Sponsors",
   "next_item": "9:37\tPerek Shira - Lechu Neranina"
+ },
+ {
+  "start_utc": "2026-12-13T15:08:07Z",
+  "start_et": "2026-12-13 10:08:07",
+  "hour_et": "2026-12-13 10:00",
+  "spots": 3,
+  "total_seconds": 150,
+  "spot_seconds": "69 49 32",
+  "block_names": "Weather Sponsors",
+  "items": "Weather Sponsors | Weather Sponsors | Weather Sponsors",
+  "next_item": "DR DAVE INTRO - HOW BITACHON WORKS"
+ },
+ {
+  "start_utc": "2026-12-13T15:13:28Z",
+  "start_et": "2026-12-13 10:13:28",
+  "hour_et": "2026-12-13 10:00",
+  "spots": 1,
+  "total_seconds": 20,
+  "spot_seconds": "20",
+  "block_names": "Weather Sponsors",
+  "items": "Weather Sponsors",
+  "next_item": "Glatstein R. Daniel - VAYIGASH  Wagons"
+ },
+ {
+  "start_utc": "2026-12-13T15:19:04Z",
+  "start_et": "2026-12-13 10:19:04",
+  "hour_et": "2026-12-13 10:00",
+  "spots": 1,
+  "total_seconds": 55,
+  "spot_seconds": "55",
+  "block_names": "Weather Sponsors",
+  "items": "Weather Sponsors",
+  "next_item": "Shalsheles Jr. 3 - Elokai"
+ },
+ {
+  "start_utc": "2026-12-13T15:29:55Z",
+  "start_et": "2026-12-13 10:29:55",
+  "hour_et": "2026-12-13 10:00",
+  "spots": 5,
+  "total_seconds": 237,
+  "spot_seconds": "54 58 39 64 22",
+  "block_names": "Kol B'Ramah Sponsors",
+  "items": "Kol B'Ramah Sponsors | Kol B'Ramah Sponsors | Kol B'Ramah Sponsors | Kol B'Ramah Sponsors | Kol B'Ramah Sponsors",
+  "next_item": "Shea Rubenstein - Ribono"
+ },
+ {
+  "start_utc": "2026-12-13T15:59:58Z",
+  "start_et": "2026-12-13 10:59:58",
+  "hour_et": "2026-12-13 10:00",
+  "spots": 3,
+  "total_seconds": 153,
+  "spot_seconds": "69 80 4",
+  "block_names": "Weather Sponsors",
+  "items": "Weather Sponsors | Weather Sponsors | Weather Sponsors",
+  "next_item": "Ask Rabbi Leff  Kosher - 5 or 6 hours"
  }
 ]
