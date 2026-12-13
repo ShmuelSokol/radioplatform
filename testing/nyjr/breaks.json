@@ -14716,5 +14716,27 @@
   "block_names": "Childrens Hour",
   "items": "Childrens Hour | Childrens Hour",
   "next_item": "Gabbay - Eucalpyptus Wood"
+ },
+ {
+  "start_utc": "2026-12-12T23:30:18Z",
+  "start_et": "2026-12-12 18:30:18",
+  "hour_et": "2026-12-12 18:00",
+  "spots": 1,
+  "total_seconds": 57,
+  "spot_seconds": "57",
+  "block_names": "Kol B'Ramah Sponsors",
+  "items": "Kol B'Ramah Sponsors",
+  "next_item": "18:31\tPerek Shira - Generation of Song"
+ },
+ {
+  "start_utc": "2026-12-13T00:02:33Z",
+  "start_et": "2026-12-12 19:02:33",
+  "hour_et": "2026-12-12 19:00",
+  "spots": 3,
+  "total_seconds": 171,
+  "spot_seconds": "26 90 55",
+  "block_names": "Krias Shema Al HaMitah",
+  "items": "Krias Shema Al HaMitah | Krias Shema Al HaMitah | Krias Shema Al HaMitah",
+  "next_item": "19:05\tGuitar Soulo - Chadesh"
  }
 ]
