@@ -15024,5 +15024,38 @@
   "block_names": "Weather Sponsors",
   "items": "Weather Sponsors | Weather Sponsors",
   "next_item": "Weber Berry - Chazak"
+ },
+ {
+  "start_utc": "2026-12-13T13:43:15Z",
+  "start_et": "2026-12-13 08:43:15",
+  "hour_et": "2026-12-13 08:00",
+  "spots": 4,
+  "total_seconds": 214,
+  "spot_seconds": "58 62 62 32",
+  "block_names": "Sponsors",
+  "items": "Sponsors | Sponsors | Sponsors | Sponsors",
+  "next_item": "Acheinu 3 - Y'hi Shalom."
+ },
+ {
+  "start_utc": "2026-12-13T13:59:58Z",
+  "start_et": "2026-12-13 08:59:58",
+  "hour_et": "2026-12-13 08:00",
+  "spots": 3,
+  "total_seconds": 154,
+  "spot_seconds": "69 52 33",
+  "block_names": "Weather Sponsors",
+  "items": "Weather Sponsors | Weather Sponsors | Weather Sponsors",
+  "next_item": "Pliskin  My Father My King - 105 Smiling"
+ },
+ {
+  "start_utc": "2026-12-13T14:04:27Z",
+  "start_et": "2026-12-13 09:04:27",
+  "hour_et": "2026-12-13 09:00",
+  "spots": 1,
+  "total_seconds": 5,
+  "spot_seconds": "5",
+  "block_names": "Weather Sponsors",
+  "items": "Weather Sponsors",
+  "next_item": "Glatstein R. Daniel - VAYIGASH   GOSHNAH  1ST THINGS FIRST"
  }
 ]
