@@ -15398,5 +15398,38 @@
   "block_names": "Weather Schedule Sponsors",
   "items": "Weather Schedule Sponsors | Weather Schedule Sponsors | Weather Schedule Sponsors",
   "next_item": "Glatstein R. Daniel - VAYIGASH  YOSEF IS ALIVE ...  RAV.."
+ },
+ {
+  "start_utc": "2026-12-13T22:08:13Z",
+  "start_et": "2026-12-13 17:08:13",
+  "hour_et": "2026-12-13 17:00",
+  "spots": 1,
+  "total_seconds": 55,
+  "spot_seconds": "55",
+  "block_names": "Weather Schedule Sponsors",
+  "items": "Weather Schedule Sponsors",
+  "next_item": "17:09\tShlomo Katz - Yahrtzeit Niggun"
+ },
+ {
+  "start_utc": "2026-12-13T22:32:14Z",
+  "start_et": "2026-12-13 17:32:14",
+  "hour_et": "2026-12-13 17:00",
+  "spots": 3,
+  "total_seconds": 187,
+  "spot_seconds": "64 60 63",
+  "block_names": "Kol B'Ramah Sponsors",
+  "items": "Kol B'Ramah Sponsors | Kol B'Ramah Sponsors | Kol B'Ramah Sponsors",
+  "next_item": "Yoely Greenfeld - Haboitchim"
+ },
+ {
+  "start_utc": "2026-12-13T22:59:57Z",
+  "start_et": "2026-12-13 17:59:57",
+  "hour_et": "2026-12-13 17:00",
+  "spots": 5,
+  "total_seconds": 271,
+  "spot_seconds": "69 59 58 55 30",
+  "block_names": "Childrens Hour",
+  "items": "Childrens Hour | Childrens Hour | Childrens Hour | Childrens Hour | Childrens Hour",
+  "next_item": "613 Bereishis 1 - Bereishis 1"
  }
 ]
