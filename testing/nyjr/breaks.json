@@ -14793,5 +14793,27 @@
   "block_names": "Weather Schedule Sponsors | Kol B'Ramah Sponsors | Mesivta D'Rakia",
   "items": "Weather Schedule Sponsors | Kol B'Ramah Sponsors | Kol B'Ramah Sponsors | Kol B'Ramah Sponsors | Kol B'Ramah Sponsors | Mesivta D'Rakia | Mesivta D'Rakia | Mesivta D'Rakia",
   "next_item": "LONDON SCHOOL OF JEWISH MUSIC - KO AMAR"
+ },
+ {
+  "start_utc": "2026-12-13T02:34:22Z",
+  "start_et": "2026-12-12 21:34:22",
+  "hour_et": "2026-12-12 21:00",
+  "spots": 2,
+  "total_seconds": 89,
+  "spot_seconds": "57 32",
+  "block_names": "Kol B'Ramah Sponsors",
+  "items": "Kol B'Ramah Sponsors | Kol B'Ramah Sponsors",
+  "next_item": "Eli Marcus - Sheyiboneh"
+ },
+ {
+  "start_utc": "2026-12-13T02:46:25Z",
+  "start_et": "2026-12-12 21:46:25",
+  "hour_et": "2026-12-12 21:00",
+  "spots": 1,
+  "total_seconds": 55,
+  "spot_seconds": "55",
+  "block_names": "Kol B'Ramah Sponsors",
+  "items": "Kol B'Ramah Sponsors",
+  "next_item": "21:47\tBloch - Shabbas"
  }
 ]
