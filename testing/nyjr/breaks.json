@@ -15134,5 +15134,38 @@
   "block_names": "Weather Sponsors",
   "items": "Weather Sponsors | Weather Sponsors | Weather Sponsors",
   "next_item": "Ask Rabbi Leff  Kosher - 5 or 6 hours"
+ },
+ {
+  "start_utc": "2026-12-13T16:08:05Z",
+  "start_et": "2026-12-13 11:08:05",
+  "hour_et": "2026-12-13 11:00",
+  "spots": 1,
+  "total_seconds": 74,
+  "spot_seconds": "74",
+  "block_names": "Weather Sponsors",
+  "items": "Weather Sponsors",
+  "next_item": "Miami Boys Choir  Yavo - Esa Einai"
+ },
+ {
+  "start_utc": "2026-12-13T16:30:58Z",
+  "start_et": "2026-12-13 11:30:58",
+  "hour_et": "2026-12-13 11:00",
+  "spots": 2,
+  "total_seconds": 139,
+  "spot_seconds": "71 68",
+  "block_names": "Kol B'Ramah Sponsors",
+  "items": "Kol B'Ramah Sponsors | Kol B'Ramah Sponsors",
+  "next_item": "Weber    Thank You - Vani Bechasdecha"
+ },
+ {
+  "start_utc": "2026-12-13T17:06:09Z",
+  "start_et": "2026-12-13 12:06:09",
+  "hour_et": "2026-12-13 12:00",
+  "spots": 1,
+  "total_seconds": null,
+  "spot_seconds": "?",
+  "block_names": "Weather Schedule Sponsors",
+  "items": "Weather Schedule Sponsors",
+  "next_item": ""
  }
 ]
