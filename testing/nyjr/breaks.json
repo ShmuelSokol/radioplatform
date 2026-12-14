@@ -16064,10 +16064,43 @@
   "start_et": "2026-12-14 17:04:03",
   "hour_et": "2026-12-14 17:00",
   "spots": 3,
-  "total_seconds": null,
-  "spot_seconds": "79 36 ?",
+  "total_seconds": 189,
+  "spot_seconds": "79 36 74",
   "block_names": "Weather Schedule Sponsors",
   "items": "Weather Schedule Sponsors | Weather Schedule Sponsors | Weather Schedule Sponsors",
-  "next_item": ""
+  "next_item": "Glatstein R. Daniel - VAYIGASH  Wagons"
+ },
+ {
+  "start_utc": "2026-12-14T22:12:28Z",
+  "start_et": "2026-12-14 17:12:28",
+  "hour_et": "2026-12-14 17:00",
+  "spots": 1,
+  "total_seconds": 55,
+  "spot_seconds": "55",
+  "block_names": "Weather Schedule Sponsors",
+  "items": "Weather Schedule Sponsors",
+  "next_item": "Pruzcontrol - Simchat Chatanim"
+ },
+ {
+  "start_utc": "2026-12-14T22:28:28Z",
+  "start_et": "2026-12-14 17:28:28",
+  "hour_et": "2026-12-14 17:00",
+  "spots": 3,
+  "total_seconds": 152,
+  "spot_seconds": "34 61 57",
+  "block_names": "Kol B'Ramah Sponsors",
+  "items": "Kol B'Ramah Sponsors | Kol B'Ramah Sponsors | Kol B'Ramah Sponsors",
+  "next_item": "BENNY FRIEDMAN BE G'BENTSHED - Uveoso Hazman"
+ },
+ {
+  "start_utc": "2026-12-14T22:59:57Z",
+  "start_et": "2026-12-14 17:59:57",
+  "hour_et": "2026-12-14 17:00",
+  "spots": 4,
+  "total_seconds": 250,
+  "spot_seconds": "72 78 71 29",
+  "block_names": "Childrens Hour",
+  "items": "Childrens Hour | Childrens Hour | Childrens Hour | Childrens Hour",
+  "next_item": "18:04\tDubin - 01 I Believe"
  }
 ]
