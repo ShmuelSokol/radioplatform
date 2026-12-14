@@ -15541,5 +15541,27 @@
   "block_names": "Mesivta D'Rakia | Kol B'Ramah Sponsors",
   "items": "Mesivta D'Rakia | Kol B'Ramah Sponsors | Kol B'Ramah Sponsors",
   "next_item": "Shlomo at Dr Ritchies - 1 Krakow Nigun"
+ },
+ {
+  "start_utc": "2026-12-14T06:27:35Z",
+  "start_et": "2026-12-14 01:27:35",
+  "hour_et": "2026-12-14 01:00",
+  "spots": 2,
+  "total_seconds": 58,
+  "spot_seconds": "30 28",
+  "block_names": "107.9  Kol  B'Ramah  Lakewood | Tikun Chatzos",
+  "items": "107.9  Kol  B'Ramah  Lakewood | Tikun Chatzos",
+  "next_item": "Meydad Tasa - Al Naharos Bavel"
+ },
+ {
+  "start_utc": "2026-12-14T07:04:43Z",
+  "start_et": "2026-12-14 02:04:43",
+  "hour_et": "2026-12-14 02:00",
+  "spots": 1,
+  "total_seconds": 14,
+  "spot_seconds": "14",
+  "block_names": "Highest Frequncy",
+  "items": "Highest Frequncy",
+  "next_item": "2:04\tV'Shmuel B'Korei Sh'mo\tMelech Rachamim - Nochi Krohn"
  }
 ]
