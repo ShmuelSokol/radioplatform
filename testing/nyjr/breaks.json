@@ -15733,11 +15733,33 @@
   "start_utc": "2026-12-14T14:06:52Z",
   "start_et": "2026-12-14 09:06:52",
   "hour_et": "2026-12-14 09:00",
-  "spots": 1,
-  "total_seconds": null,
-  "spot_seconds": "?",
+  "spots": 2,
+  "total_seconds": 84,
+  "spot_seconds": "55 29",
   "block_names": "Weather Sponsors",
-  "items": "Weather Sponsors",
+  "items": "Weather Sponsors | Weather Sponsors",
+  "next_item": "NYBC 3 - Nu Nu Nu"
+ },
+ {
+  "start_utc": "2026-12-14T14:31:53Z",
+  "start_et": "2026-12-14 09:31:53",
+  "hour_et": "2026-12-14 09:00",
+  "spots": 5,
+  "total_seconds": 232,
+  "spot_seconds": "63 38 31 71 29",
+  "block_names": "Kol B'Ramah Sponsors",
+  "items": "Kol B'Ramah Sponsors | Kol B'Ramah Sponsors | Kol B'Ramah Sponsors | Kol B'Ramah Sponsors | Kol B'Ramah Sponsors",
+  "next_item": "Werdyger  Ashira - Veahavscha"
+ },
+ {
+  "start_utc": "2026-12-14T15:04:28Z",
+  "start_et": "2026-12-14 10:04:28",
+  "hour_et": "2026-12-14 10:00",
+  "spots": 3,
+  "total_seconds": null,
+  "spot_seconds": "73 17 ?",
+  "block_names": "Weather Sponsors",
+  "items": "Weather Sponsors | Weather Sponsors | Weather Sponsors",
   "next_item": ""
  }
 ]
