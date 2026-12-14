@@ -15656,11 +15656,44 @@
   "start_utc": "2026-12-14T12:05:48Z",
   "start_et": "2026-12-14 07:05:48",
   "hour_et": "2026-12-14 07:00",
+  "spots": 3,
+  "total_seconds": 87,
+  "spot_seconds": "17 62 8",
+  "block_names": "Weather Sponsors",
+  "items": "Weather Sponsors | Weather Sponsors | Weather Sponsors",
+  "next_item": "Kosman R. Mishna - Eruvin 10a"
+ },
+ {
+  "start_utc": "2026-12-14T12:15:45Z",
+  "start_et": "2026-12-14 07:15:45",
+  "hour_et": "2026-12-14 07:00",
+  "spots": 1,
+  "total_seconds": 42,
+  "spot_seconds": "42",
+  "block_names": "Weather Sponsors",
+  "items": "Weather Sponsors",
+  "next_item": "Waterbury Mesivta - Tatty My King"
+ },
+ {
+  "start_utc": "2026-12-14T12:59:58Z",
+  "start_et": "2026-12-14 07:59:58",
+  "hour_et": "2026-12-14 07:00",
+  "spots": 3,
+  "total_seconds": 155,
+  "spot_seconds": "77 47 31",
+  "block_names": "Weather Sponsors",
+  "items": "Weather Sponsors | Weather Sponsors | Weather Sponsors",
+  "next_item": "Glatstein R. Daniel - VAYIGASH     IS YOUR FATHER STILL ALIVE 2X"
+ },
+ {
+  "start_utc": "2026-12-14T13:04:40Z",
+  "start_et": "2026-12-14 08:04:40",
+  "hour_et": "2026-12-14 08:00",
   "spots": 2,
-  "total_seconds": null,
-  "spot_seconds": "17 ?",
+  "total_seconds": 84,
+  "spot_seconds": "55 29",
   "block_names": "Weather Sponsors",
   "items": "Weather Sponsors | Weather Sponsors",
-  "next_item": ""
+  "next_item": "Silberstein 2 - Magen Avos Piano"
  }
 ]
