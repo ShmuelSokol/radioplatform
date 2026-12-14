@@ -16036,5 +16036,38 @@
   "block_names": "Weather Schedule Sponsors",
   "items": "Weather Schedule Sponsors",
   "next_item": "Yonatan Razel - Vaarstich."
+ },
+ {
+  "start_utc": "2026-12-14T21:09:57Z",
+  "start_et": "2026-12-14 16:09:57",
+  "hour_et": "2026-12-14 16:00",
+  "spots": 1,
+  "total_seconds": 61,
+  "spot_seconds": "61",
+  "block_names": "CANDLES AT 4:15",
+  "items": "CANDLES AT 4:15",
+  "next_item": "Sandy Shmuely - V'imru Amen"
+ },
+ {
+  "start_utc": "2026-12-14T21:28:49Z",
+  "start_et": "2026-12-14 16:28:49",
+  "hour_et": "2026-12-14 16:00",
+  "spots": 4,
+  "total_seconds": 164,
+  "spot_seconds": "39 30 67 28",
+  "block_names": "Kol B'Ramah Sponsors",
+  "items": "Kol B'Ramah Sponsors | Kol B'Ramah Sponsors | Kol B'Ramah Sponsors | Kol B'Ramah Sponsors",
+  "next_item": "Shevet Achim - Mi Haish"
+ },
+ {
+  "start_utc": "2026-12-14T22:04:03Z",
+  "start_et": "2026-12-14 17:04:03",
+  "hour_et": "2026-12-14 17:00",
+  "spots": 3,
+  "total_seconds": null,
+  "spot_seconds": "79 36 ?",
+  "block_names": "Weather Schedule Sponsors",
+  "items": "Weather Schedule Sponsors | Weather Schedule Sponsors | Weather Schedule Sponsors",
+  "next_item": ""
  }
 ]
