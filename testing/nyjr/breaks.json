@@ -15926,5 +15926,60 @@
   "block_names": "Weather Schedule Sponsors",
   "items": "Weather Schedule Sponsors | Weather Schedule Sponsors | Weather Schedule Sponsors",
   "next_item": "Glatstein R. Daniel - VAYIGASH   PHAROAH  HOW OLD ARE YOU"
+ },
+ {
+  "start_utc": "2026-12-14T19:08:59Z",
+  "start_et": "2026-12-14 14:08:59",
+  "hour_et": "2026-12-14 14:00",
+  "spots": 1,
+  "total_seconds": 85,
+  "spot_seconds": "85",
+  "block_names": "Weather Schedule Sponsors",
+  "items": "Weather Schedule Sponsors",
+  "next_item": "Eli Beer - Horachamon"
+ },
+ {
+  "start_utc": "2026-12-14T19:19:57Z",
+  "start_et": "2026-12-14 14:19:57",
+  "hour_et": "2026-12-14 14:00",
+  "spots": 1,
+  "total_seconds": 63,
+  "spot_seconds": "63",
+  "block_names": "Kol B'Ramah Sponsors",
+  "items": "Kol B'Ramah Sponsors",
+  "next_item": "Nochi Krohn Band - Hiney Kel."
+ },
+ {
+  "start_utc": "2026-12-14T19:29:57Z",
+  "start_et": "2026-12-14 14:29:57",
+  "hour_et": "2026-12-14 14:00",
+  "spots": 1,
+  "total_seconds": 39,
+  "spot_seconds": "39",
+  "block_names": "Kol B'Ramah Sponsors",
+  "items": "Kol B'Ramah Sponsors",
+  "next_item": "Simcha Leiner - Lecha Dodi"
+ },
+ {
+  "start_utc": "2026-12-14T19:38:57Z",
+  "start_et": "2026-12-14 14:38:57",
+  "hour_et": "2026-12-14 14:00",
+  "spots": 1,
+  "total_seconds": 33,
+  "spot_seconds": "33",
+  "block_names": "Kol B'Ramah Sponsors",
+  "items": "Kol B'Ramah Sponsors",
+  "next_item": "Yeedle A Verdige Yid - A Verdiger Yid"
+ },
+ {
+  "start_utc": "2026-12-14T20:02:50Z",
+  "start_et": "2026-12-14 15:02:50",
+  "hour_et": "2026-12-14 15:00",
+  "spots": 4,
+  "total_seconds": 173,
+  "spot_seconds": "11 62 84 16",
+  "block_names": "Weather Schedule Sponsors",
+  "items": "Weather Schedule Sponsors | Weather Schedule Sponsors | Weather Schedule Sponsors | Weather Schedule Sponsors",
+  "next_item": "DR DAVE INTRO - HOW BITACHON WORKS"
  }
 ]
