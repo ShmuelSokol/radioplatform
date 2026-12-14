@@ -15629,5 +15629,27 @@
   "block_names": "Highest Frequncy",
   "items": "Highest Frequncy",
   "next_item": "Call Of The Mountain - Bar Yochai"
+ },
+ {
+  "start_utc": "2026-12-14T10:32:07Z",
+  "start_et": "2026-12-14 05:32:07",
+  "hour_et": "2026-12-14 05:00",
+  "spots": 1,
+  "total_seconds": 76,
+  "spot_seconds": "76",
+  "block_names": "Kol B'Ramah  WMDI  107.9  Lakewood",
+  "items": "Kol B'Ramah  WMDI  107.9  Lakewood",
+  "next_item": "Uluru - Freedom"
+ },
+ {
+  "start_utc": "2026-12-14T10:58:51Z",
+  "start_et": "2026-12-14 05:58:51",
+  "hour_et": "2026-12-14 05:00",
+  "spots": 3,
+  "total_seconds": 154,
+  "spot_seconds": "67 82 5",
+  "block_names": "Rain Forest | Weather Sponsors",
+  "items": "Rain Forest | Weather Sponsors | Weather Sponsors",
+  "next_item": "Sruly Bornstein - Arachin 26"
  }
 ]
