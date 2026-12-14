@@ -15904,5 +15904,27 @@
   "block_names": "Weather Schedule Sponsors",
   "items": "Weather Schedule Sponsors",
   "next_item": "Yehudah - Mibon Siach"
+ },
+ {
+  "start_utc": "2026-12-14T18:32:28Z",
+  "start_et": "2026-12-14 13:32:28",
+  "hour_et": "2026-12-14 13:00",
+  "spots": 2,
+  "total_seconds": 121,
+  "spot_seconds": "53 68",
+  "block_names": "Kol B'Ramah Sponsors",
+  "items": "Kol B'Ramah Sponsors | Kol B'Ramah Sponsors",
+  "next_item": "13:34\tAvodas Tzedakah - Baruch Levine"
+ },
+ {
+  "start_utc": "2026-12-14T19:03:27Z",
+  "start_et": "2026-12-14 14:03:27",
+  "hour_et": "2026-12-14 14:00",
+  "spots": 3,
+  "total_seconds": 165,
+  "spot_seconds": "73 47 45",
+  "block_names": "Weather Schedule Sponsors",
+  "items": "Weather Schedule Sponsors | Weather Schedule Sponsors | Weather Schedule Sponsors",
+  "next_item": "Glatstein R. Daniel - VAYIGASH   PHAROAH  HOW OLD ARE YOU"
  }
 ]
