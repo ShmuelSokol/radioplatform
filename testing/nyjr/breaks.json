@@ -15695,5 +15695,49 @@
   "block_names": "Weather Sponsors",
   "items": "Weather Sponsors | Weather Sponsors",
   "next_item": "Silberstein 2 - Magen Avos Piano"
+ },
+ {
+  "start_utc": "2026-12-14T13:31:15Z",
+  "start_et": "2026-12-14 08:31:15",
+  "hour_et": "2026-12-14 08:00",
+  "spots": 4,
+  "total_seconds": 206,
+  "spot_seconds": "61 50 62 33",
+  "block_names": "Sponsors",
+  "items": "Sponsors | Sponsors | Sponsors | Sponsors",
+  "next_item": "Menucha - Ya'ancho Hashem"
+ },
+ {
+  "start_utc": "2026-12-14T13:59:58Z",
+  "start_et": "2026-12-14 08:59:58",
+  "hour_et": "2026-12-14 08:00",
+  "spots": 3,
+  "total_seconds": 151,
+  "spot_seconds": "73 74 4",
+  "block_names": "Weather Sponsors",
+  "items": "Weather Sponsors | Weather Sponsors | Weather Sponsors",
+  "next_item": "Pliskin My Father My King - 18 Joy of Others"
+ },
+ {
+  "start_utc": "2026-12-14T14:04:10Z",
+  "start_et": "2026-12-14 09:04:10",
+  "hour_et": "2026-12-14 09:00",
+  "spots": 1,
+  "total_seconds": 5,
+  "spot_seconds": "5",
+  "block_names": "Weather Sponsors",
+  "items": "Weather Sponsors",
+  "next_item": "Glatstein R. Daniel - VAYIGASH   GOSHNAH  1ST THINGS FIRST"
+ },
+ {
+  "start_utc": "2026-12-14T14:06:52Z",
+  "start_et": "2026-12-14 09:06:52",
+  "hour_et": "2026-12-14 09:00",
+  "spots": 1,
+  "total_seconds": null,
+  "spot_seconds": "?",
+  "block_names": "Weather Sponsors",
+  "items": "Weather Sponsors",
+  "next_item": ""
  }
 ]
