@@ -15524,11 +15524,11 @@
   "start_utc": "2026-12-14T04:03:21Z",
   "start_et": "2026-12-13 23:03:21",
   "hour_et": "2026-12-13 23:00",
-  "spots": 5,
-  "total_seconds": null,
-  "spot_seconds": "34 37 32 61 ?",
+  "spots": 6,
+  "total_seconds": 236,
+  "spot_seconds": "34 37 32 61 67 5",
   "block_names": "Mesivta D'Rakia | Kol B'Ramah Sponsors",
-  "items": "Mesivta D'Rakia | Kol B'Ramah Sponsors | Kol B'Ramah Sponsors | Kol B'Ramah Sponsors | Mesivta D'Rakia",
-  "next_item": ""
+  "items": "Mesivta D'Rakia | Kol B'Ramah Sponsors | Kol B'Ramah Sponsors | Kol B'Ramah Sponsors | Mesivta D'Rakia | Mesivta D'Rakia",
+  "next_item": "Tatz R. Akiva - 084 resurrection"
  }
 ]
