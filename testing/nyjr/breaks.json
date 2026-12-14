@@ -15486,5 +15486,27 @@
   "block_names": "Weather Schedule Sponsors",
   "items": "Weather Schedule Sponsors | Weather Schedule Sponsors | Weather Schedule Sponsors",
   "next_item": "Shulem Lemmer - Tantz!"
+ },
+ {
+  "start_utc": "2026-12-14T01:30:54Z",
+  "start_et": "2026-12-13 20:30:54",
+  "hour_et": "2026-12-13 20:00",
+  "spots": 3,
+  "total_seconds": 129,
+  "spot_seconds": "35 62 32",
+  "block_names": "Kol B'Ramah Sponsors",
+  "items": "Kol B'Ramah Sponsors | Kol B'Ramah Sponsors | Kol B'Ramah Sponsors",
+  "next_item": "Shulem Lemmer - Umar Reb Yochonan"
+ },
+ {
+  "start_utc": "2026-12-14T02:02:11Z",
+  "start_et": "2026-12-13 21:02:11",
+  "hour_et": "2026-12-13 21:00",
+  "spots": 3,
+  "total_seconds": 175,
+  "spot_seconds": "75 39 61",
+  "block_names": "Mesivta D'Rakia",
+  "items": "Mesivta D'Rakia | Mesivta D'Rakia | Mesivta D'Rakia",
+  "next_item": "Krohn R. Pesach - Growth Through Chanukah  2016"
  }
 ]
