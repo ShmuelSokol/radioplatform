@@ -15442,5 +15442,49 @@
   "block_names": "Krias Shema Al HaMitah",
   "items": "Krias Shema Al HaMitah | Krias Shema Al HaMitah | Krias Shema Al HaMitah",
   "next_item": "Cohen Rabbi Mordchai - Krias Shma al Hamitah"
+ },
+ {
+  "start_utc": "2026-12-14T00:13:54Z",
+  "start_et": "2026-12-13 19:13:54",
+  "hour_et": "2026-12-13 19:00",
+  "spots": 4,
+  "total_seconds": 99,
+  "spot_seconds": "10 29 30 30",
+  "block_names": "Krias Shema Al HaMitah | More Stories for Kids",
+  "items": "Krias Shema Al HaMitah | Krias Shema Al HaMitah | More Stories for Kids | More Stories for Kids",
+  "next_item": "613 Pirkei Avos - Im Ain Ani Li 1"
+ },
+ {
+  "start_utc": "2026-12-14T00:40:01Z",
+  "start_et": "2026-12-13 19:40:01",
+  "hour_et": "2026-12-13 19:00",
+  "spots": 1,
+  "total_seconds": 50,
+  "spot_seconds": "50",
+  "block_names": "More Stories for Kids",
+  "items": "More Stories for Kids",
+  "next_item": "Kosman R. Mishna - Eruvin 3b"
+ },
+ {
+  "start_utc": "2026-12-14T00:50:45Z",
+  "start_et": "2026-12-13 19:50:45",
+  "hour_et": "2026-12-13 19:00",
+  "spots": 3,
+  "total_seconds": 98,
+  "spot_seconds": "12 53 33",
+  "block_names": "More Stories for Kids | Kol B'Ramah Sponsors",
+  "items": "More Stories for Kids | Kol B'Ramah Sponsors | Kol B'Ramah Sponsors",
+  "next_item": "Prof. Green & the Simcha Machine - It's a New Year Now 5"
+ },
+ {
+  "start_utc": "2026-12-14T01:00:00Z",
+  "start_et": "2026-12-13 20:00:00",
+  "hour_et": "2026-12-13 20:00",
+  "spots": 3,
+  "total_seconds": 175,
+  "spot_seconds": "75 60 40",
+  "block_names": "Weather Schedule Sponsors",
+  "items": "Weather Schedule Sponsors | Weather Schedule Sponsors | Weather Schedule Sponsors",
+  "next_item": "Shulem Lemmer - Tantz!"
  }
 ]
