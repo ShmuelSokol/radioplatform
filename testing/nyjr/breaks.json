@@ -15563,5 +15563,27 @@
   "block_names": "Highest Frequncy",
   "items": "Highest Frequncy",
   "next_item": "2:04\tV'Shmuel B'Korei Sh'mo\tMelech Rachamim - Nochi Krohn"
+ },
+ {
+  "start_utc": "2026-12-14T07:33:28Z",
+  "start_et": "2026-12-14 02:33:28",
+  "hour_et": "2026-12-14 02:00",
+  "spots": 1,
+  "total_seconds": 14,
+  "spot_seconds": "14",
+  "block_names": "Night Mix ID",
+  "items": "Night Mix ID",
+  "next_item": "Bar Kochba Sextet - Malachim"
+ },
+ {
+  "start_utc": "2026-12-14T08:03:42Z",
+  "start_et": "2026-12-14 03:03:42",
+  "hour_et": "2026-12-14 03:00",
+  "spots": 1,
+  "total_seconds": 14,
+  "spot_seconds": "14",
+  "block_names": "Highest Frequncy",
+  "items": "Highest Frequncy",
+  "next_item": "Aslan Rav - Segulah   Hafkeid Alav"
  }
 ]
