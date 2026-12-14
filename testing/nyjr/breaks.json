@@ -15849,5 +15849,60 @@
   "block_names": "Weather Schedule Sponsors",
   "items": "Weather Schedule Sponsors",
   "next_item": "Glatstein R. Daniel - VAYIGASH  Shelah  1st Kedusha"
+ },
+ {
+  "start_utc": "2026-12-14T17:09:41Z",
+  "start_et": "2026-12-14 12:09:41",
+  "hour_et": "2026-12-14 12:00",
+  "spots": 2,
+  "total_seconds": 85,
+  "spot_seconds": "30 55",
+  "block_names": "Weather Schedule Sponsors",
+  "items": "Weather Schedule Sponsors | Weather Schedule Sponsors",
+  "next_item": "Dveykus 6 - Shomer Yisroel"
+ },
+ {
+  "start_utc": "2026-12-14T17:32:00Z",
+  "start_et": "2026-12-14 12:32:00",
+  "hour_et": "2026-12-14 12:00",
+  "spots": 2,
+  "total_seconds": 146,
+  "spot_seconds": "61 85",
+  "block_names": "Kol B'Ramah Sponsors",
+  "items": "Kol B'Ramah Sponsors | Kol B'Ramah Sponsors",
+  "next_item": "Chabad 4 Yiddish Nachas - Nigun Rikud 2"
+ },
+ {
+  "start_utc": "2026-12-14T17:59:57Z",
+  "start_et": "2026-12-14 12:59:57",
+  "hour_et": "2026-12-14 12:00",
+  "spots": 2,
+  "total_seconds": 122,
+  "spot_seconds": "73 49",
+  "block_names": "Weather Schedule Sponsors",
+  "items": "Weather Schedule Sponsors | Weather Schedule Sponsors",
+  "next_item": "Rabbi Leff Fund - 518 323 0376    ID 64848"
+ },
+ {
+  "start_utc": "2026-12-14T18:03:38Z",
+  "start_et": "2026-12-14 13:03:38",
+  "hour_et": "2026-12-14 13:00",
+  "spots": 1,
+  "total_seconds": 30,
+  "spot_seconds": "30",
+  "block_names": "Weather Schedule Sponsors",
+  "items": "Weather Schedule Sponsors",
+  "next_item": "Glatstein R. Daniel - VAYIGASH   DO YOU HAVE FATHER OR BROTHER"
+ },
+ {
+  "start_utc": "2026-12-14T18:05:36Z",
+  "start_et": "2026-12-14 13:05:36",
+  "hour_et": "2026-12-14 13:00",
+  "spots": 1,
+  "total_seconds": 55,
+  "spot_seconds": "55",
+  "block_names": "Weather Schedule Sponsors",
+  "items": "Weather Schedule Sponsors",
+  "next_item": "Yehudah - Mibon Siach"
  }
 ]
