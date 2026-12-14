@@ -15756,10 +15756,54 @@
   "start_et": "2026-12-14 10:04:28",
   "hour_et": "2026-12-14 10:00",
   "spots": 3,
-  "total_seconds": null,
-  "spot_seconds": "73 17 ?",
+  "total_seconds": 175,
+  "spot_seconds": "73 17 85",
   "block_names": "Weather Sponsors",
   "items": "Weather Sponsors | Weather Sponsors | Weather Sponsors",
-  "next_item": ""
+  "next_item": "DR DAVE INTRO - HOW BITACHON WORKS"
+ },
+ {
+  "start_utc": "2026-12-14T15:10:11Z",
+  "start_et": "2026-12-14 10:10:11",
+  "hour_et": "2026-12-14 10:00",
+  "spots": 1,
+  "total_seconds": 20,
+  "spot_seconds": "20",
+  "block_names": "Weather Sponsors",
+  "items": "Weather Sponsors",
+  "next_item": "Glatstein R. Daniel - VAYIGASH   YOSEF CRIES ON BROTHERS"
+ },
+ {
+  "start_utc": "2026-12-14T15:12:12Z",
+  "start_et": "2026-12-14 10:12:12",
+  "hour_et": "2026-12-14 10:00",
+  "spots": 1,
+  "total_seconds": 55,
+  "spot_seconds": "55",
+  "block_names": "Weather Sponsors",
+  "items": "Weather Sponsors",
+  "next_item": "Dovid V'Shloime - Benkenish"
+ },
+ {
+  "start_utc": "2026-12-14T15:32:11Z",
+  "start_et": "2026-12-14 10:32:11",
+  "hour_et": "2026-12-14 10:00",
+  "spots": 4,
+  "total_seconds": 214,
+  "spot_seconds": "95 32 65 22",
+  "block_names": "Kol B'Ramah Sponsors",
+  "items": "Kol B'Ramah Sponsors | Kol B'Ramah Sponsors | Kol B'Ramah Sponsors | Kol B'Ramah Sponsors",
+  "next_item": "Gertner  Serenity - You"
+ },
+ {
+  "start_utc": "2026-12-14T15:59:58Z",
+  "start_et": "2026-12-14 10:59:58",
+  "hour_et": "2026-12-14 10:00",
+  "spots": 3,
+  "total_seconds": 130,
+  "spot_seconds": "72 54 4",
+  "block_names": "Weather Sponsors",
+  "items": "Weather Sponsors | Weather Sponsors | Weather Sponsors",
+  "next_item": "Ask Rabbi Leff - Money Found ATM"
  }
 ]
