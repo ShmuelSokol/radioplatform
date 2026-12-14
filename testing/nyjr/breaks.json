@@ -15981,5 +15981,60 @@
   "block_names": "Weather Schedule Sponsors",
   "items": "Weather Schedule Sponsors | Weather Schedule Sponsors | Weather Schedule Sponsors | Weather Schedule Sponsors",
   "next_item": "DR DAVE INTRO - HOW BITACHON WORKS"
+ },
+ {
+  "start_utc": "2026-12-14T20:08:05Z",
+  "start_et": "2026-12-14 15:08:05",
+  "hour_et": "2026-12-14 15:00",
+  "spots": 1,
+  "total_seconds": 19,
+  "spot_seconds": "19",
+  "block_names": "Weather Schedule Sponsors",
+  "items": "Weather Schedule Sponsors",
+  "next_item": "Glatstein R. Daniel - VAYIGASH   GOSHNAH  1ST THINGS FIRST"
+ },
+ {
+  "start_utc": "2026-12-14T20:11:01Z",
+  "start_et": "2026-12-14 15:11:01",
+  "hour_et": "2026-12-14 15:00",
+  "spots": 1,
+  "total_seconds": 55,
+  "spot_seconds": "55",
+  "block_names": "Weather Schedule Sponsors",
+  "items": "Weather Schedule Sponsors",
+  "next_item": "Shades of Green - Soft Jazz"
+ },
+ {
+  "start_utc": "2026-12-14T20:34:05Z",
+  "start_et": "2026-12-14 15:34:05",
+  "hour_et": "2026-12-14 15:00",
+  "spots": 2,
+  "total_seconds": 126,
+  "spot_seconds": "69 57",
+  "block_names": "Kol B'Ramah Sponsors",
+  "items": "Kol B'Ramah Sponsors | Kol B'Ramah Sponsors",
+  "next_item": "Nochi Krohn Band 2 - Yoshaiv"
+ },
+ {
+  "start_utc": "2026-12-14T21:00:04Z",
+  "start_et": "2026-12-14 16:00:04",
+  "hour_et": "2026-12-14 16:00",
+  "spots": 3,
+  "total_seconds": 173,
+  "spot_seconds": "79 59 35",
+  "block_names": "Weather Schedule Sponsors",
+  "items": "Weather Schedule Sponsors | Weather Schedule Sponsors | Weather Schedule Sponsors",
+  "next_item": "Glatstein R. Daniel - VAYIGASH  HOW CAN I RETURN TO MY FATHER.."
+ },
+ {
+  "start_utc": "2026-12-14T21:03:36Z",
+  "start_et": "2026-12-14 16:03:36",
+  "hour_et": "2026-12-14 16:00",
+  "spots": 1,
+  "total_seconds": 54,
+  "spot_seconds": "54",
+  "block_names": "Weather Schedule Sponsors",
+  "items": "Weather Schedule Sponsors",
+  "next_item": "Yonatan Razel - Vaarstich."
  }
 ]
