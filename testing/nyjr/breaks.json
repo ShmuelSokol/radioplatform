@@ -15805,5 +15805,49 @@
   "block_names": "Weather Sponsors",
   "items": "Weather Sponsors | Weather Sponsors | Weather Sponsors",
   "next_item": "Ask Rabbi Leff - Money Found ATM"
+ },
+ {
+  "start_utc": "2026-12-14T16:08:10Z",
+  "start_et": "2026-12-14 11:08:10",
+  "hour_et": "2026-12-14 11:00",
+  "spots": 1,
+  "total_seconds": 74,
+  "spot_seconds": "74",
+  "block_names": "Weather Sponsors",
+  "items": "Weather Sponsors",
+  "next_item": "11:09\tOhad - Yababai"
+ },
+ {
+  "start_utc": "2026-12-14T16:33:26Z",
+  "start_et": "2026-12-14 11:33:26",
+  "hour_et": "2026-12-14 11:00",
+  "spots": 3,
+  "total_seconds": 127,
+  "spot_seconds": "36 59 32",
+  "block_names": "Kol B'Ramah Sponsors",
+  "items": "Kol B'Ramah Sponsors | Kol B'Ramah Sponsors | Kol B'Ramah Sponsors",
+  "next_item": "Shlomo Simcha Ani Kan - Al Hatorah"
+ },
+ {
+  "start_utc": "2026-12-14T17:00:12Z",
+  "start_et": "2026-12-14 12:00:12",
+  "hour_et": "2026-12-14 12:00",
+  "spots": 4,
+  "total_seconds": 184,
+  "spot_seconds": "84 35 61 4",
+  "block_names": "Weather Schedule Sponsors",
+  "items": "Weather Schedule Sponsors | Weather Schedule Sponsors | Weather Schedule Sponsors | Weather Schedule Sponsors",
+  "next_item": "12:03\tUpgrades - 60  Now...In Present"
+ },
+ {
+  "start_utc": "2026-12-14T17:06:53Z",
+  "start_et": "2026-12-14 12:06:53",
+  "hour_et": "2026-12-14 12:00",
+  "spots": 1,
+  "total_seconds": 4,
+  "spot_seconds": "4",
+  "block_names": "Weather Schedule Sponsors",
+  "items": "Weather Schedule Sponsors",
+  "next_item": "Glatstein R. Daniel - VAYIGASH  Shelah  1st Kedusha"
  }
 ]
