@@ -15651,5 +15651,16 @@
   "block_names": "Rain Forest | Weather Sponsors",
   "items": "Rain Forest | Weather Sponsors | Weather Sponsors",
   "next_item": "Sruly Bornstein - Arachin 26"
+ },
+ {
+  "start_utc": "2026-12-14T12:05:48Z",
+  "start_et": "2026-12-14 07:05:48",
+  "hour_et": "2026-12-14 07:00",
+  "spots": 2,
+  "total_seconds": null,
+  "spot_seconds": "17 ?",
+  "block_names": "Weather Sponsors",
+  "items": "Weather Sponsors | Weather Sponsors",
+  "next_item": ""
  }
 ]
