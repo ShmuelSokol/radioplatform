@@ -16201,5 +16201,38 @@
   "block_names": "Mesivta D'Rakia | Kol B'Ramah Sponsors",
   "items": "Mesivta D'Rakia | Kol B'Ramah Sponsors | Kol B'Ramah Sponsors | Mesivta D'Rakia | Mesivta D'Rakia | Mesivta D'Rakia",
   "next_item": "Glatstein R. Daniel - VAYIGASH  Sale of Yosef"
+ },
+ {
+  "start_utc": "2026-12-15T04:09:24Z",
+  "start_et": "2026-12-14 23:09:24",
+  "hour_et": "2026-12-14 23:00",
+  "spots": 6,
+  "total_seconds": 233,
+  "spot_seconds": "39 62 60 26 42 4",
+  "block_names": "Mesivta D'Rakia | Kol B'Ramah Sponsors",
+  "items": "Mesivta D'Rakia | Kol B'Ramah Sponsors | Kol B'Ramah Sponsors | Kol B'Ramah Sponsors | Mesivta D'Rakia | Mesivta D'Rakia",
+  "next_item": "Leff Rabbi Zev - Asarah B'Tevet"
+ },
+ {
+  "start_utc": "2026-12-15T04:56:55Z",
+  "start_et": "2026-12-14 23:56:55",
+  "hour_et": "2026-12-14 23:00",
+  "spots": 4,
+  "total_seconds": 132,
+  "spot_seconds": "5 41 54 32",
+  "block_names": "Mesivta D'Rakia | Kol B'Ramah Sponsors",
+  "items": "Mesivta D'Rakia | Mesivta D'Rakia | Kol B'Ramah Sponsors | Kol B'Ramah Sponsors",
+  "next_item": "Miracles - Modeh Ani"
+ },
+ {
+  "start_utc": "2026-12-15T05:03:37Z",
+  "start_et": "2026-12-15 00:03:37",
+  "hour_et": "2026-12-15 00:00",
+  "spots": 1,
+  "total_seconds": 29,
+  "spot_seconds": "29",
+  "block_names": "107.9  Kol  B'Ramah  Lakewood",
+  "items": "107.9  Kol  B'Ramah  Lakewood",
+  "next_item": "Shlomo at Dr Ritchies - 3 Chanukah Torah"
  }
 ]
