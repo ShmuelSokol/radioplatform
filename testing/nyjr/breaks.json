@@ -16168,5 +16168,27 @@
   "block_names": "Weather Schedule Sponsors",
   "items": "Weather Schedule Sponsors",
   "next_item": "Shloime Dachs  Hashem Echad - Yehuda Ben Teymah"
+ },
+ {
+  "start_utc": "2026-12-15T01:29:38Z",
+  "start_et": "2026-12-14 20:29:38",
+  "hour_et": "2026-12-14 20:00",
+  "spots": 3,
+  "total_seconds": 159,
+  "spot_seconds": "30 63 66",
+  "block_names": "Kol B'Ramah Sponsors",
+  "items": "Kol B'Ramah Sponsors | Kol B'Ramah Sponsors | Kol B'Ramah Sponsors",
+  "next_item": "WEBER  KORBAN - PARSHA"
+ },
+ {
+  "start_utc": "2026-12-15T01:59:56Z",
+  "start_et": "2026-12-14 20:59:56",
+  "hour_et": "2026-12-14 20:00",
+  "spots": 3,
+  "total_seconds": 173,
+  "spot_seconds": "79 50 44",
+  "block_names": "Mesivta D'Rakia",
+  "items": "Mesivta D'Rakia | Mesivta D'Rakia | Mesivta D'Rakia",
+  "next_item": "Weinberger MordechaI - CALL IN  718 298 2011 Dec. 14, 2026"
  }
 ]
