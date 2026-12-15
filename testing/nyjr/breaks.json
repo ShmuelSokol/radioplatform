@@ -16751,5 +16751,38 @@
   "block_names": "Weather Schedule Sponsors",
   "items": "Weather Schedule Sponsors",
   "next_item": "Shulem Lemmer - Umar Reb Yochonan"
+ },
+ {
+  "start_utc": "2026-12-15T21:09:57Z",
+  "start_et": "2026-12-15 16:09:57",
+  "hour_et": "2026-12-15 16:00",
+  "spots": 1,
+  "total_seconds": 33,
+  "spot_seconds": "33",
+  "block_names": "CANDLES AT 4:15",
+  "items": "CANDLES AT 4:15",
+  "next_item": "Sheves Chaverim - Im HaShem"
+ },
+ {
+  "start_utc": "2026-12-15T21:29:25Z",
+  "start_et": "2026-12-15 16:29:25",
+  "hour_et": "2026-12-15 16:00",
+  "spots": 4,
+  "total_seconds": 183,
+  "spot_seconds": "54 66 35 28",
+  "block_names": "Kol B'Ramah Sponsors",
+  "items": "Kol B'Ramah Sponsors | Kol B'Ramah Sponsors | Kol B'Ramah Sponsors | Kol B'Ramah Sponsors",
+  "next_item": "Yumi - Aromimcha"
+ },
+ {
+  "start_utc": "2026-12-15T22:00:44Z",
+  "start_et": "2026-12-15 17:00:44",
+  "hour_et": "2026-12-15 17:00",
+  "spots": 4,
+  "total_seconds": 181,
+  "spot_seconds": "17 77 57 30",
+  "block_names": "Weather Schedule Sponsors",
+  "items": "Weather Schedule Sponsors | Weather Schedule Sponsors | Weather Schedule Sponsors | Weather Schedule Sponsors",
+  "next_item": "Glatstein R. Daniel - VAYIGASH  NOW I CAN DIE"
  }
 ]
