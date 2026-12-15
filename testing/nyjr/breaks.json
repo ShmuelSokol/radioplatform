@@ -16195,11 +16195,11 @@
   "start_utc": "2026-12-15T03:03:12Z",
   "start_et": "2026-12-14 22:03:12",
   "hour_et": "2026-12-14 22:00",
-  "spots": 5,
-  "total_seconds": null,
-  "spot_seconds": "30 32 56 79 ?",
+  "spots": 6,
+  "total_seconds": 237,
+  "spot_seconds": "30 32 56 79 36 4",
   "block_names": "Mesivta D'Rakia | Kol B'Ramah Sponsors",
-  "items": "Mesivta D'Rakia | Kol B'Ramah Sponsors | Kol B'Ramah Sponsors | Mesivta D'Rakia | Mesivta D'Rakia",
-  "next_item": ""
+  "items": "Mesivta D'Rakia | Kol B'Ramah Sponsors | Kol B'Ramah Sponsors | Mesivta D'Rakia | Mesivta D'Rakia | Mesivta D'Rakia",
+  "next_item": "Glatstein R. Daniel - VAYIGASH  Sale of Yosef"
  }
 ]
