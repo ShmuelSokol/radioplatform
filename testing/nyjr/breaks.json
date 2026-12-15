@@ -16520,5 +16520,38 @@
   "block_names": "Weather Sponsors",
   "items": "Weather Sponsors | Weather Sponsors",
   "next_item": "Ask Rabbi Leff - Hair"
+ },
+ {
+  "start_utc": "2026-12-15T16:10:00Z",
+  "start_et": "2026-12-15 11:10:00",
+  "hour_et": "2026-12-15 11:00",
+  "spots": 1,
+  "total_seconds": 73,
+  "spot_seconds": "73",
+  "block_names": "Weather Sponsors",
+  "items": "Weather Sponsors",
+  "next_item": "Avraham Fried - R' Chaim Issac's Nigun"
+ },
+ {
+  "start_utc": "2026-12-15T16:35:42Z",
+  "start_et": "2026-12-15 11:35:42",
+  "hour_et": "2026-12-15 11:00",
+  "spots": 4,
+  "total_seconds": 172,
+  "spot_seconds": "30 69 41 32",
+  "block_names": "Kol B'Ramah Sponsors",
+  "items": "Kol B'Ramah Sponsors | Kol B'Ramah Sponsors | Kol B'Ramah Sponsors | Kol B'Ramah Sponsors",
+  "next_item": "Simcha Leiner  Pischu Li - Pischu Li"
+ },
+ {
+  "start_utc": "2026-12-15T17:01:17Z",
+  "start_et": "2026-12-15 12:01:17",
+  "hour_et": "2026-12-15 12:00",
+  "spots": 4,
+  "total_seconds": 177,
+  "spot_seconds": "72 56 45 4",
+  "block_names": "Weather Schedule Sponsors",
+  "items": "Weather Schedule Sponsors | Weather Schedule Sponsors | Weather Schedule Sponsors | Weather Schedule Sponsors",
+  "next_item": "12:04\tUpgrades - 31 Enthusiasm"
  }
 ]
