@@ -16696,5 +16696,60 @@
   "block_names": "Weather Schedule Sponsors",
   "items": "Weather Schedule Sponsors | Weather Schedule Sponsors | Weather Schedule Sponsors",
   "next_item": "DR DAVE INTRO - HOW BITACHON WORKS"
+ },
+ {
+  "start_utc": "2026-12-15T20:07:39Z",
+  "start_et": "2026-12-15 15:07:39",
+  "hour_et": "2026-12-15 15:00",
+  "spots": 1,
+  "total_seconds": 19,
+  "spot_seconds": "19",
+  "block_names": "Weather Schedule Sponsors",
+  "items": "Weather Schedule Sponsors",
+  "next_item": "Glatstein R. Daniel - VAYIGASH   DO YOU HAVE FATHER OR BROTHER"
+ },
+ {
+  "start_utc": "2026-12-15T20:09:26Z",
+  "start_et": "2026-12-15 15:09:26",
+  "hour_et": "2026-12-15 15:00",
+  "spots": 1,
+  "total_seconds": 55,
+  "spot_seconds": "55",
+  "block_names": "Weather Schedule Sponsors",
+  "items": "Weather Schedule Sponsors",
+  "next_item": "Eli Marcus  Yogati - Melech"
+ },
+ {
+  "start_utc": "2026-12-15T20:31:45Z",
+  "start_et": "2026-12-15 15:31:45",
+  "hour_et": "2026-12-15 15:00",
+  "spots": 3,
+  "total_seconds": 124,
+  "spot_seconds": "32 60 32",
+  "block_names": "Kol B'Ramah Sponsors",
+  "items": "Kol B'Ramah Sponsors | Kol B'Ramah Sponsors | Kol B'Ramah Sponsors",
+  "next_item": "MBC Solo - Vehi Sheamdah"
+ },
+ {
+  "start_utc": "2026-12-15T21:01:15Z",
+  "start_et": "2026-12-15 16:01:15",
+  "hour_et": "2026-12-15 16:00",
+  "spots": 3,
+  "total_seconds": 174,
+  "spot_seconds": "67 60 47",
+  "block_names": "Weather Schedule Sponsors",
+  "items": "Weather Schedule Sponsors | Weather Schedule Sponsors | Weather Schedule Sponsors",
+  "next_item": "Glatstein R. Daniel - VAYIGASH   YOSEF CRIES ON BROTHERS"
+ },
+ {
+  "start_utc": "2026-12-15T21:05:51Z",
+  "start_et": "2026-12-15 16:05:51",
+  "hour_et": "2026-12-15 16:00",
+  "spots": 1,
+  "total_seconds": 55,
+  "spot_seconds": "55",
+  "block_names": "Weather Schedule Sponsors",
+  "items": "Weather Schedule Sponsors",
+  "next_item": "Shulem Lemmer - Umar Reb Yochonan"
  }
 ]
