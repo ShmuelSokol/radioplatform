@@ -16487,5 +16487,38 @@
   "block_names": "Weather Sponsors",
   "items": "Weather Sponsors",
   "next_item": "Glatstein R. Daniel - VAYIGASH     IS YOUR FATHER STILL ALIVE 2X"
+ },
+ {
+  "start_utc": "2026-12-15T15:08:31Z",
+  "start_et": "2026-12-15 10:08:31",
+  "hour_et": "2026-12-15 10:00",
+  "spots": 1,
+  "total_seconds": 55,
+  "spot_seconds": "55",
+  "block_names": "Weather Sponsors",
+  "items": "Weather Sponsors",
+  "next_item": "Shades of  Green 2 - Shades of Debka"
+ },
+ {
+  "start_utc": "2026-12-15T15:29:58Z",
+  "start_et": "2026-12-15 10:29:58",
+  "hour_et": "2026-12-15 10:00",
+  "spots": 3,
+  "total_seconds": 174,
+  "spot_seconds": "86 56 32",
+  "block_names": "Kol B'Ramah Sponsors",
+  "items": "Kol B'Ramah Sponsors | Kol B'Ramah Sponsors | Kol B'Ramah Sponsors",
+  "next_item": "Gertner  Imagine - Shma Yisroel"
+ },
+ {
+  "start_utc": "2026-12-15T15:59:58Z",
+  "start_et": "2026-12-15 10:59:58",
+  "hour_et": "2026-12-15 10:00",
+  "spots": 2,
+  "total_seconds": 120,
+  "spot_seconds": "61 59",
+  "block_names": "Weather Sponsors",
+  "items": "Weather Sponsors | Weather Sponsors",
+  "next_item": "Ask Rabbi Leff - Hair"
  }
 ]
