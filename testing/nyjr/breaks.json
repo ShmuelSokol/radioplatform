@@ -16448,11 +16448,44 @@
   "start_utc": "2026-12-15T14:06:30Z",
   "start_et": "2026-12-15 09:06:30",
   "hour_et": "2026-12-15 09:00",
+  "spots": 2,
+  "total_seconds": 84,
+  "spot_seconds": "55 29",
+  "block_names": "Weather Sponsors",
+  "items": "Weather Sponsors | Weather Sponsors",
+  "next_item": "LIPA BAVLIPA - Tri Badchana."
+ },
+ {
+  "start_utc": "2026-12-15T14:32:40Z",
+  "start_et": "2026-12-15 09:32:40",
+  "hour_et": "2026-12-15 09:00",
+  "spots": 4,
+  "total_seconds": 210,
+  "spot_seconds": "50 35 61 64",
+  "block_names": "Kol B'Ramah Sponsors",
+  "items": "Kol B'Ramah Sponsors | Kol B'Ramah Sponsors | Kol B'Ramah Sponsors | Kol B'Ramah Sponsors",
+  "next_item": "Silberstein Tzvi  Simcha - V'yatzmach"
+ },
+ {
+  "start_utc": "2026-12-15T15:01:06Z",
+  "start_et": "2026-12-15 10:01:06",
+  "hour_et": "2026-12-15 10:00",
+  "spots": 3,
+  "total_seconds": 164,
+  "spot_seconds": "61 71 32",
+  "block_names": "Weather Sponsors",
+  "items": "Weather Sponsors | Weather Sponsors | Weather Sponsors",
+  "next_item": "DR DAVE INTRO - HOW BITACHON WORKS"
+ },
+ {
+  "start_utc": "2026-12-15T15:06:06Z",
+  "start_et": "2026-12-15 10:06:06",
+  "hour_et": "2026-12-15 10:00",
   "spots": 1,
-  "total_seconds": null,
-  "spot_seconds": "?",
+  "total_seconds": 19,
+  "spot_seconds": "19",
   "block_names": "Weather Sponsors",
   "items": "Weather Sponsors",
-  "next_item": ""
+  "next_item": "Glatstein R. Daniel - VAYIGASH     IS YOUR FATHER STILL ALIVE 2X"
  }
 ]
