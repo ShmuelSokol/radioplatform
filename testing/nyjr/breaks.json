@@ -16784,5 +16784,38 @@
   "block_names": "Weather Schedule Sponsors",
   "items": "Weather Schedule Sponsors | Weather Schedule Sponsors | Weather Schedule Sponsors | Weather Schedule Sponsors",
   "next_item": "Glatstein R. Daniel - VAYIGASH  NOW I CAN DIE"
+ },
+ {
+  "start_utc": "2026-12-15T22:08:39Z",
+  "start_et": "2026-12-15 17:08:39",
+  "hour_et": "2026-12-15 17:00",
+  "spots": 1,
+  "total_seconds": 55,
+  "spot_seconds": "55",
+  "block_names": "Weather Schedule Sponsors",
+  "items": "Weather Schedule Sponsors",
+  "next_item": "Avrumi Flam - Tov L'hodos"
+ },
+ {
+  "start_utc": "2026-12-15T22:29:46Z",
+  "start_et": "2026-12-15 17:29:46",
+  "hour_et": "2026-12-15 17:00",
+  "spots": 3,
+  "total_seconds": 154,
+  "spot_seconds": "53 33 68",
+  "block_names": "Kol B'Ramah Sponsors",
+  "items": "Kol B'Ramah Sponsors | Kol B'Ramah Sponsors | Kol B'Ramah Sponsors",
+  "next_item": "Pruzansky Michoel  Moon - Bou Nirkod"
+ },
+ {
+  "start_utc": "2026-12-15T22:59:57Z",
+  "start_et": "2026-12-15 17:59:57",
+  "hour_et": "2026-12-15 17:00",
+  "spots": 4,
+  "total_seconds": 250,
+  "spot_seconds": "61 76 83 30",
+  "block_names": "Childrens Hour",
+  "items": "Childrens Hour | Childrens Hour | Childrens Hour | Childrens Hour",
+  "next_item": "18:04\tDubin - 08 The Voice of Yaakov"
  }
 ]
