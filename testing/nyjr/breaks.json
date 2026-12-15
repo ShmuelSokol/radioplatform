@@ -16234,5 +16234,27 @@
   "block_names": "107.9  Kol  B'Ramah  Lakewood",
   "items": "107.9  Kol  B'Ramah  Lakewood",
   "next_item": "Shlomo at Dr Ritchies - 3 Chanukah Torah"
+ },
+ {
+  "start_utc": "2026-12-15T05:56:26Z",
+  "start_et": "2026-12-15 00:56:26",
+  "hour_et": "2026-12-15 00:00",
+  "spots": 1,
+  "total_seconds": 30,
+  "spot_seconds": "30",
+  "block_names": "107.9  Kol  B'Ramah  Lakewood",
+  "items": "107.9  Kol  B'Ramah  Lakewood",
+  "next_item": "SHWEKEY  HAPPINESS - Soulful"
+ },
+ {
+  "start_utc": "2026-12-15T06:00:47Z",
+  "start_et": "2026-12-15 01:00:47",
+  "hour_et": "2026-12-15 01:00",
+  "spots": 1,
+  "total_seconds": 28,
+  "spot_seconds": "28",
+  "block_names": "Tikun Chatzos",
+  "items": "Tikun Chatzos",
+  "next_item": "1:01\tLand of Your Soul - Im Eshkachech."
  }
 ]
