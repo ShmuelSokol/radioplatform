@@ -16190,5 +16190,16 @@
   "block_names": "Mesivta D'Rakia",
   "items": "Mesivta D'Rakia | Mesivta D'Rakia | Mesivta D'Rakia",
   "next_item": "Weinberger MordechaI - CALL IN  718 298 2011 Dec. 14, 2026"
+ },
+ {
+  "start_utc": "2026-12-15T03:03:12Z",
+  "start_et": "2026-12-14 22:03:12",
+  "hour_et": "2026-12-14 22:00",
+  "spots": 5,
+  "total_seconds": null,
+  "spot_seconds": "30 32 56 79 ?",
+  "block_names": "Mesivta D'Rakia | Kol B'Ramah Sponsors",
+  "items": "Mesivta D'Rakia | Kol B'Ramah Sponsors | Kol B'Ramah Sponsors | Mesivta D'Rakia | Mesivta D'Rakia",
+  "next_item": ""
  }
 ]
