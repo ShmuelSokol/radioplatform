@@ -16553,5 +16553,71 @@
   "block_names": "Weather Schedule Sponsors",
   "items": "Weather Schedule Sponsors | Weather Schedule Sponsors | Weather Schedule Sponsors | Weather Schedule Sponsors",
   "next_item": "12:04\tUpgrades - 31 Enthusiasm"
+ },
+ {
+  "start_utc": "2026-12-15T17:09:29Z",
+  "start_et": "2026-12-15 12:09:29",
+  "hour_et": "2026-12-15 12:00",
+  "spots": 1,
+  "total_seconds": 4,
+  "spot_seconds": "4",
+  "block_names": "Weather Schedule Sponsors",
+  "items": "Weather Schedule Sponsors",
+  "next_item": "Glatstein R. Daniel - VAYIGASH  Shelah  1st Kedusha"
+ },
+ {
+  "start_utc": "2026-12-15T17:12:17Z",
+  "start_et": "2026-12-15 12:12:17",
+  "hour_et": "2026-12-15 12:00",
+  "spots": 1,
+  "total_seconds": 85,
+  "spot_seconds": "85",
+  "block_names": "Weather Schedule Sponsors",
+  "items": "Weather Schedule Sponsors",
+  "next_item": "Shloime Cohen  Lamaala - Melech Hamoshiach"
+ },
+ {
+  "start_utc": "2026-12-15T17:31:05Z",
+  "start_et": "2026-12-15 12:31:05",
+  "hour_et": "2026-12-15 12:00",
+  "spots": 3,
+  "total_seconds": 157,
+  "spot_seconds": "61 64 32",
+  "block_names": "Kol B'Ramah Sponsors",
+  "items": "Kol B'Ramah Sponsors | Kol B'Ramah Sponsors | Kol B'Ramah Sponsors",
+  "next_item": "Yossi Lowenbraun - Eilu Finu"
+ },
+ {
+  "start_utc": "2026-12-15T17:59:57Z",
+  "start_et": "2026-12-15 12:59:57",
+  "hour_et": "2026-12-15 12:00",
+  "spots": 2,
+  "total_seconds": 123,
+  "spot_seconds": "61 62",
+  "block_names": "Weather Schedule Sponsors",
+  "items": "Weather Schedule Sponsors | Weather Schedule Sponsors",
+  "next_item": "Rabbi Leff Fund - 518 323 0376    ID 64848"
+ },
+ {
+  "start_utc": "2026-12-15T18:03:39Z",
+  "start_et": "2026-12-15 13:03:39",
+  "hour_et": "2026-12-15 13:00",
+  "spots": 1,
+  "total_seconds": 30,
+  "spot_seconds": "30",
+  "block_names": "Weather Schedule Sponsors",
+  "items": "Weather Schedule Sponsors",
+  "next_item": "Glatstein R. Daniel - VAYIGASH   PHAROAH  HOW OLD ARE YOU"
+ },
+ {
+  "start_utc": "2026-12-15T18:06:56Z",
+  "start_et": "2026-12-15 13:06:56",
+  "hour_et": "2026-12-15 13:00",
+  "spots": 1,
+  "total_seconds": null,
+  "spot_seconds": "?",
+  "block_names": "Weather Schedule Sponsors",
+  "items": "Weather Schedule Sponsors",
+  "next_item": ""
  }
 ]
