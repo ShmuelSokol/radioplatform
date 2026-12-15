@@ -16647,10 +16647,54 @@
   "start_et": "2026-12-15 14:06:07",
   "hour_et": "2026-12-15 14:00",
   "spots": 1,
-  "total_seconds": null,
-  "spot_seconds": "?",
+  "total_seconds": 84,
+  "spot_seconds": "84",
   "block_names": "Weather Schedule Sponsors",
   "items": "Weather Schedule Sponsors",
-  "next_item": ""
+  "next_item": "Simcha Friedman - Daven Mit A Niggun."
+ },
+ {
+  "start_utc": "2026-12-15T19:20:00Z",
+  "start_et": "2026-12-15 14:20:00",
+  "hour_et": "2026-12-15 14:00",
+  "spots": 1,
+  "total_seconds": 35,
+  "spot_seconds": "35",
+  "block_names": "Kol B'Ramah Sponsors",
+  "items": "Kol B'Ramah Sponsors",
+  "next_item": "Gertner  Serenity - Two Way Street"
+ },
+ {
+  "start_utc": "2026-12-15T19:29:57Z",
+  "start_et": "2026-12-15 14:29:57",
+  "hour_et": "2026-12-15 14:00",
+  "spots": 1,
+  "total_seconds": 39,
+  "spot_seconds": "39",
+  "block_names": "Kol B'Ramah Sponsors",
+  "items": "Kol B'Ramah Sponsors",
+  "next_item": "Sheves Achim 2 - Mayim Karim"
+ },
+ {
+  "start_utc": "2026-12-15T19:38:57Z",
+  "start_et": "2026-12-15 14:38:57",
+  "hour_et": "2026-12-15 14:00",
+  "spots": 1,
+  "total_seconds": 37,
+  "spot_seconds": "37",
+  "block_names": "Kol B'Ramah Sponsors",
+  "items": "Kol B'Ramah Sponsors",
+  "next_item": "Yumi - Shuvu"
+ },
+ {
+  "start_utc": "2026-12-15T20:03:21Z",
+  "start_et": "2026-12-15 15:03:21",
+  "hour_et": "2026-12-15 15:00",
+  "spots": 3,
+  "total_seconds": 145,
+  "spot_seconds": "61 56 28",
+  "block_names": "Weather Schedule Sponsors",
+  "items": "Weather Schedule Sponsors | Weather Schedule Sponsors | Weather Schedule Sponsors",
+  "next_item": "DR DAVE INTRO - HOW BITACHON WORKS"
  }
 ]
