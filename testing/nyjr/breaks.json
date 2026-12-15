@@ -16366,5 +16366,49 @@
   "block_names": "Weather Sponsors",
   "items": "Weather Sponsors | Weather Sponsors",
   "next_item": "Sruly Bornstein - Arachin 27"
+ },
+ {
+  "start_utc": "2026-12-15T12:26:01Z",
+  "start_et": "2026-12-15 07:26:01",
+  "hour_et": "2026-12-15 07:00",
+  "spots": 2,
+  "total_seconds": 74,
+  "spot_seconds": "66 8",
+  "block_names": "Weather Sponsors",
+  "items": "Weather Sponsors | Weather Sponsors",
+  "next_item": "Kosman R. Mishna - Eruvin 10b"
+ },
+ {
+  "start_utc": "2026-12-15T12:38:06Z",
+  "start_et": "2026-12-15 07:38:06",
+  "hour_et": "2026-12-15 07:00",
+  "spots": 1,
+  "total_seconds": 41,
+  "spot_seconds": "41",
+  "block_names": "Weather Sponsors",
+  "items": "Weather Sponsors",
+  "next_item": "Goldwag, Ari - lo lirkod"
+ },
+ {
+  "start_utc": "2026-12-15T12:59:58Z",
+  "start_et": "2026-12-15 07:59:58",
+  "hour_et": "2026-12-15 07:00",
+  "spots": 2,
+  "total_seconds": 115,
+  "spot_seconds": "65 50",
+  "block_names": "Weather Sponsors",
+  "items": "Weather Sponsors | Weather Sponsors",
+  "next_item": "Glatstein R. Daniel - VAYIGASH   PHAROAH  HOW OLD ARE YOU"
+ },
+ {
+  "start_utc": "2026-12-15T13:04:40Z",
+  "start_et": "2026-12-15 08:04:40",
+  "hour_et": "2026-12-15 08:00",
+  "spots": 2,
+  "total_seconds": 84,
+  "spot_seconds": "55 29",
+  "block_names": "Weather Sponsors",
+  "items": "Weather Sponsors | Weather Sponsors",
+  "next_item": "Goldwag  Yesh Li Hakol - Bitchu"
  }
 ]
