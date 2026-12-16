@@ -17103,5 +17103,38 @@
   "block_names": "Weather Sponsors",
   "items": "Weather Sponsors | Weather Sponsors",
   "next_item": "Kosman R. Mishna - Eruvin 10c"
+ },
+ {
+  "start_utc": "2026-12-16T12:08:43Z",
+  "start_et": "2026-12-16 07:08:43",
+  "hour_et": "2026-12-16 07:00",
+  "spots": 1,
+  "total_seconds": 42,
+  "spot_seconds": "42",
+  "block_names": "Weather Sponsors",
+  "items": "Weather Sponsors",
+  "next_item": "8th Note - Hatav Hashimini Ohad"
+ },
+ {
+  "start_utc": "2026-12-16T12:59:59Z",
+  "start_et": "2026-12-16 07:59:59",
+  "hour_et": "2026-12-16 07:00",
+  "spots": 2,
+  "total_seconds": 115,
+  "spot_seconds": "64 51",
+  "block_names": "Weather Sponsors",
+  "items": "Weather Sponsors | Weather Sponsors",
+  "next_item": "Glatstein R. Daniel - VAYIGASH   GOSHNAH  1ST THINGS FIRST"
+ },
+ {
+  "start_utc": "2026-12-16T13:04:32Z",
+  "start_et": "2026-12-16 08:04:32",
+  "hour_et": "2026-12-16 08:00",
+  "spots": 2,
+  "total_seconds": 84,
+  "spot_seconds": "54 30",
+  "block_names": "Weather Sponsors",
+  "items": "Weather Sponsors | Weather Sponsors",
+  "next_item": "URI DAVIDI   ANI CHAI - Mi Yodea"
  }
 ]
