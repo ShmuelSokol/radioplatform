@@ -17389,5 +17389,60 @@
   "block_names": "Weather Schedule Sponsors",
   "items": "Weather Schedule Sponsors",
   "next_item": "Simcha Jacoby - Adon Olam"
+ },
+ {
+  "start_utc": "2026-12-16T19:19:58Z",
+  "start_et": "2026-12-16 14:19:58",
+  "hour_et": "2026-12-16 14:00",
+  "spots": 1,
+  "total_seconds": 60,
+  "spot_seconds": "60",
+  "block_names": "Kol B'Ramah Sponsors",
+  "items": "Kol B'Ramah Sponsors",
+  "next_item": "Shapiro Bros - kvei el hashem"
+ },
+ {
+  "start_utc": "2026-12-16T19:29:58Z",
+  "start_et": "2026-12-16 14:29:58",
+  "hour_et": "2026-12-16 14:00",
+  "spots": 1,
+  "total_seconds": 35,
+  "spot_seconds": "35",
+  "block_names": "Kol B'Ramah Sponsors",
+  "items": "Kol B'Ramah Sponsors",
+  "next_item": "Yeedle - Im Tachaneh"
+ },
+ {
+  "start_utc": "2026-12-16T19:38:58Z",
+  "start_et": "2026-12-16 14:38:58",
+  "hour_et": "2026-12-16 14:00",
+  "spots": 1,
+  "total_seconds": 38,
+  "spot_seconds": "38",
+  "block_names": "Kol B'Ramah Sponsors",
+  "items": "Kol B'Ramah Sponsors",
+  "next_item": "Waldner Shauly - Toiv Hashem"
+ },
+ {
+  "start_utc": "2026-12-16T20:00:14Z",
+  "start_et": "2026-12-16 15:00:14",
+  "hour_et": "2026-12-16 15:00",
+  "spots": 2,
+  "total_seconds": 114,
+  "spot_seconds": "60 54",
+  "block_names": "Weather Schedule Sponsors",
+  "items": "Weather Schedule Sponsors | Weather Schedule Sponsors",
+  "next_item": "DR DAVE INTRO - HOW BITACHON WORKS"
+ },
+ {
+  "start_utc": "2026-12-16T20:05:00Z",
+  "start_et": "2026-12-16 15:05:00",
+  "hour_et": "2026-12-16 15:00",
+  "spots": 1,
+  "total_seconds": 19,
+  "spot_seconds": "19",
+  "block_names": "Weather Schedule Sponsors",
+  "items": "Weather Schedule Sponsors",
+  "next_item": "Glatstein R. Daniel - VAYIGASH   GOSHNAH  1ST THINGS FIRST"
  }
 ]
