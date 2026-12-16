@@ -17015,5 +17015,16 @@
   "block_names": "Highest Frequncy",
   "items": "Highest Frequncy",
   "next_item": "Aslan Rav - Segulah   Hafkeid Alav"
+ },
+ {
+  "start_utc": "2026-12-16T08:33:34Z",
+  "start_et": "2026-12-16 03:33:34",
+  "hour_et": "2026-12-16 03:00",
+  "spots": 1,
+  "total_seconds": 14,
+  "spot_seconds": "14",
+  "block_names": "Night Mix ID",
+  "items": "Night Mix ID",
+  "next_item": "Uluru - Freedom"
  }
 ]
