@@ -17202,5 +17202,60 @@
   "block_names": "Weather Sponsors",
   "items": "Weather Sponsors | Weather Sponsors | Weather Sponsors",
   "next_item": "DR DAVE INTRO - HOW BITACHON WORKS"
+ },
+ {
+  "start_utc": "2026-12-16T15:07:29Z",
+  "start_et": "2026-12-16 10:07:29",
+  "hour_et": "2026-12-16 10:00",
+  "spots": 1,
+  "total_seconds": 19,
+  "spot_seconds": "19",
+  "block_names": "Weather Sponsors",
+  "items": "Weather Sponsors",
+  "next_item": "Glatstein R. Daniel - VAYIGASH  Wagons"
+ },
+ {
+  "start_utc": "2026-12-16T15:13:04Z",
+  "start_et": "2026-12-16 10:13:04",
+  "hour_et": "2026-12-16 10:00",
+  "spots": 1,
+  "total_seconds": 55,
+  "spot_seconds": "55",
+  "block_names": "Weather Sponsors",
+  "items": "Weather Sponsors",
+  "next_item": "Honig  Al Hehorim - B'shefa Bracha"
+ },
+ {
+  "start_utc": "2026-12-16T15:33:25Z",
+  "start_et": "2026-12-16 10:33:25",
+  "hour_et": "2026-12-16 10:00",
+  "spots": 3,
+  "total_seconds": 188,
+  "spot_seconds": "39 80 69",
+  "block_names": "Kol B'Ramah Sponsors",
+  "items": "Kol B'Ramah Sponsors | Kol B'Ramah Sponsors | Kol B'Ramah Sponsors",
+  "next_item": "BARUCH LEVINE Lev Chodosh - Odcha Hashem"
+ },
+ {
+  "start_utc": "2026-12-16T15:59:58Z",
+  "start_et": "2026-12-16 10:59:58",
+  "hour_et": "2026-12-16 10:00",
+  "spots": 2,
+  "total_seconds": 117,
+  "spot_seconds": "61 56",
+  "block_names": "Weather Sponsors",
+  "items": "Weather Sponsors | Weather Sponsors",
+  "next_item": "Ask Rabbi Leff  Kosher - Tuna Fish"
+ },
+ {
+  "start_utc": "2026-12-16T16:06:45Z",
+  "start_et": "2026-12-16 11:06:45",
+  "hour_et": "2026-12-16 11:00",
+  "spots": 1,
+  "total_seconds": null,
+  "spot_seconds": "?",
+  "block_names": "Weather Sponsors",
+  "items": "Weather Sponsors",
+  "next_item": ""
  }
 ]
