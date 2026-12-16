@@ -17081,5 +17081,27 @@
   "block_names": "Weather Sponsors",
   "items": "Weather Sponsors | Weather Sponsors",
   "next_item": "Sruly Bornstein - Arachin 28"
+ },
+ {
+  "start_utc": "2026-12-16T11:50:03Z",
+  "start_et": "2026-12-16 06:50:03",
+  "hour_et": "2026-12-16 06:00",
+  "spots": 1,
+  "total_seconds": 5,
+  "spot_seconds": "5",
+  "block_names": "Weather Sponsors",
+  "items": "Weather Sponsors",
+  "next_item": "Miracles 2 - Heroes"
+ },
+ {
+  "start_utc": "2026-12-16T11:59:59Z",
+  "start_et": "2026-12-16 06:59:59",
+  "hour_et": "2026-12-16 06:00",
+  "spots": 2,
+  "total_seconds": 69,
+  "spot_seconds": "60 9",
+  "block_names": "Weather Sponsors",
+  "items": "Weather Sponsors | Weather Sponsors",
+  "next_item": "Kosman R. Mishna - Eruvin 10c"
  }
 ]
