@@ -17136,5 +17136,27 @@
   "block_names": "Weather Sponsors",
   "items": "Weather Sponsors | Weather Sponsors",
   "next_item": "URI DAVIDI   ANI CHAI - Mi Yodea"
+ },
+ {
+  "start_utc": "2026-12-16T13:33:14Z",
+  "start_et": "2026-12-16 08:33:14",
+  "hour_et": "2026-12-16 08:00",
+  "spots": 3,
+  "total_seconds": 185,
+  "spot_seconds": "49 84 52",
+  "block_names": "Sponsors",
+  "items": "Sponsors | Sponsors | Sponsors",
+  "next_item": "Friedman  Yesh Tikvah - Ivdu"
+ },
+ {
+  "start_utc": "2026-12-16T13:59:59Z",
+  "start_et": "2026-12-16 08:59:59",
+  "hour_et": "2026-12-16 08:00",
+  "spots": 3,
+  "total_seconds": 144,
+  "spot_seconds": "60 80 4",
+  "block_names": "Weather Sponsors",
+  "items": "Weather Sponsors | Weather Sponsors | Weather Sponsors",
+  "next_item": "9:02\tUpgrades - 77  Virtual Drink"
  }
 ]
