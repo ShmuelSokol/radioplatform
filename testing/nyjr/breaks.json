@@ -16949,5 +16949,38 @@
   "block_names": "Mesivta D'Rakia | Kol B'Ramah Sponsors",
   "items": "Mesivta D'Rakia | Kol B'Ramah Sponsors | Kol B'Ramah Sponsors",
   "next_item": "Simcha Jacoby - Neshumeh Yeseireh"
+ },
+ {
+  "start_utc": "2026-12-16T05:07:18Z",
+  "start_et": "2026-12-16 00:07:18",
+  "hour_et": "2026-12-16 00:00",
+  "spots": 1,
+  "total_seconds": 30,
+  "spot_seconds": "30",
+  "block_names": "107.9  Kol  B'Ramah  Lakewood",
+  "items": "107.9  Kol  B'Ramah  Lakewood",
+  "next_item": "Shlomo at Dr Ritchies - 10 Someone else then Shlomo"
+ },
+ {
+  "start_utc": "2026-12-16T05:57:45Z",
+  "start_et": "2026-12-16 00:57:45",
+  "hour_et": "2026-12-16 00:00",
+  "spots": 1,
+  "total_seconds": 29,
+  "spot_seconds": "29",
+  "block_names": "107.9  Kol  B'Ramah  Lakewood",
+  "items": "107.9  Kol  B'Ramah  Lakewood",
+  "next_item": "Dovid V'Shloime - Potato"
+ },
+ {
+  "start_utc": "2026-12-16T06:01:47Z",
+  "start_et": "2026-12-16 01:01:47",
+  "hour_et": "2026-12-16 01:00",
+  "spots": 1,
+  "total_seconds": 29,
+  "spot_seconds": "29",
+  "block_names": "Tikun Chatzos",
+  "items": "Tikun Chatzos",
+  "next_item": "Shwekey 3 - Im Eshkochech"
  }
 ]
