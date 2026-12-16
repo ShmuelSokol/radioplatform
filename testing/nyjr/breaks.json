@@ -17158,5 +17158,49 @@
   "block_names": "Weather Sponsors",
   "items": "Weather Sponsors | Weather Sponsors | Weather Sponsors",
   "next_item": "9:02\tUpgrades - 77  Virtual Drink"
+ },
+ {
+  "start_utc": "2026-12-16T14:07:48Z",
+  "start_et": "2026-12-16 09:07:48",
+  "hour_et": "2026-12-16 09:00",
+  "spots": 1,
+  "total_seconds": 5,
+  "spot_seconds": "5",
+  "block_names": "Weather Sponsors",
+  "items": "Weather Sponsors",
+  "next_item": "Glatstein R. Daniel - VAYIGASH     IS YOUR FATHER STILL ALIVE 2X"
+ },
+ {
+  "start_utc": "2026-12-16T14:10:01Z",
+  "start_et": "2026-12-16 09:10:01",
+  "hour_et": "2026-12-16 09:00",
+  "spots": 1,
+  "total_seconds": 84,
+  "spot_seconds": "84",
+  "block_names": "Weather Sponsors",
+  "items": "Weather Sponsors",
+  "next_item": "Greenfeld Yoely - Eimusei"
+ },
+ {
+  "start_utc": "2026-12-16T14:31:24Z",
+  "start_et": "2026-12-16 09:31:24",
+  "hour_et": "2026-12-16 09:00",
+  "spots": 4,
+  "total_seconds": 242,
+  "spot_seconds": "50 69 60 63",
+  "block_names": "Kol B'Ramah Sponsors",
+  "items": "Kol B'Ramah Sponsors | Kol B'Ramah Sponsors | Kol B'Ramah Sponsors | Kol B'Ramah Sponsors",
+  "next_item": "Mendy Wax - Mehaira"
+ },
+ {
+  "start_utc": "2026-12-16T15:01:58Z",
+  "start_et": "2026-12-16 10:01:58",
+  "hour_et": "2026-12-16 10:00",
+  "spots": 3,
+  "total_seconds": 164,
+  "spot_seconds": "61 70 33",
+  "block_names": "Weather Sponsors",
+  "items": "Weather Sponsors | Weather Sponsors | Weather Sponsors",
+  "next_item": "DR DAVE INTRO - HOW BITACHON WORKS"
  }
 ]
