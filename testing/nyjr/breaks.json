@@ -17477,5 +17477,49 @@
   "block_names": "Weather Schedule Sponsors",
   "items": "Weather Schedule Sponsors | Weather Schedule Sponsors | Weather Schedule Sponsors",
   "next_item": "Glatstein R. Daniel - VAYIGASH     IS YOUR FATHER STILL ALIVE 2X"
+ },
+ {
+  "start_utc": "2026-12-16T21:07:18Z",
+  "start_et": "2026-12-16 16:07:18",
+  "hour_et": "2026-12-16 16:00",
+  "spots": 1,
+  "total_seconds": 55,
+  "spot_seconds": "55",
+  "block_names": "Weather Schedule Sponsors",
+  "items": "Weather Schedule Sponsors",
+  "next_item": "Shalsheles Jr 2 - Nar Hayesee"
+ },
+ {
+  "start_utc": "2026-12-16T21:09:58Z",
+  "start_et": "2026-12-16 16:09:58",
+  "hour_et": "2026-12-16 16:00",
+  "spots": 1,
+  "total_seconds": 32,
+  "spot_seconds": "32",
+  "block_names": "CANDLES AT 4:15",
+  "items": "CANDLES AT 4:15",
+  "next_item": "Ungar Shmueli - V'nomar Umein"
+ },
+ {
+  "start_utc": "2026-12-16T21:28:56Z",
+  "start_et": "2026-12-16 16:28:56",
+  "hour_et": "2026-12-16 16:00",
+  "spots": 4,
+  "total_seconds": 159,
+  "spot_seconds": "35 29 66 29",
+  "block_names": "Kol B'Ramah Sponsors",
+  "items": "Kol B'Ramah Sponsors | Kol B'Ramah Sponsors | Kol B'Ramah Sponsors | Kol B'Ramah Sponsors",
+  "next_item": "Sruli Williger - Jerusalem"
+ },
+ {
+  "start_utc": "2026-12-16T22:04:25Z",
+  "start_et": "2026-12-16 17:04:25",
+  "hour_et": "2026-12-16 17:00",
+  "spots": 3,
+  "total_seconds": null,
+  "spot_seconds": "67 32 ?",
+  "block_names": "Weather Schedule Sponsors",
+  "items": "Weather Schedule Sponsors | Weather Schedule Sponsors | Weather Schedule Sponsors",
+  "next_item": ""
  }
 ]
