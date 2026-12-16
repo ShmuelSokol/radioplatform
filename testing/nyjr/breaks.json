@@ -16910,11 +16910,33 @@
   "start_utc": "2026-12-16T03:02:46Z",
   "start_et": "2026-12-15 22:02:46",
   "hour_et": "2026-12-15 22:00",
-  "spots": 6,
-  "total_seconds": null,
-  "spot_seconds": "35 58 32 18 49 ?",
+  "spots": 7,
+  "total_seconds": 269,
+  "spot_seconds": "35 58 32 18 49 65 12",
   "block_names": "Mesivta D'Rakia | Kol B'Ramah Sponsors",
-  "items": "Mesivta D'Rakia | Kol B'Ramah Sponsors | Kol B'Ramah Sponsors | Mesivta D'Rakia | Mesivta D'Rakia | Mesivta D'Rakia",
-  "next_item": ""
+  "items": "Mesivta D'Rakia | Kol B'Ramah Sponsors | Kol B'Ramah Sponsors | Mesivta D'Rakia | Mesivta D'Rakia | Mesivta D'Rakia | Mesivta D'Rakia",
+  "next_item": "Dr. Dave Leiberman Maximize Your Life - Conflict Resolution 1  April 11, 2016"
+ },
+ {
+  "start_utc": "2026-12-16T03:55:16Z",
+  "start_et": "2026-12-15 22:55:16",
+  "hour_et": "2026-12-15 22:00",
+  "spots": 4,
+  "total_seconds": 153,
+  "spot_seconds": "30 33 61 29",
+  "block_names": "Mesivta D'Rakia | Kol B'Ramah Sponsors",
+  "items": "Mesivta D'Rakia | Kol B'Ramah Sponsors | Kol B'Ramah Sponsors | Kol B'Ramah Sponsors",
+  "next_item": "Shabbason - Eliyahu Hanavie"
+ },
+ {
+  "start_utc": "2026-12-16T04:03:24Z",
+  "start_et": "2026-12-15 23:03:24",
+  "hour_et": "2026-12-15 23:00",
+  "spots": 2,
+  "total_seconds": 74,
+  "spot_seconds": "43 31",
+  "block_names": "Mesivta D'Rakia",
+  "items": "Mesivta D'Rakia | Mesivta D'Rakia",
+  "next_item": "Glatstein R. Daniel - VAYIGASH  Haftorah Yechezkel"
  }
 ]
