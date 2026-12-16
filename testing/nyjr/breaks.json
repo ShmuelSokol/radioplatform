@@ -17356,5 +17356,38 @@
   "block_names": "Weather Schedule Sponsors",
   "items": "Weather Schedule Sponsors",
   "next_item": "SHALSHELES RECONNECT - Elokai"
+ },
+ {
+  "start_utc": "2026-12-16T18:33:27Z",
+  "start_et": "2026-12-16 13:33:27",
+  "hour_et": "2026-12-16 13:00",
+  "spots": 3,
+  "total_seconds": 149,
+  "spot_seconds": "33 85 31",
+  "block_names": "Kol B'Ramah Sponsors",
+  "items": "Kol B'Ramah Sponsors | Kol B'Ramah Sponsors | Kol B'Ramah Sponsors",
+  "next_item": "Hasc 20 - Esau Eynai Mi Haish  Shalsheles Jr."
+ },
+ {
+  "start_utc": "2026-12-16T19:01:14Z",
+  "start_et": "2026-12-16 14:01:14",
+  "hour_et": "2026-12-16 14:00",
+  "spots": 3,
+  "total_seconds": 128,
+  "spot_seconds": "60 50 18",
+  "block_names": "Weather Schedule Sponsors",
+  "items": "Weather Schedule Sponsors | Weather Schedule Sponsors | Weather Schedule Sponsors",
+  "next_item": "Glatstein R. Daniel - VAYIGASH  YOSEF IS ALIVE ...  RAV.."
+ },
+ {
+  "start_utc": "2026-12-16T19:05:25Z",
+  "start_et": "2026-12-16 14:05:25",
+  "hour_et": "2026-12-16 14:00",
+  "spots": 1,
+  "total_seconds": 84,
+  "spot_seconds": "84",
+  "block_names": "Weather Schedule Sponsors",
+  "items": "Weather Schedule Sponsors",
+  "next_item": "Simcha Jacoby - Adon Olam"
  }
 ]
