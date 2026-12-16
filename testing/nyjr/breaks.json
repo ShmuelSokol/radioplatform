@@ -16982,5 +16982,16 @@
   "block_names": "Tikun Chatzos",
   "items": "Tikun Chatzos",
   "next_item": "Shwekey 3 - Im Eshkochech"
+ },
+ {
+  "start_utc": "2026-12-16T07:01:31Z",
+  "start_et": "2026-12-16 02:01:31",
+  "hour_et": "2026-12-16 02:00",
+  "spots": 1,
+  "total_seconds": 14,
+  "spot_seconds": "14",
+  "block_names": "Highest Frequncy",
+  "items": "Highest Frequncy",
+  "next_item": "Baruch Levine   Kumzitz - Slach"
  }
 ]
