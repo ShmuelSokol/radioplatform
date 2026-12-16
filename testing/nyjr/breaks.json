@@ -17279,5 +17279,82 @@
   "block_names": "Weather Schedule Sponsors",
   "items": "Weather Schedule Sponsors | Weather Schedule Sponsors | Weather Schedule Sponsors | Weather Schedule Sponsors",
   "next_item": "Pliskin My Father My King - 61 Success"
+ },
+ {
+  "start_utc": "2026-12-16T17:08:20Z",
+  "start_et": "2026-12-16 12:08:20",
+  "hour_et": "2026-12-16 12:00",
+  "spots": 1,
+  "total_seconds": 5,
+  "spot_seconds": "5",
+  "block_names": "Weather Schedule Sponsors",
+  "items": "Weather Schedule Sponsors",
+  "next_item": "Glatstein R. Daniel - VAYIGASH   YOSEF CRIES ON BROTHERS"
+ },
+ {
+  "start_utc": "2026-12-16T17:10:06Z",
+  "start_et": "2026-12-16 12:10:06",
+  "hour_et": "2026-12-16 12:00",
+  "spots": 1,
+  "total_seconds": 85,
+  "spot_seconds": "85",
+  "block_names": "Weather Schedule Sponsors",
+  "items": "Weather Schedule Sponsors",
+  "next_item": "Shwekey Guf Uneshama - United We Stand"
+ },
+ {
+  "start_utc": "2026-12-16T17:30:13Z",
+  "start_et": "2026-12-16 12:30:13",
+  "hour_et": "2026-12-16 12:00",
+  "spots": 1,
+  "total_seconds": 33,
+  "spot_seconds": "33",
+  "block_names": "Kol B'Ramah Sponsors",
+  "items": "Kol B'Ramah Sponsors",
+  "next_item": "Baruch Levine   Kumzitz - Moshcheini"
+ },
+ {
+  "start_utc": "2026-12-16T17:32:42Z",
+  "start_et": "2026-12-16 12:32:42",
+  "hour_et": "2026-12-16 12:00",
+  "spots": 2,
+  "total_seconds": 94,
+  "spot_seconds": "30 64",
+  "block_names": "Kol B'Ramah Sponsors",
+  "items": "Kol B'Ramah Sponsors | Kol B'Ramah Sponsors",
+  "next_item": "Dveykus 6 - Min Hameytzar"
+ },
+ {
+  "start_utc": "2026-12-16T17:59:58Z",
+  "start_et": "2026-12-16 12:59:58",
+  "hour_et": "2026-12-16 12:00",
+  "spots": 2,
+  "total_seconds": 112,
+  "spot_seconds": "60 52",
+  "block_names": "Weather Schedule Sponsors",
+  "items": "Weather Schedule Sponsors | Weather Schedule Sponsors",
+  "next_item": "Rabbi Leff Fund - 518 323 0376    ID 64848"
+ },
+ {
+  "start_utc": "2026-12-16T18:03:29Z",
+  "start_et": "2026-12-16 13:03:29",
+  "hour_et": "2026-12-16 13:00",
+  "spots": 1,
+  "total_seconds": 30,
+  "spot_seconds": "30",
+  "block_names": "Weather Schedule Sponsors",
+  "items": "Weather Schedule Sponsors",
+  "next_item": "Glatstein R. Daniel - VAYIGASH  HOW CAN I RETURN TO MY FATHER.."
+ },
+ {
+  "start_utc": "2026-12-16T18:04:38Z",
+  "start_et": "2026-12-16 13:04:38",
+  "hour_et": "2026-12-16 13:00",
+  "spots": 1,
+  "total_seconds": 54,
+  "spot_seconds": "54",
+  "block_names": "Weather Schedule Sponsors",
+  "items": "Weather Schedule Sponsors",
+  "next_item": "SHALSHELES RECONNECT - Elokai"
  }
 ]
