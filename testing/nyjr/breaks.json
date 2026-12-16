@@ -17251,11 +17251,33 @@
   "start_utc": "2026-12-16T16:06:45Z",
   "start_et": "2026-12-16 11:06:45",
   "hour_et": "2026-12-16 11:00",
-  "spots": 1,
-  "total_seconds": null,
-  "spot_seconds": "?",
+  "spots": 2,
+  "total_seconds": 74,
+  "spot_seconds": "19 55",
   "block_names": "Weather Sponsors",
-  "items": "Weather Sponsors",
-  "next_item": ""
+  "items": "Weather Sponsors | Weather Sponsors",
+  "next_item": "Yehudah Green  Neshameleh - Shema Koleinu"
+ },
+ {
+  "start_utc": "2026-12-16T16:34:17Z",
+  "start_et": "2026-12-16 11:34:17",
+  "hour_et": "2026-12-16 11:00",
+  "spots": 3,
+  "total_seconds": 147,
+  "spot_seconds": "59 55 33",
+  "block_names": "Kol B'Ramah Sponsors",
+  "items": "Kol B'Ramah Sponsors | Kol B'Ramah Sponsors | Kol B'Ramah Sponsors",
+  "next_item": "Chabad 4 Yiddish Nachas - Geulah"
+ },
+ {
+  "start_utc": "2026-12-16T17:01:43Z",
+  "start_et": "2026-12-16 12:01:43",
+  "hour_et": "2026-12-16 12:00",
+  "spots": 4,
+  "total_seconds": 166,
+  "spot_seconds": "21 77 46 22",
+  "block_names": "Weather Schedule Sponsors",
+  "items": "Weather Schedule Sponsors | Weather Schedule Sponsors | Weather Schedule Sponsors | Weather Schedule Sponsors",
+  "next_item": "Pliskin My Father My King - 61 Success"
  }
 ]
