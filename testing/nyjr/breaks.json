@@ -17059,5 +17059,27 @@
   "block_names": "Highest Frequncy",
   "items": "Highest Frequncy",
   "next_item": "Mariner - Voyage"
+ },
+ {
+  "start_utc": "2026-12-16T10:31:40Z",
+  "start_et": "2026-12-16 05:31:40",
+  "hour_et": "2026-12-16 05:00",
+  "spots": 1,
+  "total_seconds": 64,
+  "spot_seconds": "64",
+  "block_names": "Kol B'Ramah  WMDI  107.9  Lakewood",
+  "items": "Kol B'Ramah  WMDI  107.9  Lakewood",
+  "next_item": "Kakadu - Lightning Man"
+ },
+ {
+  "start_utc": "2026-12-16T10:59:59Z",
+  "start_et": "2026-12-16 05:59:59",
+  "hour_et": "2026-12-16 05:00",
+  "spots": 2,
+  "total_seconds": 74,
+  "spot_seconds": "69 5",
+  "block_names": "Weather Sponsors",
+  "items": "Weather Sponsors | Weather Sponsors",
+  "next_item": "Sruly Bornstein - Arachin 28"
  }
 ]
