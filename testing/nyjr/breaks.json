@@ -17516,10 +17516,54 @@
   "start_et": "2026-12-16 17:04:25",
   "hour_et": "2026-12-16 17:00",
   "spots": 3,
-  "total_seconds": null,
-  "spot_seconds": "67 32 ?",
+  "total_seconds": 178,
+  "spot_seconds": "67 32 79",
   "block_names": "Weather Schedule Sponsors",
   "items": "Weather Schedule Sponsors | Weather Schedule Sponsors | Weather Schedule Sponsors",
-  "next_item": ""
+  "next_item": "Glatstein R. Daniel - VAYIGASH  Shelah  1st Kedusha"
+ },
+ {
+  "start_utc": "2026-12-16T22:10:07Z",
+  "start_et": "2026-12-16 17:10:07",
+  "hour_et": "2026-12-16 17:00",
+  "spots": 1,
+  "total_seconds": 55,
+  "spot_seconds": "55",
+  "block_names": "Weather Schedule Sponsors",
+  "items": "Weather Schedule Sponsors",
+  "next_item": "17:11\tMendy Wald - Yisimcho *"
+ },
+ {
+  "start_utc": "2026-12-16T22:28:09Z",
+  "start_et": "2026-12-16 17:28:09",
+  "hour_et": "2026-12-16 17:00",
+  "spots": 1,
+  "total_seconds": 32,
+  "spot_seconds": "32",
+  "block_names": "Kol B'Ramah Sponsors",
+  "items": "Kol B'Ramah Sponsors",
+  "next_item": "MIRACLES 3 - HODU LEHASHEM"
+ },
+ {
+  "start_utc": "2026-12-16T22:32:01Z",
+  "start_et": "2026-12-16 17:32:01",
+  "hour_et": "2026-12-16 17:00",
+  "spots": 2,
+  "total_seconds": 90,
+  "spot_seconds": "61 29",
+  "block_names": "Kol B'Ramah Sponsors",
+  "items": "Kol B'Ramah Sponsors | Kol B'Ramah Sponsors",
+  "next_item": "Goldstein Heshy Shomer Yisroel - Meheiro"
+ },
+ {
+  "start_utc": "2026-12-16T22:59:57Z",
+  "start_et": "2026-12-16 17:59:57",
+  "hour_et": "2026-12-16 17:00",
+  "spots": 4,
+  "total_seconds": 259,
+  "spot_seconds": "61 95 74 29",
+  "block_names": "Childrens Hour",
+  "items": "Childrens Hour | Childrens Hour | Childrens Hour | Childrens Hour",
+  "next_item": "18:04\tThe Kosher Police\t01 - Opening Them"
  }
 ]
