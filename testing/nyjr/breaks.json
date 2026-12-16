@@ -16828,5 +16828,60 @@
   "block_names": "Krias Shema Al HaMitah",
   "items": "Krias Shema Al HaMitah | Krias Shema Al HaMitah | Krias Shema Al HaMitah",
   "next_item": "Cohen Rabbi Mordchai - Krias Shma al Hamitah"
+ },
+ {
+  "start_utc": "2026-12-16T00:09:55Z",
+  "start_et": "2026-12-15 19:09:55",
+  "hour_et": "2026-12-15 19:00",
+  "spots": 3,
+  "total_seconds": 85,
+  "spot_seconds": "22 28 35",
+  "block_names": "Krias Shema Al HaMitah | More Stories for Kids",
+  "items": "Krias Shema Al HaMitah | Krias Shema Al HaMitah | More Stories for Kids",
+  "next_item": "Tickets 2  part 1 - WW 2 to Lizards"
+ },
+ {
+  "start_utc": "2026-12-16T00:44:22Z",
+  "start_et": "2026-12-15 19:44:22",
+  "hour_et": "2026-12-15 19:00",
+  "spots": 2,
+  "total_seconds": 50,
+  "spot_seconds": "43 7",
+  "block_names": "More Stories for Kids",
+  "items": "More Stories for Kids | More Stories for Kids",
+  "next_item": "Kosman R. Mishna - Eruvin 4b"
+ },
+ {
+  "start_utc": "2026-12-16T00:54:52Z",
+  "start_et": "2026-12-15 19:54:52",
+  "hour_et": "2026-12-15 19:00",
+  "spots": 3,
+  "total_seconds": 129,
+  "spot_seconds": "12 87 30",
+  "block_names": "More Stories for Kids | Kol B'Ramah Sponsors",
+  "items": "More Stories for Kids | Kol B'Ramah Sponsors | Kol B'Ramah Sponsors",
+  "next_item": "19:57\tTorah Tots - 3 Gam Zu L'Tovah"
+ },
+ {
+  "start_utc": "2026-12-16T00:59:57Z",
+  "start_et": "2026-12-15 19:59:57",
+  "hour_et": "2026-12-15 19:00",
+  "spots": 2,
+  "total_seconds": 121,
+  "spot_seconds": "67 54",
+  "block_names": "Weather Schedule Sponsors",
+  "items": "Weather Schedule Sponsors | Weather Schedule Sponsors",
+  "next_item": "Glatstein R. Daniel - VAYIGASH     IS YOUR FATHER STILL ALIVE 2X"
+ },
+ {
+  "start_utc": "2026-12-16T01:04:06Z",
+  "start_et": "2026-12-15 20:04:06",
+  "hour_et": "2026-12-15 20:00",
+  "spots": 1,
+  "total_seconds": 29,
+  "spot_seconds": "29",
+  "block_names": "Weather Schedule Sponsors",
+  "items": "Weather Schedule Sponsors",
+  "next_item": "Shulem Lemmer - Di Besta Zach"
  }
 ]
