@@ -17444,5 +17444,38 @@
   "block_names": "Weather Schedule Sponsors",
   "items": "Weather Schedule Sponsors",
   "next_item": "Glatstein R. Daniel - VAYIGASH   GOSHNAH  1ST THINGS FIRST"
+ },
+ {
+  "start_utc": "2026-12-16T20:07:56Z",
+  "start_et": "2026-12-16 15:07:56",
+  "hour_et": "2026-12-16 15:00",
+  "spots": 1,
+  "total_seconds": 55,
+  "spot_seconds": "55",
+  "block_names": "Weather Schedule Sponsors",
+  "items": "Weather Schedule Sponsors",
+  "next_item": "Yoely Greenfeld - Vezoicher"
+ },
+ {
+  "start_utc": "2026-12-16T20:34:53Z",
+  "start_et": "2026-12-16 15:34:53",
+  "hour_et": "2026-12-16 15:00",
+  "spots": 4,
+  "total_seconds": 215,
+  "spot_seconds": "39 30 60 86",
+  "block_names": "Kol B'Ramah Sponsors",
+  "items": "Kol B'Ramah Sponsors | Kol B'Ramah Sponsors | Kol B'Ramah Sponsors | Kol B'Ramah Sponsors",
+  "next_item": "Uri Davidi Halevai - Yachad"
+ },
+ {
+  "start_utc": "2026-12-16T21:02:32Z",
+  "start_et": "2026-12-16 16:02:32",
+  "hour_et": "2026-12-16 16:00",
+  "spots": 3,
+  "total_seconds": 159,
+  "spot_seconds": "66 24 69",
+  "block_names": "Weather Schedule Sponsors",
+  "items": "Weather Schedule Sponsors | Weather Schedule Sponsors | Weather Schedule Sponsors",
+  "next_item": "Glatstein R. Daniel - VAYIGASH     IS YOUR FATHER STILL ALIVE 2X"
  }
 ]
