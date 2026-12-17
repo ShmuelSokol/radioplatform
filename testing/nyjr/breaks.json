@@ -17873,5 +17873,38 @@
   "block_names": "Weather Sponsors",
   "items": "Weather Sponsors | Weather Sponsors",
   "next_item": "Baruch Levine - KUM ZITZ ALIVE"
+ },
+ {
+  "start_utc": "2026-12-17T13:33:52Z",
+  "start_et": "2026-12-17 08:33:52",
+  "hour_et": "2026-12-17 08:00",
+  "spots": 3,
+  "total_seconds": 140,
+  "spot_seconds": "40 34 66",
+  "block_names": "Sponsors",
+  "items": "Sponsors | Sponsors | Sponsors",
+  "next_item": "Shira Chadasha   Al Hatorah - V'yikablu."
+ },
+ {
+  "start_utc": "2026-12-17T13:59:59Z",
+  "start_et": "2026-12-17 08:59:59",
+  "hour_et": "2026-12-17 08:00",
+  "spots": 3,
+  "total_seconds": 124,
+  "spot_seconds": "67 53 4",
+  "block_names": "Weather Sponsors",
+  "items": "Weather Sponsors | Weather Sponsors | Weather Sponsors",
+  "next_item": "9:02\tUpgrades - 49  Just This Time."
+ },
+ {
+  "start_utc": "2026-12-17T14:05:25Z",
+  "start_et": "2026-12-17 09:05:25",
+  "hour_et": "2026-12-17 09:00",
+  "spots": 1,
+  "total_seconds": 5,
+  "spot_seconds": "5",
+  "block_names": "Weather Sponsors",
+  "items": "Weather Sponsors",
+  "next_item": "Glatstein R. Daniel - VAYIGASH  YOSEF IS ALIVE ...  RAV.."
  }
 ]
