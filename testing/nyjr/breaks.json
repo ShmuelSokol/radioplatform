@@ -18027,5 +18027,60 @@
   "block_names": "Weather Schedule Sponsors",
   "items": "Weather Schedule Sponsors",
   "next_item": "Glatstein R. Daniel - VAYIGASH   PHAROAH  HOW OLD ARE YOU"
+ },
+ {
+  "start_utc": "2026-12-17T17:08:18Z",
+  "start_et": "2026-12-17 12:08:18",
+  "hour_et": "2026-12-17 12:00",
+  "spots": 1,
+  "total_seconds": 85,
+  "spot_seconds": "85",
+  "block_names": "Weather Schedule Sponsors",
+  "items": "Weather Schedule Sponsors",
+  "next_item": "12:09\tGuitar Soulo - V'zakeynu"
+ },
+ {
+  "start_utc": "2026-12-17T17:30:45Z",
+  "start_et": "2026-12-17 12:30:45",
+  "hour_et": "2026-12-17 12:00",
+  "spots": 3,
+  "total_seconds": 151,
+  "spot_seconds": "34 53 64",
+  "block_names": "Kol B'Ramah Sponsors",
+  "items": "Kol B'Ramah Sponsors | Kol B'Ramah Sponsors | Kol B'Ramah Sponsors",
+  "next_item": "LIPA BAVLIPA - Partzufaihen"
+ },
+ {
+  "start_utc": "2026-12-17T17:59:58Z",
+  "start_et": "2026-12-17 12:59:58",
+  "hour_et": "2026-12-17 12:00",
+  "spots": 2,
+  "total_seconds": 111,
+  "spot_seconds": "85 26",
+  "block_names": "Weather Schedule Sponsors",
+  "items": "Weather Schedule Sponsors | Weather Schedule Sponsors",
+  "next_item": "Rabbi Leff Fund - 518 323 0376    ID 64848"
+ },
+ {
+  "start_utc": "2026-12-17T18:03:28Z",
+  "start_et": "2026-12-17 13:03:28",
+  "hour_et": "2026-12-17 13:00",
+  "spots": 1,
+  "total_seconds": 30,
+  "spot_seconds": "30",
+  "block_names": "Weather Schedule Sponsors",
+  "items": "Weather Schedule Sponsors",
+  "next_item": "Glatstein R. Daniel - VAYIGASH  HOW CAN I RETURN TO MY FATHER.."
+ },
+ {
+  "start_utc": "2026-12-17T18:04:37Z",
+  "start_et": "2026-12-17 13:04:37",
+  "hour_et": "2026-12-17 13:00",
+  "spots": 1,
+  "total_seconds": 54,
+  "spot_seconds": "54",
+  "block_names": "Weather Schedule Sponsors",
+  "items": "Weather Schedule Sponsors",
+  "next_item": "Yissachar Dror - Tefilat Habanim"
  }
 ]
