@@ -17565,5 +17565,16 @@
   "block_names": "Childrens Hour",
   "items": "Childrens Hour | Childrens Hour | Childrens Hour | Childrens Hour",
   "next_item": "18:04\tThe Kosher Police\t01 - Opening Them"
+ },
+ {
+  "start_utc": "2026-12-17T00:00:24Z",
+  "start_et": "2026-12-16 19:00:24",
+  "hour_et": "2026-12-16 19:00",
+  "spots": 3,
+  "total_seconds": 134,
+  "spot_seconds": "60 34 40",
+  "block_names": "Krias Shema Al HaMitah",
+  "items": "Krias Shema Al HaMitah | Krias Shema Al HaMitah | Krias Shema Al HaMitah",
+  "next_item": "Cohen Rabbi Mordchai - Krias Shma al Hamitah"
  }
 ]
