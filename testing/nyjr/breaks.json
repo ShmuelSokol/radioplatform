@@ -17939,5 +17939,49 @@
   "block_names": "Weather Sponsors",
   "items": "Weather Sponsors | Weather Sponsors | Weather Sponsors",
   "next_item": "DR DAVE INTRO - HOW BITACHON WORKS"
+ },
+ {
+  "start_utc": "2026-12-17T15:08:21Z",
+  "start_et": "2026-12-17 10:08:21",
+  "hour_et": "2026-12-17 10:00",
+  "spots": 1,
+  "total_seconds": 20,
+  "spot_seconds": "20",
+  "block_names": "Weather Sponsors",
+  "items": "Weather Sponsors",
+  "next_item": "Glatstein R. Daniel - VAYIGASH  Wagons"
+ },
+ {
+  "start_utc": "2026-12-17T15:13:57Z",
+  "start_et": "2026-12-17 10:13:57",
+  "hour_et": "2026-12-17 10:00",
+  "spots": 1,
+  "total_seconds": 55,
+  "spot_seconds": "55",
+  "block_names": "Weather Sponsors",
+  "items": "Weather Sponsors",
+  "next_item": "Simcha Leiner 2 - Proizdor"
+ },
+ {
+  "start_utc": "2026-12-17T15:33:31Z",
+  "start_et": "2026-12-17 10:33:31",
+  "hour_et": "2026-12-17 10:00",
+  "spots": 3,
+  "total_seconds": 149,
+  "spot_seconds": "39 75 35",
+  "block_names": "Kol B'Ramah Sponsors",
+  "items": "Kol B'Ramah Sponsors | Kol B'Ramah Sponsors | Kol B'Ramah Sponsors",
+  "next_item": "Shalsheles Connection - Lemaan"
+ },
+ {
+  "start_utc": "2026-12-17T15:59:58Z",
+  "start_et": "2026-12-17 10:59:58",
+  "hour_et": "2026-12-17 10:00",
+  "spots": 3,
+  "total_seconds": 125,
+  "spot_seconds": "68 52 5",
+  "block_names": "Weather Sponsors",
+  "items": "Weather Sponsors | Weather Sponsors | Weather Sponsors",
+  "next_item": "Ask Rabbi Leff  Kosher - Coffee Machines"
  }
 ]
