@@ -17719,5 +17719,27 @@
   "block_names": "Highest Frequncy",
   "items": "Highest Frequncy",
   "next_item": "2:02\tShoshannah - Matan Torah"
+ },
+ {
+  "start_utc": "2026-12-17T07:33:13Z",
+  "start_et": "2026-12-17 02:33:13",
+  "hour_et": "2026-12-17 02:00",
+  "spots": 1,
+  "total_seconds": 15,
+  "spot_seconds": "15",
+  "block_names": "Night Mix ID",
+  "items": "Night Mix ID",
+  "next_item": "LONDON SCHOOL OF JEWISH MUSIC - LO AMUS"
+ },
+ {
+  "start_utc": "2026-12-17T08:03:45Z",
+  "start_et": "2026-12-17 03:03:45",
+  "hour_et": "2026-12-17 03:00",
+  "spots": 1,
+  "total_seconds": 14,
+  "spot_seconds": "14",
+  "block_names": "Highest Frequncy",
+  "items": "Highest Frequncy",
+  "next_item": "Aslan Rav - Segulah   Hafkeid Alav"
  }
 ]
