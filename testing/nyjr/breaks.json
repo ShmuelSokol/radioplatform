@@ -18236,5 +18236,38 @@
   "block_names": "Weather Schedule Sponsors",
   "items": "Weather Schedule Sponsors | Weather Schedule Sponsors | Weather Schedule Sponsors",
   "next_item": "Glatstein R. Daniel - VAYIGASH   GOSHNAH  1ST THINGS FIRST"
+ },
+ {
+  "start_utc": "2026-12-17T22:09:37Z",
+  "start_et": "2026-12-17 17:09:37",
+  "hour_et": "2026-12-17 17:00",
+  "spots": 1,
+  "total_seconds": 55,
+  "spot_seconds": "55",
+  "block_names": "Weather Schedule Sponsors",
+  "items": "Weather Schedule Sponsors",
+  "next_item": "Nochi Krohn Band - Ananim"
+ },
+ {
+  "start_utc": "2026-12-17T22:32:14Z",
+  "start_et": "2026-12-17 17:32:14",
+  "hour_et": "2026-12-17 17:00",
+  "spots": 3,
+  "total_seconds": 152,
+  "spot_seconds": "66 56 30",
+  "block_names": "Kol B'Ramah Sponsors",
+  "items": "Kol B'Ramah Sponsors | Kol B'Ramah Sponsors | Kol B'Ramah Sponsors",
+  "next_item": "Weber   One Heart - Lishuascho"
+ },
+ {
+  "start_utc": "2026-12-17T22:59:57Z",
+  "start_et": "2026-12-17 17:59:57",
+  "hour_et": "2026-12-17 17:00",
+  "spots": 4,
+  "total_seconds": 243,
+  "spot_seconds": "89 43 82 29",
+  "block_names": "Childrens Hour",
+  "items": "Childrens Hour | Childrens Hour | Childrens Hour | Childrens Hour",
+  "next_item": "Dubin 2 - 6 Mitzvos Temidos"
  }
 ]
