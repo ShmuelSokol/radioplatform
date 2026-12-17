@@ -18159,5 +18159,49 @@
   "block_names": "Weather Schedule Sponsors",
   "items": "Weather Schedule Sponsors | Weather Schedule Sponsors",
   "next_item": "DR DAVE INTRO - HOW BITACHON WORKS"
+ },
+ {
+  "start_utc": "2026-12-17T20:07:15Z",
+  "start_et": "2026-12-17 15:07:15",
+  "hour_et": "2026-12-17 15:00",
+  "spots": 1,
+  "total_seconds": 19,
+  "spot_seconds": "19",
+  "block_names": "Weather Schedule Sponsors",
+  "items": "Weather Schedule Sponsors",
+  "next_item": "Glatstein R. Daniel - VAYIGASH  Shelah  1st Kedusha"
+ },
+ {
+  "start_utc": "2026-12-17T20:10:18Z",
+  "start_et": "2026-12-17 15:10:18",
+  "hour_et": "2026-12-17 15:00",
+  "spots": 1,
+  "total_seconds": 55,
+  "spot_seconds": "55",
+  "block_names": "Weather Schedule Sponsors",
+  "items": "Weather Schedule Sponsors",
+  "next_item": "Hasc 26 - Anovim"
+ },
+ {
+  "start_utc": "2026-12-17T20:35:36Z",
+  "start_et": "2026-12-17 15:35:36",
+  "hour_et": "2026-12-17 15:00",
+  "spots": 3,
+  "total_seconds": 157,
+  "spot_seconds": "30 65 62",
+  "block_names": "Kol B'Ramah Sponsors",
+  "items": "Kol B'Ramah Sponsors | Kol B'Ramah Sponsors | Kol B'Ramah Sponsors",
+  "next_item": "15:38\tDovid Stein - Achas."
+ },
+ {
+  "start_utc": "2026-12-17T21:03:22Z",
+  "start_et": "2026-12-17 16:03:22",
+  "hour_et": "2026-12-17 16:00",
+  "spots": 3,
+  "total_seconds": 157,
+  "spot_seconds": "56 56 45",
+  "block_names": "Weather Schedule Sponsors",
+  "items": "Weather Schedule Sponsors | Weather Schedule Sponsors | Weather Schedule Sponsors",
+  "next_item": "Glatstein R. Daniel - VAYIGASH  NOW I CAN DIE"
  }
 ]
