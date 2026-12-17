@@ -17576,5 +17576,38 @@
   "block_names": "Krias Shema Al HaMitah",
   "items": "Krias Shema Al HaMitah | Krias Shema Al HaMitah | Krias Shema Al HaMitah",
   "next_item": "Cohen Rabbi Mordchai - Krias Shma al Hamitah"
+ },
+ {
+  "start_utc": "2026-12-17T00:09:44Z",
+  "start_et": "2026-12-16 19:09:44",
+  "hour_et": "2026-12-16 19:00",
+  "spots": 2,
+  "total_seconds": 75,
+  "spot_seconds": "40 35",
+  "block_names": "Krias Shema Al HaMitah | More Stories for Kids",
+  "items": "Krias Shema Al HaMitah | More Stories for Kids",
+  "next_item": "Tickets 2  part 2 - Sandwich to my uncle"
+ },
+ {
+  "start_utc": "2026-12-17T00:50:09Z",
+  "start_et": "2026-12-16 19:50:09",
+  "hour_et": "2026-12-16 19:00",
+  "spots": 1,
+  "total_seconds": 51,
+  "spot_seconds": "51",
+  "block_names": "More Stories for Kids",
+  "items": "More Stories for Kids",
+  "next_item": "Kosman R. Mishna - Eruvin 4a"
+ },
+ {
+  "start_utc": "2026-12-17T01:02:19Z",
+  "start_et": "2026-12-16 20:02:19",
+  "hour_et": "2026-12-16 20:00",
+  "spots": 6,
+  "total_seconds": 269,
+  "spot_seconds": "12 36 58 67 53 43",
+  "block_names": "More Stories for Kids | Kol B'Ramah Sponsors | Weather Schedule Sponsors",
+  "items": "More Stories for Kids | Kol B'Ramah Sponsors | Kol B'Ramah Sponsors | Weather Schedule Sponsors | Weather Schedule Sponsors | Weather Schedule Sponsors",
+  "next_item": "Glatstein R. Daniel - VAYIGASH  Wagons"
  }
 ]
