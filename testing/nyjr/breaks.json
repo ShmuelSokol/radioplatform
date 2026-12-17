@@ -18082,5 +18082,27 @@
   "block_names": "Weather Schedule Sponsors",
   "items": "Weather Schedule Sponsors",
   "next_item": "Yissachar Dror - Tefilat Habanim"
+ },
+ {
+  "start_utc": "2026-12-17T18:31:53Z",
+  "start_et": "2026-12-17 13:31:53",
+  "hour_et": "2026-12-17 13:00",
+  "spots": 3,
+  "total_seconds": 151,
+  "spot_seconds": "34 31 86",
+  "block_names": "Kol B'Ramah Sponsors",
+  "items": "Kol B'Ramah Sponsors | Kol B'Ramah Sponsors | Kol B'Ramah Sponsors",
+  "next_item": "Eli Beer - Ma Yesh"
+ },
+ {
+  "start_utc": "2026-12-17T19:03:21Z",
+  "start_et": "2026-12-17 14:03:21",
+  "hour_et": "2026-12-17 14:00",
+  "spots": 3,
+  "total_seconds": 177,
+  "spot_seconds": "50 70 57",
+  "block_names": "Weather Schedule Sponsors",
+  "items": "Weather Schedule Sponsors | Weather Schedule Sponsors | Weather Schedule Sponsors",
+  "next_item": "Glatstein R. Daniel - VAYIGASH   DO YOU HAVE FATHER OR BROTHER"
  }
 ]
