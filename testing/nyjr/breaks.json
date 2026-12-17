@@ -18104,5 +18104,60 @@
   "block_names": "Weather Schedule Sponsors",
   "items": "Weather Schedule Sponsors | Weather Schedule Sponsors | Weather Schedule Sponsors",
   "next_item": "Glatstein R. Daniel - VAYIGASH   DO YOU HAVE FATHER OR BROTHER"
+ },
+ {
+  "start_utc": "2026-12-17T19:07:47Z",
+  "start_et": "2026-12-17 14:07:47",
+  "hour_et": "2026-12-17 14:00",
+  "spots": 2,
+  "total_seconds": 84,
+  "spot_seconds": "29 55",
+  "block_names": "Weather Schedule Sponsors",
+  "items": "Weather Schedule Sponsors | Weather Schedule Sponsors",
+  "next_item": "Shapiro Mordechai - V'nikeisi"
+ },
+ {
+  "start_utc": "2026-12-17T19:19:58Z",
+  "start_et": "2026-12-17 14:19:58",
+  "hour_et": "2026-12-17 14:00",
+  "spots": 1,
+  "total_seconds": 35,
+  "spot_seconds": "35",
+  "block_names": "Kol B'Ramah Sponsors",
+  "items": "Kol B'Ramah Sponsors",
+  "next_item": "Shwekey Musica - Harei At."
+ },
+ {
+  "start_utc": "2026-12-17T19:29:58Z",
+  "start_et": "2026-12-17 14:29:58",
+  "hour_et": "2026-12-17 14:00",
+  "spots": 1,
+  "total_seconds": 62,
+  "spot_seconds": "62",
+  "block_names": "Kol B'Ramah Sponsors",
+  "items": "Kol B'Ramah Sponsors",
+  "next_item": "Yehuda!   Rak Likayeim Mitzvos - Tzur Yisroel"
+ },
+ {
+  "start_utc": "2026-12-17T19:38:58Z",
+  "start_et": "2026-12-17 14:38:58",
+  "hour_et": "2026-12-17 14:00",
+  "spots": 1,
+  "total_seconds": 65,
+  "spot_seconds": "65",
+  "block_names": "Kol B'Ramah Sponsors",
+  "items": "Kol B'Ramah Sponsors",
+  "next_item": "Yonatan Shainfeld - Lo Tenachu Oti"
+ },
+ {
+  "start_utc": "2026-12-17T20:02:59Z",
+  "start_et": "2026-12-17 15:02:59",
+  "hour_et": "2026-12-17 15:00",
+  "spots": 2,
+  "total_seconds": 114,
+  "spot_seconds": "88 26",
+  "block_names": "Weather Schedule Sponsors",
+  "items": "Weather Schedule Sponsors | Weather Schedule Sponsors",
+  "next_item": "DR DAVE INTRO - HOW BITACHON WORKS"
  }
 ]
