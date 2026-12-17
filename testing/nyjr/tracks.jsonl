@@ -9485,3 +9485,7 @@
 {"start_utc": "2026-12-17T10:56:05Z", "start_epoch": 1797504965, "playlist_time": "5:56", "artist": "Call Of The Mountain", "title": "Yochanan Hasandler", "raw": "5:56\tCall Of The Mountain\tYochanan Hasandler", "logged_utc": "2026-12-17T10:57:03Z"}
 {"start_utc": "2026-12-17T10:59:59Z", "start_epoch": 1797505199, "playlist_time": "6:00", "artist": "", "title": "Weather Sponsors", "raw": "6:00\tWeather Sponsors", "logged_utc": "2026-12-17T11:00:03Z"}
 {"start_utc": "2026-12-17T11:01:03Z", "start_epoch": 1797505263, "playlist_time": "6:01", "artist": "Sruly Bornstein", "title": "Arachin 29", "raw": "6:01\tSruly Bornstein\tArachin 29", "logged_utc": "2026-12-17T11:02:03Z"}
+{"start_utc": "2026-12-17T11:57:28Z", "start_epoch": 1797508648, "playlist_time": "6:57", "artist": "", "title": "Weather Sponsors", "raw": "6:57\tWeather Sponsors", "logged_utc": "2026-12-17T11:58:02Z"}
+{"start_utc": "2026-12-17T11:57:33Z", "start_epoch": 1797508653, "playlist_time": "6:57", "artist": "Shulem Lemmer", "title": "Umar Reb Eluzar", "raw": "6:57\tShulem Lemmer\tUmar Reb Eluzar", "logged_utc": "2026-12-17T11:58:02Z"}
+{"start_utc": "2026-12-17T11:59:59Z", "start_epoch": 1797508799, "playlist_time": "7:00", "artist": "", "title": "Weather Sponsors", "raw": "7:00\tWeather Sponsors", "logged_utc": "2026-12-17T12:00:03Z"}
+{"start_utc": "2026-12-17T12:00:57Z", "start_epoch": 1797508857, "playlist_time": "7:00", "artist": "Kosman R. Mishna", "title": "Shabbos 7", "raw": "7:00\tKosman R. Mishna\tShabbos 7", "logged_utc": "2026-12-17T12:01:02Z"}
