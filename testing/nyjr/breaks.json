@@ -17818,5 +17818,27 @@
   "block_names": "Weather Sponsors",
   "items": "Weather Sponsors",
   "next_item": "Sruly Bornstein - Arachin 29"
+ },
+ {
+  "start_utc": "2026-12-17T11:57:28Z",
+  "start_et": "2026-12-17 06:57:28",
+  "hour_et": "2026-12-17 06:00",
+  "spots": 1,
+  "total_seconds": 5,
+  "spot_seconds": "5",
+  "block_names": "Weather Sponsors",
+  "items": "Weather Sponsors",
+  "next_item": "Shulem Lemmer - Umar Reb Eluzar"
+ },
+ {
+  "start_utc": "2026-12-17T11:59:59Z",
+  "start_et": "2026-12-17 06:59:59",
+  "hour_et": "2026-12-17 06:00",
+  "spots": 1,
+  "total_seconds": 58,
+  "spot_seconds": "58",
+  "block_names": "Weather Sponsors",
+  "items": "Weather Sponsors",
+  "next_item": "Kosman R. Mishna - Shabbos 7"
  }
 ]
