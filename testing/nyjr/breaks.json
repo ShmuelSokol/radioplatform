@@ -17840,5 +17840,38 @@
   "block_names": "Weather Sponsors",
   "items": "Weather Sponsors",
   "next_item": "Kosman R. Mishna - Shabbos 7"
+ },
+ {
+  "start_utc": "2026-12-17T12:10:05Z",
+  "start_et": "2026-12-17 07:10:05",
+  "hour_et": "2026-12-17 07:00",
+  "spots": 1,
+  "total_seconds": 41,
+  "spot_seconds": "41",
+  "block_names": "Weather Sponsors",
+  "items": "Weather Sponsors",
+  "next_item": "Yiddish Nachas 3 - Haneh Tefillin"
+ },
+ {
+  "start_utc": "2026-12-17T12:59:59Z",
+  "start_et": "2026-12-17 07:59:59",
+  "hour_et": "2026-12-17 07:00",
+  "spots": 2,
+  "total_seconds": 106,
+  "spot_seconds": "71 35",
+  "block_names": "Weather Sponsors",
+  "items": "Weather Sponsors | Weather Sponsors",
+  "next_item": "Glatstein R. Daniel - VAYIGASH   GOSHNAH  1ST THINGS FIRST"
+ },
+ {
+  "start_utc": "2026-12-17T13:04:22Z",
+  "start_et": "2026-12-17 08:04:22",
+  "hour_et": "2026-12-17 08:00",
+  "spots": 2,
+  "total_seconds": 84,
+  "spot_seconds": "55 29",
+  "block_names": "Weather Sponsors",
+  "items": "Weather Sponsors | Weather Sponsors",
+  "next_item": "Baruch Levine - KUM ZITZ ALIVE"
  }
 ]
