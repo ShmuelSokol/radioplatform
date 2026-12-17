@@ -17906,5 +17906,38 @@
   "block_names": "Weather Sponsors",
   "items": "Weather Sponsors",
   "next_item": "Glatstein R. Daniel - VAYIGASH  YOSEF IS ALIVE ...  RAV.."
+ },
+ {
+  "start_utc": "2026-12-17T14:07:33Z",
+  "start_et": "2026-12-17 09:07:33",
+  "hour_et": "2026-12-17 09:00",
+  "spots": 2,
+  "total_seconds": 85,
+  "spot_seconds": "55 30",
+  "block_names": "Weather Sponsors",
+  "items": "Weather Sponsors | Weather Sponsors",
+  "next_item": "Simcha Leiner  Live in Odessa - Kanfei Nesharim"
+ },
+ {
+  "start_utc": "2026-12-17T14:33:45Z",
+  "start_et": "2026-12-17 09:33:45",
+  "hour_et": "2026-12-17 09:00",
+  "spots": 5,
+  "total_seconds": 229,
+  "spot_seconds": "40 62 60 38 29",
+  "block_names": "Kol B'Ramah Sponsors",
+  "items": "Kol B'Ramah Sponsors | Kol B'Ramah Sponsors | Kol B'Ramah Sponsors | Kol B'Ramah Sponsors | Kol B'Ramah Sponsors",
+  "next_item": "Red Green - Hashem Elokim"
+ },
+ {
+  "start_utc": "2026-12-17T15:03:37Z",
+  "start_et": "2026-12-17 10:03:37",
+  "hour_et": "2026-12-17 10:00",
+  "spots": 3,
+  "total_seconds": 129,
+  "spot_seconds": "50 49 30",
+  "block_names": "Weather Sponsors",
+  "items": "Weather Sponsors | Weather Sponsors | Weather Sponsors",
+  "next_item": "DR DAVE INTRO - HOW BITACHON WORKS"
  }
 ]
