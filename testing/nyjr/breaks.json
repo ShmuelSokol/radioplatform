@@ -17983,5 +17983,49 @@
   "block_names": "Weather Sponsors",
   "items": "Weather Sponsors | Weather Sponsors | Weather Sponsors",
   "next_item": "Ask Rabbi Leff  Kosher - Coffee Machines"
+ },
+ {
+  "start_utc": "2026-12-17T16:08:42Z",
+  "start_et": "2026-12-17 11:08:42",
+  "hour_et": "2026-12-17 11:00",
+  "spots": 2,
+  "total_seconds": 74,
+  "spot_seconds": "19 55",
+  "block_names": "Weather Sponsors",
+  "items": "Weather Sponsors | Weather Sponsors",
+  "next_item": "Dovid V'Shloime - Shifchi"
+ },
+ {
+  "start_utc": "2026-12-17T16:34:35Z",
+  "start_et": "2026-12-17 11:34:35",
+  "hour_et": "2026-12-17 11:00",
+  "spots": 4,
+  "total_seconds": 195,
+  "spot_seconds": "31 56 76 32",
+  "block_names": "Kol B'Ramah Sponsors",
+  "items": "Kol B'Ramah Sponsors | Kol B'Ramah Sponsors | Kol B'Ramah Sponsors | Kol B'Ramah Sponsors",
+  "next_item": "Taussig 2 - Nissim Veniflois"
+ },
+ {
+  "start_utc": "2026-12-17T17:00:40Z",
+  "start_et": "2026-12-17 12:00:40",
+  "hour_et": "2026-12-17 12:00",
+  "spots": 4,
+  "total_seconds": 166,
+  "spot_seconds": "22 69 71 4",
+  "block_names": "Weather Schedule Sponsors",
+  "items": "Weather Schedule Sponsors | Weather Schedule Sponsors | Weather Schedule Sponsors | Weather Schedule Sponsors",
+  "next_item": "Pliskin My Father My King - 4 Love and Respect"
+ },
+ {
+  "start_utc": "2026-12-17T17:05:27Z",
+  "start_et": "2026-12-17 12:05:27",
+  "hour_et": "2026-12-17 12:00",
+  "spots": 1,
+  "total_seconds": 5,
+  "spot_seconds": "5",
+  "block_names": "Weather Schedule Sponsors",
+  "items": "Weather Schedule Sponsors",
+  "next_item": "Glatstein R. Daniel - VAYIGASH   PHAROAH  HOW OLD ARE YOU"
  }
 ]
