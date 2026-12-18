@@ -18852,5 +18852,38 @@
   "block_names": "Weather Schedule Sponsors",
   "items": "Weather Schedule Sponsors | Weather Schedule Sponsors | Weather Schedule Sponsors",
   "next_item": "DR DAVE INTRO - HOW BITACHON WORKS"
+ },
+ {
+  "start_utc": "2026-12-18T20:09:07Z",
+  "start_et": "2026-12-18 15:09:07",
+  "hour_et": "2026-12-18 15:00",
+  "spots": 1,
+  "total_seconds": 19,
+  "spot_seconds": "19",
+  "block_names": "Weather Schedule Sponsors",
+  "items": "Weather Schedule Sponsors",
+  "next_item": "Glatstein R. Daniel - VAYIGASH   GOSHNAH  1ST THINGS FIRST"
+ },
+ {
+  "start_utc": "2026-12-18T20:12:03Z",
+  "start_et": "2026-12-18 15:12:03",
+  "hour_et": "2026-12-18 15:00",
+  "spots": 1,
+  "total_seconds": 55,
+  "spot_seconds": "55",
+  "block_names": "Weather Schedule Sponsors",
+  "items": "Weather Schedule Sponsors",
+  "next_item": "Miami Boys Choir  Standup - The Shabbos Candles"
+ },
+ {
+  "start_utc": "2026-12-18T21:02:57Z",
+  "start_et": "2026-12-18 16:02:57",
+  "hour_et": "2026-12-18 16:00",
+  "spots": 2,
+  "total_seconds": 127,
+  "spot_seconds": "17 110",
+  "block_names": "Weather Schedule Sponsors",
+  "items": "Weather Schedule Sponsors | Weather Schedule Sponsors",
+  "next_item": "Glatstein R. Daniel - VAYIGASH  YOSEF IS ALIVE ...  RAV.."
  }
 ]
