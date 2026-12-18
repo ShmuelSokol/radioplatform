@@ -18797,5 +18797,60 @@
   "block_names": "Weather Schedule Sponsors",
   "items": "Weather Schedule Sponsors | Weather Schedule Sponsors | Weather Schedule Sponsors | Weather Schedule Sponsors | Weather Schedule Sponsors",
   "next_item": "Glatstein R. Daniel - VAYIGASH  Wagons"
+ },
+ {
+  "start_utc": "2026-12-18T19:11:44Z",
+  "start_et": "2026-12-18 14:11:44",
+  "hour_et": "2026-12-18 14:00",
+  "spots": 2,
+  "total_seconds": 84,
+  "spot_seconds": "29 55",
+  "block_names": "Weather Schedule Sponsors",
+  "items": "Weather Schedule Sponsors | Weather Schedule Sponsors",
+  "next_item": "L'chaim Tisch - L'mavatze"
+ },
+ {
+  "start_utc": "2026-12-18T19:19:58Z",
+  "start_et": "2026-12-18 14:19:58",
+  "hour_et": "2026-12-18 14:00",
+  "spots": 1,
+  "total_seconds": 65,
+  "spot_seconds": "65",
+  "block_names": "Kol B'Ramah Sponsors",
+  "items": "Kol B'Ramah Sponsors",
+  "next_item": "Voice of the Stars - Hu Haytiv  Shloime Gertner"
+ },
+ {
+  "start_utc": "2026-12-18T19:29:58Z",
+  "start_et": "2026-12-18 14:29:58",
+  "hour_et": "2026-12-18 14:00",
+  "spots": 1,
+  "total_seconds": 68,
+  "spot_seconds": "68",
+  "block_names": "Kol B'Ramah Sponsors",
+  "items": "Kol B'Ramah Sponsors",
+  "next_item": "Shachar - Lecha Dodi"
+ },
+ {
+  "start_utc": "2026-12-18T19:38:58Z",
+  "start_et": "2026-12-18 14:38:58",
+  "hour_et": "2026-12-18 14:00",
+  "spots": 1,
+  "total_seconds": 60,
+  "spot_seconds": "60",
+  "block_names": "Kol B'Ramah Sponsors",
+  "items": "Kol B'Ramah Sponsors",
+  "next_item": "URI DAVIDI   ANI CHAI - Hinei Hageula"
+ },
+ {
+  "start_utc": "2026-12-18T20:02:50Z",
+  "start_et": "2026-12-18 15:02:50",
+  "hour_et": "2026-12-18 15:00",
+  "spots": 3,
+  "total_seconds": 206,
+  "spot_seconds": "11 84 111",
+  "block_names": "Weather Schedule Sponsors",
+  "items": "Weather Schedule Sponsors | Weather Schedule Sponsors | Weather Schedule Sponsors",
+  "next_item": "DR DAVE INTRO - HOW BITACHON WORKS"
  }
 ]
