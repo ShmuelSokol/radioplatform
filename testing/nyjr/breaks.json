@@ -18885,5 +18885,27 @@
   "block_names": "Weather Schedule Sponsors",
   "items": "Weather Schedule Sponsors | Weather Schedule Sponsors",
   "next_item": "Glatstein R. Daniel - VAYIGASH  YOSEF IS ALIVE ...  RAV.."
+ },
+ {
+  "start_utc": "2026-12-18T21:07:07Z",
+  "start_et": "2026-12-18 16:07:07",
+  "hour_et": "2026-12-18 16:00",
+  "spots": 1,
+  "total_seconds": 55,
+  "spot_seconds": "55",
+  "block_names": "Weather Schedule Sponsors",
+  "items": "Weather Schedule Sponsors",
+  "next_item": "16:08\tShabbas - Candle lighting part 2"
+ },
+ {
+  "start_utc": "2026-12-18T21:09:58Z",
+  "start_et": "2026-12-18 16:09:58",
+  "hour_et": "2026-12-18 16:00",
+  "spots": 3,
+  "total_seconds": null,
+  "spot_seconds": "212 90 ?",
+  "block_names": "CANDLES AT 4:15",
+  "items": "CANDLES AT 4:15 | CANDLES AT 4:15 | CANDLES AT 4:15",
+  "next_item": ""
  }
 ]
