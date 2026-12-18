@@ -18478,5 +18478,27 @@
   "block_names": "Highest Frequncy",
   "items": "Highest Frequncy",
   "next_item": "YANUKA - SHADOW OF YOUR WINGS"
+ },
+ {
+  "start_utc": "2026-12-18T09:30:46Z",
+  "start_et": "2026-12-18 04:30:46",
+  "hour_et": "2026-12-18 04:00",
+  "spots": 1,
+  "total_seconds": 14,
+  "spot_seconds": "14",
+  "block_names": "Night Mix ID",
+  "items": "Night Mix ID",
+  "next_item": "4:31\tEyal Sela - Mazhar"
+ },
+ {
+  "start_utc": "2026-12-18T10:02:45Z",
+  "start_et": "2026-12-18 05:02:45",
+  "hour_et": "2026-12-18 05:00",
+  "spots": 1,
+  "total_seconds": 14,
+  "spot_seconds": "14",
+  "block_names": "Highest Frequncy",
+  "items": "Highest Frequncy",
+  "next_item": "5:02\tNakai - Night Forest"
  }
 ]
