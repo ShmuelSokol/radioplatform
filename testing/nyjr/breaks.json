@@ -18280,5 +18280,60 @@
   "block_names": "Krias Shema Al HaMitah",
   "items": "Krias Shema Al HaMitah | Krias Shema Al HaMitah | Krias Shema Al HaMitah",
   "next_item": "Cohen Rabbi Mordchai - Krias Shma al Hamitah"
+ },
+ {
+  "start_utc": "2026-12-18T00:10:50Z",
+  "start_et": "2026-12-17 19:10:50",
+  "hour_et": "2026-12-17 19:00",
+  "spots": 4,
+  "total_seconds": 101,
+  "spot_seconds": "19 29 23 30",
+  "block_names": "Krias Shema Al HaMitah | More Stories for Kids",
+  "items": "Krias Shema Al HaMitah | Krias Shema Al HaMitah | More Stories for Kids | More Stories for Kids",
+  "next_item": "Torah Island 1 - Part 1"
+ },
+ {
+  "start_utc": "2026-12-18T00:47:26Z",
+  "start_et": "2026-12-17 19:47:26",
+  "hour_et": "2026-12-17 19:00",
+  "spots": 2,
+  "total_seconds": 50,
+  "spot_seconds": "43 7",
+  "block_names": "More Stories for Kids",
+  "items": "More Stories for Kids | More Stories for Kids",
+  "next_item": "Kosman R. Mishna - Eruvin 5b"
+ },
+ {
+  "start_utc": "2026-12-18T00:55:24Z",
+  "start_et": "2026-12-17 19:55:24",
+  "hour_et": "2026-12-17 19:00",
+  "spots": 3,
+  "total_seconds": 82,
+  "spot_seconds": "12 35 35",
+  "block_names": "More Stories for Kids | Kol B'Ramah Sponsors",
+  "items": "More Stories for Kids | Kol B'Ramah Sponsors | Kol B'Ramah Sponsors",
+  "next_item": "UNCLE MOISHY CHANUKAH NEW - SHARING"
+ },
+ {
+  "start_utc": "2026-12-18T00:59:57Z",
+  "start_et": "2026-12-17 19:59:57",
+  "hour_et": "2026-12-17 19:00",
+  "spots": 2,
+  "total_seconds": 120,
+  "spot_seconds": "89 31",
+  "block_names": "Weather Schedule Sponsors",
+  "items": "Weather Schedule Sponsors | Weather Schedule Sponsors",
+  "next_item": "Glatstein R. Daniel - VAYIGASH     IS YOUR FATHER STILL ALIVE 2X"
+ },
+ {
+  "start_utc": "2026-12-18T01:04:04Z",
+  "start_et": "2026-12-17 20:04:04",
+  "hour_et": "2026-12-17 20:00",
+  "spots": 1,
+  "total_seconds": 50,
+  "spot_seconds": "50",
+  "block_names": "Weather Schedule Sponsors",
+  "items": "Weather Schedule Sponsors",
+  "next_item": "EITAN KATZ  TERUMAH - MEKOR CHAIM"
  }
 ]
