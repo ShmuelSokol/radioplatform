@@ -18500,5 +18500,27 @@
   "block_names": "Highest Frequncy",
   "items": "Highest Frequncy",
   "next_item": "5:02\tNakai - Night Forest"
+ },
+ {
+  "start_utc": "2026-12-18T10:30:38Z",
+  "start_et": "2026-12-18 05:30:38",
+  "hour_et": "2026-12-18 05:00",
+  "spots": 1,
+  "total_seconds": 124,
+  "spot_seconds": "124",
+  "block_names": "Kol B'Ramah  WMDI  107.9  Lakewood",
+  "items": "Kol B'Ramah  WMDI  107.9  Lakewood",
+  "next_item": "Uluru - Touching Sky"
+ },
+ {
+  "start_utc": "2026-12-18T10:59:59Z",
+  "start_et": "2026-12-18 05:59:59",
+  "hour_et": "2026-12-18 05:00",
+  "spots": 2,
+  "total_seconds": 136,
+  "spot_seconds": "130 6",
+  "block_names": "Weather Sponsors",
+  "items": "Weather Sponsors | Weather Sponsors",
+  "next_item": "Sruly Bornstein - Arachin 30"
  }
 ]
