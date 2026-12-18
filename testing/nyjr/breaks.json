@@ -18709,5 +18709,60 @@
   "block_names": "Weather Schedule Sponsors",
   "items": "Weather Schedule Sponsors | Weather Schedule Sponsors | Weather Schedule Sponsors | Weather Schedule Sponsors",
   "next_item": "12:05\tUpgrades - 4 Apply what you know"
+ },
+ {
+  "start_utc": "2026-12-18T17:09:21Z",
+  "start_et": "2026-12-18 12:09:21",
+  "hour_et": "2026-12-18 12:00",
+  "spots": 1,
+  "total_seconds": 4,
+  "spot_seconds": "4",
+  "block_names": "Weather Schedule Sponsors",
+  "items": "Weather Schedule Sponsors",
+  "next_item": "Glatstein R. Daniel - VAYIGASH  HOW CAN I RETURN TO MY FATHER.."
+ },
+ {
+  "start_utc": "2026-12-18T17:10:04Z",
+  "start_et": "2026-12-18 12:10:04",
+  "hour_et": "2026-12-18 12:00",
+  "spots": 1,
+  "total_seconds": 84,
+  "spot_seconds": "84",
+  "block_names": "Weather Schedule Sponsors",
+  "items": "Weather Schedule Sponsors",
+  "next_item": "Shloimy Daskal  Poseach - HaShabbos"
+ },
+ {
+  "start_utc": "2026-12-18T17:34:51Z",
+  "start_et": "2026-12-18 12:34:51",
+  "hour_et": "2026-12-18 12:00",
+  "spots": 4,
+  "total_seconds": 212,
+  "spot_seconds": "32 53 64 63",
+  "block_names": "Kol B'Ramah Sponsors",
+  "items": "Kol B'Ramah Sponsors | Kol B'Ramah Sponsors | Kol B'Ramah Sponsors | Kol B'Ramah Sponsors",
+  "next_item": "Miami Boys Choir 2011 - V'Tahair Libeinu"
+ },
+ {
+  "start_utc": "2026-12-18T17:59:58Z",
+  "start_et": "2026-12-18 12:59:58",
+  "hour_et": "2026-12-18 12:00",
+  "spots": 2,
+  "total_seconds": 195,
+  "spot_seconds": "122 73",
+  "block_names": "Weather Schedule Sponsors",
+  "items": "Weather Schedule Sponsors | Weather Schedule Sponsors",
+  "next_item": "Rabbi Leff Fund - 518 323 0376    ID 64848"
+ },
+ {
+  "start_utc": "2026-12-18T18:04:52Z",
+  "start_et": "2026-12-18 13:04:52",
+  "hour_et": "2026-12-18 13:00",
+  "spots": 1,
+  "total_seconds": 30,
+  "spot_seconds": "30",
+  "block_names": "Weather Schedule Sponsors",
+  "items": "Weather Schedule Sponsors",
+  "next_item": "Glatstein R. Daniel - VAYIGASH     IS YOUR FATHER STILL ALIVE 2X"
  }
 ]
