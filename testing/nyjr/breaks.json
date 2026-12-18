@@ -18643,5 +18643,38 @@
   "block_names": "Weather Sponsors",
   "items": "Weather Sponsors",
   "next_item": "Glatstein R. Daniel - VAYIGASH   PHAROAH  HOW OLD ARE YOU"
+ },
+ {
+  "start_utc": "2026-12-18T15:09:41Z",
+  "start_et": "2026-12-18 10:09:41",
+  "hour_et": "2026-12-18 10:00",
+  "spots": 1,
+  "total_seconds": 55,
+  "spot_seconds": "55",
+  "block_names": "Weather Sponsors",
+  "items": "Weather Sponsors",
+  "next_item": "Ohad   Oh ! - Shalom Aleichem"
+ },
+ {
+  "start_utc": "2026-12-18T15:35:18Z",
+  "start_et": "2026-12-18 10:35:18",
+  "hour_et": "2026-12-18 10:00",
+  "spots": 5,
+  "total_seconds": 323,
+  "spot_seconds": "66 111 60 54 32",
+  "block_names": "Kol B'Ramah Sponsors",
+  "items": "Kol B'Ramah Sponsors | Kol B'Ramah Sponsors | Kol B'Ramah Sponsors | Kol B'Ramah Sponsors | Kol B'Ramah Sponsors",
+  "next_item": "L'Chaim Tisch 2 - Anim Zemiros"
+ },
+ {
+  "start_utc": "2026-12-18T15:59:59Z",
+  "start_et": "2026-12-18 10:59:59",
+  "hour_et": "2026-12-18 10:00",
+  "spots": 3,
+  "total_seconds": 205,
+  "spot_seconds": "121 79 5",
+  "block_names": "Weather Sponsors",
+  "items": "Weather Sponsors | Weather Sponsors | Weather Sponsors",
+  "next_item": "Ask Rabbi Leff - Eating in Shuk"
  }
 ]
