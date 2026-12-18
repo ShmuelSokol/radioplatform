@@ -18401,5 +18401,27 @@
   "block_names": "Mesivta D'Rakia | Kol B'Ramah Sponsors | 107.9  Kol  B'Ramah  Lakewood",
   "items": "Mesivta D'Rakia | Kol B'Ramah Sponsors | 107.9  Kol  B'Ramah  Lakewood",
   "next_item": "Shlomo at Dr Ritchies - 2 Ishbitz Torah"
+ },
+ {
+  "start_utc": "2026-12-18T06:19:11Z",
+  "start_et": "2026-12-18 01:19:11",
+  "hour_et": "2026-12-18 01:00",
+  "spots": 2,
+  "total_seconds": 58,
+  "spot_seconds": "30 28",
+  "block_names": "107.9  Kol  B'Ramah  Lakewood | Tikun Chatzos",
+  "items": "107.9  Kol  B'Ramah  Lakewood | Tikun Chatzos",
+  "next_item": "1:20\tShwekey - Im Eshcochaich"
+ },
+ {
+  "start_utc": "2026-12-18T07:04:10Z",
+  "start_et": "2026-12-18 02:04:10",
+  "hour_et": "2026-12-18 02:00",
+  "spots": 1,
+  "total_seconds": 15,
+  "spot_seconds": "15",
+  "block_names": "Highest Frequncy",
+  "items": "Highest Frequncy",
+  "next_item": "Mendy Wald - Dirshu"
  }
 ]
