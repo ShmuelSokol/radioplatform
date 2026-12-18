@@ -18566,5 +18566,49 @@
   "block_names": "Weather Sponsors",
   "items": "Weather Sponsors | Weather Sponsors",
   "next_item": "Ve'ha Kohanim  Katz - Boee Bshalom"
+ },
+ {
+  "start_utc": "2026-12-18T13:35:27Z",
+  "start_et": "2026-12-18 08:35:27",
+  "hour_et": "2026-12-18 08:00",
+  "spots": 4,
+  "total_seconds": 303,
+  "spot_seconds": "111 58 48 86",
+  "block_names": "Sponsors",
+  "items": "Sponsors | Sponsors | Sponsors | Sponsors",
+  "next_item": "Pruzcontrol - Pruzcontrol"
+ },
+ {
+  "start_utc": "2026-12-18T13:59:59Z",
+  "start_et": "2026-12-18 08:59:59",
+  "hour_et": "2026-12-18 08:00",
+  "spots": 3,
+  "total_seconds": 203,
+  "spot_seconds": "121 78 4",
+  "block_names": "Weather Sponsors",
+  "items": "Weather Sponsors | Weather Sponsors | Weather Sponsors",
+  "next_item": "Pliskin My Father My King - 63 Procrastination"
+ },
+ {
+  "start_utc": "2026-12-18T14:04:46Z",
+  "start_et": "2026-12-18 09:04:46",
+  "hour_et": "2026-12-18 09:00",
+  "spots": 1,
+  "total_seconds": 5,
+  "spot_seconds": "5",
+  "block_names": "Weather Sponsors",
+  "items": "Weather Sponsors",
+  "next_item": "Glatstein R. Daniel - VAYIGASH   YOSEF CRIES ON BROTHERS"
+ },
+ {
+  "start_utc": "2026-12-18T14:06:33Z",
+  "start_et": "2026-12-18 09:06:33",
+  "hour_et": "2026-12-18 09:00",
+  "spots": 1,
+  "total_seconds": null,
+  "spot_seconds": "?",
+  "block_names": "Weather Sponsors",
+  "items": "Weather Sponsors",
+  "next_item": ""
  }
 ]
