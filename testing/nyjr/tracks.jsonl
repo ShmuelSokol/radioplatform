@@ -9776,3 +9776,5 @@
 {"start_utc": "2026-12-18T04:04:27Z", "start_epoch": 1797566667, "playlist_time": "23:04", "artist": "", "title": "Mesivta D'Rakia", "raw": "23:04\tMesivta D'Rakia", "logged_utc": "2026-12-18T04:05:02Z"}
 {"start_utc": "2026-12-18T04:05:11Z", "start_epoch": 1797566711, "playlist_time": "23:05", "artist": "", "title": "Mesivta D'Rakia", "raw": "23:05\tMesivta D'Rakia", "logged_utc": "2026-12-18T04:06:02Z"}
 {"start_utc": "2026-12-18T04:05:20Z", "start_epoch": 1797566720, "playlist_time": "23:05", "artist": "Freedman Rav Moshe Aron", "title": "VaYigash 5779", "raw": "23:05\tFreedman Rav Moshe Aron\tVaYigash 5779", "logged_utc": "2026-12-18T04:06:02Z"}
+{"start_utc": "2026-12-18T04:45:17Z", "start_epoch": 1797569117, "playlist_time": "23:45", "artist": "", "title": "Mesivta D'Rakia", "raw": "23:45\tMesivta D'Rakia", "logged_utc": "2026-12-18T04:46:02Z"}
+{"start_utc": "2026-12-18T04:45:28Z", "start_epoch": 1797569128, "playlist_time": "23:45", "artist": "Glatstein R. Daniel", "title": "Vayigash  Yosef Prophecy", "raw": "23:45\tGlatstein R. Daniel\tVayigash  Yosef Prophecy", "logged_utc": "2026-12-18T04:46:02Z"}
