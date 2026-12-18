@@ -18676,5 +18676,38 @@
   "block_names": "Weather Sponsors",
   "items": "Weather Sponsors | Weather Sponsors | Weather Sponsors",
   "next_item": "Ask Rabbi Leff - Eating in Shuk"
+ },
+ {
+  "start_utc": "2026-12-18T16:09:24Z",
+  "start_et": "2026-12-18 11:09:24",
+  "hour_et": "2026-12-18 11:00",
+  "spots": 1,
+  "total_seconds": 73,
+  "spot_seconds": "73",
+  "block_names": "Weather Sponsors",
+  "items": "Weather Sponsors",
+  "next_item": "KEMPEH  SHABBOS - Toameha"
+ },
+ {
+  "start_utc": "2026-12-18T16:34:31Z",
+  "start_et": "2026-12-18 11:34:31",
+  "hour_et": "2026-12-18 11:00",
+  "spots": 4,
+  "total_seconds": 200,
+  "spot_seconds": "32 65 72 31",
+  "block_names": "Kol B'Ramah Sponsors",
+  "items": "Kol B'Ramah Sponsors | Kol B'Ramah Sponsors | Kol B'Ramah Sponsors | Kol B'Ramah Sponsors",
+  "next_item": "11:37\tShabbas - Candle lighting part 1"
+ },
+ {
+  "start_utc": "2026-12-18T17:01:50Z",
+  "start_et": "2026-12-18 12:01:50",
+  "hour_et": "2026-12-18 12:00",
+  "spots": 4,
+  "total_seconds": 225,
+  "spot_seconds": "12 121 71 21",
+  "block_names": "Weather Schedule Sponsors",
+  "items": "Weather Schedule Sponsors | Weather Schedule Sponsors | Weather Schedule Sponsors | Weather Schedule Sponsors",
+  "next_item": "12:05\tUpgrades - 4 Apply what you know"
  }
 ]
