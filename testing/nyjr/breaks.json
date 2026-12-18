@@ -18533,5 +18533,38 @@
   "block_names": "Weather Sponsors",
   "items": "Weather Sponsors | Weather Sponsors",
   "next_item": "Kosman R. Mishna - Shabbos 9"
+ },
+ {
+  "start_utc": "2026-12-18T12:14:23Z",
+  "start_et": "2026-12-18 07:14:23",
+  "hour_et": "2026-12-18 07:00",
+  "spots": 1,
+  "total_seconds": 41,
+  "spot_seconds": "41",
+  "block_names": "Weather Sponsors",
+  "items": "Weather Sponsors",
+  "next_item": "Williger  We Can Make It Right - Yismichu B'Malchuscha"
+ },
+ {
+  "start_utc": "2026-12-18T12:59:59Z",
+  "start_et": "2026-12-18 07:59:59",
+  "hour_et": "2026-12-18 07:00",
+  "spots": 2,
+  "total_seconds": 194,
+  "spot_seconds": "122 72",
+  "block_names": "Weather Sponsors",
+  "items": "Weather Sponsors | Weather Sponsors",
+  "next_item": "Glatstein R. Daniel - VAYIGASH     IS YOUR FATHER STILL ALIVE 2X"
+ },
+ {
+  "start_utc": "2026-12-18T13:05:21Z",
+  "start_et": "2026-12-18 08:05:21",
+  "hour_et": "2026-12-18 08:00",
+  "spots": 2,
+  "total_seconds": 84,
+  "spot_seconds": "55 29",
+  "block_names": "Weather Sponsors",
+  "items": "Weather Sponsors | Weather Sponsors",
+  "next_item": "Ve'ha Kohanim  Katz - Boee Bshalom"
  }
 ]
