@@ -10037,3 +10037,7 @@
 {"start_utc": "2026-12-18T21:09:58Z", "start_epoch": 1797628198, "playlist_time": "16:10", "artist": "", "title": "CANDLES AT 4:15", "raw": "16:10\tCANDLES AT 4:15", "logged_utc": "2026-12-18T21:10:03Z"}
 {"start_utc": "2026-12-18T21:13:30Z", "start_epoch": 1797628410, "playlist_time": "16:13", "artist": "", "title": "CANDLES AT 4:15", "raw": "16:13\tCANDLES AT 4:15", "logged_utc": "2026-12-18T21:14:02Z"}
 {"start_utc": "2026-12-18T21:15:00Z", "start_epoch": 1797628500, "playlist_time": "16:15", "artist": "", "title": "CANDLES AT 4:15", "raw": "16:15\tCANDLES AT 4:15", "logged_utc": "2026-12-18T21:15:03Z"}
+{"start_utc": "2026-12-19T15:54:59Z", "start_epoch": 1797695699, "playlist_time": "0:15", "artist": "", "title": "107.9  Kol  B'Ramah  Lakewood", "raw": "0:15\t107.9  Kol  B'Ramah  Lakewood", "logged_utc": "2026-12-19T15:55:03Z"}
+{"start_utc": "2026-12-19T15:58:20Z", "start_epoch": 1797695900, "playlist_time": "10:58", "artist": "Goldwag  Yesh Li Hakol", "title": "Yesh Li Hakol", "raw": "10:58\tGoldwag  Yesh Li Hakol\tYesh Li Hakol", "logged_utc": "2026-12-19T15:59:02Z"}
+{"start_utc": "2026-12-19T16:01:08Z", "start_epoch": 1797696068, "playlist_time": "11:01", "artist": "Benny Friedman  Kol Haneshama", "title": "L'hisaneg", "raw": "11:01\tBenny Friedman  Kol Haneshama \tL'hisaneg", "logged_utc": "2026-12-19T16:02:02Z"}
+{"start_utc": "2026-12-19T16:06:43Z", "start_epoch": 1797696403, "playlist_time": "11:06", "artist": "Goldwag  Am Echad", "title": "Am Echad", "raw": "11:06\tGoldwag  Am Echad\tAm Echad", "logged_utc": "2026-12-19T16:07:02Z"}
