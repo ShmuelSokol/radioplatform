@@ -18906,6 +18906,17 @@
   "spot_seconds": "212 90 ?",
   "block_names": "CANDLES AT 4:15",
   "items": "CANDLES AT 4:15 | CANDLES AT 4:15 | CANDLES AT 4:15",
-  "next_item": ""
+  "next_item": " - 107.9  Kol  B'Ramah  Lakewood"
+ },
+ {
+  "start_utc": "2026-12-19T15:54:59Z",
+  "start_et": "2026-12-19 10:54:59",
+  "hour_et": "2026-12-19 10:00",
+  "spots": 1,
+  "total_seconds": 201,
+  "spot_seconds": "201",
+  "block_names": "107.9  Kol  B'Ramah  Lakewood",
+  "items": "107.9  Kol  B'Ramah  Lakewood",
+  "next_item": "Goldwag  Yesh Li Hakol - Yesh Li Hakol"
  }
 ]
