@@ -18918,5 +18918,27 @@
   "block_names": "107.9  Kol  B'Ramah  Lakewood",
   "items": "107.9  Kol  B'Ramah  Lakewood",
   "next_item": "Goldwag  Yesh Li Hakol - Yesh Li Hakol"
+ },
+ {
+  "start_utc": "2026-12-19T22:46:01Z",
+  "start_et": "2026-12-19 17:46:01",
+  "hour_et": "2026-12-19 17:00",
+  "spots": 1,
+  "total_seconds": 62,
+  "spot_seconds": "62",
+  "block_names": "Weather Schedule Sponsors",
+  "items": "Weather Schedule Sponsors",
+  "next_item": "Kaufman Zevi  Of My Soul - Akavia"
+ },
+ {
+  "start_utc": "2026-12-19T22:59:58Z",
+  "start_et": "2026-12-19 17:59:58",
+  "hour_et": "2026-12-19 17:00",
+  "spots": 2,
+  "total_seconds": 175,
+  "spot_seconds": "65 110",
+  "block_names": "Childrens Hour",
+  "items": "Childrens Hour | Childrens Hour",
+  "next_item": "18:02\tKivi and Tuki Shabbas\t01 - Wake Up Little Tuki"
  }
 ]
