@@ -19248,5 +19248,38 @@
   "block_names": "Weather Sponsors",
   "items": "Weather Sponsors | Weather Sponsors",
   "next_item": "Nachas Emes - Lehodos"
+ },
+ {
+  "start_utc": "2026-12-20T13:32:07Z",
+  "start_et": "2026-12-20 08:32:07",
+  "hour_et": "2026-12-20 08:00",
+  "spots": 3,
+  "total_seconds": 167,
+  "spot_seconds": "58 74 35",
+  "block_names": "Sponsors",
+  "items": "Sponsors | Sponsors | Sponsors",
+  "next_item": "Beri Weber 10 Neginas - L'Duvid Maskil"
+ },
+ {
+  "start_utc": "2026-12-20T14:00:00Z",
+  "start_et": "2026-12-20 09:00:00",
+  "hour_et": "2026-12-20 09:00",
+  "spots": 3,
+  "total_seconds": 123,
+  "spot_seconds": "69 51 3",
+  "block_names": "Weather Sponsors",
+  "items": "Weather Sponsors | Weather Sponsors | Weather Sponsors",
+  "next_item": "Pliskin R. Zeleg - 61 In the Presence of Positive People"
+ },
+ {
+  "start_utc": "2026-12-20T14:04:57Z",
+  "start_et": "2026-12-20 09:04:57",
+  "hour_et": "2026-12-20 09:00",
+  "spots": 1,
+  "total_seconds": 5,
+  "spot_seconds": "5",
+  "block_names": "Weather Sponsors",
+  "items": "Weather Sponsors",
+  "next_item": "Glatstein R. Daniel - VAYECHI  Death of Leah not mentioned"
  }
 ]
