@@ -19204,5 +19204,49 @@
   "block_names": "Weather Sponsors",
   "items": "Weather Sponsors | Weather Sponsors",
   "next_item": "Sruly Bornstein - Arachin 33"
+ },
+ {
+  "start_utc": "2026-12-20T12:12:23Z",
+  "start_et": "2026-12-20 07:12:23",
+  "hour_et": "2026-12-20 07:00",
+  "spots": 2,
+  "total_seconds": 84,
+  "spot_seconds": "76 8",
+  "block_names": "Weather Sponsors",
+  "items": "Weather Sponsors | Weather Sponsors",
+  "next_item": "Kosman R. Mishna - Taanis 1"
+ },
+ {
+  "start_utc": "2026-12-20T12:24:26Z",
+  "start_et": "2026-12-20 07:24:26",
+  "hour_et": "2026-12-20 07:00",
+  "spots": 1,
+  "total_seconds": 42,
+  "spot_seconds": "42",
+  "block_names": "Weather Sponsors",
+  "items": "Weather Sponsors",
+  "next_item": "Baruch Levine 4 - Uforatzto"
+ },
+ {
+  "start_utc": "2026-12-20T13:00:00Z",
+  "start_et": "2026-12-20 08:00:00",
+  "hour_et": "2026-12-20 08:00",
+  "spots": 3,
+  "total_seconds": 151,
+  "spot_seconds": "73 48 30",
+  "block_names": "Weather Sponsors",
+  "items": "Weather Sponsors | Weather Sponsors | Weather Sponsors",
+  "next_item": "Glatstein R. Daniel - VAYECHI  Ephraim and Menashe"
+ },
+ {
+  "start_utc": "2026-12-20T13:05:36Z",
+  "start_et": "2026-12-20 08:05:36",
+  "hour_et": "2026-12-20 08:00",
+  "spots": 2,
+  "total_seconds": 84,
+  "spot_seconds": "55 29",
+  "block_names": "Weather Sponsors",
+  "items": "Weather Sponsors | Weather Sponsors",
+  "next_item": "Nachas Emes - Lehodos"
  }
 ]
