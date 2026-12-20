@@ -18940,5 +18940,16 @@
   "block_names": "Childrens Hour",
   "items": "Childrens Hour | Childrens Hour",
   "next_item": "18:02\tKivi and Tuki Shabbas\t01 - Wake Up Little Tuki"
+ },
+ {
+  "start_utc": "2026-12-19T23:59:48Z",
+  "start_et": "2026-12-19 18:59:48",
+  "hour_et": "2026-12-19 18:00",
+  "spots": 5,
+  "total_seconds": 247,
+  "spot_seconds": "65 17 74 61 30",
+  "block_names": "Kol B'Ramah Sponsors | Krias Shema Al HaMitah",
+  "items": "Kol B'Ramah Sponsors | Krias Shema Al HaMitah | Krias Shema Al HaMitah | Krias Shema Al HaMitah | Krias Shema Al HaMitah",
+  "next_item": "19:03\tGuitar Soulo - Shiru Lamelech"
  }
 ]
