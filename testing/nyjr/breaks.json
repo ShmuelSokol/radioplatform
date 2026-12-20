@@ -19446,5 +19446,60 @@
   "block_names": "Weather Schedule Sponsors",
   "items": "Weather Schedule Sponsors",
   "next_item": "Glatstein R. Daniel - VAYECHI  Elokim  Mi Eileh  Chasam Sofer"
+ },
+ {
+  "start_utc": "2026-12-20T18:07:31Z",
+  "start_et": "2026-12-20 13:07:31",
+  "hour_et": "2026-12-20 13:00",
+  "spots": 1,
+  "total_seconds": 54,
+  "spot_seconds": "54",
+  "block_names": "Weather Schedule Sponsors",
+  "items": "Weather Schedule Sponsors",
+  "next_item": "Sruli Werdiger - Binyan"
+ },
+ {
+  "start_utc": "2026-12-20T18:31:48Z",
+  "start_et": "2026-12-20 13:31:48",
+  "hour_et": "2026-12-20 13:00",
+  "spots": 1,
+  "total_seconds": 33,
+  "spot_seconds": "33",
+  "block_names": "Kol B'Ramah Sponsors",
+  "items": "Kol B'Ramah Sponsors",
+  "next_item": "RAV YERACHMIEL. MILLSTEIN - PARNOSSA K'HALACHA 18"
+ },
+ {
+  "start_utc": "2026-12-20T18:33:37Z",
+  "start_et": "2026-12-20 13:33:37",
+  "hour_et": "2026-12-20 13:00",
+  "spots": 2,
+  "total_seconds": 66,
+  "spot_seconds": "33 33",
+  "block_names": "Kol B'Ramah Sponsors",
+  "items": "Kol B'Ramah Sponsors | Kol B'Ramah Sponsors",
+  "next_item": "Sinai - Mai Dechuzi"
+ },
+ {
+  "start_utc": "2026-12-20T19:01:44Z",
+  "start_et": "2026-12-20 14:01:44",
+  "hour_et": "2026-12-20 14:00",
+  "spots": 4,
+  "total_seconds": 172,
+  "spot_seconds": "69 17 71 15",
+  "block_names": "Weather Schedule Sponsors",
+  "items": "Weather Schedule Sponsors | Weather Schedule Sponsors | Weather Schedule Sponsors | Weather Schedule Sponsors",
+  "next_item": "Glatstein R. Daniel - VAYECHI  Death of Leah not mentioned"
+ },
+ {
+  "start_utc": "2026-12-20T19:06:53Z",
+  "start_et": "2026-12-20 14:06:53",
+  "hour_et": "2026-12-20 14:00",
+  "spots": 1,
+  "total_seconds": null,
+  "spot_seconds": "?",
+  "block_names": "Weather Schedule Sponsors",
+  "items": "Weather Schedule Sponsors",
+  "next_item": ""
  }
 ]
