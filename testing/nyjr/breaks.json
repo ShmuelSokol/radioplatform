@@ -19094,5 +19094,27 @@
   "block_names": "Highest Frequncy",
   "items": "Highest Frequncy",
   "next_item": "BENNY FRIEDMAN BE G'BENTSHED - Lolam Vaed"
+ },
+ {
+  "start_utc": "2026-12-20T07:31:58Z",
+  "start_et": "2026-12-20 02:31:58",
+  "hour_et": "2026-12-20 02:00",
+  "spots": 1,
+  "total_seconds": 14,
+  "spot_seconds": "14",
+  "block_names": "Night Mix ID",
+  "items": "Night Mix ID",
+  "next_item": "Naftoli Kempeh  Elul - Elul medley"
+ },
+ {
+  "start_utc": "2026-12-20T08:04:37Z",
+  "start_et": "2026-12-20 03:04:37",
+  "hour_et": "2026-12-20 03:00",
+  "spots": 1,
+  "total_seconds": 14,
+  "spot_seconds": "14",
+  "block_names": "Highest Frequncy",
+  "items": "Highest Frequncy",
+  "next_item": "Aslan Rav - Segulah   Hafkeid Alav"
  }
 ]
