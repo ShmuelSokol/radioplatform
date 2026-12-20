@@ -19402,5 +19402,49 @@
   "block_names": "Weather Schedule Sponsors",
   "items": "Weather Schedule Sponsors",
   "next_item": "Glatstein R. Daniel - VAYECHI  Bracha Yaakov to Yosef"
+ },
+ {
+  "start_utc": "2026-12-20T17:07:29Z",
+  "start_et": "2026-12-20 12:07:29",
+  "hour_et": "2026-12-20 12:00",
+  "spots": 2,
+  "total_seconds": 85,
+  "spot_seconds": "30 55",
+  "block_names": "Weather Schedule Sponsors",
+  "items": "Weather Schedule Sponsors | Weather Schedule Sponsors",
+  "next_item": "Gertner  Imagine - Moshiach Magiah"
+ },
+ {
+  "start_utc": "2026-12-20T17:33:36Z",
+  "start_et": "2026-12-20 12:33:36",
+  "hour_et": "2026-12-20 12:00",
+  "spots": 4,
+  "total_seconds": 204,
+  "spot_seconds": "30 85 59 30",
+  "block_names": "Kol B'Ramah Sponsors",
+  "items": "Kol B'Ramah Sponsors | Kol B'Ramah Sponsors | Kol B'Ramah Sponsors | Kol B'Ramah Sponsors",
+  "next_item": "SHWEKEY  HAPPINESS - Ani Yehud"
+ },
+ {
+  "start_utc": "2026-12-20T17:59:59Z",
+  "start_et": "2026-12-20 12:59:59",
+  "hour_et": "2026-12-20 12:00",
+  "spots": 3,
+  "total_seconds": 144,
+  "spot_seconds": "69 60 15",
+  "block_names": "Weather Schedule Sponsors",
+  "items": "Weather Schedule Sponsors | Weather Schedule Sponsors | Weather Schedule Sponsors",
+  "next_item": "Rabbi Leff Fund - 518 323 0376    ID 64848"
+ },
+ {
+  "start_utc": "2026-12-20T18:04:02Z",
+  "start_et": "2026-12-20 13:04:02",
+  "hour_et": "2026-12-20 13:00",
+  "spots": 1,
+  "total_seconds": 30,
+  "spot_seconds": "30",
+  "block_names": "Weather Schedule Sponsors",
+  "items": "Weather Schedule Sponsors",
+  "next_item": "Glatstein R. Daniel - VAYECHI  Elokim  Mi Eileh  Chasam Sofer"
  }
 ]
