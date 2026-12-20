@@ -19001,10 +19001,43 @@
   "start_et": "2026-12-19 21:04:31",
   "hour_et": "2026-12-19 21:00",
   "spots": 3,
-  "total_seconds": null,
-  "spot_seconds": "83 39 ?",
+  "total_seconds": 151,
+  "spot_seconds": "83 39 29",
   "block_names": "Mesivta D'Rakia",
   "items": "Mesivta D'Rakia | Mesivta D'Rakia | Mesivta D'Rakia",
-  "next_item": ""
+  "next_item": "Gabay  Omar Dovid - The Letter."
+ },
+ {
+  "start_utc": "2026-12-20T02:30:06Z",
+  "start_et": "2026-12-19 21:30:06",
+  "hour_et": "2026-12-19 21:00",
+  "spots": 2,
+  "total_seconds": 127,
+  "spot_seconds": "66 61",
+  "block_names": "Kol B'Ramah Sponsors",
+  "items": "Kol B'Ramah Sponsors | Kol B'Ramah Sponsors",
+  "next_item": "21:32\tShoshanna - 6"
+ },
+ {
+  "start_utc": "2026-12-20T02:47:19Z",
+  "start_et": "2026-12-19 21:47:19",
+  "hour_et": "2026-12-19 21:00",
+  "spots": 2,
+  "total_seconds": 80,
+  "spot_seconds": "54 26",
+  "block_names": "Kol B'Ramah Sponsors",
+  "items": "Kol B'Ramah Sponsors | Kol B'Ramah Sponsors",
+  "next_item": "Lev Tahor V - Dror Yikra"
+ },
+ {
+  "start_utc": "2026-12-20T03:02:45Z",
+  "start_et": "2026-12-19 22:02:45",
+  "hour_et": "2026-12-19 22:00",
+  "spots": 3,
+  "total_seconds": 112,
+  "spot_seconds": "17 65 30",
+  "block_names": "Mesivta D'Rakia",
+  "items": "Mesivta D'Rakia | Mesivta D'Rakia | Mesivta D'Rakia",
+  "next_item": "22:04\tWEINBERGER INTRO 718 - Intro"
  }
 ]
