@@ -19628,10 +19628,43 @@
   "start_et": "2026-12-20 17:04:54",
   "hour_et": "2026-12-20 17:00",
   "spots": 3,
-  "total_seconds": null,
-  "spot_seconds": "17 59 ?",
+  "total_seconds": 153,
+  "spot_seconds": "17 59 77",
   "block_names": "Weather Schedule Sponsors",
   "items": "Weather Schedule Sponsors | Weather Schedule Sponsors | Weather Schedule Sponsors",
-  "next_item": ""
+  "next_item": "Glatstein R. Daniel - VAYECHI  Brachos in Meron Targum Rashbi"
+ },
+ {
+  "start_utc": "2026-12-20T22:09:35Z",
+  "start_et": "2026-12-20 17:09:35",
+  "hour_et": "2026-12-20 17:00",
+  "spots": 1,
+  "total_seconds": 55,
+  "spot_seconds": "55",
+  "block_names": "Weather Schedule Sponsors",
+  "items": "Weather Schedule Sponsors",
+  "next_item": "Taamin Beatzmecha - Just A Prayer"
+ },
+ {
+  "start_utc": "2026-12-20T22:29:08Z",
+  "start_et": "2026-12-20 17:29:08",
+  "hour_et": "2026-12-20 17:00",
+  "spots": 2,
+  "total_seconds": 134,
+  "spot_seconds": "64 70",
+  "block_names": "Kol B'Ramah Sponsors",
+  "items": "Kol B'Ramah Sponsors | Kol B'Ramah Sponsors",
+  "next_item": "Dovid Gabay  Hakol Letova - Shir Ha'achdut  2"
+ },
+ {
+  "start_utc": "2026-12-20T22:59:58Z",
+  "start_et": "2026-12-20 17:59:58",
+  "hour_et": "2026-12-20 17:00",
+  "spots": 4,
+  "total_seconds": 264,
+  "spot_seconds": "70 51 113 30",
+  "block_names": "Childrens Hour",
+  "items": "Childrens Hour | Childrens Hour | Childrens Hour | Childrens Hour",
+  "next_item": "Amen - Mendy  1"
  }
 ]
