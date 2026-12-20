@@ -19369,5 +19369,38 @@
   "block_names": "Weather Sponsors",
   "items": "Weather Sponsors | Weather Sponsors",
   "next_item": "Yaakov Shwekey  Libi BMizrach - HaKadosh"
+ },
+ {
+  "start_utc": "2026-12-20T16:30:44Z",
+  "start_et": "2026-12-20 11:30:44",
+  "hour_et": "2026-12-20 11:00",
+  "spots": 3,
+  "total_seconds": 145,
+  "spot_seconds": "37 64 44",
+  "block_names": "Kol B'Ramah Sponsors",
+  "items": "Kol B'Ramah Sponsors | Kol B'Ramah Sponsors | Kol B'Ramah Sponsors",
+  "next_item": "Menucha - Kaveh"
+ },
+ {
+  "start_utc": "2026-12-20T17:00:38Z",
+  "start_et": "2026-12-20 12:00:38",
+  "hour_et": "2026-12-20 12:00",
+  "spots": 4,
+  "total_seconds": 150,
+  "spot_seconds": "22 92 32 4",
+  "block_names": "Weather Schedule Sponsors",
+  "items": "Weather Schedule Sponsors | Weather Schedule Sponsors | Weather Schedule Sponsors | Weather Schedule Sponsors",
+  "next_item": "Pliskin R. Zeleg Encourage - Encourage 8 Story"
+ },
+ {
+  "start_utc": "2026-12-20T17:04:42Z",
+  "start_et": "2026-12-20 12:04:42",
+  "hour_et": "2026-12-20 12:00",
+  "spots": 1,
+  "total_seconds": 5,
+  "spot_seconds": "5",
+  "block_names": "Weather Schedule Sponsors",
+  "items": "Weather Schedule Sponsors",
+  "next_item": "Glatstein R. Daniel - VAYECHI  Bracha Yaakov to Yosef"
  }
 ]
