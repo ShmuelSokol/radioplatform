@@ -19050,5 +19050,38 @@
   "block_names": "Mesivta D'Rakia | Kol B'Ramah Sponsors",
   "items": "Mesivta D'Rakia | Kol B'Ramah Sponsors | Kol B'Ramah Sponsors | Mesivta D'Rakia | Mesivta D'Rakia | Mesivta D'Rakia",
   "next_item": "GLATSTEIN R, DANIEL - 10th of Teves"
+ },
+ {
+  "start_utc": "2026-12-20T05:17:41Z",
+  "start_et": "2026-12-20 00:17:41",
+  "hour_et": "2026-12-20 00:00",
+  "spots": 4,
+  "total_seconds": 174,
+  "spot_seconds": "39 65 34 36",
+  "block_names": "Mesivta D'Rakia | Kol B'Ramah Sponsors",
+  "items": "Mesivta D'Rakia | Mesivta D'Rakia | Kol B'Ramah Sponsors | Kol B'Ramah Sponsors",
+  "next_item": "Shlomo Old Stories - dream within a dream."
+ },
+ {
+  "start_utc": "2026-12-20T05:48:14Z",
+  "start_et": "2026-12-20 00:48:14",
+  "hour_et": "2026-12-20 00:00",
+  "spots": 1,
+  "total_seconds": 30,
+  "spot_seconds": "30",
+  "block_names": "107.9  Kol  B'Ramah  Lakewood",
+  "items": "107.9  Kol  B'Ramah  Lakewood",
+  "next_item": "0:48\tShoshanah - Hope 2"
+ },
+ {
+  "start_utc": "2026-12-20T06:01:36Z",
+  "start_et": "2026-12-20 01:01:36",
+  "hour_et": "2026-12-20 01:00",
+  "spots": 1,
+  "total_seconds": 28,
+  "spot_seconds": "28",
+  "block_names": "Tikun Chatzos",
+  "items": "Tikun Chatzos",
+  "next_item": "1:02\tLand of Your Soul - Al Naharos Bavel"
  }
 ]
