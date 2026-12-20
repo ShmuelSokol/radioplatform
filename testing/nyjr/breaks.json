@@ -19039,5 +19039,16 @@
   "block_names": "Mesivta D'Rakia",
   "items": "Mesivta D'Rakia | Mesivta D'Rakia | Mesivta D'Rakia",
   "next_item": "22:04\tWEINBERGER INTRO 718 - Intro"
+ },
+ {
+  "start_utc": "2026-12-20T04:09:27Z",
+  "start_et": "2026-12-19 23:09:27",
+  "hour_et": "2026-12-19 23:00",
+  "spots": 6,
+  "total_seconds": 259,
+  "spot_seconds": "30 86 31 11 65 36",
+  "block_names": "Mesivta D'Rakia | Kol B'Ramah Sponsors",
+  "items": "Mesivta D'Rakia | Kol B'Ramah Sponsors | Kol B'Ramah Sponsors | Mesivta D'Rakia | Mesivta D'Rakia | Mesivta D'Rakia",
+  "next_item": "GLATSTEIN R, DANIEL - 10th of Teves"
  }
 ]
