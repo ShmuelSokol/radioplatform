@@ -18973,5 +18973,38 @@
   "block_names": "Kol B'Ramah Sponsors | Weather Schedule Sponsors",
   "items": "Kol B'Ramah Sponsors | Kol B'Ramah Sponsors | Weather Schedule Sponsors | Weather Schedule Sponsors | Weather Schedule Sponsors",
   "next_item": "FREID LIVE - Kol Berama"
+ },
+ {
+  "start_utc": "2026-12-20T01:28:58Z",
+  "start_et": "2026-12-19 20:28:58",
+  "hour_et": "2026-12-19 20:00",
+  "spots": 1,
+  "total_seconds": 32,
+  "spot_seconds": "32",
+  "block_names": "Kol B'Ramah Sponsors",
+  "items": "Kol B'Ramah Sponsors",
+  "next_item": "Key Notes - Shabbos Hayom"
+ },
+ {
+  "start_utc": "2026-12-20T01:33:35Z",
+  "start_et": "2026-12-19 20:33:35",
+  "hour_et": "2026-12-19 20:00",
+  "spots": 3,
+  "total_seconds": 149,
+  "spot_seconds": "65 23 61",
+  "block_names": "Kol B'Ramah Sponsors",
+  "items": "Kol B'Ramah Sponsors | Kol B'Ramah Sponsors | Kol B'Ramah Sponsors",
+  "next_item": "RCCS - Together"
+ },
+ {
+  "start_utc": "2026-12-20T02:04:31Z",
+  "start_et": "2026-12-19 21:04:31",
+  "hour_et": "2026-12-19 21:00",
+  "spots": 3,
+  "total_seconds": null,
+  "spot_seconds": "83 39 ?",
+  "block_names": "Mesivta D'Rakia",
+  "items": "Mesivta D'Rakia | Mesivta D'Rakia | Mesivta D'Rakia",
+  "next_item": ""
  }
 ]
