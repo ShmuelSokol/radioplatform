@@ -19495,11 +19495,66 @@
   "start_utc": "2026-12-20T19:06:53Z",
   "start_et": "2026-12-20 14:06:53",
   "hour_et": "2026-12-20 14:00",
+  "spots": 2,
+  "total_seconds": 84,
+  "spot_seconds": "30 54",
+  "block_names": "Weather Schedule Sponsors",
+  "items": "Weather Schedule Sponsors | Weather Schedule Sponsors",
+  "next_item": "Project Relax - Hashevienee"
+ },
+ {
+  "start_utc": "2026-12-20T19:19:58Z",
+  "start_et": "2026-12-20 14:19:58",
+  "hour_et": "2026-12-20 14:00",
   "spots": 1,
-  "total_seconds": null,
-  "spot_seconds": "?",
+  "total_seconds": 63,
+  "spot_seconds": "63",
+  "block_names": "Kol B'Ramah Sponsors",
+  "items": "Kol B'Ramah Sponsors",
+  "next_item": "Voice of the Stars - Yonah Matza  Lipa"
+ },
+ {
+  "start_utc": "2026-12-20T19:29:58Z",
+  "start_et": "2026-12-20 14:29:58",
+  "hour_et": "2026-12-20 14:00",
+  "spots": 1,
+  "total_seconds": 36,
+  "spot_seconds": "36",
+  "block_names": "Kol B'Ramah Sponsors",
+  "items": "Kol B'Ramah Sponsors",
+  "next_item": "Pruzbul - Hu"
+ },
+ {
+  "start_utc": "2026-12-20T19:38:58Z",
+  "start_et": "2026-12-20 14:38:58",
+  "hour_et": "2026-12-20 14:00",
+  "spots": 1,
+  "total_seconds": 63,
+  "spot_seconds": "63",
+  "block_names": "Kol B'Ramah Sponsors",
+  "items": "Kol B'Ramah Sponsors",
+  "next_item": "14:40\tAvodas Tzedakah - Dovid Gabay"
+ },
+ {
+  "start_utc": "2026-12-20T20:00:23Z",
+  "start_et": "2026-12-20 15:00:23",
+  "hour_et": "2026-12-20 15:00",
+  "spots": 3,
+  "total_seconds": 153,
+  "spot_seconds": "69 37 47",
+  "block_names": "Weather Schedule Sponsors",
+  "items": "Weather Schedule Sponsors | Weather Schedule Sponsors | Weather Schedule Sponsors",
+  "next_item": "DR DAVE INTRO - HOW BITACHON WORKS"
+ },
+ {
+  "start_utc": "2026-12-20T20:05:13Z",
+  "start_et": "2026-12-20 15:05:13",
+  "hour_et": "2026-12-20 15:00",
+  "spots": 1,
+  "total_seconds": 19,
+  "spot_seconds": "19",
   "block_names": "Weather Schedule Sponsors",
   "items": "Weather Schedule Sponsors",
-  "next_item": ""
+  "next_item": "Glatstein R. Daniel - VAYECHI  Yaakov's face shown to Yosef"
  }
 ]
