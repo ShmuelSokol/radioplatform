@@ -19116,5 +19116,38 @@
   "block_names": "Highest Frequncy",
   "items": "Highest Frequncy",
   "next_item": "Aslan Rav - Segulah   Hafkeid Alav"
+ },
+ {
+  "start_utc": "2026-12-20T08:33:51Z",
+  "start_et": "2026-12-20 03:33:51",
+  "hour_et": "2026-12-20 03:00",
+  "spots": 1,
+  "total_seconds": 15,
+  "spot_seconds": "15",
+  "block_names": "Night Mix ID",
+  "items": "Night Mix ID",
+  "next_item": "Winjana - Leaving"
+ },
+ {
+  "start_utc": "2026-12-20T08:45:05Z",
+  "start_et": "2026-12-20 03:45:05",
+  "hour_et": "2026-12-20 03:00",
+  "spots": 1,
+  "total_seconds": 235,
+  "spot_seconds": "235",
+  "block_names": "Rain Forest",
+  "items": "Rain Forest",
+  "next_item": "Rainforest Magic - Living Galleries"
+ },
+ {
+  "start_utc": "2026-12-20T09:05:14Z",
+  "start_et": "2026-12-20 04:05:14",
+  "hour_et": "2026-12-20 04:00",
+  "spots": 1,
+  "total_seconds": 14,
+  "spot_seconds": "14",
+  "block_names": "Highest Frequncy",
+  "items": "Highest Frequncy",
+  "next_item": "4:05\tEyal Sela - Middle Eastern Raga"
  }
 ]
