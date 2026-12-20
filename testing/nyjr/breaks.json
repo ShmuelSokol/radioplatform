@@ -19171,5 +19171,38 @@
   "block_names": "Highest Frequncy",
   "items": "Highest Frequncy",
   "next_item": "5:05\tNakai - Sunrise"
+ },
+ {
+  "start_utc": "2026-12-20T10:31:17Z",
+  "start_et": "2026-12-20 05:31:17",
+  "hour_et": "2026-12-20 05:00",
+  "spots": 1,
+  "total_seconds": 73,
+  "spot_seconds": "73",
+  "block_names": "Kol B'Ramah  WMDI  107.9  Lakewood",
+  "items": "Kol B'Ramah  WMDI  107.9  Lakewood",
+  "next_item": "5:32\tNakai - Sunrise II"
+ },
+ {
+  "start_utc": "2026-12-20T10:48:53Z",
+  "start_et": "2026-12-20 05:48:53",
+  "hour_et": "2026-12-20 05:00",
+  "spots": 1,
+  "total_seconds": 242,
+  "spot_seconds": "242",
+  "block_names": "Rain Forest",
+  "items": "Rain Forest",
+  "next_item": "5:52\tNakai - Red Wind"
+ },
+ {
+  "start_utc": "2026-12-20T11:00:00Z",
+  "start_et": "2026-12-20 06:00:00",
+  "hour_et": "2026-12-20 06:00",
+  "spots": 2,
+  "total_seconds": 83,
+  "spot_seconds": "78 5",
+  "block_names": "Weather Sponsors",
+  "items": "Weather Sponsors | Weather Sponsors",
+  "next_item": "Sruly Bornstein - Arachin 33"
  }
 ]
