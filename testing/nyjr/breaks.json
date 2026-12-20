@@ -19325,5 +19325,49 @@
   "block_names": "Weather Sponsors",
   "items": "Weather Sponsors",
   "next_item": "Glatstein R. Daniel - VAYECHI  Shevet Source"
+ },
+ {
+  "start_utc": "2026-12-20T15:08:56Z",
+  "start_et": "2026-12-20 10:08:56",
+  "hour_et": "2026-12-20 10:00",
+  "spots": 1,
+  "total_seconds": 54,
+  "spot_seconds": "54",
+  "block_names": "Weather Sponsors",
+  "items": "Weather Sponsors",
+  "next_item": "Lowy   Atah Imadi - Ata Imadi"
+ },
+ {
+  "start_utc": "2026-12-20T15:33:29Z",
+  "start_et": "2026-12-20 10:33:29",
+  "hour_et": "2026-12-20 10:00",
+  "spots": 4,
+  "total_seconds": 213,
+  "spot_seconds": "32 85 61 35",
+  "block_names": "Kol B'Ramah Sponsors",
+  "items": "Kol B'Ramah Sponsors | Kol B'Ramah Sponsors | Kol B'Ramah Sponsors | Kol B'Ramah Sponsors",
+  "next_item": "Aish 3 - Vchayey Olam"
+ },
+ {
+  "start_utc": "2026-12-20T15:59:59Z",
+  "start_et": "2026-12-20 10:59:59",
+  "hour_et": "2026-12-20 10:00",
+  "spots": 2,
+  "total_seconds": 123,
+  "spot_seconds": "70 53",
+  "block_names": "Weather Sponsors",
+  "items": "Weather Sponsors | Weather Sponsors",
+  "next_item": "Ask Rabbi Leff - Cell phone"
+ },
+ {
+  "start_utc": "2026-12-20T16:04:55Z",
+  "start_et": "2026-12-20 11:04:55",
+  "hour_et": "2026-12-20 11:00",
+  "spots": 2,
+  "total_seconds": 74,
+  "spot_seconds": "19 55",
+  "block_names": "Weather Sponsors",
+  "items": "Weather Sponsors | Weather Sponsors",
+  "next_item": "Yaakov Shwekey  Libi BMizrach - HaKadosh"
  }
 ]
