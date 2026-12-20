@@ -19083,5 +19083,16 @@
   "block_names": "Tikun Chatzos",
   "items": "Tikun Chatzos",
   "next_item": "1:02\tLand of Your Soul - Al Naharos Bavel"
+ },
+ {
+  "start_utc": "2026-12-20T07:00:41Z",
+  "start_et": "2026-12-20 02:00:41",
+  "hour_et": "2026-12-20 02:00",
+  "spots": 1,
+  "total_seconds": 14,
+  "spot_seconds": "14",
+  "block_names": "Highest Frequncy",
+  "items": "Highest Frequncy",
+  "next_item": "BENNY FRIEDMAN BE G'BENTSHED - Lolam Vaed"
  }
 ]
