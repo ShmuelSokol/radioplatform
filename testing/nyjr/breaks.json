@@ -20354,10 +20354,43 @@
   "start_et": "2026-12-21 17:06:25",
   "hour_et": "2026-12-21 17:00",
   "spots": 1,
-  "total_seconds": null,
-  "spot_seconds": "?",
+  "total_seconds": 55,
+  "spot_seconds": "55",
   "block_names": "Weather Schedule Sponsors",
   "items": "Weather Schedule Sponsors",
-  "next_item": ""
+  "next_item": "Gabay  Omar Dovid - Rachem"
+ },
+ {
+  "start_utc": "2026-12-21T22:28:32Z",
+  "start_et": "2026-12-21 17:28:32",
+  "hour_et": "2026-12-21 17:00",
+  "spots": 2,
+  "total_seconds": 66,
+  "spot_seconds": "33 33",
+  "block_names": "Kol B'Ramah Sponsors",
+  "items": "Kol B'Ramah Sponsors | Kol B'Ramah Sponsors",
+  "next_item": "Taussig 2 - Asach Besser"
+ },
+ {
+  "start_utc": "2026-12-21T22:33:47Z",
+  "start_et": "2026-12-21 17:33:47",
+  "hour_et": "2026-12-21 17:00",
+  "spots": 2,
+  "total_seconds": 80,
+  "spot_seconds": "53 27",
+  "block_names": "Kol B'Ramah Sponsors",
+  "items": "Kol B'Ramah Sponsors | Kol B'Ramah Sponsors",
+  "next_item": "Shwekey Musica - Musica"
+ },
+ {
+  "start_utc": "2026-12-21T22:59:58Z",
+  "start_et": "2026-12-21 17:59:58",
+  "hour_et": "2026-12-21 17:00",
+  "spots": 4,
+  "total_seconds": 250,
+  "spot_seconds": "107 43 71 29",
+  "block_names": "Childrens Hour",
+  "items": "Childrens Hour | Childrens Hour | Childrens Hour | Childrens Hour",
+  "next_item": "Zaidy Avi - Hi There, It's Zaidy Avi 1"
  }
 ]
