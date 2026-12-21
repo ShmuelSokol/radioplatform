@@ -11,8 +11,12 @@ class Settings(BaseSettings):
 
     # App
     APP_ENV: str = "development"
-    # Off unless asked: debug mode echoes every SQL statement into the log
+    # Off unless asked: FastAPI debug mode (tracebacks in error responses)
     APP_DEBUG: bool = False
+    # Echo every SQL statement into the log. Its own setting, never implied by
+    # APP_DEBUG: a local backend with APP_DEBUG=true wrote 45 GB of SQL in 35 days
+    # (about 0.6 GB a day) and filled the Mac's disk on 2026-12-21.
+    SQL_ECHO: bool = False
     LOG_LEVEL: str = "INFO"
 
     # Database

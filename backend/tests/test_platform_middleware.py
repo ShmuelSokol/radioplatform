@@ -34,6 +34,24 @@ def test_debug_setting_is_read_from_the_environment(monkeypatch):
     assert Settings(_env_file=None).APP_DEBUG is True
 
 
+def test_sql_echo_is_off_unless_asked_even_in_debug(monkeypatch):
+    monkeypatch.delenv("SQL_ECHO", raising=False)
+    monkeypatch.setenv("APP_DEBUG", "true")
+    assert Settings(_env_file=None).SQL_ECHO is False
+    monkeypatch.setenv("SQL_ECHO", "true")
+    assert Settings(_env_file=None).SQL_ECHO is True
+
+
+def test_engine_echo_reads_sql_echo_not_debug():
+    import inspect
+
+    from app.db import engine as engine_module
+
+    src = inspect.getsource(engine_module)
+    assert "echo=settings.SQL_ECHO" in src
+    assert "echo=settings.APP_DEBUG" not in src
+
+
 def _app_with_test_routes():
     from fastapi import FastAPI
 

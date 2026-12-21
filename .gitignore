@@ -58,3 +58,6 @@ media/
 minio-data/
 *.db
 bot/uv.lock
+
+# Local backend logs (backend/scripts/run_local.sh)
+logs/
