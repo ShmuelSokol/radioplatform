@@ -19925,10 +19925,43 @@
   "start_et": "2026-12-21 07:06:49",
   "hour_et": "2026-12-21 07:00",
   "spots": 2,
-  "total_seconds": null,
-  "spot_seconds": "11 ?",
+  "total_seconds": 61,
+  "spot_seconds": "11 50",
   "block_names": "Weather Sponsors",
   "items": "Weather Sponsors | Weather Sponsors",
-  "next_item": ""
+  "next_item": "Kosman R. Mishna - Taanis 2"
+ },
+ {
+  "start_utc": "2026-12-21T12:23:49Z",
+  "start_et": "2026-12-21 07:23:49",
+  "hour_et": "2026-12-21 07:00",
+  "spots": 2,
+  "total_seconds": 41,
+  "spot_seconds": "12 29",
+  "block_names": "Weather Sponsors",
+  "items": "Weather Sponsors | Weather Sponsors",
+  "next_item": "Beats - Hashem Melech Medley"
+ },
+ {
+  "start_utc": "2026-12-21T13:00:00Z",
+  "start_et": "2026-12-21 08:00:00",
+  "hour_et": "2026-12-21 08:00",
+  "spots": 2,
+  "total_seconds": 142,
+  "spot_seconds": "74 68",
+  "block_names": "Weather Sponsors",
+  "items": "Weather Sponsors | Weather Sponsors",
+  "next_item": "Glatstein R. Daniel - VAYECHI  Ephraim and Menashe"
+ },
+ {
+  "start_utc": "2026-12-21T13:05:27Z",
+  "start_et": "2026-12-21 08:05:27",
+  "hour_et": "2026-12-21 08:00",
+  "spots": 2,
+  "total_seconds": 85,
+  "spot_seconds": "55 30",
+  "block_names": "Weather Sponsors",
+  "items": "Weather Sponsors | Weather Sponsors",
+  "next_item": "GLEIBERMAN YOSSI - ERUCHIN 1"
  }
 ]
