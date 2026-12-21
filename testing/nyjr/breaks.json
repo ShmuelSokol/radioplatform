@@ -19963,5 +19963,38 @@
   "block_names": "Weather Sponsors",
   "items": "Weather Sponsors | Weather Sponsors",
   "next_item": "GLEIBERMAN YOSSI - ERUCHIN 1"
+ },
+ {
+  "start_utc": "2026-12-21T13:35:23Z",
+  "start_et": "2026-12-21 08:35:23",
+  "hour_et": "2026-12-21 08:00",
+  "spots": 4,
+  "total_seconds": 203,
+  "spot_seconds": "42 70 58 33",
+  "block_names": "Sponsors",
+  "items": "Sponsors | Sponsors | Sponsors | Sponsors",
+  "next_item": "Yonatan Shlagbaum - Hashem Melech"
+ },
+ {
+  "start_utc": "2026-12-21T14:00:00Z",
+  "start_et": "2026-12-21 09:00:00",
+  "hour_et": "2026-12-21 09:00",
+  "spots": 2,
+  "total_seconds": 107,
+  "spot_seconds": "70 37",
+  "block_names": "Weather Sponsors",
+  "items": "Weather Sponsors | Weather Sponsors",
+  "next_item": "Pliskin R. Zeleg - 77 You are what you think about"
+ },
+ {
+  "start_utc": "2026-12-21T14:05:51Z",
+  "start_et": "2026-12-21 09:05:51",
+  "hour_et": "2026-12-21 09:00",
+  "spots": 1,
+  "total_seconds": 5,
+  "spot_seconds": "5",
+  "block_names": "Weather Sponsors",
+  "items": "Weather Sponsors",
+  "next_item": "Glatstein R. Daniel - VAYECHI  Shevet Source"
  }
 ]
