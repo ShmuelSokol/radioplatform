@@ -19908,5 +19908,27 @@
   "block_names": "Weather Sponsors",
   "items": "Weather Sponsors | Weather Sponsors",
   "next_item": "Sruly Bornstein - Arachin 34"
+ },
+ {
+  "start_utc": "2026-12-21T11:54:35Z",
+  "start_et": "2026-12-21 06:54:35",
+  "hour_et": "2026-12-21 06:00",
+  "spots": 1,
+  "total_seconds": 5,
+  "spot_seconds": "5",
+  "block_names": "Weather Sponsors",
+  "items": "Weather Sponsors",
+  "next_item": "GLEIBERMAN YOSSI - ERUCHIN 1"
+ },
+ {
+  "start_utc": "2026-12-21T12:06:49Z",
+  "start_et": "2026-12-21 07:06:49",
+  "hour_et": "2026-12-21 07:00",
+  "spots": 2,
+  "total_seconds": null,
+  "spot_seconds": "11 ?",
+  "block_names": "Weather Sponsors",
+  "items": "Weather Sponsors | Weather Sponsors",
+  "next_item": ""
  }
 ]
