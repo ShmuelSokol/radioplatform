@@ -19798,5 +19798,27 @@
   "block_names": "Mesivta D'Rakia | Kol B'Ramah Sponsors",
   "items": "Mesivta D'Rakia | Kol B'Ramah Sponsors",
   "next_item": "Shlomo at Dr Ritchies - 14 The Worst Jew In The World"
+ },
+ {
+  "start_utc": "2026-12-21T06:59:36Z",
+  "start_et": "2026-12-21 01:59:36",
+  "hour_et": "2026-12-21 01:00",
+  "spots": 2,
+  "total_seconds": 58,
+  "spot_seconds": "30 28",
+  "block_names": "107.9  Kol  B'Ramah  Lakewood | Tikun Chatzos",
+  "items": "107.9  Kol  B'Ramah  Lakewood | Tikun Chatzos",
+  "next_item": "Meydad Tasa - Al Naharos Bavel"
+ },
+ {
+  "start_utc": "2026-12-21T07:05:00Z",
+  "start_et": "2026-12-21 02:05:00",
+  "hour_et": "2026-12-21 02:00",
+  "spots": 1,
+  "total_seconds": 15,
+  "spot_seconds": "15",
+  "block_names": "Highest Frequncy",
+  "items": "Highest Frequncy",
+  "next_item": "Joey Newcome Freilach - Ahavat Chinam"
  }
 ]
