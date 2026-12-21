@@ -20183,5 +20183,38 @@
   "block_names": "Weather Schedule Sponsors",
   "items": "Weather Schedule Sponsors",
   "next_item": "GLEIBERMAN YOSSI - ERUCHIN 1"
+ },
+ {
+  "start_utc": "2026-12-21T18:33:21Z",
+  "start_et": "2026-12-21 13:33:21",
+  "hour_et": "2026-12-21 13:00",
+  "spots": 2,
+  "total_seconds": 103,
+  "spot_seconds": "69 34",
+  "block_names": "Kol B'Ramah Sponsors",
+  "items": "Kol B'Ramah Sponsors | Kol B'Ramah Sponsors",
+  "next_item": "Shwekey  We Are A MIracle - Ma'amin Benisim"
+ },
+ {
+  "start_utc": "2026-12-21T19:00:26Z",
+  "start_et": "2026-12-21 14:00:26",
+  "hour_et": "2026-12-21 14:00",
+  "spots": 3,
+  "total_seconds": 118,
+  "spot_seconds": "53 50 15",
+  "block_names": "Weather Schedule Sponsors",
+  "items": "Weather Schedule Sponsors | Weather Schedule Sponsors | Weather Schedule Sponsors",
+  "next_item": "Glatstein R. Daniel - VAYECHI  Shevet Source"
+ },
+ {
+  "start_utc": "2026-12-21T19:04:31Z",
+  "start_et": "2026-12-21 14:04:31",
+  "hour_et": "2026-12-21 14:00",
+  "spots": 2,
+  "total_seconds": 84,
+  "spot_seconds": "30 54",
+  "block_names": "Weather Schedule Sponsors",
+  "items": "Weather Schedule Sponsors | Weather Schedule Sponsors",
+  "next_item": "GLEIBERMAN YOSSI - ERUCHIN 2."
  }
 ]
