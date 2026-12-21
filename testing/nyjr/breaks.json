@@ -20304,5 +20304,60 @@
   "block_names": "Weather Schedule Sponsors",
   "items": "Weather Schedule Sponsors | Weather Schedule Sponsors | Weather Schedule Sponsors | Weather Schedule Sponsors",
   "next_item": "Glatstein R. Daniel - VAYECHI  Shakai  Tzadik of Ranaana"
+ },
+ {
+  "start_utc": "2026-12-21T21:09:18Z",
+  "start_et": "2026-12-21 16:09:18",
+  "hour_et": "2026-12-21 16:00",
+  "spots": 1,
+  "total_seconds": 54,
+  "spot_seconds": "54",
+  "block_names": "Weather Schedule Sponsors",
+  "items": "Weather Schedule Sponsors",
+  "next_item": "GLEIBERMAN YOSSI - ERUCHIN 4"
+ },
+ {
+  "start_utc": "2026-12-21T21:12:59Z",
+  "start_et": "2026-12-21 16:12:59",
+  "hour_et": "2026-12-21 16:00",
+  "spots": 1,
+  "total_seconds": 32,
+  "spot_seconds": "32",
+  "block_names": "CANDLES AT 4:18",
+  "items": "CANDLES AT 4:18",
+  "next_item": "Lipa Faith - Kvodo"
+ },
+ {
+  "start_utc": "2026-12-21T21:29:29Z",
+  "start_et": "2026-12-21 16:29:29",
+  "hour_et": "2026-12-21 16:00",
+  "spots": 4,
+  "total_seconds": 194,
+  "spot_seconds": "30 65 67 32",
+  "block_names": "Kol B'Ramah Sponsors",
+  "items": "Kol B'Ramah Sponsors | Kol B'Ramah Sponsors | Kol B'Ramah Sponsors | Kol B'Ramah Sponsors",
+  "next_item": "GERTNER  ADEI AD - Hashem Ish Milchama    Yitzy Waldner"
+ },
+ {
+  "start_utc": "2026-12-21T22:02:00Z",
+  "start_et": "2026-12-21 17:02:00",
+  "hour_et": "2026-12-21 17:00",
+  "spots": 3,
+  "total_seconds": 162,
+  "spot_seconds": "59 73 30",
+  "block_names": "Weather Schedule Sponsors",
+  "items": "Weather Schedule Sponsors | Weather Schedule Sponsors | Weather Schedule Sponsors",
+  "next_item": "Glatstein R. Daniel - VAYECHI  Yaakov's face shown to Yosef"
+ },
+ {
+  "start_utc": "2026-12-21T22:06:25Z",
+  "start_et": "2026-12-21 17:06:25",
+  "hour_et": "2026-12-21 17:00",
+  "spots": 1,
+  "total_seconds": null,
+  "spot_seconds": "?",
+  "block_names": "Weather Schedule Sponsors",
+  "items": "Weather Schedule Sponsors",
+  "next_item": ""
  }
 ]
