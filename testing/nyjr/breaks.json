@@ -19732,5 +19732,38 @@
   "block_names": "Weather Schedule Sponsors",
   "items": "Weather Schedule Sponsors",
   "next_item": "Benny Friedman - Charasho"
+ },
+ {
+  "start_utc": "2026-12-21T01:29:35Z",
+  "start_et": "2026-12-20 20:29:35",
+  "hour_et": "2026-12-20 20:00",
+  "spots": 2,
+  "total_seconds": 65,
+  "spot_seconds": "33 32",
+  "block_names": "Kol B'Ramah Sponsors",
+  "items": "Kol B'Ramah Sponsors | Kol B'Ramah Sponsors",
+  "next_item": "Beri Weber - Kabolas Panim"
+ },
+ {
+  "start_utc": "2026-12-21T01:33:52Z",
+  "start_et": "2026-12-20 20:33:52",
+  "hour_et": "2026-12-20 20:00",
+  "spots": 2,
+  "total_seconds": 60,
+  "spot_seconds": "29 31",
+  "block_names": "Kol B'Ramah Sponsors",
+  "items": "Kol B'Ramah Sponsors | Kol B'Ramah Sponsors",
+  "next_item": "Shloime Cohen - Keil Nah"
+ },
+ {
+  "start_utc": "2026-12-21T01:59:58Z",
+  "start_et": "2026-12-20 20:59:58",
+  "hour_et": "2026-12-20 20:00",
+  "spots": 3,
+  "total_seconds": 154,
+  "spot_seconds": "76 70 8",
+  "block_names": "Mesivta D'Rakia",
+  "items": "Mesivta D'Rakia | Mesivta D'Rakia | Mesivta D'Rakia",
+  "next_item": "Krohn R. Pesach - 10 Teves 2020"
  }
 ]
