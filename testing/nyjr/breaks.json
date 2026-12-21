@@ -19677,5 +19677,60 @@
   "block_names": "Krias Shema Al HaMitah",
   "items": "Krias Shema Al HaMitah | Krias Shema Al HaMitah | Krias Shema Al HaMitah",
   "next_item": "Cohen Rabbi Mordchai - Krias Shma al Hamitah"
+ },
+ {
+  "start_utc": "2026-12-21T00:11:39Z",
+  "start_et": "2026-12-20 19:11:39",
+  "hour_et": "2026-12-20 19:00",
+  "spots": 2,
+  "total_seconds": 98,
+  "spot_seconds": "40 58",
+  "block_names": "Krias Shema Al HaMitah | More Stories for Kids",
+  "items": "Krias Shema Al HaMitah | More Stories for Kids",
+  "next_item": "613 Pirkei Avos - Im Ain Ani Li 1"
+ },
+ {
+  "start_utc": "2026-12-21T00:37:46Z",
+  "start_et": "2026-12-20 19:37:46",
+  "hour_et": "2026-12-20 19:00",
+  "spots": 2,
+  "total_seconds": 50,
+  "spot_seconds": "43 7",
+  "block_names": "More Stories for Kids",
+  "items": "More Stories for Kids | More Stories for Kids",
+  "next_item": "Kosman R. Mishna - Eruvin 3b"
+ },
+ {
+  "start_utc": "2026-12-21T00:48:30Z",
+  "start_et": "2026-12-20 19:48:30",
+  "hour_et": "2026-12-20 19:00",
+  "spots": 3,
+  "total_seconds": 109,
+  "spot_seconds": "12 33 64",
+  "block_names": "More Stories for Kids | Kol B'Ramah Sponsors",
+  "items": "More Stories for Kids | Kol B'Ramah Sponsors | Kol B'Ramah Sponsors",
+  "next_item": "Dov Dov Sing About - Bitachon"
+ },
+ {
+  "start_utc": "2026-12-21T00:59:58Z",
+  "start_et": "2026-12-20 19:59:58",
+  "hour_et": "2026-12-20 19:00",
+  "spots": 3,
+  "total_seconds": 145,
+  "spot_seconds": "76 58 11",
+  "block_names": "Weather Schedule Sponsors",
+  "items": "Weather Schedule Sponsors | Weather Schedule Sponsors | Weather Schedule Sponsors",
+  "next_item": "Glatstein R. Daniel - VAYECHI  3rd Descent Belzer"
+ },
+ {
+  "start_utc": "2026-12-21T01:05:52Z",
+  "start_et": "2026-12-20 20:05:52",
+  "hour_et": "2026-12-20 20:00",
+  "spots": 1,
+  "total_seconds": 30,
+  "spot_seconds": "30",
+  "block_names": "Weather Schedule Sponsors",
+  "items": "Weather Schedule Sponsors",
+  "next_item": "Benny Friedman - Charasho"
  }
 ]
