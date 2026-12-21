@@ -20040,5 +20040,93 @@
   "block_names": "Weather Sponsors",
   "items": "Weather Sponsors | Weather Sponsors",
   "next_item": "DR DAVE INTRO - HOW BITACHON WORKS"
+ },
+ {
+  "start_utc": "2026-12-21T15:08:29Z",
+  "start_et": "2026-12-21 10:08:29",
+  "hour_et": "2026-12-21 10:00",
+  "spots": 1,
+  "total_seconds": 19,
+  "spot_seconds": "19",
+  "block_names": "Weather Sponsors",
+  "items": "Weather Sponsors",
+  "next_item": "Glatstein R. Daniel - VAYECHI  3rd Descent Belzer"
+ },
+ {
+  "start_utc": "2026-12-21T15:12:17Z",
+  "start_et": "2026-12-21 10:12:17",
+  "hour_et": "2026-12-21 10:00",
+  "spots": 1,
+  "total_seconds": 55,
+  "spot_seconds": "55",
+  "block_names": "Weather Sponsors",
+  "items": "Weather Sponsors",
+  "next_item": "GLEIBERMAN YOSSI - ERUCHIN 3"
+ },
+ {
+  "start_utc": "2026-12-21T15:29:44Z",
+  "start_et": "2026-12-21 10:29:44",
+  "hour_et": "2026-12-21 10:00",
+  "spots": 4,
+  "total_seconds": 218,
+  "spot_seconds": "34 43 79 62",
+  "block_names": "Kol B'Ramah Sponsors",
+  "items": "Kol B'Ramah Sponsors | Kol B'Ramah Sponsors | Kol B'Ramah Sponsors | Kol B'Ramah Sponsors",
+  "next_item": "Weber Berry - V'Harev Na"
+ },
+ {
+  "start_utc": "2026-12-21T15:59:59Z",
+  "start_et": "2026-12-21 10:59:59",
+  "hour_et": "2026-12-21 10:00",
+  "spots": 3,
+  "total_seconds": 144,
+  "spot_seconds": "70 70 4",
+  "block_names": "Weather Sponsors",
+  "items": "Weather Sponsors | Weather Sponsors | Weather Sponsors",
+  "next_item": "Ask Rabbi Leff - Baseball Games"
+ },
+ {
+  "start_utc": "2026-12-21T16:10:03Z",
+  "start_et": "2026-12-21 11:10:03",
+  "hour_et": "2026-12-21 11:00",
+  "spots": 1,
+  "total_seconds": 74,
+  "spot_seconds": "74",
+  "block_names": "Weather Sponsors",
+  "items": "Weather Sponsors",
+  "next_item": "GLEIBERMAN YOSSI - ERUCHIN 4"
+ },
+ {
+  "start_utc": "2026-12-21T16:33:04Z",
+  "start_et": "2026-12-21 11:33:04",
+  "hour_et": "2026-12-21 11:00",
+  "spots": 2,
+  "total_seconds": 120,
+  "spot_seconds": "86 34",
+  "block_names": "Kol B'Ramah Sponsors",
+  "items": "Kol B'Ramah Sponsors | Kol B'Ramah Sponsors",
+  "next_item": "Chevraya - Barditcheve."
+ },
+ {
+  "start_utc": "2026-12-21T17:01:53Z",
+  "start_et": "2026-12-21 12:01:53",
+  "hour_et": "2026-12-21 12:00",
+  "spots": 4,
+  "total_seconds": 161,
+  "spot_seconds": "11 83 48 19",
+  "block_names": "Weather Schedule Sponsors",
+  "items": "Weather Schedule Sponsors | Weather Schedule Sponsors | Weather Schedule Sponsors | Weather Schedule Sponsors",
+  "next_item": "Pliskin R. Zeleg Encourage - Encourage 4 Story"
+ },
+ {
+  "start_utc": "2026-12-21T17:06:40Z",
+  "start_et": "2026-12-21 12:06:40",
+  "hour_et": "2026-12-21 12:00",
+  "spots": 1,
+  "total_seconds": 5,
+  "spot_seconds": "5",
+  "block_names": "Weather Schedule Sponsors",
+  "items": "Weather Schedule Sponsors",
+  "next_item": "Glatstein R. Daniel - VAYECHI  Steipler  why tell if never happened"
  }
 ]
