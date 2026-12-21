@@ -19666,5 +19666,16 @@
   "block_names": "Childrens Hour",
   "items": "Childrens Hour | Childrens Hour | Childrens Hour | Childrens Hour",
   "next_item": "Amen - Mendy  1"
+ },
+ {
+  "start_utc": "2026-12-21T00:02:11Z",
+  "start_et": "2026-12-20 19:02:11",
+  "hour_et": "2026-12-20 19:00",
+  "spots": 3,
+  "total_seconds": 143,
+  "spot_seconds": "69 63 11",
+  "block_names": "Krias Shema Al HaMitah",
+  "items": "Krias Shema Al HaMitah | Krias Shema Al HaMitah | Krias Shema Al HaMitah",
+  "next_item": "Cohen Rabbi Mordchai - Krias Shma al Hamitah"
  }
 ]
