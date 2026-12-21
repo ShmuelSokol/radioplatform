@@ -438,7 +438,8 @@ auth.ts, stations.ts, assets.ts, assetTypes.ts, queue.ts, rules.ts, users.ts, pl
 | `ALLOW_DESTRUCTIVE_SEED` | Allow `/auth/seed-all` (wipes data) in production | No |
 | `CORS_ORIGINS` | JSON array of allowed origins | Yes |
 | `APP_ENV` | "production" | Yes |
-| `APP_DEBUG` | Debug mode and SQL echo; default false (set "true" only locally) | No |
+| `APP_DEBUG` | FastAPI debug mode; default false (set "true" only locally) | No |
+| `SQL_ECHO` | Log every SQL statement; default false. Separate from APP_DEBUG because it writes ~0.6 GB a day | No |
 | `REDIS_URL` | Empty string to disable | No |
 | `S3_ENDPOINT_URL` | Empty string to disable | No |
 | `ELEVENLABS_API_KEY` | ElevenLabs TTS API key | For weather/time |

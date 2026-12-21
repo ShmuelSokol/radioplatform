@@ -128,7 +128,7 @@ def connect_args(postgres: bool) -> dict:
 
 engine = create_async_engine(
     settings.DATABASE_URL,
-    echo=settings.APP_DEBUG,
+    echo=settings.SQL_ECHO,
     # A replaced connection pays for looking up the enum and JSON types again
     # (0.6 to 2 s on the live database), so connections are kept half an hour.
     # One that went stale meanwhile is caught by the ping after idle below.
