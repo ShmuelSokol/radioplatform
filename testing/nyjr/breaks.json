@@ -19770,11 +19770,22 @@
   "start_utc": "2026-12-21T03:02:49Z",
   "start_et": "2026-12-20 22:02:49",
   "hour_et": "2026-12-20 22:00",
-  "spots": 5,
-  "total_seconds": null,
-  "spot_seconds": "36 33 79 75 ?",
+  "spots": 6,
+  "total_seconds": 288,
+  "spot_seconds": "36 33 79 75 32 33",
   "block_names": "Mesivta D'Rakia | Kol B'Ramah Sponsors",
-  "items": "Mesivta D'Rakia | Kol B'Ramah Sponsors | Kol B'Ramah Sponsors | Mesivta D'Rakia | Mesivta D'Rakia",
+  "items": "Mesivta D'Rakia | Kol B'Ramah Sponsors | Kol B'Ramah Sponsors | Mesivta D'Rakia | Mesivta D'Rakia | Mesivta D'Rakia",
+  "next_item": "22:07\tFrand R. Yissocher\tVayechi - Tenth Of Teves"
+ },
+ {
+  "start_utc": "2026-12-21T04:06:04Z",
+  "start_et": "2026-12-20 23:06:04",
+  "hour_et": "2026-12-20 23:00",
+  "spots": 2,
+  "total_seconds": null,
+  "spot_seconds": "34 ?",
+  "block_names": "Mesivta D'Rakia | Kol B'Ramah Sponsors",
+  "items": "Mesivta D'Rakia | Kol B'Ramah Sponsors",
   "next_item": ""
  }
 ]
