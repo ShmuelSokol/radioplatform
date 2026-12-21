@@ -20216,5 +20216,49 @@
   "block_names": "Weather Schedule Sponsors",
   "items": "Weather Schedule Sponsors | Weather Schedule Sponsors",
   "next_item": "GLEIBERMAN YOSSI - ERUCHIN 2."
+ },
+ {
+  "start_utc": "2026-12-21T19:20:00Z",
+  "start_et": "2026-12-21 14:20:00",
+  "hour_et": "2026-12-21 14:00",
+  "spots": 1,
+  "total_seconds": 53,
+  "spot_seconds": "53",
+  "block_names": "Kol B'Ramah Sponsors",
+  "items": "Kol B'Ramah Sponsors",
+  "next_item": "Shainfeld  Naar Hayiti - Shira B'Simcha  5"
+ },
+ {
+  "start_utc": "2026-12-21T19:29:59Z",
+  "start_et": "2026-12-21 14:29:59",
+  "hour_et": "2026-12-21 14:00",
+  "spots": 1,
+  "total_seconds": 62,
+  "spot_seconds": "62",
+  "block_names": "Kol B'Ramah Sponsors",
+  "items": "Kol B'Ramah Sponsors",
+  "next_item": "Shalsheles Jr 2 - Heyma"
+ },
+ {
+  "start_utc": "2026-12-21T19:38:59Z",
+  "start_et": "2026-12-21 14:38:59",
+  "hour_et": "2026-12-21 14:00",
+  "spots": 1,
+  "total_seconds": 35,
+  "spot_seconds": "35",
+  "block_names": "Kol B'Ramah Sponsors",
+  "items": "Kol B'Ramah Sponsors",
+  "next_item": "Lev Tahor V - Meheira"
+ },
+ {
+  "start_utc": "2026-12-21T20:02:35Z",
+  "start_et": "2026-12-21 15:02:35",
+  "hour_et": "2026-12-21 15:00",
+  "spots": 3,
+  "total_seconds": 138,
+  "spot_seconds": "54 36 48",
+  "block_names": "Weather Schedule Sponsors",
+  "items": "Weather Schedule Sponsors | Weather Schedule Sponsors | Weather Schedule Sponsors",
+  "next_item": "DR DAVE INTRO - HOW BITACHON WORKS"
  }
 ]
