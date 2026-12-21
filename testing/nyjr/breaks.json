@@ -20260,5 +20260,49 @@
   "block_names": "Weather Schedule Sponsors",
   "items": "Weather Schedule Sponsors | Weather Schedule Sponsors | Weather Schedule Sponsors",
   "next_item": "DR DAVE INTRO - HOW BITACHON WORKS"
+ },
+ {
+  "start_utc": "2026-12-21T20:07:44Z",
+  "start_et": "2026-12-21 15:07:44",
+  "hour_et": "2026-12-21 15:00",
+  "spots": 1,
+  "total_seconds": 20,
+  "spot_seconds": "20",
+  "block_names": "Weather Schedule Sponsors",
+  "items": "Weather Schedule Sponsors",
+  "next_item": "Glatstein R. Daniel - VAYECHI  Bracha Yaakov to Yosef"
+ },
+ {
+  "start_utc": "2026-12-21T20:10:46Z",
+  "start_et": "2026-12-21 15:10:46",
+  "hour_et": "2026-12-21 15:00",
+  "spots": 1,
+  "total_seconds": 55,
+  "spot_seconds": "55",
+  "block_names": "Weather Schedule Sponsors",
+  "items": "Weather Schedule Sponsors",
+  "next_item": "GLEIBERMAN YOSSI - ERUCHIN 3"
+ },
+ {
+  "start_utc": "2026-12-21T20:33:59Z",
+  "start_et": "2026-12-21 15:33:59",
+  "hour_et": "2026-12-21 15:00",
+  "spots": 3,
+  "total_seconds": 170,
+  "spot_seconds": "63 82 25",
+  "block_names": "Kol B'Ramah Sponsors",
+  "items": "Kol B'Ramah Sponsors | Kol B'Ramah Sponsors | Kol B'Ramah Sponsors",
+  "next_item": "Yaakov Shwekey - Kivinu"
+ },
+ {
+  "start_utc": "2026-12-21T21:03:46Z",
+  "start_et": "2026-12-21 16:03:46",
+  "hour_et": "2026-12-21 16:00",
+  "spots": 4,
+  "total_seconds": 154,
+  "spot_seconds": "17 73 45 19",
+  "block_names": "Weather Schedule Sponsors",
+  "items": "Weather Schedule Sponsors | Weather Schedule Sponsors | Weather Schedule Sponsors | Weather Schedule Sponsors",
+  "next_item": "Glatstein R. Daniel - VAYECHI  Shakai  Tzadik of Ranaana"
  }
 ]
