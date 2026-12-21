@@ -19886,5 +19886,27 @@
   "block_names": "Highest Frequncy",
   "items": "Highest Frequncy",
   "next_item": "Greg Siegle - Hashkiveinu"
+ },
+ {
+  "start_utc": "2026-12-21T10:30:47Z",
+  "start_et": "2026-12-21 05:30:47",
+  "hour_et": "2026-12-21 05:00",
+  "spots": 2,
+  "total_seconds": 56,
+  "spot_seconds": "14 42",
+  "block_names": "Kol B'Ramah  WMDI  107.9  Lakewood",
+  "items": "Kol B'Ramah  WMDI  107.9  Lakewood | Kol B'Ramah  WMDI  107.9  Lakewood",
+  "next_item": "Uluru - Mutitjula Walk."
+ },
+ {
+  "start_utc": "2026-12-21T10:59:56Z",
+  "start_et": "2026-12-21 05:59:56",
+  "hour_et": "2026-12-21 05:00",
+  "spots": 2,
+  "total_seconds": 67,
+  "spot_seconds": "62 5",
+  "block_names": "Weather Sponsors",
+  "items": "Weather Sponsors | Weather Sponsors",
+  "next_item": "Sruly Bornstein - Arachin 34"
  }
 ]
