@@ -19996,5 +19996,49 @@
   "block_names": "Weather Sponsors",
   "items": "Weather Sponsors",
   "next_item": "Glatstein R. Daniel - VAYECHI  Shevet Source"
+ },
+ {
+  "start_utc": "2026-12-21T14:11:00Z",
+  "start_et": "2026-12-21 09:11:00",
+  "hour_et": "2026-12-21 09:00",
+  "spots": 1,
+  "total_seconds": 55,
+  "spot_seconds": "55",
+  "block_names": "Weather Sponsors",
+  "items": "Weather Sponsors",
+  "next_item": "GLEIBERMAN YOSSI - ERUCHIN 2."
+ },
+ {
+  "start_utc": "2026-12-21T14:14:57Z",
+  "start_et": "2026-12-21 09:14:57",
+  "hour_et": "2026-12-21 09:00",
+  "spots": 1,
+  "total_seconds": 29,
+  "spot_seconds": "29",
+  "block_names": "Weather Sponsors",
+  "items": "Weather Sponsors",
+  "next_item": "Yehudah and Friends - Hallelukah"
+ },
+ {
+  "start_utc": "2026-12-21T14:32:11Z",
+  "start_et": "2026-12-21 09:32:11",
+  "hour_et": "2026-12-21 09:00",
+  "spots": 3,
+  "total_seconds": 141,
+  "spot_seconds": "76 32 33",
+  "block_names": "Kol B'Ramah Sponsors",
+  "items": "Kol B'Ramah Sponsors | Kol B'Ramah Sponsors | Kol B'Ramah Sponsors",
+  "next_item": "Shloime Taussig   5 Kolos - Shteigen"
+ },
+ {
+  "start_utc": "2026-12-21T15:04:25Z",
+  "start_et": "2026-12-21 10:04:25",
+  "hour_et": "2026-12-21 10:00",
+  "spots": 2,
+  "total_seconds": 102,
+  "spot_seconds": "53 49",
+  "block_names": "Weather Sponsors",
+  "items": "Weather Sponsors | Weather Sponsors",
+  "next_item": "DR DAVE INTRO - HOW BITACHON WORKS"
  }
 ]
