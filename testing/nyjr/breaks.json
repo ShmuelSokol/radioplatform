@@ -20816,10 +20816,32 @@
   "start_et": "2026-12-22 11:06:18",
   "hour_et": "2026-12-22 11:00",
   "spots": 1,
-  "total_seconds": null,
-  "spot_seconds": "?",
+  "total_seconds": 74,
+  "spot_seconds": "74",
   "block_names": "Weather Sponsors",
   "items": "Weather Sponsors",
-  "next_item": ""
+  "next_item": "Shloime Dachs  K'ish Echad - Kol Bramah"
+ },
+ {
+  "start_utc": "2026-12-22T16:33:28Z",
+  "start_et": "2026-12-22 11:33:28",
+  "hour_et": "2026-12-22 11:00",
+  "spots": 3,
+  "total_seconds": 140,
+  "spot_seconds": "63 33 44",
+  "block_names": "Kol B'Ramah Sponsors",
+  "items": "Kol B'Ramah Sponsors | Kol B'Ramah Sponsors | Kol B'Ramah Sponsors",
+  "next_item": "Kaufman Zevi  Of My Soul - Pischu Li"
+ },
+ {
+  "start_utc": "2026-12-22T17:03:34Z",
+  "start_et": "2026-12-22 12:03:34",
+  "hour_et": "2026-12-22 12:00",
+  "spots": 4,
+  "total_seconds": 193,
+  "spot_seconds": "83 30 48 32",
+  "block_names": "Weather Schedule Sponsors",
+  "items": "Weather Schedule Sponsors | Weather Schedule Sponsors | Weather Schedule Sponsors | Weather Schedule Sponsors",
+  "next_item": "12:06\tPliskin R. Zeleg\t16 - Fools Act Impulsively"
  }
 ]
