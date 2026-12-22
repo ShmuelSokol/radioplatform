@@ -20403,5 +20403,60 @@
   "block_names": "Krias Shema Al HaMitah",
   "items": "Krias Shema Al HaMitah | Krias Shema Al HaMitah | Krias Shema Al HaMitah",
   "next_item": "Cohen Rabbi Mordchai - Krias Shma al Hamitah"
+ },
+ {
+  "start_utc": "2026-12-22T00:13:15Z",
+  "start_et": "2026-12-21 19:13:15",
+  "hour_et": "2026-12-21 19:00",
+  "spots": 2,
+  "total_seconds": 75,
+  "spot_seconds": "40 35",
+  "block_names": "Krias Shema Al HaMitah | More Stories for Kids",
+  "items": "Krias Shema Al HaMitah | More Stories for Kids",
+  "next_item": "613 Pirkei Avos - Eizehu Chacham 7"
+ },
+ {
+  "start_utc": "2026-12-22T00:37:17Z",
+  "start_et": "2026-12-21 19:37:17",
+  "hour_et": "2026-12-21 19:00",
+  "spots": 2,
+  "total_seconds": 50,
+  "spot_seconds": "43 7",
+  "block_names": "More Stories for Kids",
+  "items": "More Stories for Kids | More Stories for Kids",
+  "next_item": "Kosman R. Mishna - Eruvin 5a"
+ },
+ {
+  "start_utc": "2026-12-22T00:45:07Z",
+  "start_et": "2026-12-21 19:45:07",
+  "hour_et": "2026-12-21 19:00",
+  "spots": 3,
+  "total_seconds": 112,
+  "spot_seconds": "12 70 30",
+  "block_names": "More Stories for Kids | Kol B'Ramah Sponsors",
+  "items": "More Stories for Kids | Kol B'Ramah Sponsors | Kol B'Ramah Sponsors",
+  "next_item": "Uncle Moishe  Suki & Ding - The Freeze Game"
+ },
+ {
+  "start_utc": "2026-12-22T00:59:58Z",
+  "start_et": "2026-12-21 19:59:58",
+  "hour_et": "2026-12-21 19:00",
+  "spots": 3,
+  "total_seconds": 131,
+  "spot_seconds": "89 32 10",
+  "block_names": "Weather Schedule Sponsors",
+  "items": "Weather Schedule Sponsors | Weather Schedule Sponsors | Weather Schedule Sponsors",
+  "next_item": "Glatstein R. Daniel - VAYECHI  Elokim  Mi Eileh  Chasam Sofer"
+ },
+ {
+  "start_utc": "2026-12-22T01:05:09Z",
+  "start_et": "2026-12-21 20:05:09",
+  "hour_et": "2026-12-21 20:00",
+  "spots": 1,
+  "total_seconds": 29,
+  "spot_seconds": "29",
+  "block_names": "Weather Schedule Sponsors",
+  "items": "Weather Schedule Sponsors",
+  "next_item": "WEBER  KORBAN - B CHOL EIS"
  }
 ]
