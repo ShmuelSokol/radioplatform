@@ -21074,5 +21074,49 @@
   "block_names": "Kol B'Ramah Sponsors",
   "items": "Kol B'Ramah Sponsors | Kol B'Ramah Sponsors | Kol B'Ramah Sponsors",
   "next_item": "Ohad  V'Airstich - Yetsav"
+ },
+ {
+  "start_utc": "2026-12-22T22:12:13Z",
+  "start_et": "2026-12-22 17:12:13",
+  "hour_et": "2026-12-22 17:00",
+  "spots": 4,
+  "total_seconds": 215,
+  "spot_seconds": "78 54 54 29",
+  "block_names": "Weather Schedule Sponsors",
+  "items": "Weather Schedule Sponsors | Weather Schedule Sponsors | Weather Schedule Sponsors | Weather Schedule Sponsors",
+  "next_item": "Glatstein R. Daniel - VAYECHI  Shevet Source"
+ },
+ {
+  "start_utc": "2026-12-22T22:17:55Z",
+  "start_et": "2026-12-22 17:17:55",
+  "hour_et": "2026-12-22 17:00",
+  "spots": 1,
+  "total_seconds": 54,
+  "spot_seconds": "54",
+  "block_names": "Weather Schedule Sponsors",
+  "items": "Weather Schedule Sponsors",
+  "next_item": "17:18\tThe Event\tOmdos Huyu - Pirchei"
+ },
+ {
+  "start_utc": "2026-12-22T22:32:05Z",
+  "start_et": "2026-12-22 17:32:05",
+  "hour_et": "2026-12-22 17:00",
+  "spots": 2,
+  "total_seconds": 109,
+  "spot_seconds": "70 39",
+  "block_names": "Kol B'Ramah Sponsors",
+  "items": "Kol B'Ramah Sponsors | Kol B'Ramah Sponsors",
+  "next_item": "Pruzbul - Ashira"
+ },
+ {
+  "start_utc": "2026-12-22T22:59:58Z",
+  "start_et": "2026-12-22 17:59:58",
+  "hour_et": "2026-12-22 17:00",
+  "spots": 5,
+  "total_seconds": 286,
+  "spot_seconds": "73 57 71 56 29",
+  "block_names": "Childrens Hour",
+  "items": "Childrens Hour | Childrens Hour | Childrens Hour | Childrens Hour | Childrens Hour",
+  "next_item": "You Are Wonderful 1 - You Are Wonderful 1 Part 1"
  }
 ]
