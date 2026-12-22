@@ -540,6 +540,29 @@ Sun 2026-11-29 the database stopped answering from 9:47 AM to 3:32 PM ET. Both e
 
 The engine answers a `/timed` only once the file is downloaded. The hourly group goes over 45 s ahead and its files often take longer than the 4 s wait: Railway logged "Playout engine /timed: no answer after 4 s" 13 times on 2026-11-30, all at hh:59:19-27, while every time check started on its second. Each pass handed the group over again (harmless: the engine ignores an id it holds). Now a hand-over at least `SLOW_TIMED_OK_AHEAD` (10 s) before its time counts "still loading" as taken, like Next's timed hand-over (`slow_is_ok`), and that line is logged at info; a hand-over at or after its time still needs a real answer and is retried and alerted. A group that never loads is caught by air watch at its time. Engine command log lines now name the station.
 
+## A flush as an item starts never hands it out twice (2026-12-22)
+
+Main 11:01:22Z 2026-12-22 ("Yerushalayim" after the 6:00 break) and 02:48:31Z 2026-12-21 (a
+sponsorship): the same queue row was handed out twice and aired twice in a row. A flush from
+the site reached the engine in the second its music lane had begun the item it held but
+before it was on air. The engine's `/flush` empties only what waits behind the current
+item, yet it dropped that item from `given` (the check was `last_main_entry`, set only once
+on air); the backend had forgotten it at the flush (`cued_entry_id = None`) and its start
+report was not in. The next ask got the same entry. Dec 21's journal shows it plainly:
+"next: the queue changed while asking", then the sponsorship again.
+
+- Engine: `/flush` keeps the head of `given` when it is the music lane's current item
+  (`main_current_entry()` / `main_track_entry()`).
+- Backend: `engine_flush` remembers the last two music-lane hand-outs (`flushed_cued`). For
+  `FLUSHED_MAY_START_SECONDS` (6 s) after it, `_maybe_starting_after_flush` keeps them out
+  of `/next` when the item shown as playing had ended or ended within 3 s of the flush. If
+  one was not starting after all it airs one item later. A flush in mid song is not
+  affected: the song really left the engine and is handed again (about 50 rows a day are
+  given twice that way, and that is normal).
+- Harness: `flush_as_song_starts` (a flush sent as the engine asks at the song's start) and
+  `song_ends_under_time_check`. Neither repeats the fault here, as the window is under a
+  second on a fast machine; the unit tests in `test_playout_engine.py` do.
+
 ## A lost start report is sent again (2026-12-09)
 
 Dec 4 2026 ~2:58-3:00 AM ET the line from the stream server to the backend failed for about 2 minutes (one call got Cloudflare's 522 at 3:00:15). Both engines aired the 3:00 items on time, but `report_to_backend` only logged a failed POST (and ignored a 5xx answer altogether), so the play log showed Main's 3 AM time check and weather as skipped and sponsors' missed plays would count such items too.

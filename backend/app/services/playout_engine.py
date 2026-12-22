@@ -160,6 +160,17 @@ class EngineState:
     # was the second part of the story the show had paused.
     show_preloaded: list[str] = field(default_factory=list)
     flushed_unplayed: set[str] = field(default_factory=set)
+    # The track the last flush took back: (entry, monotonic time, wall time). A flush that
+    # reaches the engine in the second its music lane begins that track does not stop it
+    # (only what waits behind it), yet the engine forgot it was handed it; so did we, and
+    # its start report was not in yet. Its next ask got the same entry and it aired twice
+    # in a row (Main 6:01 AM ET 2026-12-22, a song; Dec 21 02:48Z, a sponsorship). See
+    # _maybe_starting_after_flush. Both of the last two music-lane hand-outs: when the
+    # engine's ask at the start of the track was answered just before the flush, the
+    # track starting is the one handed out before the answer.
+    flushed_cued: tuple[set[str], float, datetime] | None = None
+    # The last music-lane hand-outs, newest last
+    main_handed: list[str] = field(default_factory=list)
     # The engine said hello and has put nothing on air since: the entry we still show as
     # playing is not on air any more (it was cut by the restart), so the hold rule must
     # not wait for its end
@@ -408,6 +419,9 @@ async def engine_live(station_id, on: bool) -> bool:
 async def engine_flush(station_id) -> bool:
     """Drop the engine's pre-loaded next track so it asks again."""
     state = get_state(station_id)
+    recent = set(state.main_handed[-2:]) - set(state.recent_started) - set(state.show_preloaded)
+    if recent:
+        state.flushed_cued = (recent, time.monotonic(), datetime.now(UTC))
     state.cued_entry_id = None
     # During a live show nothing of the music lane is on air: all it was handed is dropped
     state.flushed_unplayed.update(state.show_preloaded)
@@ -1045,6 +1059,9 @@ async def handle_next(
     exclude = set(state.timed_sent) | already_given | set(state.recent_started)
     if state.cued_entry_id:
         exclude.add(state.cued_entry_id)
+    if not during_show:
+        # (during a show nothing of the music lane goes on air: a flush then drops it all)
+        exclude |= await _maybe_starting_after_flush(db, station_id, state, already_given)
 
     # Looping: queue the next repeat of the item on air, unless one is already waiting
     try:
@@ -1108,6 +1125,7 @@ async def handle_next(
             entry_id, asset_id = str(entry.id), str(entry.asset_id)
             state.cued_entry_id = entry_id
             state.cued_at = time.monotonic()
+            state.main_handed = (state.main_handed + [entry_id])[-4:]
             state.cued_for_after_show = entry_id if during_show else None
             state.flushed_unplayed.discard(entry_id)   # handed out again: the engine has it
             if during_show:
@@ -1141,6 +1159,52 @@ async def handle_next(
             ),
         )
     return None
+
+
+# A track a flush took back may be starting for this long after the flush (its start
+# report then takes a moment more), when the item before it was ending at the flush
+FLUSHED_MAY_START_SECONDS = 6.0
+FLUSHED_MAY_START_END_WITHIN = 3.0
+
+
+async def _maybe_starting_after_flush(db: AsyncSession, station_id, state: "EngineState",
+                                      given: set[str]) -> set[str]:
+    """The tracks the last flush took back that may be going on air right now: the flush
+    came a few seconds ago, when the item we show as playing had ended or was about to.
+
+    The engine's flush empties only what waits behind the track its music lane is on. In
+    the second that lane begins the pre-loaded track, before it is on air, the engine
+    also drops it from its `given` list, and we forget it at the flush too; with its
+    start report not in yet, the next ask got that same entry and it aired twice in a
+    row (Main 11:01:22Z 2026-12-22, "Yerushalayim" after the 6:00 break; 02:48:31Z
+    2026-12-21, a sponsorship). It is not handed out until its start report comes or
+    the moment has passed; if it was not starting after all, it follows one item later.
+    A flush in mid song is not this case: the track then really is out of the engine.
+    """
+    if state.flushed_cued is None:
+        return set()
+    ids, mono, wall = state.flushed_cued
+    if time.monotonic() - mono > FLUSHED_MAY_START_SECONDS:
+        state.flushed_cued = None
+        return set()
+    ids = ids - given - set(state.recent_started) - state.timed_sent
+    if not ids:
+        return set()
+    res = await db.execute(
+        select(QueueEntry)
+        .options(joinedload(QueueEntry.asset))
+        .where(QueueEntry.station_id == station_id, QueueEntry.status == "playing")
+        .order_by(QueueEntry.started_at.desc().nullslast())
+    )
+    current = res.unique().scalars().first()
+    end = _airs_until(current) if current is not None else None
+    if end is not None and (end - wall).total_seconds() > FLUSHED_MAY_START_END_WITHIN:
+        return set()
+    logger.info(
+        "Station %s: %s taken back as the item before it ended; may be starting now, so not "
+        "handed out again until its start report comes", station_id, ",".join(sorted(ids)),
+    )
+    return ids
 
 
 SHABBOS_END_SOURCE = "shabbos_end"  # shabbos_ending.SOURCE

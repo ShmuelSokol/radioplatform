@@ -941,3 +941,69 @@ async def test_a_start_reported_twice_logs_the_item_before_once(client, db_sessi
     assert [log.asset_id for log in logs] == [entries[0].asset_id]
     assert await _status(db_session, entries[0]) == "played"
     assert await _status(db_session, entries[1]) == "playing"
+
+
+async def _on_air(db_session, entry, seconds_ago: float) -> None:
+    row = (await db_session.execute(select(QueueEntry).where(QueueEntry.id == entry.id))).scalar_one()
+    row.status = "playing"
+    row.started_at = datetime.now(UTC) - timedelta(seconds=seconds_ago)
+    await db_session.commit()
+
+
+async def _ask(client, station, given):
+    resp = await client.get(f"/api/v1/playout/{station.id}/next", headers=HEADERS,
+                            params={"given": ",".join(str(g.id) for g in given)})
+    return resp.json()["entry_id"] if resp.status_code == 200 else None
+
+
+@pytest.mark.asyncio
+async def test_flush_as_the_next_song_starts_does_not_hand_it_out_again(client, db_session, engine_station):
+    """Main 11:01:22Z 2026-12-22: "Yerushalayim" was handed out at 10:52, a flush came as it
+    began after the 6:00 break, the engine forgot it had it, and its next ask got the same
+    entry: it aired twice in a row. While it may be starting it is not handed out again."""
+    station, entries, sent = engine_station
+    await _on_air(db_session, entries[0], 179.5)  # ends in half a second
+    assert await _ask(client, station, [entries[0]]) == str(entries[1].id)
+    await playout_engine.engine_flush(station.id)
+    assert ("/flush", None) in sent
+    # the engine dropped entries[1] from its list, but it is on its way to air
+    assert await _ask(client, station, [entries[0]]) == str(entries[2].id)
+    # its start report comes: the queue carries on as usual
+    await client.post(f"/api/v1/playout/{station.id}/started", headers=HEADERS,
+                      json={"entry_id": str(entries[1].id), "lane": "main"})
+    assert await _ask(client, station, [entries[2], entries[0]]) == str(entries[3].id)
+
+
+@pytest.mark.asyncio
+async def test_flush_while_the_ask_at_a_start_was_answered(client, db_session, engine_station):
+    """Dec 21 02:48:31Z: the engine began a sponsorship and asked for what follows; the
+    answer came back just as a flush did, so the engine dropped both, and the re-ask got
+    the sponsorship again. Neither of the two last hand-outs is given again at once."""
+    station, entries, _sent = engine_station
+    await _on_air(db_session, entries[0], 179.5)
+    assert await _ask(client, station, [entries[0]]) == str(entries[1].id)
+    assert await _ask(client, station, [entries[1], entries[0]]) == str(entries[2].id)
+    await playout_engine.engine_flush(station.id)
+    assert await _ask(client, station, [entries[0]]) == str(entries[3].id)
+
+
+@pytest.mark.asyncio
+async def test_flush_in_mid_song_hands_the_taken_back_song_again(client, db_session, engine_station):
+    """A flush in mid song (a queue change that left the head as it was) really empties
+    the engine: the same song is handed out again, as before."""
+    station, entries, _sent = engine_station
+    await _on_air(db_session, entries[0], 10)
+    assert await _ask(client, station, [entries[0]]) == str(entries[1].id)
+    await playout_engine.engine_flush(station.id)
+    assert await _ask(client, station, [entries[0]]) == str(entries[1].id)
+
+
+@pytest.mark.asyncio
+async def test_taken_back_song_is_handed_again_once_the_moment_passed(client, db_session, engine_station,
+                                                                      monkeypatch):
+    station, entries, _sent = engine_station
+    await _on_air(db_session, entries[0], 179.5)
+    assert await _ask(client, station, [entries[0]]) == str(entries[1].id)
+    await playout_engine.engine_flush(station.id)
+    monkeypatch.setattr(playout_engine, "FLUSHED_MAY_START_SECONDS", 0.0)
+    assert await _ask(client, station, [entries[0]]) == str(entries[1].id)
