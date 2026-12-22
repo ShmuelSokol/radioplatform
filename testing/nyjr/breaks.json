@@ -20997,5 +20997,49 @@
   "block_names": "Weather Schedule Sponsors",
   "items": "Weather Schedule Sponsors | Weather Schedule Sponsors | Weather Schedule Sponsors | Weather Schedule Sponsors",
   "next_item": "DR DAVE INTRO - HOW BITACHON WORKS"
+ },
+ {
+  "start_utc": "2026-12-22T20:07:18Z",
+  "start_et": "2026-12-22 15:07:18",
+  "hour_et": "2026-12-22 15:00",
+  "spots": 1,
+  "total_seconds": 19,
+  "spot_seconds": "19",
+  "block_names": "Weather Schedule Sponsors",
+  "items": "Weather Schedule Sponsors",
+  "next_item": "Glatstein R. Daniel - VAYECHI  42 Years of Fast cut to 2"
+ },
+ {
+  "start_utc": "2026-12-22T20:13:53Z",
+  "start_et": "2026-12-22 15:13:53",
+  "hour_et": "2026-12-22 15:00",
+  "spots": 1,
+  "total_seconds": 54,
+  "spot_seconds": "54",
+  "block_names": "Weather Schedule Sponsors",
+  "items": "Weather Schedule Sponsors",
+  "next_item": "Avrumi Flam - Hakail Hagadol"
+ },
+ {
+  "start_utc": "2026-12-22T20:31:21Z",
+  "start_et": "2026-12-22 15:31:21",
+  "hour_et": "2026-12-22 15:00",
+  "spots": 3,
+  "total_seconds": 172,
+  "spot_seconds": "62 52 58",
+  "block_names": "Kol B'Ramah Sponsors",
+  "items": "Kol B'Ramah Sponsors | Kol B'Ramah Sponsors | Kol B'Ramah Sponsors",
+  "next_item": "Kaufman Zevi  Of My Soul - Lecha Dodi"
+ },
+ {
+  "start_utc": "2026-12-22T21:03:36Z",
+  "start_et": "2026-12-22 16:03:36",
+  "hour_et": "2026-12-22 16:00",
+  "spots": 4,
+  "total_seconds": 188,
+  "spot_seconds": "78 32 59 19",
+  "block_names": "Weather Schedule Sponsors",
+  "items": "Weather Schedule Sponsors | Weather Schedule Sponsors | Weather Schedule Sponsors | Weather Schedule Sponsors",
+  "next_item": "Glatstein R. Daniel - VAYECHI  Steipler  why tell if never happened"
  }
 ]
