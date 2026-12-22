@@ -1417,8 +1417,14 @@ control("/flush", fun (_) -> begin
   flush_count := flush_count() + 1
   ask_after := 0.
   main_requests.set_queue([])
-  # The pre-loaded entry will not air after all: forget that it was handed to us
-  if given() != [] and list.hd(default="", given()) != last_main_entry() then
+  # The pre-loaded entry will not air after all: forget that it was handed to us. But
+  # not the one the music lane has already begun (on air in a moment; the flush only
+  # empties what waits behind it): forgotten, it was asked for again, handed out again
+  # and aired twice in a row (Main 11:01:22Z 2026-12-22, a song after the 6:00 break;
+  # 02:48:31Z 2026-12-21, a sponsorship).
+  head = list.hd(default="", given())
+  if given() != [] and head != last_main_entry() and head != main_current_entry()
+     and head != main_track_entry() then
     given := list.tl(given())
   end
   # While another lane is on air the music lane stands still and would only ask again

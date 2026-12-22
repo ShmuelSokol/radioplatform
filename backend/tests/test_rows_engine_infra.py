@@ -39,7 +39,9 @@ def _asks(liq: str) -> str:
 
 def test_given_ids_and_flush_hand_back_the_preloaded_entry():
     """V1-2: /next carries the last 5 handed ids, newest first; /flush forgets the
-    pre-loaded id (the head of `given`) unless it is the one that already aired."""
+    pre-loaded id (the head of `given`) unless it already aired or the music lane has
+    begun it (Main 11:01:22Z 2026-12-22: forgotten as it began, it was handed out again
+    and aired twice)."""
     liq = _liq()
     nxt = _asks(liq)
     assert 'handed = string.concat(separator=",", given())' in nxt
@@ -48,7 +50,9 @@ def test_given_ids_and_flush_hand_back_the_preloaded_entry():
     assert "given := list.prefix(5, data.entry_id :: given())" in nxt
     flush = _block(liq, 'control("/flush", fun (_) -> begin')
     assert "main_requests.set_queue([])" in flush
-    assert 'if given() != [] and list.hd(default="", given()) != last_main_entry() then' in flush
+    assert 'head = list.hd(default="", given())' in flush
+    assert "if given() != [] and head != last_main_entry() and head != main_current_entry()" in flush
+    assert "and head != main_track_entry() then" in flush
     assert "given := list.tl(given())" in flush
     # last_main_entry is what the music lane put on air (set when a main item starts)
     assert "last_main_entry := entry" in _block(liq, "def send_started(m) =")

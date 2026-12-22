@@ -140,6 +140,9 @@ class Stack:
         # (the backend has nothing for it) while every other call goes through
         self.next_asks: list[float] = []
         self.next_empty = False
+        # Called once (then cleared) when the engine's next ask reaches the proxy, before
+        # it goes on to the backend: to make something happen while that ask is on its way
+        self.on_next_ask = None
 
     # audio files
     def make_audio(self) -> None:
@@ -319,6 +322,12 @@ class Stack:
                 body = self.rfile.read(int(self.headers.get("Content-Length") or 0)) if method != "GET" else None
                 if method == "GET" and self.path.split("?")[0].endswith("/next"):
                     stack.next_asks.append(time.time())
+                    hook, stack.on_next_ask = stack.on_next_ask, None
+                    if hook is not None:
+                        try:
+                            hook()
+                        except Exception as e:
+                            log(f"next-ask hook failed: {e}")
                     if stack.next_empty and not stack.backend_down:
                         self.send_response(204)
                         self.end_headers()
@@ -3141,6 +3150,98 @@ async def sc_start_reports_resent(h: Harness) -> None:
             f"({[e.asset.title for e in songs]})")
 
 
+async def sc_flush_as_song_starts(h: Harness) -> None:
+    """Main 11:01:22Z 2026-12-22 and 02:48:31Z 2026-12-21: a song after the 6:00 break and
+    a sponsorship aired twice in a row. The engine was handed the item, then a flush from
+    the site came as its music lane began that item, while the engine's ask for the item
+    after it was on its way. The engine forgot it had been handed the item starting, the
+    site had forgotten it at the flush and its start report was not in: the engine's
+    next ask got the same entry. Here the flush (a mode change that changes nothing, as
+    any flush) is sent the moment the engine asks at the song's start, after a time
+    check, with start reports taking 2 s. The song airs once."""
+    name = "flush_as_song_starts"
+    for rnd in range(int(os.environ.get("FLUSH_ROUNDS", "3"))):
+        await wait_music(h)
+        h.api("POST", f"/stations/{STATION_ID}/queue/skip?fade=hard")
+        await asyncio.sleep(3)
+        await h.clear_pending()
+        await asyncio.sleep(1)
+        due = at(12)
+        ids = await h.queue([
+            ("time", {"preempt_at": due, "timing_mode": "hard", "source": "auto"}),
+            ("song5", {}), ("song4", {}), ("song6", {}),
+        ])
+        song_id = str(ids[1])
+        # the engine takes the new head (the clear above may have handed it an older song)
+        _control_raw("/flush", b"{}")
+        await asyncio.sleep(2)
+        h.stack.slow_started = 2.0
+        try:
+            await asyncio.sleep(max(0.0, due.timestamp() + 2 - time.time()))
+            # armed under the time check: the music lane's next ask is the one at the song's start
+            h.stack.on_next_ask = lambda: h.api("POST", f"/stations/{STATION_ID}/queue/modes",
+                                                {"hard_start": True, "spots": True})
+            await asyncio.sleep(14)
+        finally:
+            h.stack.slow_started = 0.0
+            h.stack.on_next_ask = None
+        await asyncio.sleep(TONES["song5"][1])
+        heard = h.heard(due.timestamp() - 1, time.time() - 1)
+        h.print_timeline(heard, due.timestamp())
+        song = tone_name(TONES["song5"][0])
+        loud = sum(WINDOW for _t, db, f in heard if db >= -45 and tone_name(f) == song)
+        h.check(name, 30 < loud < 45, f"round {rnd + 1}: the song was heard once ({loud:.0f} s of a 40 s song)")
+        blog = (h.stack.dir / "backend.log").read_text(errors="replace")
+        handed = blog.count(f"Engine next -> {song_id}")
+        h.check(name, handed == 1, f"round {rnd + 1}: the song was handed to the engine once ({handed})")
+        await asyncio.to_thread(_control, "/skip", {"fade": 0.1})
+
+
+async def sc_song_ends_under_time_check(h: Harness) -> None:
+    """Main 6:01 AM ET 2026-12-22, second shape: the song on air ends while the hour's
+    time check and weather play over it, so the muted music lane moves on to the song it
+    holds before the break is over. That song must air once, whole, after the break."""
+    from app.models.queue_entry import aired_from
+
+    name = "song_ends_under_time_check"
+    for left in [float(x) for x in os.environ.get("UNDER_LEFT", "4,9").split(",")]:
+        await wait_music(h)
+        h.api("POST", f"/stations/{STATION_ID}/queue/skip?fade=hard")
+        await asyncio.sleep(4)
+        cur = await h.on_air()
+        if not cur or not cur.started_at:
+            h.check(name, False, "a song on air before the break")
+            continue
+        end = aired_from(cur).timestamp() + (cur.asset.duration or 40)
+        due = datetime.fromtimestamp(end - left, UTC)
+        await h.queue([("time", {"preempt_at": due, "timing_mode": "hard", "source": "auto"}),
+                       ("weather", {"preempt_at": due, "timing_mode": "hard", "source": "auto"})])
+        log_from = len((h.stack.dir / "backend.log").read_text(errors="replace"))
+        h.stack.slow_started = 1.0
+        try:
+            await asyncio.sleep(max(0.0, due.timestamp() - time.time()) + 14 + 45)
+        finally:
+            h.stack.slow_started = 0.0
+        after = sorted((e for e in await h.rows() if e.started_at and e.asset
+                        and e.asset.asset_type == "music" and e.started_at.timestamp() > due.timestamp() + 5),
+                       key=lambda e: e.started_at)
+        if not after:
+            h.check(name, False, f"{left:.0f} s: a song aired after the break")
+            continue
+        nxt = after[0]
+        heard = h.heard(due.timestamp() - 2, time.time() - 1)
+        h.print_timeline(heard, due.timestamp())
+        tone = tone_name(TONES[next(k for k, v in h.assets.items() if v == nxt.asset_id)][0])
+        loud = sum(WINDOW for _t, db, f in heard if db >= -45 and tone_name(f) == tone)
+        h.check(name, 30 < loud < 45, f"song on air ends {left:.0f} s into the break: the next song "
+                f"({tone}) was heard once ({loud:.0f} s of a 40 s song)")
+        blog = (h.stack.dir / "backend.log").read_text(errors="replace")
+        handed = blog.count(f"Engine next -> {nxt.id}")
+        later = blog[log_from:].count(f"Engine next -> {nxt.id}")
+        h.check(name, handed == 1, f"{left:.0f} s: it was handed to the engine once ({handed}, {later} "
+                f"of them during the break)")
+        await asyncio.to_thread(_control, "/skip", {"fade": 0.1})
+
 def _control_raw(path: str, data: bytes, token: str = TOKEN, method: str = "POST") -> tuple[int, bytes]:
     """A call to the engine's control port with exactly this body (or none)."""
     req = urllib.request.Request(f"http://127.0.0.1:{CONTROL_PORT}{path}", method=method,
@@ -5409,6 +5510,8 @@ SCENARIOS = {
     "short_item_6s_before_slow_file": lambda h: sc_short_item_before_slow_file(h, "announce", 9.0),
     "backend_unreachable": sc_backend_unreachable,
     "start_reports_resent": sc_start_reports_resent,
+    "flush_as_song_starts": sc_flush_as_song_starts,
+    "song_ends_under_time_check": sc_song_ends_under_time_check,
     "local_box_commands": sc_local_box_commands,
     "local_box_offline": sc_local_box_offline,
     "local_box_power_loss": sc_local_box_power_loss,
