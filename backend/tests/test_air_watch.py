@@ -359,7 +359,8 @@ async def test_alert_timing_limits(db_session, monkeypatch):
     assert air_watch.HOUR_CHECK_AFTER_SECONDS + air_watch.CHECK_EVERY_SECONDS <= 45
     assert air_watch.DEAD_AIR_SECONDS + air_watch.CHECK_EVERY_SECONDS <= 25
 
-    # Late hard item: not at 7.9 s, yes at 8.1 s
+    # Late hard item (browser-player station): not at 19.9 s, yes at 20.1 s
+    assert air_watch.BROWSER_LATE_SECONDS + air_watch.CHECK_EVERY_SECONDS <= 25
     now = datetime.now(UTC)
     st = await _station(db_session)
     song = await _asset(db_session, "Song")
@@ -371,8 +372,8 @@ async def test_alert_timing_limits(db_session, monkeypatch):
     ])
     await db_session.commit()
     watch = AirWatch()
-    assert await watch.check_station(db_session, st, due + timedelta(seconds=7.9)) == []
-    found = await watch.check_station(db_session, st, due + timedelta(seconds=8.1))
+    assert await watch.check_station(db_session, st, due + timedelta(seconds=19.9)) == []
+    found = await watch.check_station(db_session, st, due + timedelta(seconds=20.1))
     assert [f.kind for f in found] == ["late_timed"]
 
     # The push is sent in the pass that writes the alert
@@ -384,7 +385,7 @@ async def test_alert_timing_limits(db_session, monkeypatch):
 
     monkeypatch.setattr(bug_report_service, "send_ntfy", fake_push)
     monkeypatch.setattr(settings, "NTFY_TOPIC", "test-topic-not-real")
-    await AirWatch().run_once(db_session, due + timedelta(seconds=8.1))
+    await AirWatch().run_once(db_session, due + timedelta(seconds=20.1))
     assert len(pushes) == 1
 
     # Missing time check: checked from hh:00:40, not before
@@ -825,3 +826,46 @@ async def test_the_watchs_own_alerts_close_after_a_day_others_stay(db_session):
     assert not rows["old, made by something else"].is_resolved
     assert not rows["old, no context"].is_resolved
     assert await air_watch.close_stale_alerts(db_session, now) == 0
+
+
+async def test_browser_stations_get_more_time_engine_stations_do_not(db_session, monkeypatch):
+    """All Day Stories (browser player) 2026-12: weather aired 12-16 s after the hour,
+    behind a 5 s time check, and raised five alerts a week. On a browser-player station
+    that is not late; on an engine or FM box station 8 s still is, and an item that
+    never airs is still reported everywhere."""
+    from app.config import settings
+
+    now = datetime.now(UTC)
+    st = await _station(db_session)
+    song = await _asset(db_session, "Song")
+    tc = await _asset(db_session, "Time", category="time_announcement", kind="jingle", duration=5)
+    wx = await _asset(db_session, "Weather", category="weather_spot", kind="spot", duration=40)
+    due = now - timedelta(minutes=2)
+    db_session.add_all([
+        _entry(st, tc, status="played", preempt_at=due, timing_mode="hard", started_at=due + timedelta(seconds=0.5)),
+        _entry(st, wx, position=2, status="played", preempt_at=due, timing_mode="hard",
+               started_at=due + timedelta(seconds=16)),
+        _entry(st, song, position=3, status="playing", started_at=now - timedelta(seconds=60)),
+    ])
+    await db_session.commit()
+    assert [f for f in await AirWatch().check_station(db_session, st, now) if f.kind == "late_timed"] == []
+
+    assert air_watch.late_limit_for(st) == air_watch.BROWSER_LATE_SECONDS
+    monkeypatch.setattr(type(settings), "engine_drives", lambda self, sid: str(sid) == str(st.id))
+    assert air_watch.late_limit_for(st) == air_watch.LATE_SECONDS == 8.0
+    monkeypatch.undo()
+    monkeypatch.setattr(type(settings), "relay_station_ids", property(lambda self: {str(st.id)}))
+    assert air_watch.late_limit_for(st) == air_watch.LATE_SECONDS
+
+    # A weather that never aired is still reported on a browser station
+    monkeypatch.undo()
+    st2 = Station(id=uuid.uuid4(), name="Stories", timezone="America/New_York", automation_config={})
+    db_session.add(st2)
+    db_session.add_all([
+        _entry(st2, tc, status="played", preempt_at=due, timing_mode="hard", started_at=due),
+        _entry(st2, wx, position=2, preempt_at=due, timing_mode="hard"),
+        _entry(st2, song, position=3, status="playing", started_at=now - timedelta(seconds=60)),
+    ])
+    await db_session.commit()
+    late = [f for f in await AirWatch().check_station(db_session, st2, now) if f.kind == "late_timed"]
+    assert len(late) == 1 and "Weather has not started" in late[0].title, late

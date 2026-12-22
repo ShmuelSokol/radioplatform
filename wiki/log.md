@@ -552,3 +552,4 @@ UPDATE 2026-11-19 rds-feed.md, sponsor-accounts.md Sponsor radio text on the spo
 INGEST 2026-12-01 streaming-architecture.md hourly /timed group: slow load (engine answers after download) counted as taken while >=10 s ahead, info not warning; engine command logs name the station
 INGEST 2026-12-10 hourly-slots.md late weather: hours queued 48 h ahead before the day's report existed never got weather (Jerusalem 11-20..12-10); hourly pass now adds it behind the time check
 INGEST 2026-12-13 hourly-slots.md weather upload now tops up its region's stations at once (Jerusalem 12-11 05:00 missed a report uploaded 3 min before)
+INGEST 2026-12-22 air-watch.md late_timed limit 20 s on browser-player stations (Stories weather aired 12-16 s after the hour behind the time check: false alerts); engine and FM box stations keep 8 s

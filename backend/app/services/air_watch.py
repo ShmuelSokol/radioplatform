@@ -5,7 +5,8 @@ timed lane held it back) and nobody but Shmuel noticed. Every few seconds, for e
 active station, it checks:
 
   late_timed     a hard timed item (time check, hard block, hard sponsorship) did not
-                 start within LATE_SECONDS of its time, or has not started at all
+                 start within LATE_SECONDS of its time (BROWSER_LATE_SECONDS on
+                 browser-player stations), or has not started at all
   hour_missing   a station that has been airing hourly time checks had none start
                  around hh:00
   dead_air       nothing on air for DEAD_AIR_SECONDS (outside blackouts and live shows)
@@ -50,6 +51,11 @@ logger = logging.getLogger(__name__)
 CHECK_EVERY_SECONDS = 5.0
 SOFT_STUCK_SECONDS = 30.0     # a soft item that should have paused a shiur, this long after its time
 LATE_SECONDS = 8.0            # a hard item this late is a fault (they normally start within 1 s)
+# The browser player moves on only when the song change reaches it, so an item behind
+# another in a hard group comes several seconds after the one ahead should have ended
+# (All Day Stories 2026-12: weather 12-16 s after the hour behind a 5 s time check,
+# five alerts a week for items that aired). Engine and FM box stations keep LATE_SECONDS.
+BROWSER_LATE_SECONDS = 20.0
 HOUR_WINDOW_SECONDS = 20.0    # an hourly time check must start within this of hh:00
 HOUR_CHECK_AFTER_SECONDS = 40.0
 DEAD_AIR_SECONDS = 20.0
@@ -87,6 +93,14 @@ class _StationState:
     dead_cleared: bool = False  # open "Nothing on air" alerts cleared since this process started
     box_since: dict[str, float] = field(default_factory=dict)  # box problem -> first seen
     hours_checked: set = field(default_factory=set)
+
+
+def late_limit_for(station: Station) -> float:
+    """How late a hard item may start before it is a fault on this station."""
+    sid = str(station.id)
+    if sid in settings.relay_station_ids or settings.engine_drives(station.id):
+        return LATE_SECONDS
+    return BROWSER_LATE_SECONDS
 
 
 class AirWatch:
@@ -143,6 +157,7 @@ class AirWatch:
         current = max(playing, key=lambda e: _aware(e.started_at) if e.started_at else now) if playing else None
 
         # late_timed: hard items past their time that started late or not at all
+        late_limit = late_limit_for(station)
         if not blacked_out:
             hard_ids = set((await db.execute(
                 select(QueueEntry.id).where(
@@ -178,11 +193,11 @@ class AirWatch:
                     # When it came on air: started_at lies its cue-in earlier (mark_started)
                     aired = _aware(aired_from(e))
                     late = (aired - due).total_seconds()
-                    if late > LATE_SECONDS:
+                    if late > late_limit:
                         add("late_timed", f"{title} aired {late:.0f} s late",
                             f"Due {_local(due, station)}, started {_local(aired, station)}.",
                             e.id)
-                elif e.status == "pending" and (now - due).total_seconds() > LATE_SECONDS:
+                elif e.status == "pending" and (now - due).total_seconds() > late_limit:
                     behind = _title(current) if current else "nothing"
                     add("late_timed", f"{title} has not started",
                         f"Due {_local(due, station)}, now {(now - due).total_seconds():.0f} s late. "
