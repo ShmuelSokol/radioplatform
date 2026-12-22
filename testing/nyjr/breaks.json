@@ -20546,5 +20546,27 @@
   "block_names": "Highest Frequncy",
   "items": "Highest Frequncy",
   "next_item": "Shmuly Schneider   Chasoif - We Need Your Light"
+ },
+ {
+  "start_utc": "2026-12-22T07:32:09Z",
+  "start_et": "2026-12-22 02:32:09",
+  "hour_et": "2026-12-22 02:00",
+  "spots": 1,
+  "total_seconds": 14,
+  "spot_seconds": "14",
+  "block_names": "Night Mix ID",
+  "items": "Night Mix ID",
+  "next_item": "Simcha Jacoby - Oisek Batorah"
+ },
+ {
+  "start_utc": "2026-12-22T08:02:07Z",
+  "start_et": "2026-12-22 03:02:07",
+  "hour_et": "2026-12-22 03:00",
+  "spots": 1,
+  "total_seconds": 14,
+  "spot_seconds": "14",
+  "block_names": "Highest Frequncy",
+  "items": "Highest Frequncy",
+  "next_item": "Aslan Rav - Segulah   Hafkeid Alav"
  }
 ]
