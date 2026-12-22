@@ -20392,5 +20392,16 @@
   "block_names": "Childrens Hour",
   "items": "Childrens Hour | Childrens Hour | Childrens Hour | Childrens Hour",
   "next_item": "Zaidy Avi - Hi There, It's Zaidy Avi 1"
+ },
+ {
+  "start_utc": "2026-12-22T00:04:03Z",
+  "start_et": "2026-12-21 19:04:03",
+  "hour_et": "2026-12-21 19:00",
+  "spots": 3,
+  "total_seconds": 127,
+  "spot_seconds": "86 30 11",
+  "block_names": "Krias Shema Al HaMitah",
+  "items": "Krias Shema Al HaMitah | Krias Shema Al HaMitah | Krias Shema Al HaMitah",
+  "next_item": "Cohen Rabbi Mordchai - Krias Shma al Hamitah"
  }
 ]
