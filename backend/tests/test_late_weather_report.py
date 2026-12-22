@@ -15,7 +15,7 @@ from app.config import settings
 from app.models.asset import Asset
 from app.models.queue_entry import QueueEntry
 from app.models.station import Station
-from app.services.queue_replenish_service import QueueReplenishService
+from app.services.queue_replenish_service import LATE_WEATHER_MARGIN, QueueReplenishService
 
 
 async def _setup(db, **config):
@@ -67,8 +67,11 @@ async def test_a_report_made_after_the_hours_were_queued_is_added_behind_their_t
     await _hourly(db_session, station, clock, None)  # the report is not made yet
     before = await _groups(db_session, station)
     assert len(before) >= 46 and all(g == ["time_announcement"] for g in before.values())
+    # A time check this close to airing is left as it is (the other test), so a run
+    # just before the hour does not count that hour (main CI 2026-12-22 02:58Z)
+    near = datetime.now(UTC) + LATE_WEATHER_MARGIN + timedelta(minutes=1)
     # something else queued in an hour's group meanwhile (the station ID)
-    first = min(before)
+    first = min(at for at in before if at > near)
     db_session.add(QueueEntry(id=uuid.uuid4(), station_id=station.id, asset_id=ident.id, position=9999,
                               status="pending", preempt_at=first, timing_mode="hard"))
     await db_session.commit()
@@ -77,6 +80,8 @@ async def test_a_report_made_after_the_hours_were_queued_is_added_behind_their_t
     after = await _groups(db_session, station)
     assert set(after) == set(before)  # no new hours, just the weather
     for at, cats in after.items():
+        if at <= near:
+            continue
         assert cats[:2] == ["time_announcement", "weather_spot"], (at, cats)
         assert cats.count("weather_spot") == 1
     assert after[first] == ["time_announcement", "weather_spot", "hourly_id"]
