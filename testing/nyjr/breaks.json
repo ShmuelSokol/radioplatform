@@ -20843,5 +20843,60 @@
   "block_names": "Weather Schedule Sponsors",
   "items": "Weather Schedule Sponsors | Weather Schedule Sponsors | Weather Schedule Sponsors | Weather Schedule Sponsors",
   "next_item": "12:06\tPliskin R. Zeleg\t16 - Fools Act Impulsively"
+ },
+ {
+  "start_utc": "2026-12-22T17:10:40Z",
+  "start_et": "2026-12-22 12:10:40",
+  "hour_et": "2026-12-22 12:00",
+  "spots": 1,
+  "total_seconds": 4,
+  "spot_seconds": "4",
+  "block_names": "Weather Schedule Sponsors",
+  "items": "Weather Schedule Sponsors",
+  "next_item": "Glatstein R. Daniel - VAYECHI  Ephraim and Menashe"
+ },
+ {
+  "start_utc": "2026-12-22T17:13:49Z",
+  "start_et": "2026-12-22 12:13:49",
+  "hour_et": "2026-12-22 12:00",
+  "spots": 2,
+  "total_seconds": 84,
+  "spot_seconds": "30 54",
+  "block_names": "Weather Schedule Sponsors",
+  "items": "Weather Schedule Sponsors | Weather Schedule Sponsors",
+  "next_item": "12:15\tWaldner - Veseioreiv"
+ },
+ {
+  "start_utc": "2026-12-22T17:32:43Z",
+  "start_et": "2026-12-22 12:32:43",
+  "hour_et": "2026-12-22 12:00",
+  "spots": 4,
+  "total_seconds": 188,
+  "spot_seconds": "32 63 64 29",
+  "block_names": "Kol B'Ramah Sponsors",
+  "items": "Kol B'Ramah Sponsors | Kol B'Ramah Sponsors | Kol B'Ramah Sponsors | Kol B'Ramah Sponsors",
+  "next_item": "Baruch Levine   Kumzitz - Ata Zocher"
+ },
+ {
+  "start_utc": "2026-12-22T17:59:59Z",
+  "start_et": "2026-12-22 12:59:59",
+  "hour_et": "2026-12-22 12:00",
+  "spots": 3,
+  "total_seconds": 162,
+  "spot_seconds": "73 61 28",
+  "block_names": "Weather Schedule Sponsors",
+  "items": "Weather Schedule Sponsors | Weather Schedule Sponsors | Weather Schedule Sponsors",
+  "next_item": "Rabbi Leff Fund - 518 323 0376    ID 64848"
+ },
+ {
+  "start_utc": "2026-12-22T18:04:21Z",
+  "start_et": "2026-12-22 13:04:21",
+  "hour_et": "2026-12-22 13:00",
+  "spots": 1,
+  "total_seconds": 30,
+  "spot_seconds": "30",
+  "block_names": "Weather Schedule Sponsors",
+  "items": "Weather Schedule Sponsors",
+  "next_item": "Glatstein R. Daniel - VAYECHI  Shakai  Tzadik of Ranaana"
  }
 ]
