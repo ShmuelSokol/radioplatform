@@ -43,6 +43,7 @@ TARGET_QUEUE_SECONDS = 604800  # 7 days
 DEFAULT_DURATION = 180  # 3 minutes fallback
 # A weather report found late is added only to time checks due later than this: the
 # engine is handed a timed group 45 s ahead, and a group about to start stays as it is
+# (so a top-up just before the hour leaves that hour without it; tests allow for this)
 LATE_WEATHER_MARGIN = timedelta(minutes=2)
 MAX_ADS_PER_RUN = 504  # 7 days × 24h × 3 quarter-hour slots
 
