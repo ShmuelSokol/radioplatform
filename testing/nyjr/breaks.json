@@ -20733,5 +20733,38 @@
   "block_names": "Weather Sponsors",
   "items": "Weather Sponsors",
   "next_item": "Glatstein R. Daniel - VAYECHI  Shevet Source"
+ },
+ {
+  "start_utc": "2026-12-22T14:09:05Z",
+  "start_et": "2026-12-22 09:09:05",
+  "hour_et": "2026-12-22 09:00",
+  "spots": 2,
+  "total_seconds": 85,
+  "spot_seconds": "55 30",
+  "block_names": "Weather Sponsors",
+  "items": "Weather Sponsors | Weather Sponsors",
+  "next_item": "BENNY FRIEDMAN BE G'BENTSHED - Lolam Vaed"
+ },
+ {
+  "start_utc": "2026-12-22T14:36:00Z",
+  "start_et": "2026-12-22 09:36:00",
+  "hour_et": "2026-12-22 09:00",
+  "spots": 3,
+  "total_seconds": 181,
+  "spot_seconds": "61 67 53",
+  "block_names": "Kol B'Ramah Sponsors",
+  "items": "Kol B'Ramah Sponsors | Kol B'Ramah Sponsors | Kol B'Ramah Sponsors",
+  "next_item": "Chevra  Chai - Chai"
+ },
+ {
+  "start_utc": "2026-12-22T15:04:53Z",
+  "start_et": "2026-12-22 10:04:53",
+  "hour_et": "2026-12-22 10:00",
+  "spots": 4,
+  "total_seconds": null,
+  "spot_seconds": "11 62 55 ?",
+  "block_names": "Weather Sponsors",
+  "items": "Weather Sponsors | Weather Sponsors | Weather Sponsors | Weather Sponsors",
+  "next_item": ""
  }
 ]
