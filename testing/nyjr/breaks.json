@@ -20942,5 +20942,60 @@
   "block_names": "Weather Schedule Sponsors",
   "items": "Weather Schedule Sponsors",
   "next_item": "Tofa'ah Instrumental 2 - Robot Machashavot"
+ },
+ {
+  "start_utc": "2026-12-22T19:19:59Z",
+  "start_et": "2026-12-22 14:19:59",
+  "hour_et": "2026-12-22 14:00",
+  "spots": 1,
+  "total_seconds": 69,
+  "spot_seconds": "69",
+  "block_names": "Kol B'Ramah Sponsors",
+  "items": "Kol B'Ramah Sponsors",
+  "next_item": "Gertner  Serenity - Serenity"
+ },
+ {
+  "start_utc": "2026-12-22T19:29:59Z",
+  "start_et": "2026-12-22 14:29:59",
+  "hour_et": "2026-12-22 14:00",
+  "spots": 1,
+  "total_seconds": 71,
+  "spot_seconds": "71",
+  "block_names": "Kol B'Ramah Sponsors",
+  "items": "Kol B'Ramah Sponsors",
+  "next_item": "Yoni Shlomo - V'Atah Shalom"
+ },
+ {
+  "start_utc": "2026-12-22T19:38:59Z",
+  "start_et": "2026-12-22 14:38:59",
+  "hour_et": "2026-12-22 14:00",
+  "spots": 1,
+  "total_seconds": 35,
+  "spot_seconds": "35",
+  "block_names": "Kol B'Ramah Sponsors",
+  "items": "Kol B'Ramah Sponsors",
+  "next_item": "Sruli Ginsberg - Anneinu"
+ },
+ {
+  "start_utc": "2026-12-22T19:45:41Z",
+  "start_et": "2026-12-22 14:45:41",
+  "hour_et": "2026-12-22 14:00",
+  "spots": 1,
+  "total_seconds": 185,
+  "spot_seconds": "185",
+  "block_names": "Like Yourself",
+  "items": "Like Yourself",
+  "next_item": "Benny Friedman   Light - Light"
+ },
+ {
+  "start_utc": "2026-12-22T20:01:56Z",
+  "start_et": "2026-12-22 15:01:56",
+  "hour_et": "2026-12-22 15:00",
+  "spots": 4,
+  "total_seconds": 159,
+  "spot_seconds": "11 61 59 28",
+  "block_names": "Weather Schedule Sponsors",
+  "items": "Weather Schedule Sponsors | Weather Schedule Sponsors | Weather Schedule Sponsors | Weather Schedule Sponsors",
+  "next_item": "DR DAVE INTRO - HOW BITACHON WORKS"
  }
 ]
