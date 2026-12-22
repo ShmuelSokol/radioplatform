@@ -20761,10 +20761,65 @@
   "start_et": "2026-12-22 10:04:53",
   "hour_et": "2026-12-22 10:00",
   "spots": 4,
-  "total_seconds": null,
-  "spot_seconds": "11 62 55 ?",
+  "total_seconds": 159,
+  "spot_seconds": "11 62 55 31",
   "block_names": "Weather Sponsors",
   "items": "Weather Sponsors | Weather Sponsors | Weather Sponsors | Weather Sponsors",
+  "next_item": "DR DAVE INTRO - HOW BITACHON WORKS"
+ },
+ {
+  "start_utc": "2026-12-22T15:10:20Z",
+  "start_et": "2026-12-22 10:10:20",
+  "hour_et": "2026-12-22 10:00",
+  "spots": 1,
+  "total_seconds": 19,
+  "spot_seconds": "19",
+  "block_names": "Weather Sponsors",
+  "items": "Weather Sponsors",
+  "next_item": "Glatstein R. Daniel - VAYECHI  Death of Leah not mentioned"
+ },
+ {
+  "start_utc": "2026-12-22T15:12:56Z",
+  "start_et": "2026-12-22 10:12:56",
+  "hour_et": "2026-12-22 10:00",
+  "spots": 1,
+  "total_seconds": 55,
+  "spot_seconds": "55",
+  "block_names": "Weather Sponsors",
+  "items": "Weather Sponsors",
+  "next_item": "SHMUELI BRAZIL - Ayin B'ayin"
+ },
+ {
+  "start_utc": "2026-12-22T15:31:31Z",
+  "start_et": "2026-12-22 10:31:31",
+  "hour_et": "2026-12-22 10:00",
+  "spots": 4,
+  "total_seconds": 191,
+  "spot_seconds": "32 92 35 32",
+  "block_names": "Kol B'Ramah Sponsors",
+  "items": "Kol B'Ramah Sponsors | Kol B'Ramah Sponsors | Kol B'Ramah Sponsors | Kol B'Ramah Sponsors",
+  "next_item": "Project Relax - Ki Hashem"
+ },
+ {
+  "start_utc": "2026-12-22T15:59:59Z",
+  "start_et": "2026-12-22 10:59:59",
+  "hour_et": "2026-12-22 10:00",
+  "spots": 3,
+  "total_seconds": 152,
+  "spot_seconds": "73 75 4",
+  "block_names": "Weather Sponsors",
+  "items": "Weather Sponsors | Weather Sponsors | Weather Sponsors",
+  "next_item": "Ask Rabbi Leff - Home Alone"
+ },
+ {
+  "start_utc": "2026-12-22T16:06:18Z",
+  "start_et": "2026-12-22 11:06:18",
+  "hour_et": "2026-12-22 11:00",
+  "spots": 1,
+  "total_seconds": null,
+  "spot_seconds": "?",
+  "block_names": "Weather Sponsors",
+  "items": "Weather Sponsors",
   "next_item": ""
  }
 ]
