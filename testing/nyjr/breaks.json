@@ -21041,5 +21041,38 @@
   "block_names": "Weather Schedule Sponsors",
   "items": "Weather Schedule Sponsors | Weather Schedule Sponsors | Weather Schedule Sponsors | Weather Schedule Sponsors",
   "next_item": "Glatstein R. Daniel - VAYECHI  Steipler  why tell if never happened"
+ },
+ {
+  "start_utc": "2026-12-22T21:09:46Z",
+  "start_et": "2026-12-22 16:09:46",
+  "hour_et": "2026-12-22 16:00",
+  "spots": 1,
+  "total_seconds": 55,
+  "spot_seconds": "55",
+  "block_names": "Weather Schedule Sponsors",
+  "items": "Weather Schedule Sponsors",
+  "next_item": "16:10\tYeshiva Boys Choir - Adon Olamim"
+ },
+ {
+  "start_utc": "2026-12-22T21:12:58Z",
+  "start_et": "2026-12-22 16:12:58",
+  "hour_et": "2026-12-22 16:00",
+  "spots": 1,
+  "total_seconds": 32,
+  "spot_seconds": "32",
+  "block_names": "CANDLES AT 4:18",
+  "items": "CANDLES AT 4:18",
+  "next_item": "Chaim Dovid Berson - Neranena"
+ },
+ {
+  "start_utc": "2026-12-22T21:32:20Z",
+  "start_et": "2026-12-22 16:32:20",
+  "hour_et": "2026-12-22 16:00",
+  "spots": 3,
+  "total_seconds": 169,
+  "spot_seconds": "53 53 63",
+  "block_names": "Kol B'Ramah Sponsors",
+  "items": "Kol B'Ramah Sponsors | Kol B'Ramah Sponsors | Kol B'Ramah Sponsors",
+  "next_item": "Ohad  V'Airstich - Yetsav"
  }
 ]
