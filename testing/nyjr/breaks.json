@@ -20700,5 +20700,38 @@
   "block_names": "Weather Sponsors",
   "items": "Weather Sponsors | Weather Sponsors",
   "next_item": "Yonatan Razel - Zochreinu"
+ },
+ {
+  "start_utc": "2026-12-22T13:34:18Z",
+  "start_et": "2026-12-22 08:34:18",
+  "hour_et": "2026-12-22 08:00",
+  "spots": 3,
+  "total_seconds": 189,
+  "spot_seconds": "62 53 74",
+  "block_names": "Sponsors",
+  "items": "Sponsors | Sponsors | Sponsors",
+  "next_item": "8:37\tYeedle\tHuree - Ooh"
+ },
+ {
+  "start_utc": "2026-12-22T13:59:59Z",
+  "start_et": "2026-12-22 08:59:59",
+  "hour_et": "2026-12-22 08:00",
+  "spots": 3,
+  "total_seconds": 128,
+  "spot_seconds": "73 51 4",
+  "block_names": "Weather Sponsors",
+  "items": "Weather Sponsors | Weather Sponsors | Weather Sponsors",
+  "next_item": "Pliskin My Father My King - 24 Brachos"
+ },
+ {
+  "start_utc": "2026-12-22T14:04:11Z",
+  "start_et": "2026-12-22 09:04:11",
+  "hour_et": "2026-12-22 09:00",
+  "spots": 1,
+  "total_seconds": 6,
+  "spot_seconds": "6",
+  "block_names": "Weather Sponsors",
+  "items": "Weather Sponsors",
+  "next_item": "Glatstein R. Daniel - VAYECHI  Shevet Source"
  }
 ]
