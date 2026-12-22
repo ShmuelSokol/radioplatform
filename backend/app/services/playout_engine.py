@@ -419,7 +419,7 @@ async def engine_live(station_id, on: bool) -> bool:
 async def engine_flush(station_id) -> bool:
     """Drop the engine's pre-loaded next track so it asks again."""
     state = get_state(station_id)
-    recent = set(state.main_handed[-2:]) - set(state.recent_started)
+    recent = set(state.main_handed[-2:]) - set(state.recent_started) - set(state.show_preloaded)
     if recent:
         state.flushed_cued = (recent, time.monotonic(), datetime.now(UTC))
     state.cued_entry_id = None
@@ -1059,7 +1059,9 @@ async def handle_next(
     exclude = set(state.timed_sent) | already_given | set(state.recent_started)
     if state.cued_entry_id:
         exclude.add(state.cued_entry_id)
-    exclude |= await _maybe_starting_after_flush(db, station_id, state, already_given)
+    if not during_show:
+        # (during a show nothing of the music lane goes on air: a flush then drops it all)
+        exclude |= await _maybe_starting_after_flush(db, station_id, state, already_given)
 
     # Looping: queue the next repeat of the item on air, unless one is already waiting
     try:
