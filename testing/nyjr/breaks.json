@@ -21481,5 +21481,60 @@
   "block_names": "Weather Sponsors",
   "items": "Weather Sponsors | Weather Sponsors | Weather Sponsors",
   "next_item": "DR DAVE INTRO - HOW BITACHON WORKS"
+ },
+ {
+  "start_utc": "2026-12-23T15:08:02Z",
+  "start_et": "2026-12-23 10:08:02",
+  "hour_et": "2026-12-23 10:00",
+  "spots": 1,
+  "total_seconds": 19,
+  "spot_seconds": "19",
+  "block_names": "Weather Sponsors",
+  "items": "Weather Sponsors",
+  "next_item": "Glatstein R. Daniel - VAYECHI  Steipler  why tell if never happened"
+ },
+ {
+  "start_utc": "2026-12-23T15:11:25Z",
+  "start_et": "2026-12-23 10:11:25",
+  "hour_et": "2026-12-23 10:00",
+  "spots": 1,
+  "total_seconds": 54,
+  "spot_seconds": "54",
+  "block_names": "Weather Sponsors",
+  "items": "Weather Sponsors",
+  "next_item": "Avrumi Flam - Korov Hashem"
+ },
+ {
+  "start_utc": "2026-12-23T15:30:00Z",
+  "start_et": "2026-12-23 10:30:00",
+  "hour_et": "2026-12-23 10:00",
+  "spots": 3,
+  "total_seconds": 188,
+  "spot_seconds": "61 60 67",
+  "block_names": "Kol B'Ramah Sponsors",
+  "items": "Kol B'Ramah Sponsors | Kol B'Ramah Sponsors | Kol B'Ramah Sponsors",
+  "next_item": "Werzberger Mendy Vaani Sfilosi - Toda L'cha"
+ },
+ {
+  "start_utc": "2026-12-23T16:00:00Z",
+  "start_et": "2026-12-23 11:00:00",
+  "hour_et": "2026-12-23 11:00",
+  "spots": 3,
+  "total_seconds": 144,
+  "spot_seconds": "70 70 4",
+  "block_names": "Weather Sponsors",
+  "items": "Weather Sponsors | Weather Sponsors | Weather Sponsors",
+  "next_item": "Ask Rabbi Leff  Kosher - Bugs"
+ },
+ {
+  "start_utc": "2026-12-23T16:06:36Z",
+  "start_et": "2026-12-23 11:06:36",
+  "hour_et": "2026-12-23 11:00",
+  "spots": 1,
+  "total_seconds": null,
+  "spot_seconds": "?",
+  "block_names": "Weather Sponsors",
+  "items": "Weather Sponsors",
+  "next_item": ""
  }
 ]
