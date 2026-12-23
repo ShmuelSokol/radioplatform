@@ -21123,11 +21123,66 @@
   "start_utc": "2026-12-23T00:06:17Z",
   "start_et": "2026-12-22 19:06:17",
   "hour_et": "2026-12-22 19:00",
-  "spots": 1,
-  "total_seconds": null,
-  "spot_seconds": "?",
+  "spots": 3,
+  "total_seconds": 147,
+  "spot_seconds": "73 33 41",
   "block_names": "Krias Shema Al HaMitah",
-  "items": "Krias Shema Al HaMitah",
-  "next_item": ""
+  "items": "Krias Shema Al HaMitah | Krias Shema Al HaMitah | Krias Shema Al HaMitah",
+  "next_item": "Cohen Rabbi Mordchai - Krias Shma al Hamitah"
+ },
+ {
+  "start_utc": "2026-12-23T00:15:49Z",
+  "start_et": "2026-12-22 19:15:49",
+  "hour_et": "2026-12-22 19:00",
+  "spots": 4,
+  "total_seconds": 135,
+  "spot_seconds": "22 29 34 50",
+  "block_names": "Krias Shema Al HaMitah | More Stories for Kids",
+  "items": "Krias Shema Al HaMitah | Krias Shema Al HaMitah | More Stories for Kids | More Stories for Kids",
+  "next_item": "Kosman R. Mishna - Eruvin 4b"
+ },
+ {
+  "start_utc": "2026-12-23T00:27:45Z",
+  "start_et": "2026-12-22 19:27:45",
+  "hour_et": "2026-12-22 19:00",
+  "spots": 3,
+  "total_seconds": 72,
+  "spot_seconds": "11 33 28",
+  "block_names": "More Stories for Kids | Kol B'Ramah Sponsors",
+  "items": "More Stories for Kids | Kol B'Ramah Sponsors | Kol B'Ramah Sponsors",
+  "next_item": "Adventures in the Beit HaMikdash - the bakers apprentice part 1   7.43"
+ },
+ {
+  "start_utc": "2026-12-23T00:51:42Z",
+  "start_et": "2026-12-22 19:51:42",
+  "hour_et": "2026-12-22 19:00",
+  "spots": 2,
+  "total_seconds": 61,
+  "spot_seconds": "31 30",
+  "block_names": "Kol B'Ramah Sponsors",
+  "items": "Kol B'Ramah Sponsors | Kol B'Ramah Sponsors",
+  "next_item": "Adventures in the Beit HaMikdash - the bakers apprentice part 4  6.39"
+ },
+ {
+  "start_utc": "2026-12-23T00:59:58Z",
+  "start_et": "2026-12-22 19:59:58",
+  "hour_et": "2026-12-22 19:00",
+  "spots": 3,
+  "total_seconds": 161,
+  "spot_seconds": "79 61 21",
+  "block_names": "Weather Schedule Sponsors",
+  "items": "Weather Schedule Sponsors | Weather Schedule Sponsors | Weather Schedule Sponsors",
+  "next_item": "Glatstein R. Daniel - VAYECHI  3rd Descent Belzer"
+ },
+ {
+  "start_utc": "2026-12-23T01:06:09Z",
+  "start_et": "2026-12-22 20:06:09",
+  "hour_et": "2026-12-22 20:00",
+  "spots": 1,
+  "total_seconds": 30,
+  "spot_seconds": "30",
+  "block_names": "Weather Schedule Sponsors",
+  "items": "Weather Schedule Sponsors",
+  "next_item": "Shloime Dachs  Hashem Echad - Yehuda Ben Teymah"
  }
 ]
