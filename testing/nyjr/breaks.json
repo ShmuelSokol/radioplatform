@@ -21646,5 +21646,60 @@
   "block_names": "Weather Schedule Sponsors",
   "items": "Weather Schedule Sponsors | Weather Schedule Sponsors | Weather Schedule Sponsors",
   "next_item": "Glatstein R. Daniel - VAYECHI  Ephraim and Menashe"
+ },
+ {
+  "start_utc": "2026-12-23T19:09:08Z",
+  "start_et": "2026-12-23 14:09:08",
+  "hour_et": "2026-12-23 14:00",
+  "spots": 1,
+  "total_seconds": 84,
+  "spot_seconds": "84",
+  "block_names": "Weather Schedule Sponsors",
+  "items": "Weather Schedule Sponsors",
+  "next_item": "YBC 4 - Ashrei"
+ },
+ {
+  "start_utc": "2026-12-23T19:19:59Z",
+  "start_et": "2026-12-23 14:19:59",
+  "hour_et": "2026-12-23 14:00",
+  "spots": 1,
+  "total_seconds": 63,
+  "spot_seconds": "63",
+  "block_names": "Kol B'Ramah Sponsors",
+  "items": "Kol B'Ramah Sponsors",
+  "next_item": "Gertner V'Hiskin - Chayim"
+ },
+ {
+  "start_utc": "2026-12-23T19:29:59Z",
+  "start_et": "2026-12-23 14:29:59",
+  "hour_et": "2026-12-23 14:00",
+  "spots": 1,
+  "total_seconds": 53,
+  "spot_seconds": "53",
+  "block_names": "Kol B'Ramah Sponsors",
+  "items": "Kol B'Ramah Sponsors",
+  "next_item": "Moshe Kahan - Kadosh"
+ },
+ {
+  "start_utc": "2026-12-23T19:38:59Z",
+  "start_et": "2026-12-23 14:38:59",
+  "hour_et": "2026-12-23 14:00",
+  "spots": 1,
+  "total_seconds": 35,
+  "spot_seconds": "35",
+  "block_names": "Kol B'Ramah Sponsors",
+  "items": "Kol B'Ramah Sponsors",
+  "next_item": "Shloime Taussig - Ki Atah"
+ },
+ {
+  "start_utc": "2026-12-23T20:03:43Z",
+  "start_et": "2026-12-23 15:03:43",
+  "hour_et": "2026-12-23 15:00",
+  "spots": 3,
+  "total_seconds": 147,
+  "spot_seconds": "71 25 51",
+  "block_names": "Weather Schedule Sponsors",
+  "items": "Weather Schedule Sponsors | Weather Schedule Sponsors | Weather Schedule Sponsors",
+  "next_item": "DR DAVE INTRO - HOW BITACHON WORKS"
  }
 ]
