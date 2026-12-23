@@ -11318,3 +11318,6 @@
 {"start_utc": "2026-12-23T04:01:40Z", "start_epoch": 1797998500, "playlist_time": "23:01", "artist": "", "title": "Mesivta D'Rakia", "raw": "23:01\tMesivta D'Rakia", "logged_utc": "2026-12-23T04:02:02Z"}
 {"start_utc": "2026-12-23T04:02:25Z", "start_epoch": 1797998545, "playlist_time": "23:02", "artist": "", "title": "Mesivta D'Rakia", "raw": "23:02\tMesivta D'Rakia", "logged_utc": "2026-12-23T04:03:02Z"}
 {"start_utc": "2026-12-23T04:02:29Z", "start_epoch": 1797998549, "playlist_time": "23:02", "artist": "Glatstein R. Daniel", "title": "VAYECHI   Lo Tasur Shevet MiYehudah  Ramban", "raw": "23:02\tGlatstein R. Daniel\tVAYECHI   Lo Tasur Shevet MiYehudah  Ramban", "logged_utc": "2026-12-23T04:03:02Z"}
+{"start_utc": "2026-12-23T05:00:38Z", "start_epoch": 1798002038, "playlist_time": "0:00", "artist": "", "title": "Mesivta D'Rakia", "raw": "0:00\tMesivta D'Rakia", "logged_utc": "2026-12-23T05:01:02Z"}
+{"start_utc": "2026-12-23T05:01:17Z", "start_epoch": 1798002077, "playlist_time": "0:01", "artist": "", "title": "Kol B'Ramah Sponsors", "raw": "0:01\tKol B'Ramah Sponsors", "logged_utc": "2026-12-23T05:02:02Z"}
+{"start_utc": "2026-12-23T05:02:31Z", "start_epoch": 1798002151, "playlist_time": "0:02", "artist": "Ve'ha Kohanim  Katz", "title": "Ve'haKohanim", "raw": "0:02\tVe'ha Kohanim  Katz\tVe'haKohanim", "logged_utc": "2026-12-23T05:03:02Z"}
