@@ -21206,5 +21206,16 @@
   "block_names": "Mesivta D'Rakia",
   "items": "Mesivta D'Rakia | Mesivta D'Rakia | Mesivta D'Rakia",
   "next_item": "Irons R. Shmuel - 08 Greek Translation"
+ },
+ {
+  "start_utc": "2026-12-23T03:06:34Z",
+  "start_et": "2026-12-22 22:06:34",
+  "hour_et": "2026-12-22 22:00",
+  "spots": 1,
+  "total_seconds": null,
+  "spot_seconds": "?",
+  "block_names": "Mesivta D'Rakia",
+  "items": "Mesivta D'Rakia",
+  "next_item": ""
  }
 ]
