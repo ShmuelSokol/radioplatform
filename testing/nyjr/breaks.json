@@ -21283,5 +21283,27 @@
   "block_names": "Highest Frequncy",
   "items": "Highest Frequncy",
   "next_item": "Yoel David - Ki L'Hashem HaMelucha"
+ },
+ {
+  "start_utc": "2026-12-23T07:33:41Z",
+  "start_et": "2026-12-23 02:33:41",
+  "hour_et": "2026-12-23 02:00",
+  "spots": 1,
+  "total_seconds": 14,
+  "spot_seconds": "14",
+  "block_names": "Night Mix ID",
+  "items": "Night Mix ID",
+  "next_item": "Beri Weber - Grand Finale"
+ },
+ {
+  "start_utc": "2026-12-23T08:01:33Z",
+  "start_et": "2026-12-23 03:01:33",
+  "hour_et": "2026-12-23 03:00",
+  "spots": 1,
+  "total_seconds": 14,
+  "spot_seconds": "14",
+  "block_names": "Highest Frequncy",
+  "items": "Highest Frequncy",
+  "next_item": "Aslan Rav - Segulah   Hafkeid Alav"
  }
 ]
