@@ -21558,5 +21558,71 @@
   "block_names": "Weather Schedule Sponsors",
   "items": "Weather Schedule Sponsors | Weather Schedule Sponsors | Weather Schedule Sponsors | Weather Schedule Sponsors",
   "next_item": "Pliskin R. Zeleg - 70 Believing in Others"
+ },
+ {
+  "start_utc": "2026-12-23T17:10:31Z",
+  "start_et": "2026-12-23 12:10:31",
+  "hour_et": "2026-12-23 12:00",
+  "spots": 1,
+  "total_seconds": 4,
+  "spot_seconds": "4",
+  "block_names": "Weather Schedule Sponsors",
+  "items": "Weather Schedule Sponsors",
+  "next_item": "Glatstein R. Daniel - VAYECHI  42 Years of Fast cut to 2"
+ },
+ {
+  "start_utc": "2026-12-23T17:16:51Z",
+  "start_et": "2026-12-23 12:16:51",
+  "hour_et": "2026-12-23 12:00",
+  "spots": 2,
+  "total_seconds": 84,
+  "spot_seconds": "30 54",
+  "block_names": "Weather Schedule Sponsors",
+  "items": "Weather Schedule Sponsors | Weather Schedule Sponsors",
+  "next_item": "Goldwag  Yesh Li Hakol - Gam Ki Elech"
+ },
+ {
+  "start_utc": "2026-12-23T17:32:36Z",
+  "start_et": "2026-12-23 12:32:36",
+  "hour_et": "2026-12-23 12:00",
+  "spots": 3,
+  "total_seconds": 152,
+  "spot_seconds": "39 54 59",
+  "block_names": "Kol B'Ramah Sponsors",
+  "items": "Kol B'Ramah Sponsors | Kol B'Ramah Sponsors | Kol B'Ramah Sponsors",
+  "next_item": "12:35\tMendy Shapiro - Kivinu"
+ },
+ {
+  "start_utc": "2026-12-23T17:59:59Z",
+  "start_et": "2026-12-23 12:59:59",
+  "hour_et": "2026-12-23 12:00",
+  "spots": 3,
+  "total_seconds": 142,
+  "spot_seconds": "70 54 18",
+  "block_names": "Weather Schedule Sponsors",
+  "items": "Weather Schedule Sponsors | Weather Schedule Sponsors | Weather Schedule Sponsors",
+  "next_item": "Rabbi Leff Fund - 518 323 0376    ID 64848"
+ },
+ {
+  "start_utc": "2026-12-23T18:04:00Z",
+  "start_et": "2026-12-23 13:04:00",
+  "hour_et": "2026-12-23 13:00",
+  "spots": 1,
+  "total_seconds": 30,
+  "spot_seconds": "30",
+  "block_names": "Weather Schedule Sponsors",
+  "items": "Weather Schedule Sponsors",
+  "next_item": "Glatstein R. Daniel - VAYECHI  Death of Leah not mentioned"
+ },
+ {
+  "start_utc": "2026-12-23T18:06:47Z",
+  "start_et": "2026-12-23 13:06:47",
+  "hour_et": "2026-12-23 13:00",
+  "spots": 1,
+  "total_seconds": null,
+  "spot_seconds": "?",
+  "block_names": "Weather Schedule Sponsors",
+  "items": "Weather Schedule Sponsors",
+  "next_item": ""
  }
 ]
