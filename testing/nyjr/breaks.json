@@ -21327,5 +21327,27 @@
   "block_names": "Highest Frequncy",
   "items": "Highest Frequncy",
   "next_item": "Call Of The Mountain - Yefets Niggun"
+ },
+ {
+  "start_utc": "2026-12-23T09:33:48Z",
+  "start_et": "2026-12-23 04:33:48",
+  "hour_et": "2026-12-23 04:00",
+  "spots": 1,
+  "total_seconds": 14,
+  "spot_seconds": "14",
+  "block_names": "Night Mix ID",
+  "items": "Night Mix ID",
+  "next_item": "Yair Dalal - Arrarat"
+ },
+ {
+  "start_utc": "2026-12-23T10:06:05Z",
+  "start_et": "2026-12-23 05:06:05",
+  "hour_et": "2026-12-23 05:00",
+  "spots": 1,
+  "total_seconds": 14,
+  "spot_seconds": "14",
+  "block_names": "Highest Frequncy",
+  "items": "Highest Frequncy",
+  "next_item": "Shimon Rappaport - Wait For Me"
  }
 ]
