@@ -21789,5 +21789,38 @@
   "block_names": "Weather Schedule Sponsors",
   "items": "Weather Schedule Sponsors | Weather Schedule Sponsors | Weather Schedule Sponsors",
   "next_item": "Glatstein R. Daniel - VAYECHI  Brachos in Meron Targum Rashbi"
+ },
+ {
+  "start_utc": "2026-12-23T22:08:25Z",
+  "start_et": "2026-12-23 17:08:25",
+  "hour_et": "2026-12-23 17:00",
+  "spots": 1,
+  "total_seconds": 55,
+  "spot_seconds": "55",
+  "block_names": "Weather Schedule Sponsors",
+  "items": "Weather Schedule Sponsors",
+  "next_item": "EITAN KATZ  TERUMAH - PENIMIUS"
+ },
+ {
+  "start_utc": "2026-12-23T22:35:20Z",
+  "start_et": "2026-12-23 17:35:20",
+  "hour_et": "2026-12-23 17:00",
+  "spots": 3,
+  "total_seconds": 162,
+  "spot_seconds": "65 65 32",
+  "block_names": "Kol B'Ramah Sponsors",
+  "items": "Kol B'Ramah Sponsors | Kol B'Ramah Sponsors | Kol B'Ramah Sponsors",
+  "next_item": "17:38\tLand of Your Soul - Im Eshkachech."
+ },
+ {
+  "start_utc": "2026-12-23T22:59:59Z",
+  "start_et": "2026-12-23 17:59:59",
+  "hour_et": "2026-12-23 17:00",
+  "spots": 5,
+  "total_seconds": 272,
+  "spot_seconds": "70 57 61 55 29",
+  "block_names": "Childrens Hour",
+  "items": "Childrens Hour | Childrens Hour | Childrens Hour | Childrens Hour | Childrens Hour",
+  "next_item": "You Are Wonderful 2 - You Are Wonderful 2 Part 2"
  }
 ]
