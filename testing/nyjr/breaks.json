@@ -21740,10 +21740,54 @@
   "start_et": "2026-12-23 16:04:13",
   "hour_et": "2026-12-23 16:00",
   "spots": 3,
-  "total_seconds": null,
-  "spot_seconds": "76 30 ?",
+  "total_seconds": 174,
+  "spot_seconds": "76 30 68",
   "block_names": "Weather Schedule Sponsors",
   "items": "Weather Schedule Sponsors | Weather Schedule Sponsors | Weather Schedule Sponsors",
-  "next_item": ""
+  "next_item": "Glatstein R. Daniel - VAYECHI  3rd Descent Belzer"
+ },
+ {
+  "start_utc": "2026-12-23T21:10:37Z",
+  "start_et": "2026-12-23 16:10:37",
+  "hour_et": "2026-12-23 16:00",
+  "spots": 1,
+  "total_seconds": 54,
+  "spot_seconds": "54",
+  "block_names": "Weather Schedule Sponsors",
+  "items": "Weather Schedule Sponsors",
+  "next_item": "Oneg - Habeit M'shamayim"
+ },
+ {
+  "start_utc": "2026-12-23T21:12:59Z",
+  "start_et": "2026-12-23 16:12:59",
+  "hour_et": "2026-12-23 16:00",
+  "spots": 1,
+  "total_seconds": 54,
+  "spot_seconds": "54",
+  "block_names": "CANDLES AT 4:18",
+  "items": "CANDLES AT 4:18",
+  "next_item": "Baruch Levine   Kumzitz - Achas Shoalti"
+ },
+ {
+  "start_utc": "2026-12-23T21:28:30Z",
+  "start_et": "2026-12-23 16:28:30",
+  "hour_et": "2026-12-23 16:00",
+  "spots": 3,
+  "total_seconds": 156,
+  "spot_seconds": "37 63 56",
+  "block_names": "Kol B'Ramah Sponsors",
+  "items": "Kol B'Ramah Sponsors | Kol B'Ramah Sponsors | Kol B'Ramah Sponsors",
+  "next_item": "Simcha Friedman - Dokshitzer Niggun"
+ },
+ {
+  "start_utc": "2026-12-23T22:03:40Z",
+  "start_et": "2026-12-23 17:03:40",
+  "hour_et": "2026-12-23 17:00",
+  "spots": 3,
+  "total_seconds": 157,
+  "spot_seconds": "76 34 47",
+  "block_names": "Weather Schedule Sponsors",
+  "items": "Weather Schedule Sponsors | Weather Schedule Sponsors | Weather Schedule Sponsors",
+  "next_item": "Glatstein R. Daniel - VAYECHI  Brachos in Meron Targum Rashbi"
  }
 ]
