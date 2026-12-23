@@ -21305,5 +21305,27 @@
   "block_names": "Highest Frequncy",
   "items": "Highest Frequncy",
   "next_item": "Aslan Rav - Segulah   Hafkeid Alav"
+ },
+ {
+  "start_utc": "2026-12-23T08:31:37Z",
+  "start_et": "2026-12-23 03:31:37",
+  "hour_et": "2026-12-23 03:00",
+  "spots": 1,
+  "total_seconds": 14,
+  "spot_seconds": "14",
+  "block_names": "Night Mix ID",
+  "items": "Night Mix ID",
+  "next_item": "Rainforest Magic - Summer Rain."
+ },
+ {
+  "start_utc": "2026-12-23T09:02:15Z",
+  "start_et": "2026-12-23 04:02:15",
+  "hour_et": "2026-12-23 04:00",
+  "spots": 1,
+  "total_seconds": 14,
+  "spot_seconds": "14",
+  "block_names": "Highest Frequncy",
+  "items": "Highest Frequncy",
+  "next_item": "Call Of The Mountain - Yefets Niggun"
  }
 ]
