@@ -221,14 +221,30 @@ mkdir -p "$APPLIED"
 sum_of() { cat "$@" 2>/dev/null | sha256sum | cut -d' ' -f1; }
 
 FIRST_SID="$(echo $WANTED | awk '{print $1}')"
+# The check and the trial below run beside the engines on air. `nice` alone did not keep
+# them out of the engines' way: this script runs in the login session (user.slice), and
+# the kernel shares the CPU between user.slice and system.slice (the engines) half and
+# half whatever the nice values. Both engines fell behind ("must catchup", up to 15 s)
+# for two minutes while PR 531's script was checked, 2026-12-23 3:09 AM ET. So both run
+# inside system.slice, beside the engines, with the smallest CPU and disk share
+# (CPUWeight=1 against the engines' 100) and idle disk priority: they only get what the
+# engines leave.
+behind_engines() {
+  if command -v systemd-run >/dev/null 2>&1 && [ -d /run/systemd/system ]; then
+    systemd-run --quiet --scope --slice=system.slice -p CPUWeight=1 -p IOWeight=1 \
+      nice -n 19 ionice -c 3 "$@"
+  else
+    nice -n 19 "$@"
+  fi
+}
 if ! cmp -s /etc/kbr-engine/radio.liq.new /etc/kbr-engine/radio.liq; then
   echo "New engine script: checking it before any engine restarts..."
   chmod 644 /etc/kbr-engine/radio.liq.new
-  # Low priority: the check must not take CPU from an engine that is on air
+  # Low priority: the check must not take CPU from an engine that is on air (behind_engines)
   # No HLS folder or test file for the check: it must not touch a running engine's files
   if ! ( set -a; . "$ENV_FILE"; . "$STATION_DIR/$FIRST_SID.env"; set +a
          export KBR_HLS_DIR= KBR_DEBUG_WAV=
-         nice -n 19 runuser -u liquidsoap -- liquidsoap --check /etc/kbr-engine/radio.liq.new ); then
+         behind_engines runuser -u liquidsoap -- liquidsoap --check /etc/kbr-engine/radio.liq.new ); then
     rm -f /etc/kbr-engine/radio.liq.new
     echo "The new engine script does not pass its check. Nothing was restarted; the engines keep running the old script."
     exit 1
@@ -242,7 +258,7 @@ if ! cmp -s /etc/kbr-engine/radio.liq.new /etc/kbr-engine/radio.liq; then
   ( set -a; . "$ENV_FILE"; . "$STATION_DIR/$FIRST_SID.env"; set +a
     export KBR_HLS_DIR= KBR_DEBUG_WAV= KBR_CONTROL_PORT=$TRIAL_PORT KBR_STATION_ID=trial
     export KBR_BACKEND_URL=http://127.0.0.1:9/api/v1 KBR_ICECAST_PORT=9 KBR_ICECAST_MOUNT=/trial
-    exec nice -n 19 timeout 75 runuser -u liquidsoap -- liquidsoap /etc/kbr-engine/radio.liq.new ) >/tmp/kbr-trial.log 2>&1 &
+    behind_engines timeout 75 runuser -u liquidsoap -- liquidsoap /etc/kbr-engine/radio.liq.new ) >/tmp/kbr-trial.log 2>&1 &
   TRIAL_PID=$!
   TRIAL_OK=no
   for _ in $(seq 1 30); do

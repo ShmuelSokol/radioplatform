@@ -213,7 +213,7 @@ def test_setup_rerun_restarts_only_what_changed():
     # The new script is checked (at low priority, away from live HLS files) before it replaces the old
     assert 'curl -fsSL "$RAW/radio.liq" -o /etc/kbr-engine/radio.liq.new' in sh
     check = sh.index("liquidsoap --check /etc/kbr-engine/radio.liq.new")
-    assert "nice -n 19" in sh[check - 60:check]
+    assert "behind_engines runuser" in sh[check - 60:check]
     assert "export KBR_HLS_DIR= KBR_DEBUG_WAV=" in sh[:check]
     assert check < sh.index("mv /etc/kbr-engine/radio.liq.new /etc/kbr-engine/radio.liq")
     failed = sh[check:sh.index("mv /etc/kbr-engine/radio.liq.new")]
@@ -650,3 +650,22 @@ def test_a_stalled_engine_restarts_itself_and_is_watched_from_outside():
     setup = (INFRA / "setup.sh").read_text()
     assert "kbr-engine-watch.timer" in setup and "/swapfile" in setup and "fwupd" in setup
     assert "OnUnitActiveSec=20" in (INFRA / "kbr-engine-watch.timer").read_text()
+
+
+def test_check_and_trial_stay_behind_the_engines():
+    """2026-12-23 3:09 AM ET: while setup.sh checked and tried PR 531's script, both
+    engines fell up to 15 s behind ("must catchup") for two minutes. `nice` alone does
+    not help across cgroups: the login session (user.slice) and the engines
+    (system.slice) share the CPU half and half. Both runs go into system.slice with
+    the smallest CPU and disk weight, so they only get what the engines leave."""
+    sh = _read("setup.sh")
+    fn = sh[sh.index("behind_engines() {"):]
+    fn = fn[:fn.index("\n}\n")]
+    assert "systemd-run --quiet --scope --slice=system.slice -p CPUWeight=1 -p IOWeight=1" in fn
+    assert "nice -n 19 ionice -c 3" in fn
+    assert sh.index("behind_engines() {") < sh.index("liquidsoap --check /etc/kbr-engine/radio.liq.new")
+    trial = sh[sh.index("TRIAL_PORT=8990"):sh.index("TRIAL_PID=$!")]
+    assert "behind_engines timeout 75 runuser -u liquidsoap -- liquidsoap /etc/kbr-engine/radio.liq.new" in trial
+    # the engines themselves keep their own weight and priority
+    unit = _read("kbr-engine@.service")
+    assert "Nice=-10" in unit and "CPUWeight=1\n" not in unit

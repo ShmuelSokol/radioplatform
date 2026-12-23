@@ -554,3 +554,4 @@ INGEST 2026-12-10 hourly-slots.md late weather: hours queued 48 h ahead before t
 INGEST 2026-12-13 hourly-slots.md weather upload now tops up its region's stations at once (Jerusalem 12-11 05:00 missed a report uploaded 3 min before)
 INGEST 2026-12-22 air-watch.md late_timed limit 20 s on browser-player stations (Stories weather aired 12-16 s after the hour behind the time check: false alerts); engine and FM box stations keep 8 s
 INGEST 2026-12-22 streaming-architecture.md a flush in the second an item starts made both sides forget it was handed out; it aired twice (Main 12-22 6:01 AM ET, a sponsorship 12-21); engine keeps its current item in given, backend holds the last hand-outs back for 6 s
+INGEST 2026-12-23 streaming-architecture.md setup.sh check/trial starved both engines (nice does not cross user.slice/system.slice); now systemd-run in system.slice, CPUWeight=1, idle IO
