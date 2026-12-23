@@ -21619,10 +21619,32 @@
   "start_et": "2026-12-23 13:06:47",
   "hour_et": "2026-12-23 13:00",
   "spots": 1,
-  "total_seconds": null,
-  "spot_seconds": "?",
+  "total_seconds": 55,
+  "spot_seconds": "55",
   "block_names": "Weather Schedule Sponsors",
   "items": "Weather Schedule Sponsors",
-  "next_item": ""
+  "next_item": "Simcha Leiner 3 - Neshama"
+ },
+ {
+  "start_utc": "2026-12-23T18:31:05Z",
+  "start_et": "2026-12-23 13:31:05",
+  "hour_et": "2026-12-23 13:00",
+  "spots": 2,
+  "total_seconds": 108,
+  "spot_seconds": "73 35",
+  "block_names": "Kol B'Ramah Sponsors",
+  "items": "Kol B'Ramah Sponsors | Kol B'Ramah Sponsors",
+  "next_item": "Miami Boys Choir 2011 - Mi L'HaShem Ailay"
+ },
+ {
+  "start_utc": "2026-12-23T19:03:44Z",
+  "start_et": "2026-12-23 14:03:44",
+  "hour_et": "2026-12-23 14:00",
+  "spots": 3,
+  "total_seconds": 139,
+  "spot_seconds": "70 17 52",
+  "block_names": "Weather Schedule Sponsors",
+  "items": "Weather Schedule Sponsors | Weather Schedule Sponsors | Weather Schedule Sponsors",
+  "next_item": "Glatstein R. Daniel - VAYECHI  Ephraim and Menashe"
  }
 ]
