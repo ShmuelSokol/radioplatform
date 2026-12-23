@@ -21448,5 +21448,38 @@
   "block_names": "Weather Sponsors",
   "items": "Weather Sponsors",
   "next_item": "Glatstein R. Daniel - VAYECHI  Bracha Yaakov to Yosef"
+ },
+ {
+  "start_utc": "2026-12-23T14:09:00Z",
+  "start_et": "2026-12-23 09:09:00",
+  "hour_et": "2026-12-23 09:00",
+  "spots": 1,
+  "total_seconds": 84,
+  "spot_seconds": "84",
+  "block_names": "Weather Sponsors",
+  "items": "Weather Sponsors",
+  "next_item": "Waldner Shauly - Elokai"
+ },
+ {
+  "start_utc": "2026-12-23T14:30:11Z",
+  "start_et": "2026-12-23 09:30:11",
+  "hour_et": "2026-12-23 09:00",
+  "spots": 3,
+  "total_seconds": 158,
+  "spot_seconds": "59 67 32",
+  "block_names": "Kol B'Ramah Sponsors",
+  "items": "Kol B'Ramah Sponsors | Kol B'Ramah Sponsors | Kol B'Ramah Sponsors",
+  "next_item": "Shloime Taussig - V'Haer"
+ },
+ {
+  "start_utc": "2026-12-23T15:02:52Z",
+  "start_et": "2026-12-23 10:02:52",
+  "hour_et": "2026-12-23 10:00",
+  "spots": 3,
+  "total_seconds": 154,
+  "spot_seconds": "11 59 84",
+  "block_names": "Weather Sponsors",
+  "items": "Weather Sponsors | Weather Sponsors | Weather Sponsors",
+  "next_item": "DR DAVE INTRO - HOW BITACHON WORKS"
  }
 ]
