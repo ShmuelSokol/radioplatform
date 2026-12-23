@@ -21261,5 +21261,27 @@
   "block_names": "107.9  Kol  B'Ramah  Lakewood",
   "items": "107.9  Kol  B'Ramah  Lakewood",
   "next_item": "Shlomo at Dr Ritchies - 5 Mizmor Ldavid Nigun"
+ },
+ {
+  "start_utc": "2026-12-23T06:09:21Z",
+  "start_et": "2026-12-23 01:09:21",
+  "hour_et": "2026-12-23 01:00",
+  "spots": 2,
+  "total_seconds": 58,
+  "spot_seconds": "30 28",
+  "block_names": "107.9  Kol  B'Ramah  Lakewood | Tikun Chatzos",
+  "items": "107.9  Kol  B'Ramah  Lakewood | Tikun Chatzos",
+  "next_item": "Shwekey 3 - Im Eshkochech"
+ },
+ {
+  "start_utc": "2026-12-23T07:03:01Z",
+  "start_et": "2026-12-23 02:03:01",
+  "hour_et": "2026-12-23 02:00",
+  "spots": 1,
+  "total_seconds": 14,
+  "spot_seconds": "14",
+  "block_names": "Highest Frequncy",
+  "items": "Highest Frequncy",
+  "next_item": "Yoel David - Ki L'Hashem HaMelucha"
  }
 ]
