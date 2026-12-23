@@ -21349,5 +21349,27 @@
   "block_names": "Highest Frequncy",
   "items": "Highest Frequncy",
   "next_item": "Shimon Rappaport - Wait For Me"
+ },
+ {
+  "start_utc": "2026-12-23T10:31:31Z",
+  "start_et": "2026-12-23 05:31:31",
+  "hour_et": "2026-12-23 05:00",
+  "spots": 1,
+  "total_seconds": 73,
+  "spot_seconds": "73",
+  "block_names": "Kol B'Ramah  WMDI  107.9  Lakewood",
+  "items": "Kol B'Ramah  WMDI  107.9  Lakewood",
+  "next_item": "Call Of The Mountain - Greek Misirlu"
+ },
+ {
+  "start_utc": "2026-12-23T10:59:56Z",
+  "start_et": "2026-12-23 05:59:56",
+  "hour_et": "2026-12-23 05:00",
+  "spots": 2,
+  "total_seconds": 85,
+  "spot_seconds": "79 6",
+  "block_names": "Weather Sponsors",
+  "items": "Weather Sponsors | Weather Sponsors",
+  "next_item": "Sruly Bornstein - Temurah 3"
  }
 ]
