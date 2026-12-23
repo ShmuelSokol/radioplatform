@@ -21211,11 +21211,33 @@
   "start_utc": "2026-12-23T03:06:34Z",
   "start_et": "2026-12-22 22:06:34",
   "hour_et": "2026-12-22 22:00",
-  "spots": 1,
-  "total_seconds": null,
-  "spot_seconds": "?",
+  "spots": 6,
+  "total_seconds": 284,
+  "spot_seconds": "34 62 30 78 68 12",
+  "block_names": "Mesivta D'Rakia | Kol B'Ramah Sponsors",
+  "items": "Mesivta D'Rakia | Kol B'Ramah Sponsors | Kol B'Ramah Sponsors | Mesivta D'Rakia | Mesivta D'Rakia | Mesivta D'Rakia",
+  "next_item": "Dr. Dave Leiberman Maximize Your Life - Disipline Motivation 1"
+ },
+ {
+  "start_utc": "2026-12-23T03:54:36Z",
+  "start_et": "2026-12-22 22:54:36",
+  "hour_et": "2026-12-22 22:00",
+  "spots": 3,
+  "total_seconds": 148,
+  "spot_seconds": "30 53 65",
+  "block_names": "Mesivta D'Rakia | Kol B'Ramah Sponsors",
+  "items": "Mesivta D'Rakia | Kol B'Ramah Sponsors | Kol B'Ramah Sponsors",
+  "next_item": "Fried  Ah Mechaya - Bentch! Bentch!."
+ },
+ {
+  "start_utc": "2026-12-23T04:01:40Z",
+  "start_et": "2026-12-22 23:01:40",
+  "hour_et": "2026-12-22 23:00",
+  "spots": 2,
+  "total_seconds": 49,
+  "spot_seconds": "45 4",
   "block_names": "Mesivta D'Rakia",
-  "items": "Mesivta D'Rakia",
-  "next_item": ""
+  "items": "Mesivta D'Rakia | Mesivta D'Rakia",
+  "next_item": "Glatstein R. Daniel - VAYECHI   Lo Tasur Shevet MiYehudah  Ramban"
  }
 ]
