@@ -21415,5 +21415,38 @@
   "block_names": "Weather Sponsors",
   "items": "Weather Sponsors | Weather Sponsors",
   "next_item": "Shwekey Musica - Perfect World"
+ },
+ {
+  "start_utc": "2026-12-23T13:32:26Z",
+  "start_et": "2026-12-23 08:32:26",
+  "hour_et": "2026-12-23 08:00",
+  "spots": 5,
+  "total_seconds": 250,
+  "spot_seconds": "59 32 77 55 27",
+  "block_names": "Sponsors",
+  "items": "Sponsors | Sponsors | Sponsors | Sponsors | Sponsors",
+  "next_item": "Weber  Ben Melech - V'atu"
+ },
+ {
+  "start_utc": "2026-12-23T13:59:56Z",
+  "start_et": "2026-12-23 08:59:56",
+  "hour_et": "2026-12-23 08:00",
+  "spots": 3,
+  "total_seconds": 124,
+  "spot_seconds": "70 50 4",
+  "block_names": "Weather Sponsors",
+  "items": "Weather Sponsors | Weather Sponsors | Weather Sponsors",
+  "next_item": "Pliskin My Father My King - 37 Change"
+ },
+ {
+  "start_utc": "2026-12-23T14:04:06Z",
+  "start_et": "2026-12-23 09:04:06",
+  "hour_et": "2026-12-23 09:00",
+  "spots": 1,
+  "total_seconds": 5,
+  "spot_seconds": "5",
+  "block_names": "Weather Sponsors",
+  "items": "Weather Sponsors",
+  "next_item": "Glatstein R. Daniel - VAYECHI  Bracha Yaakov to Yosef"
  }
 ]
