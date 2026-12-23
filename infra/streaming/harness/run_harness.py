@@ -3242,6 +3242,75 @@ async def sc_song_ends_under_time_check(h: Harness) -> None:
                 f"of them during the break)")
         await asyncio.to_thread(_control, "/skip", {"fade": 0.1})
 
+async def sc_held_before_hour_then_slow_song(h: Harness) -> None:
+    """Main 4:00:55 AM ET 2026-12-23: the song before the hour ended a few seconds early,
+    so the backend handed out nothing (no song chopped by the time check). The engine
+    then got its next song only when the time check and weather were over, and was
+    quiet for 3 s while it downloaded. Here: a song longer than the library says is cut
+    in its last second by a time check and weather, and the song after them takes 4 s to arrive. It
+    must be loaded under the break: no gap after the weather."""
+    name = "held_before_hour_then_slow_song"
+    await h.set_config(fit_before_hard_items=False)
+    try:
+        await wait_music(h)
+        await h.clear_pending()
+        await h.queue([("song6", {"source": "auto"}), ("song5", {"source": "auto"}),
+                       ("song2", {"source": "auto"}), ("song4", {"source": "auto"})])
+        await asyncio.sleep(8)
+        cur = await h.on_air()
+        if cur and cur.asset_id == h.assets["song6"] and cur.started_at:
+            t0 = cur.started_at.timestamp()
+        else:
+            h.api("POST", f"/stations/{STATION_ID}/queue/skip?fade=hard")
+            t0 = await h.wait_on_air("song6", 12)
+        if t0 is None:
+            h.check(name, False, "song6 never went on air")
+            return
+        # song5 (already with the engine) starts at +39 and really ends at +79, but the
+        # library says 37 s (lengths "estimated from bitrate" are often off): the backend
+        # holds the next song back (it would start 2 s before the hour), and the hour
+        # cuts song5 in its last second, so the music lane is not empty under the break
+        await _set_duration(h, "song5", 37.0)
+        due = datetime.fromtimestamp(t0 + 78, UTC)
+        await h.queue([("time", {"preempt_at": due, "timing_mode": "hard", "source": "auto"}),
+                       ("weather", {"preempt_at": due, "timing_mode": "hard", "source": "auto"})])
+        # whichever song follows the break takes 4 s to arrive
+        slow = [f"{n}.mp3" for n in ("song1", "song2", "song3", "song4", "song6")]
+        await asyncio.sleep(max(0, due.timestamp() - time.time() - 1))
+        for f in slow:
+            h.stack.slow_files[f] = 4.0
+        try:
+            await asyncio.sleep(max(0, due.timestamp() - time.time()) + 14 + 12)
+        finally:
+            for f in slow:
+                h.stack.slow_files.pop(f, None)
+        heard = h.heard(due.timestamp() + 1, due.timestamp() + 22)
+        h.print_timeline(heard, due.timestamp())
+        names = [n for _, n in timeline(heard) if n != "silence"]
+        h.check(name, any(n.startswith("song") for n in names[2:]), f"a song followed the break: {names}")
+        gap, at_ = longest_silence(heard)
+        h.check(name, gap <= 1.0, f"no gap after the weather (longest silence {gap:.1f} s)")
+    finally:
+        await _set_duration(h, "song5", float(TONES["song5"][1]))
+        await h.set_config(fit_before_hard_items=True)
+
+
+async def _set_duration(h: Harness, name: str, seconds: float) -> None:
+    from app.db.engine import async_session_factory
+    from app.models.asset import Asset
+
+    async with async_session_factory() as db:
+        asset = await db.get(Asset, h.assets[name])
+        asset.duration = seconds
+        meta = dict(asset.metadata_extra or {})
+        analysis = dict(meta.get("audio_analysis") or {})
+        if analysis:
+            analysis["cue_out_seconds"] = seconds
+            meta["audio_analysis"] = analysis
+            asset.metadata_extra = meta
+        await db.commit()
+
+
 def _control_raw(path: str, data: bytes, token: str = TOKEN, method: str = "POST") -> tuple[int, bytes]:
     """A call to the engine's control port with exactly this body (or none)."""
     req = urllib.request.Request(f"http://127.0.0.1:{CONTROL_PORT}{path}", method=method,
@@ -5512,6 +5581,7 @@ SCENARIOS = {
     "start_reports_resent": sc_start_reports_resent,
     "flush_as_song_starts": sc_flush_as_song_starts,
     "song_ends_under_time_check": sc_song_ends_under_time_check,
+    "held_before_hour_then_slow_song": sc_held_before_hour_then_slow_song,
     "local_box_commands": sc_local_box_commands,
     "local_box_offline": sc_local_box_offline,
     "local_box_power_loss": sc_local_box_power_loss,

@@ -542,6 +542,10 @@ Sun 2026-11-29 the database stopped answering from 9:47 AM to 3:32 PM ET. Both e
 
 The engine answers a `/timed` only once the file is downloaded. The hourly group goes over 45 s ahead and its files often take longer than the 4 s wait: Railway logged "Playout engine /timed: no answer after 4 s" 13 times on 2026-11-30, all at hh:59:19-27, while every time check started on its second. Each pass handed the group over again (harmless: the engine ignores an id it holds). Now a hand-over at least `SLOW_TIMED_OK_AHEAD` (10 s) before its time counts "still loading" as taken, like Next's timed hand-over (`slow_is_ok`), and that line is logged at info; a hand-over at or after its time still needs a real answer and is retried and alerted. A group that never loads is caught by air watch at its time. Engine command log lines now name the station.
 
+## The song after a break loads under the break (2026-12-23)
+
+Main went quiet for 3 s at 4:00:55 AM ET on 2026-12-23, between the weather and the next song. The song before the hour was longer than the library said. Its end looked a few seconds before 4:00, so `_hold_before_hard_item` handed out nothing, so that the song would not be cut by the time check. The time check then cut it in its last second anyway. The music lane was never empty, and a lane that stands still under another lane does not ask the backend for anything. The song was asked for only when the weather ended, and the stream was quiet while it downloaded. Now, on a timed-lane start report, if the engine holds no music-lane item (`cued_entry_id` None, no live show), `_ask_for_song_under_break` sends a background `/flush`, at most once in 30 s. With another lane on air, `/flush` makes the engine ask at once. The harness case `held_before_hour_then_slow_song` (song 3 s longer than the library, next file 4 s to arrive) went from a 4 s gap to none. A song cut in its last second can leave half a second of its tail heard after the break.
+
 ## A flush as an item starts never hands it out twice (2026-12-22)
 
 Main 11:01:22Z 2026-12-22 ("Yerushalayim" after the 6:00 break) and 02:48:31Z 2026-12-21 (a
