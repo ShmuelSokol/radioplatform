@@ -171,6 +171,8 @@ class EngineState:
     flushed_cued: tuple[set[str], float, datetime] | None = None
     # The last music-lane hand-outs, newest last
     main_handed: list[str] = field(default_factory=list)
+    # Monotonic time the engine was last made to ask for the song after a break
+    break_ask_at: float = 0.0
     # The engine said hello and has put nothing on air since: the entry we still show as
     # playing is not on air any more (it was cut by the restart), so the hold rule must
     # not wait for its end
@@ -1456,7 +1458,46 @@ async def _handle_started_locked(
                                        asset_id=asset_id)
         if entry_id:
             state.last_started = (str(entry_id), time.monotonic())
+        if lane == "timed" and not kept:
+            _ask_for_song_under_break(station_id, state)
         return result
+
+
+# At most one such ask per break
+BREAK_ASK_EVERY_SECONDS = 30.0
+
+
+def _ask_for_song_under_break(station_id, state: "EngineState") -> None:
+    """A timed item went on air and the engine holds no song for after it: have it ask
+    now, so the song loads while the break plays.
+
+    Main 4:00:55 AM ET 2026-12-23: the song before the hour was longer than the library
+    said. Its end looked a few seconds before the hour, so the next song was held back
+    (_hold_before_hard_item: not to be chopped by the time check), and then the time
+    check cut it. The music lane was never empty, and a lane that stands still under
+    the break does not ask: the song was asked for only when the weather ended, and
+    the stream was quiet for 3 s while it downloaded (harness
+    held_before_hour_then_slow_song: 4 s). A flush is the engine's "ask now", and with
+    another lane on air it asks at once (radio.liq /flush)."""
+    if state.cued_entry_id or state.live_sent:
+        return
+    mono = time.monotonic()
+    if mono - state.break_ask_at < BREAK_ASK_EVERY_SECONDS:
+        return
+    state.break_ask_at = mono
+    logger.info("Station %s: a break started and the engine holds no song for after it; it asks now",
+                station_id)
+
+    async def ask() -> None:
+        try:
+            await engine_flush(station_id)
+        except Exception as e:
+            logger.warning("Station %s: asking the engine for the song after the break failed: %s",
+                           station_id, e)
+
+    task = asyncio.create_task(ask())
+    _background.add(task)
+    task.add_done_callback(_background.discard)
 
 
 # How long the playout tick waits for the next batch of a box's kept reports

@@ -1007,3 +1007,46 @@ async def test_taken_back_song_is_handed_again_once_the_moment_passed(client, db
     await playout_engine.engine_flush(station.id)
     monkeypatch.setattr(playout_engine, "FLUSHED_MAY_START_SECONDS", 0.0)
     assert await _ask(client, station, [entries[0]]) == str(entries[1].id)
+
+
+@pytest.mark.asyncio
+async def test_break_start_with_no_song_held_makes_the_engine_ask(client, db_session, engine_station):
+    """Main 4:00:55 AM ET 2026-12-23: the next song had been held back before the hour,
+    the time check cut the song on air, and the engine, its music lane standing still
+    under the break, asked again only when the weather was over: 3 s of quiet while the
+    song downloaded. At the break's first start report it is made to ask (a flush)."""
+    import asyncio
+
+    station, entries, sent = engine_station
+    timed = await _fresh_entry(db_session, entries[3].id)
+    timed.preempt_at = datetime.now(UTC) - timedelta(seconds=1)
+    timed.timing_mode = "hard"
+    await db_session.commit()
+    playout_engine.get_state(station.id).cued_entry_id = None
+    await client.post(f"/api/v1/playout/{station.id}/started", headers=HEADERS,
+                      json={"entry_id": str(entries[3].id), "lane": "timed"})
+    await asyncio.sleep(0.05)
+    assert ("/flush", None) in sent
+    # once per break: the weather after the time check does not ask again
+    sent.clear()
+    await client.post(f"/api/v1/playout/{station.id}/started", headers=HEADERS,
+                      json={"entry_id": str(entries[2].id), "lane": "timed"})
+    await asyncio.sleep(0.05)
+    assert ("/flush", None) not in sent
+
+
+@pytest.mark.asyncio
+async def test_break_start_with_a_song_held_leaves_the_engine_alone(client, db_session, engine_station):
+    import asyncio
+
+    station, entries, sent = engine_station
+    assert await _ask(client, station, []) == str(entries[0].id)   # the song for after the break
+    sent.clear()
+    await client.post(f"/api/v1/playout/{station.id}/started", headers=HEADERS,
+                      json={"entry_id": str(entries[3].id), "lane": "timed"})
+    await asyncio.sleep(0.05)
+    assert ("/flush", None) not in sent
+
+
+async def _fresh_entry(db_session, entry_id):
+    return (await db_session.execute(select(QueueEntry).where(QueueEntry.id == entry_id))).scalar_one()
