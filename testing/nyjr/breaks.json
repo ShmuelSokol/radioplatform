@@ -21701,5 +21701,49 @@
   "block_names": "Weather Schedule Sponsors",
   "items": "Weather Schedule Sponsors | Weather Schedule Sponsors | Weather Schedule Sponsors",
   "next_item": "DR DAVE INTRO - HOW BITACHON WORKS"
+ },
+ {
+  "start_utc": "2026-12-23T20:09:26Z",
+  "start_et": "2026-12-23 15:09:26",
+  "hour_et": "2026-12-23 15:00",
+  "spots": 1,
+  "total_seconds": 19,
+  "spot_seconds": "19",
+  "block_names": "Weather Schedule Sponsors",
+  "items": "Weather Schedule Sponsors",
+  "next_item": "Glatstein R. Daniel - VAYECHI  Elokim  Mi Eileh  Chasam Sofer"
+ },
+ {
+  "start_utc": "2026-12-23T20:12:45Z",
+  "start_et": "2026-12-23 15:12:45",
+  "hour_et": "2026-12-23 15:00",
+  "spots": 1,
+  "total_seconds": 54,
+  "spot_seconds": "54",
+  "block_names": "Weather Schedule Sponsors",
+  "items": "Weather Schedule Sponsors",
+  "next_item": "Shulem Lemmer - Baruch Hu Elokeinu"
+ },
+ {
+  "start_utc": "2026-12-23T20:33:56Z",
+  "start_et": "2026-12-23 15:33:56",
+  "hour_et": "2026-12-23 15:00",
+  "spots": 4,
+  "total_seconds": 175,
+  "spot_seconds": "32 62 29 52",
+  "block_names": "Kol B'Ramah Sponsors",
+  "items": "Kol B'Ramah Sponsors | Kol B'Ramah Sponsors | Kol B'Ramah Sponsors | Kol B'Ramah Sponsors",
+  "next_item": "Acheinu 3 - Y'hi Shalom."
+ },
+ {
+  "start_utc": "2026-12-23T21:04:13Z",
+  "start_et": "2026-12-23 16:04:13",
+  "hour_et": "2026-12-23 16:00",
+  "spots": 3,
+  "total_seconds": null,
+  "spot_seconds": "76 30 ?",
+  "block_names": "Weather Schedule Sponsors",
+  "items": "Weather Schedule Sponsors | Weather Schedule Sponsors | Weather Schedule Sponsors",
+  "next_item": ""
  }
 ]
