@@ -22053,5 +22053,49 @@
   "block_names": "Weather Sponsors",
   "items": "Weather Sponsors | Weather Sponsors",
   "next_item": "Sruly Bornstein - Temurah 4"
+ },
+ {
+  "start_utc": "2026-12-24T12:30:52Z",
+  "start_et": "2026-12-24 07:30:52",
+  "hour_et": "2026-12-24 07:00",
+  "spots": 3,
+  "total_seconds": 71,
+  "spot_seconds": "6 64 1",
+  "block_names": "Weather Sponsors",
+  "items": "Weather Sponsors | Weather Sponsors | Weather Sponsors",
+  "next_item": "Kosman R. Mishna - Yadayim 1a"
+ },
+ {
+  "start_utc": "2026-12-24T12:38:45Z",
+  "start_et": "2026-12-24 07:38:45",
+  "hour_et": "2026-12-24 07:00",
+  "spots": 2,
+  "total_seconds": 42,
+  "spot_seconds": "12 30",
+  "block_names": "Weather Sponsors",
+  "items": "Weather Sponsors | Weather Sponsors",
+  "next_item": "YONI Z  AHAVA - Ahava"
+ },
+ {
+  "start_utc": "2026-12-24T12:59:57Z",
+  "start_et": "2026-12-24 07:59:57",
+  "hour_et": "2026-12-24 07:00",
+  "spots": 2,
+  "total_seconds": 134,
+  "spot_seconds": "60 74",
+  "block_names": "Weather Sponsors",
+  "items": "Weather Sponsors | Weather Sponsors",
+  "next_item": "Glatstein R. Daniel - VAYECHI  3rd Descent Belzer"
+ },
+ {
+  "start_utc": "2026-12-24T13:05:41Z",
+  "start_et": "2026-12-24 08:05:41",
+  "hour_et": "2026-12-24 08:00",
+  "spots": 2,
+  "total_seconds": null,
+  "spot_seconds": "55 ?",
+  "block_names": "Weather Sponsors",
+  "items": "Weather Sponsors | Weather Sponsors",
+  "next_item": ""
  }
 ]
