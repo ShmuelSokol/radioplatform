@@ -22400,10 +22400,32 @@
   "start_et": "2026-12-24 15:06:47",
   "hour_et": "2026-12-24 15:00",
   "spots": 1,
-  "total_seconds": null,
-  "spot_seconds": "?",
+  "total_seconds": 55,
+  "spot_seconds": "55",
   "block_names": "Weather Schedule Sponsors",
   "items": "Weather Schedule Sponsors",
-  "next_item": ""
+  "next_item": "Chaim Dovid Berson - Geulah Rock"
+ },
+ {
+  "start_utc": "2026-12-24T20:36:11Z",
+  "start_et": "2026-12-24 15:36:11",
+  "hour_et": "2026-12-24 15:00",
+  "spots": 3,
+  "total_seconds": 174,
+  "spot_seconds": "62 61 51",
+  "block_names": "Kol B'Ramah Sponsors",
+  "items": "Kol B'Ramah Sponsors | Kol B'Ramah Sponsors | Kol B'Ramah Sponsors",
+  "next_item": "Stark Eretz Yisroel - Hodu"
+ },
+ {
+  "start_utc": "2026-12-24T21:04:00Z",
+  "start_et": "2026-12-24 16:04:00",
+  "hour_et": "2026-12-24 16:00",
+  "spots": 3,
+  "total_seconds": 169,
+  "spot_seconds": "63 61 45",
+  "block_names": "Weather Schedule Sponsors",
+  "items": "Weather Schedule Sponsors | Weather Schedule Sponsors | Weather Schedule Sponsors",
+  "next_item": "Glatstein R. Daniel - VAYECHI  42 Years of Fast cut to 2"
  }
 ]
