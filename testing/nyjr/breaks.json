@@ -21987,5 +21987,27 @@
   "block_names": "Highest Frequncy",
   "items": "Highest Frequncy",
   "next_item": "Aslan Rav - Segulah   Hafkeid Alav"
+ },
+ {
+  "start_utc": "2026-12-24T08:33:07Z",
+  "start_et": "2026-12-24 03:33:07",
+  "hour_et": "2026-12-24 03:00",
+  "spots": 1,
+  "total_seconds": 14,
+  "spot_seconds": "14",
+  "block_names": "Night Mix ID",
+  "items": "Night Mix ID",
+  "next_item": "Greg Siegle - Hashkiveinu"
+ },
+ {
+  "start_utc": "2026-12-24T09:02:39Z",
+  "start_et": "2026-12-24 04:02:39",
+  "hour_et": "2026-12-24 04:00",
+  "spots": 1,
+  "total_seconds": 14,
+  "spot_seconds": "14",
+  "block_names": "Highest Frequncy",
+  "items": "Highest Frequncy",
+  "next_item": "Uluru - Mutitjula Walk."
  }
 ]
