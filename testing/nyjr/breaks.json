@@ -21827,11 +21827,33 @@
   "start_utc": "2026-12-24T00:05:49Z",
   "start_et": "2026-12-23 19:05:49",
   "hour_et": "2026-12-23 19:00",
-  "spots": 3,
-  "total_seconds": null,
-  "spot_seconds": "11 59 ?",
+  "spots": 4,
+  "total_seconds": 145,
+  "spot_seconds": "11 59 64 11",
   "block_names": "Krias Shema Al HaMitah",
-  "items": "Krias Shema Al HaMitah | Krias Shema Al HaMitah | Krias Shema Al HaMitah",
-  "next_item": ""
+  "items": "Krias Shema Al HaMitah | Krias Shema Al HaMitah | Krias Shema Al HaMitah | Krias Shema Al HaMitah",
+  "next_item": "Cohen Rabbi Mordchai - Krias Shma al Hamitah"
+ },
+ {
+  "start_utc": "2026-12-24T00:15:18Z",
+  "start_et": "2026-12-23 19:15:18",
+  "hour_et": "2026-12-23 19:00",
+  "spots": 2,
+  "total_seconds": 76,
+  "spot_seconds": "41 35",
+  "block_names": "Krias Shema Al HaMitah | More Stories for Kids",
+  "items": "Krias Shema Al HaMitah | More Stories for Kids",
+  "next_item": "Adventures in the Beit HaMikdash - quarantine  part 1  20"
+ },
+ {
+  "start_utc": "2026-12-24T00:56:47Z",
+  "start_et": "2026-12-23 19:56:47",
+  "hour_et": "2026-12-23 19:00",
+  "spots": 2,
+  "total_seconds": 50,
+  "spot_seconds": "43 7",
+  "block_names": "More Stories for Kids",
+  "items": "More Stories for Kids | More Stories for Kids",
+  "next_item": "Kosman R. Mishna - Eruvin 4a"
  }
 ]
