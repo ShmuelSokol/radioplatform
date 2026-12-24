@@ -22163,5 +22163,60 @@
   "block_names": "Weather Sponsors",
   "items": "Weather Sponsors | Weather Sponsors | Weather Sponsors",
   "next_item": "DR DAVE INTRO - HOW BITACHON WORKS"
+ },
+ {
+  "start_utc": "2026-12-24T15:09:19Z",
+  "start_et": "2026-12-24 10:09:19",
+  "hour_et": "2026-12-24 10:00",
+  "spots": 1,
+  "total_seconds": 19,
+  "spot_seconds": "19",
+  "block_names": "Weather Sponsors",
+  "items": "Weather Sponsors",
+  "next_item": "Glatstein R. Daniel - VAYECHI  Bracha Yaakov to Yosef"
+ },
+ {
+  "start_utc": "2026-12-24T15:12:20Z",
+  "start_et": "2026-12-24 10:12:20",
+  "hour_et": "2026-12-24 10:00",
+  "spots": 1,
+  "total_seconds": 55,
+  "spot_seconds": "55",
+  "block_names": "Weather Sponsors",
+  "items": "Weather Sponsors",
+  "next_item": "Craimer - Vchol Hachaim"
+ },
+ {
+  "start_utc": "2026-12-24T15:32:01Z",
+  "start_et": "2026-12-24 10:32:01",
+  "hour_et": "2026-12-24 10:00",
+  "spots": 3,
+  "total_seconds": 175,
+  "spot_seconds": "61 82 32",
+  "block_names": "Kol B'Ramah Sponsors",
+  "items": "Kol B'Ramah Sponsors | Kol B'Ramah Sponsors | Kol B'Ramah Sponsors",
+  "next_item": "Ezkero - L'Zman"
+ },
+ {
+  "start_utc": "2026-12-24T15:59:59Z",
+  "start_et": "2026-12-24 10:59:59",
+  "hour_et": "2026-12-24 10:00",
+  "spots": 3,
+  "total_seconds": 132,
+  "spot_seconds": "75 53 4",
+  "block_names": "Weather Sponsors",
+  "items": "Weather Sponsors | Weather Sponsors | Weather Sponsors",
+  "next_item": "Ask Rabbi Leff - Hishtadlus"
+ },
+ {
+  "start_utc": "2026-12-24T16:05:32Z",
+  "start_et": "2026-12-24 11:05:32",
+  "hour_et": "2026-12-24 11:00",
+  "spots": 1,
+  "total_seconds": 74,
+  "spot_seconds": "74",
+  "block_names": "Weather Sponsors",
+  "items": "Weather Sponsors",
+  "next_item": "NYBC 2 - Salaam"
  }
 ]
