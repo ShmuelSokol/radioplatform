@@ -21965,5 +21965,27 @@
   "block_names": "Highest Frequncy",
   "items": "Highest Frequncy",
   "next_item": "Dovid V'Shloime - Potato"
+ },
+ {
+  "start_utc": "2026-12-24T07:36:31Z",
+  "start_et": "2026-12-24 02:36:31",
+  "hour_et": "2026-12-24 02:00",
+  "spots": 1,
+  "total_seconds": 14,
+  "spot_seconds": "14",
+  "block_names": "Night Mix ID",
+  "items": "Night Mix ID",
+  "next_item": "Shwekey, Yaakov - I Can Be"
+ },
+ {
+  "start_utc": "2026-12-24T08:03:01Z",
+  "start_et": "2026-12-24 03:03:01",
+  "hour_et": "2026-12-24 03:00",
+  "spots": 1,
+  "total_seconds": 14,
+  "spot_seconds": "14",
+  "block_names": "Highest Frequncy",
+  "items": "Highest Frequncy",
+  "next_item": "Aslan Rav - Segulah   Hafkeid Alav"
  }
 ]
