@@ -22009,5 +22009,49 @@
   "block_names": "Highest Frequncy",
   "items": "Highest Frequncy",
   "next_item": "Uluru - Mutitjula Walk."
+ },
+ {
+  "start_utc": "2026-12-24T09:32:33Z",
+  "start_et": "2026-12-24 04:32:33",
+  "hour_et": "2026-12-24 04:00",
+  "spots": 1,
+  "total_seconds": 15,
+  "spot_seconds": "15",
+  "block_names": "Night Mix ID",
+  "items": "Night Mix ID",
+  "next_item": "Winjana - Leaving"
+ },
+ {
+  "start_utc": "2026-12-24T10:09:29Z",
+  "start_et": "2026-12-24 05:09:29",
+  "hour_et": "2026-12-24 05:00",
+  "spots": 1,
+  "total_seconds": 14,
+  "spot_seconds": "14",
+  "block_names": "Highest Frequncy",
+  "items": "Highest Frequncy",
+  "next_item": "YANUKA - NIGUN HISBODEDUS"
+ },
+ {
+  "start_utc": "2026-12-24T10:32:39Z",
+  "start_et": "2026-12-24 05:32:39",
+  "hour_et": "2026-12-24 05:00",
+  "spots": 1,
+  "total_seconds": 60,
+  "spot_seconds": "60",
+  "block_names": "Kol B'Ramah  WMDI  107.9  Lakewood",
+  "items": "Kol B'Ramah  WMDI  107.9  Lakewood",
+  "next_item": "Gábor Szabó - Mizrab"
+ },
+ {
+  "start_utc": "2026-12-24T10:59:57Z",
+  "start_et": "2026-12-24 05:59:57",
+  "hour_et": "2026-12-24 05:00",
+  "spots": 2,
+  "total_seconds": 71,
+  "spot_seconds": "65 6",
+  "block_names": "Weather Sponsors",
+  "items": "Weather Sponsors | Weather Sponsors",
+  "next_item": "Sruly Bornstein - Temurah 4"
  }
 ]
