@@ -22218,5 +22218,27 @@
   "block_names": "Weather Sponsors",
   "items": "Weather Sponsors",
   "next_item": "NYBC 2 - Salaam"
+ },
+ {
+  "start_utc": "2026-12-24T16:32:27Z",
+  "start_et": "2026-12-24 11:32:27",
+  "hour_et": "2026-12-24 11:00",
+  "spots": 2,
+  "total_seconds": 113,
+  "spot_seconds": "33 80",
+  "block_names": "Kol B'Ramah Sponsors",
+  "items": "Kol B'Ramah Sponsors | Kol B'Ramah Sponsors",
+  "next_item": "Yeedle A Verdige Yid - Soon"
+ },
+ {
+  "start_utc": "2026-12-24T17:04:11Z",
+  "start_et": "2026-12-24 12:04:11",
+  "hour_et": "2026-12-24 12:00",
+  "spots": 3,
+  "total_seconds": null,
+  "spot_seconds": "67 70 ?",
+  "block_names": "Weather Schedule Sponsors",
+  "items": "Weather Schedule Sponsors | Weather Schedule Sponsors | Weather Schedule Sponsors",
+  "next_item": ""
  }
 ]
