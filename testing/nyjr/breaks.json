@@ -21921,5 +21921,16 @@
   "block_names": "Mesivta D'Rakia | Kol B'Ramah Sponsors",
   "items": "Mesivta D'Rakia | Kol B'Ramah Sponsors | Kol B'Ramah Sponsors | Mesivta D'Rakia",
   "next_item": "Glatstein R. Daniel - VAYECHI  Burial  Chevron Yerushalayim"
+ },
+ {
+  "start_utc": "2026-12-24T05:02:22Z",
+  "start_et": "2026-12-24 00:02:22",
+  "hour_et": "2026-12-24 00:00",
+  "spots": 4,
+  "total_seconds": 160,
+  "spot_seconds": "39 58 33 30",
+  "block_names": "Mesivta D'Rakia | Kol B'Ramah Sponsors | 107.9  Kol  B'Ramah  Lakewood",
+  "items": "Mesivta D'Rakia | Kol B'Ramah Sponsors | Kol B'Ramah Sponsors | 107.9  Kol  B'Ramah  Lakewood",
+  "next_item": "Shlomo at Dr Ritchies - 9 Asher Boro"
  }
 ]
