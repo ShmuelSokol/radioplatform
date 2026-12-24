@@ -22234,11 +22234,66 @@
   "start_utc": "2026-12-24T17:04:11Z",
   "start_et": "2026-12-24 12:04:11",
   "hour_et": "2026-12-24 12:00",
-  "spots": 3,
-  "total_seconds": null,
-  "spot_seconds": "67 70 ?",
+  "spots": 4,
+  "total_seconds": 184,
+  "spot_seconds": "67 70 43 4",
   "block_names": "Weather Schedule Sponsors",
-  "items": "Weather Schedule Sponsors | Weather Schedule Sponsors | Weather Schedule Sponsors",
-  "next_item": ""
+  "items": "Weather Schedule Sponsors | Weather Schedule Sponsors | Weather Schedule Sponsors | Weather Schedule Sponsors",
+  "next_item": "12:07\tUpgrades - 80  You Create the World You Live In"
+ },
+ {
+  "start_utc": "2026-12-24T17:12:08Z",
+  "start_et": "2026-12-24 12:12:08",
+  "hour_et": "2026-12-24 12:00",
+  "spots": 1,
+  "total_seconds": 5,
+  "spot_seconds": "5",
+  "block_names": "Weather Schedule Sponsors",
+  "items": "Weather Schedule Sponsors",
+  "next_item": "Glatstein R. Daniel - VAYECHI  Brachos in Meron Targum Rashbi"
+ },
+ {
+  "start_utc": "2026-12-24T17:14:21Z",
+  "start_et": "2026-12-24 12:14:21",
+  "hour_et": "2026-12-24 12:00",
+  "spots": 1,
+  "total_seconds": 122,
+  "spot_seconds": "122",
+  "block_names": "Weather Schedule Sponsors",
+  "items": "Weather Schedule Sponsors",
+  "next_item": "Taamin Beatzmecha - Shir Lamaalois"
+ },
+ {
+  "start_utc": "2026-12-24T17:31:53Z",
+  "start_et": "2026-12-24 12:31:53",
+  "hour_et": "2026-12-24 12:00",
+  "spots": 3,
+  "total_seconds": 152,
+  "spot_seconds": "39 53 60",
+  "block_names": "Kol B'Ramah Sponsors",
+  "items": "Kol B'Ramah Sponsors | Kol B'Ramah Sponsors | Kol B'Ramah Sponsors",
+  "next_item": "Baruch Levine - V'zakeini new"
+ },
+ {
+  "start_utc": "2026-12-24T17:59:59Z",
+  "start_et": "2026-12-24 12:59:59",
+  "hour_et": "2026-12-24 12:00",
+  "spots": 2,
+  "total_seconds": 137,
+  "spot_seconds": "111 26",
+  "block_names": "Weather Schedule Sponsors",
+  "items": "Weather Schedule Sponsors | Weather Schedule Sponsors",
+  "next_item": "Rabbi Leff Fund - 518 323 0376    ID 64848"
+ },
+ {
+  "start_utc": "2026-12-24T18:03:56Z",
+  "start_et": "2026-12-24 13:03:56",
+  "hour_et": "2026-12-24 13:00",
+  "spots": 1,
+  "total_seconds": 30,
+  "spot_seconds": "30",
+  "block_names": "Weather Schedule Sponsors",
+  "items": "Weather Schedule Sponsors",
+  "next_item": "Glatstein R. Daniel - VAYECHI  3rd Descent Belzer"
  }
 ]
