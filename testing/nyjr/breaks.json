@@ -22460,5 +22460,38 @@
   "block_names": "Weather Schedule Sponsors",
   "items": "Weather Schedule Sponsors | Weather Schedule Sponsors | Weather Schedule Sponsors",
   "next_item": "Glatstein R. Daniel - VAYECHI  Ephraim and Menashe"
+ },
+ {
+  "start_utc": "2026-12-24T22:07:17Z",
+  "start_et": "2026-12-24 17:07:17",
+  "hour_et": "2026-12-24 17:00",
+  "spots": 1,
+  "total_seconds": 54,
+  "spot_seconds": "54",
+  "block_names": "Weather Schedule Sponsors",
+  "items": "Weather Schedule Sponsors",
+  "next_item": "Weber  Ben Melech - Heilger Bashefer"
+ },
+ {
+  "start_utc": "2026-12-24T22:28:49Z",
+  "start_et": "2026-12-24 17:28:49",
+  "hour_et": "2026-12-24 17:00",
+  "spots": 4,
+  "total_seconds": 162,
+  "spot_seconds": "33 59 39 31",
+  "block_names": "Kol B'Ramah Sponsors",
+  "items": "Kol B'Ramah Sponsors | Kol B'Ramah Sponsors | Kol B'Ramah Sponsors | Kol B'Ramah Sponsors",
+  "next_item": "GERTNER  ADEI AD - Hamalach . Yossi Green"
+ },
+ {
+  "start_utc": "2026-12-24T22:59:58Z",
+  "start_et": "2026-12-24 17:59:58",
+  "hour_et": "2026-12-24 17:00",
+  "spots": 4,
+  "total_seconds": 268,
+  "spot_seconds": "87 71 26 84",
+  "block_names": "Childrens Hour",
+  "items": "Childrens Hour | Childrens Hour | Childrens Hour | Childrens Hour",
+  "next_item": "Uncle Moishe  Suki & Ding - A Holiday"
  }
 ]
