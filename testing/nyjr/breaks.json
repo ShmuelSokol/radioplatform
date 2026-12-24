@@ -22328,5 +22328,82 @@
   "block_names": "Weather Schedule Sponsors",
   "items": "Weather Schedule Sponsors | Weather Schedule Sponsors | Weather Schedule Sponsors",
   "next_item": "Glatstein R. Daniel - VAYECHI  Shakai  Tzadik of Ranaana"
+ },
+ {
+  "start_utc": "2026-12-24T19:09:04Z",
+  "start_et": "2026-12-24 14:09:04",
+  "hour_et": "2026-12-24 14:00",
+  "spots": 1,
+  "total_seconds": 85,
+  "spot_seconds": "85",
+  "block_names": "Weather Schedule Sponsors",
+  "items": "Weather Schedule Sponsors",
+  "next_item": "14:10\tEmes - L'shaim Shamayim"
+ },
+ {
+  "start_utc": "2026-12-24T19:19:59Z",
+  "start_et": "2026-12-24 14:19:59",
+  "hour_et": "2026-12-24 14:00",
+  "spots": 1,
+  "total_seconds": 63,
+  "spot_seconds": "63",
+  "block_names": "Kol B'Ramah Sponsors",
+  "items": "Kol B'Ramah Sponsors",
+  "next_item": "Avrumi Spitz - Shnieral Perl"
+ },
+ {
+  "start_utc": "2026-12-24T19:29:59Z",
+  "start_et": "2026-12-24 14:29:59",
+  "hour_et": "2026-12-24 14:00",
+  "spots": 1,
+  "total_seconds": 53,
+  "spot_seconds": "53",
+  "block_names": "Kol B'Ramah Sponsors",
+  "items": "Kol B'Ramah Sponsors",
+  "next_item": "Miracles 2 - Holding Back the Tide"
+ },
+ {
+  "start_utc": "2026-12-24T19:38:59Z",
+  "start_et": "2026-12-24 14:38:59",
+  "hour_et": "2026-12-24 14:00",
+  "spots": 1,
+  "total_seconds": 35,
+  "spot_seconds": "35",
+  "block_names": "Kol B'Ramah Sponsors",
+  "items": "Kol B'Ramah Sponsors",
+  "next_item": "Naftoli Kempeh - V'shom Navodcho"
+ },
+ {
+  "start_utc": "2026-12-24T20:00:07Z",
+  "start_et": "2026-12-24 15:00:07",
+  "hour_et": "2026-12-24 15:00",
+  "spots": 3,
+  "total_seconds": 142,
+  "spot_seconds": "57 59 26",
+  "block_names": "Weather Schedule Sponsors",
+  "items": "Weather Schedule Sponsors | Weather Schedule Sponsors | Weather Schedule Sponsors",
+  "next_item": "DR DAVE INTRO - HOW BITACHON WORKS"
+ },
+ {
+  "start_utc": "2026-12-24T20:04:45Z",
+  "start_et": "2026-12-24 15:04:45",
+  "hour_et": "2026-12-24 15:00",
+  "spots": 1,
+  "total_seconds": 19,
+  "spot_seconds": "19",
+  "block_names": "Weather Schedule Sponsors",
+  "items": "Weather Schedule Sponsors",
+  "next_item": "Glatstein R. Daniel - VAYECHI  Yaakov's face shown to Yosef"
+ },
+ {
+  "start_utc": "2026-12-24T20:06:47Z",
+  "start_et": "2026-12-24 15:06:47",
+  "hour_et": "2026-12-24 15:00",
+  "spots": 1,
+  "total_seconds": null,
+  "spot_seconds": "?",
+  "block_names": "Weather Schedule Sponsors",
+  "items": "Weather Schedule Sponsors",
+  "next_item": ""
  }
 ]
