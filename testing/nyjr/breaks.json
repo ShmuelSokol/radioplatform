@@ -22295,5 +22295,38 @@
   "block_names": "Weather Schedule Sponsors",
   "items": "Weather Schedule Sponsors",
   "next_item": "Glatstein R. Daniel - VAYECHI  3rd Descent Belzer"
+ },
+ {
+  "start_utc": "2026-12-24T18:07:55Z",
+  "start_et": "2026-12-24 13:07:55",
+  "hour_et": "2026-12-24 13:00",
+  "spots": 1,
+  "total_seconds": 54,
+  "spot_seconds": "54",
+  "block_names": "Weather Schedule Sponsors",
+  "items": "Weather Schedule Sponsors",
+  "next_item": "Shwekey Live at Nokia - English Medley."
+ },
+ {
+  "start_utc": "2026-12-24T18:34:16Z",
+  "start_et": "2026-12-24 13:34:16",
+  "hour_et": "2026-12-24 13:00",
+  "spots": 2,
+  "total_seconds": 107,
+  "spot_seconds": "72 35",
+  "block_names": "Kol B'Ramah Sponsors",
+  "items": "Kol B'Ramah Sponsors | Kol B'Ramah Sponsors",
+  "next_item": "Project Relax - Lo Ovo"
+ },
+ {
+  "start_utc": "2026-12-24T19:03:53Z",
+  "start_et": "2026-12-24 14:03:53",
+  "hour_et": "2026-12-24 14:00",
+  "spots": 3,
+  "total_seconds": 134,
+  "spot_seconds": "10 63 61",
+  "block_names": "Weather Schedule Sponsors",
+  "items": "Weather Schedule Sponsors | Weather Schedule Sponsors | Weather Schedule Sponsors",
+  "next_item": "Glatstein R. Daniel - VAYECHI  Shakai  Tzadik of Ranaana"
  }
 ]
