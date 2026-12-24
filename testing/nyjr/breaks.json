@@ -21954,5 +21954,16 @@
   "block_names": "Tikun Chatzos",
   "items": "Tikun Chatzos",
   "next_item": "Shalsheles Jr  2 - Im Escacheich Yerushalayim"
+ },
+ {
+  "start_utc": "2026-12-24T07:02:33Z",
+  "start_et": "2026-12-24 02:02:33",
+  "hour_et": "2026-12-24 02:00",
+  "spots": 1,
+  "total_seconds": 14,
+  "spot_seconds": "14",
+  "block_names": "Highest Frequncy",
+  "items": "Highest Frequncy",
+  "next_item": "Dovid V'Shloime - Potato"
  }
 ]
