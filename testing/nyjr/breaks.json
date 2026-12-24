@@ -22092,10 +22092,43 @@
   "start_et": "2026-12-24 08:05:41",
   "hour_et": "2026-12-24 08:00",
   "spots": 2,
-  "total_seconds": null,
-  "spot_seconds": "55 ?",
+  "total_seconds": 84,
+  "spot_seconds": "55 29",
   "block_names": "Weather Sponsors",
   "items": "Weather Sponsors | Weather Sponsors",
-  "next_item": ""
+  "next_item": "Shearim - Hashivainu"
+ },
+ {
+  "start_utc": "2026-12-24T13:32:57Z",
+  "start_et": "2026-12-24 08:32:57",
+  "hour_et": "2026-12-24 08:00",
+  "spots": 4,
+  "total_seconds": 221,
+  "spot_seconds": "79 60 55 27",
+  "block_names": "Sponsors",
+  "items": "Sponsors | Sponsors | Sponsors | Sponsors",
+  "next_item": "Oorah 2008 - MBD"
+ },
+ {
+  "start_utc": "2026-12-24T13:59:57Z",
+  "start_et": "2026-12-24 08:59:57",
+  "hour_et": "2026-12-24 08:00",
+  "spots": 2,
+  "total_seconds": 111,
+  "spot_seconds": "74 37",
+  "block_names": "Weather Sponsors",
+  "items": "Weather Sponsors | Weather Sponsors",
+  "next_item": "Pliskin My Father My King - 7 Making Peace"
+ },
+ {
+  "start_utc": "2026-12-24T14:04:34Z",
+  "start_et": "2026-12-24 09:04:34",
+  "hour_et": "2026-12-24 09:00",
+  "spots": 1,
+  "total_seconds": 6,
+  "spot_seconds": "6",
+  "block_names": "Weather Sponsors",
+  "items": "Weather Sponsors",
+  "next_item": "Glatstein R. Daniel - VAYECHI  Elokim  Mi Eileh  Chasam Sofer"
  }
 ]
