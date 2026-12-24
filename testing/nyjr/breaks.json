@@ -21932,5 +21932,27 @@
   "block_names": "Mesivta D'Rakia | Kol B'Ramah Sponsors | 107.9  Kol  B'Ramah  Lakewood",
   "items": "Mesivta D'Rakia | Kol B'Ramah Sponsors | Kol B'Ramah Sponsors | 107.9  Kol  B'Ramah  Lakewood",
   "next_item": "Shlomo at Dr Ritchies - 9 Asher Boro"
+ },
+ {
+  "start_utc": "2026-12-24T05:42:52Z",
+  "start_et": "2026-12-24 00:42:52",
+  "hour_et": "2026-12-24 00:00",
+  "spots": 1,
+  "total_seconds": 29,
+  "spot_seconds": "29",
+  "block_names": "107.9  Kol  B'Ramah  Lakewood",
+  "items": "107.9  Kol  B'Ramah  Lakewood",
+  "next_item": "Moshe Kahan - Maher"
+ },
+ {
+  "start_utc": "2026-12-24T06:01:05Z",
+  "start_et": "2026-12-24 01:01:05",
+  "hour_et": "2026-12-24 01:00",
+  "spots": 1,
+  "total_seconds": 29,
+  "spot_seconds": "29",
+  "block_names": "Tikun Chatzos",
+  "items": "Tikun Chatzos",
+  "next_item": "Shalsheles Jr  2 - Im Escacheich Yerushalayim"
  }
 ]
