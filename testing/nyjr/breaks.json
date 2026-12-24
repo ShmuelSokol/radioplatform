@@ -21855,5 +21855,49 @@
   "block_names": "More Stories for Kids",
   "items": "More Stories for Kids | More Stories for Kids",
   "next_item": "Kosman R. Mishna - Eruvin 4a"
+ },
+ {
+  "start_utc": "2026-12-24T01:08:57Z",
+  "start_et": "2026-12-23 20:08:57",
+  "hour_et": "2026-12-23 20:00",
+  "spots": 6,
+  "total_seconds": 272,
+  "spot_seconds": "12 55 60 76 57 12",
+  "block_names": "More Stories for Kids | Kol B'Ramah Sponsors | Weather Schedule Sponsors",
+  "items": "More Stories for Kids | Kol B'Ramah Sponsors | Kol B'Ramah Sponsors | Weather Schedule Sponsors | Weather Schedule Sponsors | Weather Schedule Sponsors",
+  "next_item": "Glatstein R. Daniel - VAYECHI  Shakai  Tzadik of Ranaana"
+ },
+ {
+  "start_utc": "2026-12-24T01:16:26Z",
+  "start_et": "2026-12-23 20:16:26",
+  "hour_et": "2026-12-23 20:00",
+  "spots": 1,
+  "total_seconds": 30,
+  "spot_seconds": "30",
+  "block_names": "Weather Schedule Sponsors",
+  "items": "Weather Schedule Sponsors",
+  "next_item": "Gertner   Mincha - Kayem"
+ },
+ {
+  "start_utc": "2026-12-24T01:31:09Z",
+  "start_et": "2026-12-23 20:31:09",
+  "hour_et": "2026-12-23 20:00",
+  "spots": 2,
+  "total_seconds": 137,
+  "spot_seconds": "66 71",
+  "block_names": "Kol B'Ramah Sponsors",
+  "items": "Kol B'Ramah Sponsors | Kol B'Ramah Sponsors",
+  "next_item": "Shalsheles 7 - Sim Shalom"
+ },
+ {
+  "start_utc": "2026-12-24T01:59:58Z",
+  "start_et": "2026-12-23 20:59:58",
+  "hour_et": "2026-12-23 20:00",
+  "spots": 4,
+  "total_seconds": 187,
+  "spot_seconds": "77 50 53 7",
+  "block_names": "Mesivta D'Rakia",
+  "items": "Mesivta D'Rakia | Mesivta D'Rakia | Mesivta D'Rakia | Mesivta D'Rakia",
+  "next_item": "Krohn R. Pesach - Chinuch Chesed Special Needs"
  }
 ]
