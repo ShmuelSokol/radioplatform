@@ -23015,11 +23015,66 @@
   "start_utc": "2026-12-25T19:03:58Z",
   "start_et": "2026-12-25 14:03:58",
   "hour_et": "2026-12-25 14:00",
-  "spots": 3,
-  "total_seconds": null,
-  "spot_seconds": "11 77 ?",
+  "spots": 5,
+  "total_seconds": 311,
+  "spot_seconds": "11 77 120 71 32",
   "block_names": "Weather Schedule Sponsors",
-  "items": "Weather Schedule Sponsors | Weather Schedule Sponsors | Weather Schedule Sponsors",
-  "next_item": ""
+  "items": "Weather Schedule Sponsors | Weather Schedule Sponsors | Weather Schedule Sponsors | Weather Schedule Sponsors | Weather Schedule Sponsors",
+  "next_item": "Glatstein R. Daniel - VAYECHI  Yaakov's face shown to Yosef"
+ },
+ {
+  "start_utc": "2026-12-25T19:10:52Z",
+  "start_et": "2026-12-25 14:10:52",
+  "hour_et": "2026-12-25 14:00",
+  "spots": 2,
+  "total_seconds": 85,
+  "spot_seconds": "30 55",
+  "block_names": "Weather Schedule Sponsors",
+  "items": "Weather Schedule Sponsors | Weather Schedule Sponsors",
+  "next_item": "14:12\tBloch - Shabbos Shmo"
+ },
+ {
+  "start_utc": "2026-12-25T19:19:59Z",
+  "start_et": "2026-12-25 14:19:59",
+  "hour_et": "2026-12-25 14:00",
+  "spots": 1,
+  "total_seconds": 64,
+  "spot_seconds": "64",
+  "block_names": "Kol B'Ramah Sponsors",
+  "items": "Kol B'Ramah Sponsors",
+  "next_item": "Miami Boys Choir 2011 - Ad Masai"
+ },
+ {
+  "start_utc": "2026-12-25T19:29:59Z",
+  "start_et": "2026-12-25 14:29:59",
+  "hour_et": "2026-12-25 14:00",
+  "spots": 1,
+  "total_seconds": 66,
+  "spot_seconds": "66",
+  "block_names": "Kol B'Ramah Sponsors",
+  "items": "Kol B'Ramah Sponsors",
+  "next_item": "Kumzing 2  All Star - Shalom Aleichem"
+ },
+ {
+  "start_utc": "2026-12-25T19:38:59Z",
+  "start_et": "2026-12-25 14:38:59",
+  "hour_et": "2026-12-25 14:00",
+  "spots": 1,
+  "total_seconds": 65,
+  "spot_seconds": "65",
+  "block_names": "Kol B'Ramah Sponsors",
+  "items": "Kol B'Ramah Sponsors",
+  "next_item": "L'chaim Tisch - Gutt Shabbas"
+ },
+ {
+  "start_utc": "2026-12-25T20:03:32Z",
+  "start_et": "2026-12-25 15:03:32",
+  "hour_et": "2026-12-25 15:00",
+  "spots": 2,
+  "total_seconds": 208,
+  "spot_seconds": "95 113",
+  "block_names": "Weather Schedule Sponsors",
+  "items": "Weather Schedule Sponsors | Weather Schedule Sponsors",
+  "next_item": "DR DAVE INTRO - HOW BITACHON WORKS"
  }
 ]
