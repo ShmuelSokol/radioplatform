@@ -22927,11 +22927,66 @@
   "start_utc": "2026-12-25T17:03:27Z",
   "start_et": "2026-12-25 12:03:27",
   "hour_et": "2026-12-25 12:00",
-  "spots": 3,
-  "total_seconds": null,
-  "spot_seconds": "135 37 ?",
+  "spots": 4,
+  "total_seconds": 228,
+  "spot_seconds": "135 37 52 4",
   "block_names": "Weather Schedule Sponsors",
-  "items": "Weather Schedule Sponsors | Weather Schedule Sponsors | Weather Schedule Sponsors",
-  "next_item": ""
+  "items": "Weather Schedule Sponsors | Weather Schedule Sponsors | Weather Schedule Sponsors | Weather Schedule Sponsors",
+  "next_item": "12:07\tPliskin R. Zeleg\t13 - Do It Now"
+ },
+ {
+  "start_utc": "2026-12-25T17:10:58Z",
+  "start_et": "2026-12-25 12:10:58",
+  "hour_et": "2026-12-25 12:00",
+  "spots": 1,
+  "total_seconds": 4,
+  "spot_seconds": "4",
+  "block_names": "Weather Schedule Sponsors",
+  "items": "Weather Schedule Sponsors",
+  "next_item": "Glatstein R. Daniel - VAYECHI  Yaakov's face shown to Yosef"
+ },
+ {
+  "start_utc": "2026-12-25T17:12:45Z",
+  "start_et": "2026-12-25 12:12:45",
+  "hour_et": "2026-12-25 12:00",
+  "spots": 2,
+  "total_seconds": 85,
+  "spot_seconds": "30 55",
+  "block_names": "Weather Schedule Sponsors",
+  "items": "Weather Schedule Sponsors | Weather Schedule Sponsors",
+  "next_item": "Mama Rochel - Sholem Aleichem"
+ },
+ {
+  "start_utc": "2026-12-25T17:32:59Z",
+  "start_et": "2026-12-25 12:32:59",
+  "hour_et": "2026-12-25 12:00",
+  "spots": 5,
+  "total_seconds": 228,
+  "spot_seconds": "38 35 70 53 32",
+  "block_names": "Kol B'Ramah Sponsors",
+  "items": "Kol B'Ramah Sponsors | Kol B'Ramah Sponsors | Kol B'Ramah Sponsors | Kol B'Ramah Sponsors | Kol B'Ramah Sponsors",
+  "next_item": "12:36\tRechnitz\tUree Bonim - Moishe Mendlowitz"
+ },
+ {
+  "start_utc": "2026-12-25T17:59:59Z",
+  "start_et": "2026-12-25 12:59:59",
+  "hour_et": "2026-12-25 12:00",
+  "spots": 2,
+  "total_seconds": 212,
+  "spot_seconds": "125 87",
+  "block_names": "Weather Schedule Sponsors",
+  "items": "Weather Schedule Sponsors | Weather Schedule Sponsors",
+  "next_item": "Rabbi Leff Fund - 518 323 0376    ID 64848"
+ },
+ {
+  "start_utc": "2026-12-25T18:05:11Z",
+  "start_et": "2026-12-25 13:05:11",
+  "hour_et": "2026-12-25 13:00",
+  "spots": 1,
+  "total_seconds": 29,
+  "spot_seconds": "29",
+  "block_names": "Weather Schedule Sponsors",
+  "items": "Weather Schedule Sponsors",
+  "next_item": "Glatstein R. Daniel - VAYECHI  3rd Descent Belzer"
  }
 ]
