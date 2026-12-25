@@ -22900,5 +22900,38 @@
   "block_names": "Weather Sponsors",
   "items": "Weather Sponsors | Weather Sponsors | Weather Sponsors",
   "next_item": "Ask Rabbi Leff  Kosher - Trivets"
+ },
+ {
+  "start_utc": "2026-12-25T16:07:42Z",
+  "start_et": "2026-12-25 11:07:42",
+  "hour_et": "2026-12-25 11:00",
+  "spots": 2,
+  "total_seconds": 73,
+  "spot_seconds": "19 54",
+  "block_names": "Weather Sponsors",
+  "items": "Weather Sponsors | Weather Sponsors",
+  "next_item": "Shabbas with Benny - Echoes of a Holy Day"
+ },
+ {
+  "start_utc": "2026-12-25T16:32:48Z",
+  "start_et": "2026-12-25 11:32:48",
+  "hour_et": "2026-12-25 11:00",
+  "spots": 4,
+  "total_seconds": 175,
+  "spot_seconds": "30 65 50 30",
+  "block_names": "Kol B'Ramah Sponsors",
+  "items": "Kol B'Ramah Sponsors | Kol B'Ramah Sponsors | Kol B'Ramah Sponsors | Kol B'Ramah Sponsors",
+  "next_item": "GERTNER  ADEI AD - Pischi Li"
+ },
+ {
+  "start_utc": "2026-12-25T17:03:27Z",
+  "start_et": "2026-12-25 12:03:27",
+  "hour_et": "2026-12-25 12:00",
+  "spots": 3,
+  "total_seconds": null,
+  "spot_seconds": "135 37 ?",
+  "block_names": "Weather Schedule Sponsors",
+  "items": "Weather Schedule Sponsors | Weather Schedule Sponsors | Weather Schedule Sponsors",
+  "next_item": ""
  }
 ]
