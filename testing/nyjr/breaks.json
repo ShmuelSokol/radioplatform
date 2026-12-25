@@ -22812,5 +22812,49 @@
   "block_names": "Weather Sponsors",
   "items": "Weather Sponsors | Weather Sponsors | Weather Sponsors",
   "next_item": "Pliskin R. Zeleg - 64 Humility and Arrogance"
+ },
+ {
+  "start_utc": "2026-12-25T14:07:06Z",
+  "start_et": "2026-12-25 09:07:06",
+  "hour_et": "2026-12-25 09:00",
+  "spots": 1,
+  "total_seconds": 5,
+  "spot_seconds": "5",
+  "block_names": "Weather Sponsors",
+  "items": "Weather Sponsors",
+  "next_item": "Glatstein R. Daniel - VAYECHI  Shevet Source"
+ },
+ {
+  "start_utc": "2026-12-25T14:09:17Z",
+  "start_et": "2026-12-25 09:09:17",
+  "hour_et": "2026-12-25 09:00",
+  "spots": 2,
+  "total_seconds": 84,
+  "spot_seconds": "55 29",
+  "block_names": "Weather Sponsors",
+  "items": "Weather Sponsors | Weather Sponsors",
+  "next_item": "9:10\tShabbas - Yismach"
+ },
+ {
+  "start_utc": "2026-12-25T14:30:26Z",
+  "start_et": "2026-12-25 09:30:26",
+  "hour_et": "2026-12-25 09:00",
+  "spots": 5,
+  "total_seconds": 307,
+  "spot_seconds": "113 70 53 38 33",
+  "block_names": "Kol B'Ramah Sponsors",
+  "items": "Kol B'Ramah Sponsors | Kol B'Ramah Sponsors | Kol B'Ramah Sponsors | Kol B'Ramah Sponsors | Kol B'Ramah Sponsors",
+  "next_item": "Dovid Gabay  Eretz Yisroel - Vehu Yishlach"
+ },
+ {
+  "start_utc": "2026-12-25T15:04:33Z",
+  "start_et": "2026-12-25 10:04:33",
+  "hour_et": "2026-12-25 10:00",
+  "spots": 2,
+  "total_seconds": null,
+  "spot_seconds": "124 ?",
+  "block_names": "Weather Sponsors",
+  "items": "Weather Sponsors | Weather Sponsors",
+  "next_item": ""
  }
 ]
