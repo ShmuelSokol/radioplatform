@@ -22784,11 +22784,33 @@
   "start_utc": "2026-12-25T13:06:41Z",
   "start_et": "2026-12-25 08:06:41",
   "hour_et": "2026-12-25 08:00",
-  "spots": 1,
-  "total_seconds": null,
-  "spot_seconds": "?",
+  "spots": 2,
+  "total_seconds": 84,
+  "spot_seconds": "55 29",
   "block_names": "Weather Sponsors",
-  "items": "Weather Sponsors",
-  "next_item": ""
+  "items": "Weather Sponsors | Weather Sponsors",
+  "next_item": "sameach at the wheel - L'cho Dodi"
+ },
+ {
+  "start_utc": "2026-12-25T13:32:42Z",
+  "start_et": "2026-12-25 08:32:42",
+  "hour_et": "2026-12-25 08:00",
+  "spots": 4,
+  "total_seconds": 238,
+  "spot_seconds": "113 39 52 34",
+  "block_names": "Sponsors",
+  "items": "Sponsors | Sponsors | Sponsors | Sponsors",
+  "next_item": "Shlomo Katz Live - Yishmechu"
+ },
+ {
+  "start_utc": "2026-12-25T13:59:56Z",
+  "start_et": "2026-12-25 08:59:56",
+  "hour_et": "2026-12-25 08:00",
+  "spots": 3,
+  "total_seconds": 209,
+  "spot_seconds": "125 80 4",
+  "block_names": "Weather Sponsors",
+  "items": "Weather Sponsors | Weather Sponsors | Weather Sponsors",
+  "next_item": "Pliskin R. Zeleg - 64 Humility and Arrogance"
  }
 ]
