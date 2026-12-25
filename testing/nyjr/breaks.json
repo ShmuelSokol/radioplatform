@@ -22988,5 +22988,38 @@
   "block_names": "Weather Schedule Sponsors",
   "items": "Weather Schedule Sponsors",
   "next_item": "Glatstein R. Daniel - VAYECHI  3rd Descent Belzer"
+ },
+ {
+  "start_utc": "2026-12-25T18:09:10Z",
+  "start_et": "2026-12-25 13:09:10",
+  "hour_et": "2026-12-25 13:00",
+  "spots": 1,
+  "total_seconds": 54,
+  "spot_seconds": "54",
+  "block_names": "Weather Schedule Sponsors",
+  "items": "Weather Schedule Sponsors",
+  "next_item": "13:10\tShabbas Hazak - Sabenu"
+ },
+ {
+  "start_utc": "2026-12-25T18:34:03Z",
+  "start_et": "2026-12-25 13:34:03",
+  "hour_et": "2026-12-25 13:00",
+  "spots": 4,
+  "total_seconds": 219,
+  "spot_seconds": "64 63 62 30",
+  "block_names": "Kol B'Ramah Sponsors",
+  "items": "Kol B'Ramah Sponsors | Kol B'Ramah Sponsors | Kol B'Ramah Sponsors | Kol B'Ramah Sponsors",
+  "next_item": "WEBER  KORBAN - A BISSEL"
+ },
+ {
+  "start_utc": "2026-12-25T19:03:58Z",
+  "start_et": "2026-12-25 14:03:58",
+  "hour_et": "2026-12-25 14:00",
+  "spots": 3,
+  "total_seconds": null,
+  "spot_seconds": "11 77 ?",
+  "block_names": "Weather Schedule Sponsors",
+  "items": "Weather Schedule Sponsors | Weather Schedule Sponsors | Weather Schedule Sponsors",
+  "next_item": ""
  }
 ]
