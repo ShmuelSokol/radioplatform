@@ -22625,5 +22625,27 @@
   "block_names": "Mesivta D'Rakia | Kol B'Ramah Sponsors | 107.9  Kol  B'Ramah  Lakewood",
   "items": "Mesivta D'Rakia | Kol B'Ramah Sponsors | Kol B'Ramah Sponsors | 107.9  Kol  B'Ramah  Lakewood",
   "next_item": "Shlomo at Dr Ritchies - 15 Yeshua Yaakov Story Pesach"
+ },
+ {
+  "start_utc": "2026-12-25T06:40:29Z",
+  "start_et": "2026-12-25 01:40:29",
+  "hour_et": "2026-12-25 01:00",
+  "spots": 2,
+  "total_seconds": 59,
+  "spot_seconds": "30 29",
+  "block_names": "107.9  Kol  B'Ramah  Lakewood | Tikun Chatzos",
+  "items": "107.9  Kol  B'Ramah  Lakewood | Tikun Chatzos",
+  "next_item": "1:41\tShwekey - Im Eshcochaich"
+ },
+ {
+  "start_utc": "2026-12-25T07:01:51Z",
+  "start_et": "2026-12-25 02:01:51",
+  "hour_et": "2026-12-25 02:00",
+  "spots": 1,
+  "total_seconds": 15,
+  "spot_seconds": "15",
+  "block_names": "Highest Frequncy",
+  "items": "Highest Frequncy",
+  "next_item": "Project Relax - Rozo Deshabbos."
  }
 ]
