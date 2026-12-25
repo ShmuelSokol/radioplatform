@@ -22614,5 +22614,16 @@
   "block_names": "Mesivta D'Rakia",
   "items": "Mesivta D'Rakia",
   "next_item": "Glatstein R. Daniel - Vayechi  Kever Rachel Chevron Yerushalayim"
+ },
+ {
+  "start_utc": "2026-12-25T05:58:04Z",
+  "start_et": "2026-12-25 00:58:04",
+  "hour_et": "2026-12-25 00:00",
+  "spots": 4,
+  "total_seconds": 160,
+  "spot_seconds": "39 32 60 29",
+  "block_names": "Mesivta D'Rakia | Kol B'Ramah Sponsors | 107.9  Kol  B'Ramah  Lakewood",
+  "items": "Mesivta D'Rakia | Kol B'Ramah Sponsors | Kol B'Ramah Sponsors | 107.9  Kol  B'Ramah  Lakewood",
+  "next_item": "Shlomo at Dr Ritchies - 15 Yeshua Yaakov Story Pesach"
  }
 ]
