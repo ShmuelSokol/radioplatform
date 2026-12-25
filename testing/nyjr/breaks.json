@@ -22493,5 +22493,16 @@
   "block_names": "Childrens Hour",
   "items": "Childrens Hour | Childrens Hour | Childrens Hour | Childrens Hour",
   "next_item": "Uncle Moishe  Suki & Ding - A Holiday"
+ },
+ {
+  "start_utc": "2026-12-25T00:02:05Z",
+  "start_et": "2026-12-24 19:02:05",
+  "hour_et": "2026-12-24 19:00",
+  "spots": 3,
+  "total_seconds": 130,
+  "spot_seconds": "56 64 10",
+  "block_names": "Krias Shema Al HaMitah",
+  "items": "Krias Shema Al HaMitah | Krias Shema Al HaMitah | Krias Shema Al HaMitah",
+  "next_item": "Cohen Rabbi Mordchai - Krias Shma al Hamitah"
  }
 ]
