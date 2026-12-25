@@ -23076,5 +23076,38 @@
   "block_names": "Weather Schedule Sponsors",
   "items": "Weather Schedule Sponsors | Weather Schedule Sponsors",
   "next_item": "DR DAVE INTRO - HOW BITACHON WORKS"
+ },
+ {
+  "start_utc": "2026-12-25T20:08:53Z",
+  "start_et": "2026-12-25 15:08:53",
+  "hour_et": "2026-12-25 15:00",
+  "spots": 1,
+  "total_seconds": 19,
+  "spot_seconds": "19",
+  "block_names": "Weather Schedule Sponsors",
+  "items": "Weather Schedule Sponsors",
+  "next_item": "Glatstein R. Daniel - VAYECHI  Brachos in Meron Targum Rashbi"
+ },
+ {
+  "start_utc": "2026-12-25T20:11:20Z",
+  "start_et": "2026-12-25 15:11:20",
+  "hour_et": "2026-12-25 15:00",
+  "spots": 1,
+  "total_seconds": 55,
+  "spot_seconds": "55",
+  "block_names": "Weather Schedule Sponsors",
+  "items": "Weather Schedule Sponsors",
+  "next_item": "Mendy Wax - Yom Ze Mechubod"
+ },
+ {
+  "start_utc": "2026-12-25T21:04:21Z",
+  "start_et": "2026-12-25 16:04:21",
+  "hour_et": "2026-12-25 16:00",
+  "spots": 1,
+  "total_seconds": 131,
+  "spot_seconds": "131",
+  "block_names": "Weather Schedule Sponsors",
+  "items": "Weather Schedule Sponsors",
+  "next_item": "Glatstein R. Daniel - VAYECHI  Shakai  Tzadik of Ranaana"
  }
 ]
