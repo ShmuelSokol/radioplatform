@@ -22724,5 +22724,27 @@
   "block_names": "Highest Frequncy",
   "items": "Highest Frequncy",
   "next_item": "5:04\tEyal Sela - Edom Mount Slow"
+ },
+ {
+  "start_utc": "2026-12-25T10:31:55Z",
+  "start_et": "2026-12-25 05:31:55",
+  "hour_et": "2026-12-25 05:00",
+  "spots": 2,
+  "total_seconds": 127,
+  "spot_seconds": "14 113",
+  "block_names": "Kol B'Ramah  WMDI  107.9  Lakewood",
+  "items": "Kol B'Ramah  WMDI  107.9  Lakewood | Kol B'Ramah  WMDI  107.9  Lakewood",
+  "next_item": "Gábor Szabó - Mizrab"
+ },
+ {
+  "start_utc": "2026-12-25T10:59:57Z",
+  "start_et": "2026-12-25 05:59:57",
+  "hour_et": "2026-12-25 05:00",
+  "spots": 2,
+  "total_seconds": 138,
+  "spot_seconds": "132 6",
+  "block_names": "Weather Sponsors",
+  "items": "Weather Sponsors | Weather Sponsors",
+  "next_item": "Sruly Bornstein - Temurah 5"
  }
 ]
