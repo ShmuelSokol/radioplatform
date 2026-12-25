@@ -22669,5 +22669,27 @@
   "block_names": "Highest Frequncy",
   "items": "Highest Frequncy",
   "next_item": "Aslan Rav - Segulah   Hafkeid Alav"
+ },
+ {
+  "start_utc": "2026-12-25T08:33:01Z",
+  "start_et": "2026-12-25 03:33:01",
+  "hour_et": "2026-12-25 03:00",
+  "spots": 1,
+  "total_seconds": 14,
+  "spot_seconds": "14",
+  "block_names": "Night Mix ID",
+  "items": "Night Mix ID",
+  "next_item": "3:33\tEyal Sela - Middle Eastern Raga"
+ },
+ {
+  "start_utc": "2026-12-25T09:00:28Z",
+  "start_et": "2026-12-25 04:00:28",
+  "hour_et": "2026-12-25 04:00",
+  "spots": 2,
+  "total_seconds": 249,
+  "spot_seconds": "14 235",
+  "block_names": "Highest Frequncy | Rain Forest",
+  "items": "Highest Frequncy | Rain Forest",
+  "next_item": "Windjana - Spirit Of Windjana"
  }
 ]
