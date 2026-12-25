@@ -22746,5 +22746,49 @@
   "block_names": "Weather Sponsors",
   "items": "Weather Sponsors | Weather Sponsors",
   "next_item": "Sruly Bornstein - Temurah 5"
+ },
+ {
+  "start_utc": "2026-12-25T12:07:59Z",
+  "start_et": "2026-12-25 07:07:59",
+  "hour_et": "2026-12-25 07:00",
+  "spots": 2,
+  "total_seconds": 138,
+  "spot_seconds": "129 9",
+  "block_names": "Weather Sponsors",
+  "items": "Weather Sponsors | Weather Sponsors",
+  "next_item": "Kosman R. Mishna - Yadayim 1b"
+ },
+ {
+  "start_utc": "2026-12-25T12:14:43Z",
+  "start_et": "2026-12-25 07:14:43",
+  "hour_et": "2026-12-25 07:00",
+  "spots": 1,
+  "total_seconds": 41,
+  "spot_seconds": "41",
+  "block_names": "Weather Sponsors",
+  "items": "Weather Sponsors",
+  "next_item": "Mendy Wax - Shalom Aleichem"
+ },
+ {
+  "start_utc": "2026-12-25T12:59:56Z",
+  "start_et": "2026-12-25 07:59:56",
+  "hour_et": "2026-12-25 07:00",
+  "spots": 3,
+  "total_seconds": 226,
+  "spot_seconds": "125 71 30",
+  "block_names": "Weather Sponsors",
+  "items": "Weather Sponsors | Weather Sponsors | Weather Sponsors",
+  "next_item": "Glatstein R. Daniel - VAYECHI  Elokim  Mi Eileh  Chasam Sofer"
+ },
+ {
+  "start_utc": "2026-12-25T13:06:41Z",
+  "start_et": "2026-12-25 08:06:41",
+  "hour_et": "2026-12-25 08:00",
+  "spots": 1,
+  "total_seconds": null,
+  "spot_seconds": "?",
+  "block_names": "Weather Sponsors",
+  "items": "Weather Sponsors",
+  "next_item": ""
  }
 ]
