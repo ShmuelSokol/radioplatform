@@ -22850,11 +22850,55 @@
   "start_utc": "2026-12-25T15:04:33Z",
   "start_et": "2026-12-25 10:04:33",
   "hour_et": "2026-12-25 10:00",
-  "spots": 2,
-  "total_seconds": null,
-  "spot_seconds": "124 ?",
+  "spots": 3,
+  "total_seconds": 202,
+  "spot_seconds": "124 48 30",
   "block_names": "Weather Sponsors",
-  "items": "Weather Sponsors | Weather Sponsors",
-  "next_item": ""
+  "items": "Weather Sponsors | Weather Sponsors | Weather Sponsors",
+  "next_item": "DR DAVE INTRO - HOW BITACHON WORKS"
+ },
+ {
+  "start_utc": "2026-12-25T15:11:11Z",
+  "start_et": "2026-12-25 10:11:11",
+  "hour_et": "2026-12-25 10:00",
+  "spots": 1,
+  "total_seconds": 19,
+  "spot_seconds": "19",
+  "block_names": "Weather Sponsors",
+  "items": "Weather Sponsors",
+  "next_item": "Glatstein R. Daniel - VAYECHI  Shakai  Tzadik of Ranaana"
+ },
+ {
+  "start_utc": "2026-12-25T15:14:28Z",
+  "start_et": "2026-12-25 10:14:28",
+  "hour_et": "2026-12-25 10:00",
+  "spots": 1,
+  "total_seconds": 55,
+  "spot_seconds": "55",
+  "block_names": "Weather Sponsors",
+  "items": "Weather Sponsors",
+  "next_item": "10:15\tEli Chait - Yismichu."
+ },
+ {
+  "start_utc": "2026-12-25T15:29:45Z",
+  "start_et": "2026-12-25 10:29:45",
+  "hour_et": "2026-12-25 10:00",
+  "spots": 5,
+  "total_seconds": 307,
+  "spot_seconds": "31 145 30 67 34",
+  "block_names": "Kol B'Ramah Sponsors",
+  "items": "Kol B'Ramah Sponsors | Kol B'Ramah Sponsors | Kol B'Ramah Sponsors | Kol B'Ramah Sponsors | Kol B'Ramah Sponsors",
+  "next_item": "Yosef Chaim  Chavivin - Chavivin"
+ },
+ {
+  "start_utc": "2026-12-25T16:00:00Z",
+  "start_et": "2026-12-25 11:00:00",
+  "hour_et": "2026-12-25 11:00",
+  "spots": 3,
+  "total_seconds": 204,
+  "spot_seconds": "124 76 4",
+  "block_names": "Weather Sponsors",
+  "items": "Weather Sponsors | Weather Sponsors | Weather Sponsors",
+  "next_item": "Ask Rabbi Leff  Kosher - Trivets"
  }
 ]
