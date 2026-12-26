@@ -23130,6 +23130,17 @@
   "spot_seconds": "277 25 180 ?",
   "block_names": "CANDLES AT 4:18",
   "items": "CANDLES AT 4:18 | CANDLES AT 4:18 | CANDLES AT 4:18 | CANDLES AT 4:18",
-  "next_item": ""
+  "next_item": " - 107.9  Kol  B'Ramah  Lakewood"
+ },
+ {
+  "start_utc": "2026-12-26T15:58:59Z",
+  "start_et": "2026-12-26 10:58:59",
+  "hour_et": "2026-12-26 10:00",
+  "spots": 1,
+  "total_seconds": 59,
+  "spot_seconds": "59",
+  "block_names": "107.9  Kol  B'Ramah  Lakewood",
+  "items": "107.9  Kol  B'Ramah  Lakewood",
+  "next_item": "Taussig 2 - Kedai"
  }
 ]
