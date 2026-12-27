@@ -23285,5 +23285,16 @@
   "block_names": "Tikun Chatzos",
   "items": "Tikun Chatzos",
   "next_item": "1:03\tLand of Your Soul - Al Naharos Bavel"
+ },
+ {
+  "start_utc": "2026-12-27T07:01:48Z",
+  "start_et": "2026-12-27 02:01:48",
+  "hour_et": "2026-12-27 02:00",
+  "spots": 1,
+  "total_seconds": 15,
+  "spot_seconds": "15",
+  "block_names": "Highest Frequncy",
+  "items": "Highest Frequncy",
+  "next_item": "2:02\tGuitar Soulo - Yismach"
  }
 ]
