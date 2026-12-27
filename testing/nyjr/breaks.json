@@ -23637,5 +23637,49 @@
   "block_names": "Weather Schedule Sponsors",
   "items": "Weather Schedule Sponsors",
   "next_item": "Baruch Levine   Kumzitz - Slach"
+ },
+ {
+  "start_utc": "2026-12-27T18:30:14Z",
+  "start_et": "2026-12-27 13:30:14",
+  "hour_et": "2026-12-27 13:00",
+  "spots": 1,
+  "total_seconds": 53,
+  "spot_seconds": "53",
+  "block_names": "Kol B'Ramah Sponsors",
+  "items": "Kol B'Ramah Sponsors",
+  "next_item": "RAV YERACHMIEL. MILLSTEIN - PARNOSSA K'HALACHA 4"
+ },
+ {
+  "start_utc": "2026-12-27T18:31:49Z",
+  "start_et": "2026-12-27 13:31:49",
+  "hour_et": "2026-12-27 13:00",
+  "spots": 2,
+  "total_seconds": 72,
+  "spot_seconds": "39 33",
+  "block_names": "Kol B'Ramah Sponsors",
+  "items": "Kol B'Ramah Sponsors | Kol B'Ramah Sponsors",
+  "next_item": "Uri Davidi Halevai - Belibi"
+ },
+ {
+  "start_utc": "2026-12-27T19:01:30Z",
+  "start_et": "2026-12-27 14:01:30",
+  "hour_et": "2026-12-27 14:00",
+  "spots": 3,
+  "total_seconds": 124,
+  "spot_seconds": "57 52 15",
+  "block_names": "Weather Schedule Sponsors",
+  "items": "Weather Schedule Sponsors | Weather Schedule Sponsors | Weather Schedule Sponsors",
+  "next_item": "Glatstein R. Daniel - SHEMOS   CHASAM SOFER  TRIBES IN 3 PESUKIM"
+ },
+ {
+  "start_utc": "2026-12-27T19:05:30Z",
+  "start_et": "2026-12-27 14:05:30",
+  "hour_et": "2026-12-27 14:00",
+  "spots": 2,
+  "total_seconds": 84,
+  "spot_seconds": "30 54",
+  "block_names": "Weather Schedule Sponsors",
+  "items": "Weather Schedule Sponsors | Weather Schedule Sponsors",
+  "next_item": "Ungar Shmueli - Amcha Yisrael"
  }
 ]
