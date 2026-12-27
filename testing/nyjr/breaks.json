@@ -23296,5 +23296,27 @@
   "block_names": "Highest Frequncy",
   "items": "Highest Frequncy",
   "next_item": "2:02\tGuitar Soulo - Yismach"
+ },
+ {
+  "start_utc": "2026-12-27T07:32:21Z",
+  "start_et": "2026-12-27 02:32:21",
+  "hour_et": "2026-12-27 02:00",
+  "spots": 1,
+  "total_seconds": 14,
+  "spot_seconds": "14",
+  "block_names": "Night Mix ID",
+  "items": "Night Mix ID",
+  "next_item": "Weber Berry - Chaim"
+ },
+ {
+  "start_utc": "2026-12-27T08:00:51Z",
+  "start_et": "2026-12-27 03:00:51",
+  "hour_et": "2026-12-27 03:00",
+  "spots": 1,
+  "total_seconds": 14,
+  "spot_seconds": "14",
+  "block_names": "Highest Frequncy",
+  "items": "Highest Frequncy",
+  "next_item": "Aslan Rav - Segulah   Hafkeid Alav"
  }
 ]
