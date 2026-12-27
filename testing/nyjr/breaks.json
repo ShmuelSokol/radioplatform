@@ -23725,5 +23725,49 @@
   "block_names": "Weather Schedule Sponsors",
   "items": "Weather Schedule Sponsors | Weather Schedule Sponsors | Weather Schedule Sponsors",
   "next_item": "DR DAVE INTRO - HOW BITACHON WORKS"
+ },
+ {
+  "start_utc": "2026-12-27T20:08:29Z",
+  "start_et": "2026-12-27 15:08:29",
+  "hour_et": "2026-12-27 15:00",
+  "spots": 1,
+  "total_seconds": 19,
+  "spot_seconds": "19",
+  "block_names": "Weather Schedule Sponsors",
+  "items": "Weather Schedule Sponsors",
+  "next_item": "Glatstein R. Daniel - SHEMOS   600 BRICKS  FARECH X 2"
+ },
+ {
+  "start_utc": "2026-12-27T20:09:38Z",
+  "start_et": "2026-12-27 15:09:38",
+  "hour_et": "2026-12-27 15:00",
+  "spots": 1,
+  "total_seconds": 54,
+  "spot_seconds": "54",
+  "block_names": "Weather Schedule Sponsors",
+  "items": "Weather Schedule Sponsors",
+  "next_item": "URI DAVIDI - Ani Chai"
+ },
+ {
+  "start_utc": "2026-12-27T20:35:01Z",
+  "start_et": "2026-12-27 15:35:01",
+  "hour_et": "2026-12-27 15:00",
+  "spots": 3,
+  "total_seconds": 189,
+  "spot_seconds": "59 70 60",
+  "block_names": "Kol B'Ramah Sponsors",
+  "items": "Kol B'Ramah Sponsors | Kol B'Ramah Sponsors | Kol B'Ramah Sponsors",
+  "next_item": "Yonatan Razel - Vaarstich."
+ },
+ {
+  "start_utc": "2026-12-27T21:03:21Z",
+  "start_et": "2026-12-27 16:03:21",
+  "hour_et": "2026-12-27 16:00",
+  "spots": 3,
+  "total_seconds": 160,
+  "spot_seconds": "63 63 34",
+  "block_names": "Weather Schedule Sponsors",
+  "items": "Weather Schedule Sponsors | Weather Schedule Sponsors | Weather Schedule Sponsors",
+  "next_item": "Glatstein R. Daniel - SHEMOS   YOSEF DOWN TO EGYPT"
  }
 ]
