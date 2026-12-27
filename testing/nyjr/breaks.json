@@ -23466,11 +23466,44 @@
   "start_utc": "2026-12-27T14:06:53Z",
   "start_et": "2026-12-27 09:06:53",
   "hour_et": "2026-12-27 09:00",
+  "spots": 2,
+  "total_seconds": 84,
+  "spot_seconds": "54 30",
+  "block_names": "Weather Sponsors",
+  "items": "Weather Sponsors | Weather Sponsors",
+  "next_item": "Miami Boys Choir  Ut Ut - V'Shum"
+ },
+ {
+  "start_utc": "2026-12-27T14:31:04Z",
+  "start_et": "2026-12-27 09:31:04",
+  "hour_et": "2026-12-27 09:00",
+  "spots": 2,
+  "total_seconds": 146,
+  "spot_seconds": "79 67",
+  "block_names": "Kol B'Ramah Sponsors",
+  "items": "Kol B'Ramah Sponsors | Kol B'Ramah Sponsors",
+  "next_item": "Yehudah  Oh Yerushalayim - Umacha."
+ },
+ {
+  "start_utc": "2026-12-27T15:01:33Z",
+  "start_et": "2026-12-27 10:01:33",
+  "hour_et": "2026-12-27 10:00",
+  "spots": 2,
+  "total_seconds": 106,
+  "spot_seconds": "57 49",
+  "block_names": "Weather Sponsors",
+  "items": "Weather Sponsors | Weather Sponsors",
+  "next_item": "DR DAVE INTRO - HOW BITACHON WORKS"
+ },
+ {
+  "start_utc": "2026-12-27T15:06:03Z",
+  "start_et": "2026-12-27 10:06:03",
+  "hour_et": "2026-12-27 10:00",
   "spots": 1,
-  "total_seconds": null,
-  "spot_seconds": "?",
+  "total_seconds": 19,
+  "spot_seconds": "19",
   "block_names": "Weather Sponsors",
   "items": "Weather Sponsors",
-  "next_item": ""
+  "next_item": "Glatstein R. Daniel - SHEMOS   THEY DIED RASHI POOR"
  }
 ]
