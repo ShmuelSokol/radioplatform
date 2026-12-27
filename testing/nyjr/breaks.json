@@ -23164,5 +23164,27 @@
   "block_names": "Childrens Hour",
   "items": "Childrens Hour | Childrens Hour",
   "next_item": "Eli Marcus - Chavivi"
+ },
+ {
+  "start_utc": "2026-12-26T23:35:26Z",
+  "start_et": "2026-12-26 18:35:26",
+  "hour_et": "2026-12-26 18:00",
+  "spots": 1,
+  "total_seconds": 54,
+  "spot_seconds": "54",
+  "block_names": "Kol B'Ramah Sponsors",
+  "items": "Kol B'Ramah Sponsors",
+  "next_item": "Zeh  Yoely Greenfeld - Zeh"
+ },
+ {
+  "start_utc": "2026-12-26T23:59:59Z",
+  "start_et": "2026-12-26 18:59:59",
+  "hour_et": "2026-12-26 18:00",
+  "spots": 3,
+  "total_seconds": 170,
+  "spot_seconds": "79 61 30",
+  "block_names": "Krias Shema Al HaMitah",
+  "items": "Krias Shema Al HaMitah | Krias Shema Al HaMitah | Krias Shema Al HaMitah",
+  "next_item": "Moishele's Tefillah Tree - intro Moisheles tefilah tree"
  }
 ]
