@@ -23544,10 +23544,32 @@
   "start_et": "2026-12-27 11:06:20",
   "hour_et": "2026-12-27 11:00",
   "spots": 1,
-  "total_seconds": null,
-  "spot_seconds": "?",
+  "total_seconds": 74,
+  "spot_seconds": "74",
   "block_names": "Weather Sponsors",
   "items": "Weather Sponsors",
-  "next_item": ""
+  "next_item": "Yumi - Mizmor"
+ },
+ {
+  "start_utc": "2026-12-27T16:32:25Z",
+  "start_et": "2026-12-27 11:32:25",
+  "hour_et": "2026-12-27 11:00",
+  "spots": 3,
+  "total_seconds": 137,
+  "spot_seconds": "34 72 31",
+  "block_names": "Kol B'Ramah Sponsors",
+  "items": "Kol B'Ramah Sponsors | Kol B'Ramah Sponsors | Kol B'Ramah Sponsors",
+  "next_item": "Freilach Band - Achas Shoalti"
+ },
+ {
+  "start_utc": "2026-12-27T17:03:06Z",
+  "start_et": "2026-12-27 12:03:06",
+  "hour_et": "2026-12-27 12:00",
+  "spots": 3,
+  "total_seconds": 143,
+  "spot_seconds": "68 54 21",
+  "block_names": "Weather Schedule Sponsors",
+  "items": "Weather Schedule Sponsors | Weather Schedule Sponsors | Weather Schedule Sponsors",
+  "next_item": "Pliskin  My Father My King - 116  Feeling Important"
  }
 ]
