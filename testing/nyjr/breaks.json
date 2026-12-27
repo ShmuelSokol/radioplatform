@@ -23571,5 +23571,71 @@
   "block_names": "Weather Schedule Sponsors",
   "items": "Weather Schedule Sponsors | Weather Schedule Sponsors | Weather Schedule Sponsors",
   "next_item": "Pliskin  My Father My King - 116  Feeling Important"
+ },
+ {
+  "start_utc": "2026-12-27T17:08:19Z",
+  "start_et": "2026-12-27 12:08:19",
+  "hour_et": "2026-12-27 12:00",
+  "spots": 1,
+  "total_seconds": 5,
+  "spot_seconds": "5",
+  "block_names": "Weather Schedule Sponsors",
+  "items": "Weather Schedule Sponsors",
+  "next_item": "12:08\tGlatstein\tshemot  chofetz - Pursuers Didn't Die2020"
+ },
+ {
+  "start_utc": "2026-12-27T17:09:33Z",
+  "start_et": "2026-12-27 12:09:33",
+  "hour_et": "2026-12-27 12:00",
+  "spots": 2,
+  "total_seconds": 85,
+  "spot_seconds": "30 55",
+  "block_names": "Weather Schedule Sponsors",
+  "items": "Weather Schedule Sponsors | Weather Schedule Sponsors",
+  "next_item": "Yumi - Ten Lo"
+ },
+ {
+  "start_utc": "2026-12-27T17:32:08Z",
+  "start_et": "2026-12-27 12:32:08",
+  "hour_et": "2026-12-27 12:00",
+  "spots": 3,
+  "total_seconds": 174,
+  "spot_seconds": "54 54 66",
+  "block_names": "Kol B'Ramah Sponsors",
+  "items": "Kol B'Ramah Sponsors | Kol B'Ramah Sponsors | Kol B'Ramah Sponsors",
+  "next_item": "Shulem Lemmer - Kol Zman"
+ },
+ {
+  "start_utc": "2026-12-27T17:59:56Z",
+  "start_et": "2026-12-27 12:59:56",
+  "hour_et": "2026-12-27 12:00",
+  "spots": 3,
+  "total_seconds": 140,
+  "spot_seconds": "94 31 15",
+  "block_names": "Weather Schedule Sponsors",
+  "items": "Weather Schedule Sponsors | Weather Schedule Sponsors | Weather Schedule Sponsors",
+  "next_item": "Rabbi Leff Fund - 518 323 0376    ID 64848"
+ },
+ {
+  "start_utc": "2026-12-27T18:03:56Z",
+  "start_et": "2026-12-27 13:03:56",
+  "hour_et": "2026-12-27 13:00",
+  "spots": 1,
+  "total_seconds": 29,
+  "spot_seconds": "29",
+  "block_names": "Weather Schedule Sponsors",
+  "items": "Weather Schedule Sponsors",
+  "next_item": "Glatstein R. Daniel - SHEMOS   YISROEL  CHASAM SOFER REMEZ"
+ },
+ {
+  "start_utc": "2026-12-27T18:05:49Z",
+  "start_et": "2026-12-27 13:05:49",
+  "hour_et": "2026-12-27 13:00",
+  "spots": 1,
+  "total_seconds": 54,
+  "spot_seconds": "54",
+  "block_names": "Weather Schedule Sponsors",
+  "items": "Weather Schedule Sponsors",
+  "next_item": "Baruch Levine   Kumzitz - Slach"
  }
 ]
