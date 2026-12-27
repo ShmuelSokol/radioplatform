@@ -23505,5 +23505,49 @@
   "block_names": "Weather Sponsors",
   "items": "Weather Sponsors",
   "next_item": "Glatstein R. Daniel - SHEMOS   THEY DIED RASHI POOR"
+ },
+ {
+  "start_utc": "2026-12-27T15:07:30Z",
+  "start_et": "2026-12-27 10:07:30",
+  "hour_et": "2026-12-27 10:00",
+  "spots": 1,
+  "total_seconds": 55,
+  "spot_seconds": "55",
+  "block_names": "Weather Sponsors",
+  "items": "Weather Sponsors",
+  "next_item": "Koli el HaShem - Ohr Chadash"
+ },
+ {
+  "start_utc": "2026-12-27T15:30:55Z",
+  "start_et": "2026-12-27 10:30:55",
+  "hour_et": "2026-12-27 10:00",
+  "spots": 4,
+  "total_seconds": 193,
+  "spot_seconds": "31 31 78 53",
+  "block_names": "Kol B'Ramah Sponsors",
+  "items": "Kol B'Ramah Sponsors | Kol B'Ramah Sponsors | Kol B'Ramah Sponsors | Kol B'Ramah Sponsors",
+  "next_item": "Simply Tsfat  Fresh Air - Melody"
+ },
+ {
+  "start_utc": "2026-12-27T15:59:56Z",
+  "start_et": "2026-12-27 10:59:56",
+  "hour_et": "2026-12-27 10:00",
+  "spots": 2,
+  "total_seconds": 111,
+  "spot_seconds": "74 37",
+  "block_names": "Weather Sponsors",
+  "items": "Weather Sponsors | Weather Sponsors",
+  "next_item": "Ask Rabbi Leff - Ritalin on Shabbos"
+ },
+ {
+  "start_utc": "2026-12-27T16:06:20Z",
+  "start_et": "2026-12-27 11:06:20",
+  "hour_et": "2026-12-27 11:00",
+  "spots": 1,
+  "total_seconds": null,
+  "spot_seconds": "?",
+  "block_names": "Weather Sponsors",
+  "items": "Weather Sponsors",
+  "next_item": ""
  }
 ]
