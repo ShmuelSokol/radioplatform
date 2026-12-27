@@ -23681,5 +23681,49 @@
   "block_names": "Weather Schedule Sponsors",
   "items": "Weather Schedule Sponsors | Weather Schedule Sponsors",
   "next_item": "Ungar Shmueli - Amcha Yisrael"
+ },
+ {
+  "start_utc": "2026-12-27T19:20:00Z",
+  "start_et": "2026-12-27 14:20:00",
+  "hour_et": "2026-12-27 14:00",
+  "spots": 1,
+  "total_seconds": 34,
+  "spot_seconds": "34",
+  "block_names": "Kol B'Ramah Sponsors",
+  "items": "Kol B'Ramah Sponsors",
+  "next_item": "14:20\tAvodas Tzedakah -Kaufman\tHabita - A.K. A. Pella"
+ },
+ {
+  "start_utc": "2026-12-27T19:30:00Z",
+  "start_et": "2026-12-27 14:30:00",
+  "hour_et": "2026-12-27 14:00",
+  "spots": 1,
+  "total_seconds": 62,
+  "spot_seconds": "62",
+  "block_names": "Kol B'Ramah Sponsors",
+  "items": "Kol B'Ramah Sponsors",
+  "next_item": "DOVID LOWY - Hu Yigal"
+ },
+ {
+  "start_utc": "2026-12-27T19:39:00Z",
+  "start_et": "2026-12-27 14:39:00",
+  "hour_et": "2026-12-27 14:00",
+  "spots": 1,
+  "total_seconds": 53,
+  "spot_seconds": "53",
+  "block_names": "Kol B'Ramah Sponsors",
+  "items": "Kol B'Ramah Sponsors",
+  "next_item": "Weber    Thank You - Tatte"
+ },
+ {
+  "start_utc": "2026-12-27T20:02:53Z",
+  "start_et": "2026-12-27 15:02:53",
+  "hour_et": "2026-12-27 15:00",
+  "spots": 3,
+  "total_seconds": 139,
+  "spot_seconds": "11 80 48",
+  "block_names": "Weather Schedule Sponsors",
+  "items": "Weather Schedule Sponsors | Weather Schedule Sponsors | Weather Schedule Sponsors",
+  "next_item": "DR DAVE INTRO - HOW BITACHON WORKS"
  }
 ]
