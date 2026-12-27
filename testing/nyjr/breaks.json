@@ -23230,5 +23230,16 @@
   "block_names": "Mesivta D'Rakia",
   "items": "Mesivta D'Rakia | Mesivta D'Rakia | Mesivta D'Rakia",
   "next_item": "ERPS MAYER - THE KADDISH THAT WASN'T"
+ },
+ {
+  "start_utc": "2026-12-27T03:05:37Z",
+  "start_et": "2026-12-26 22:05:37",
+  "hour_et": "2026-12-26 22:00",
+  "spots": 3,
+  "total_seconds": null,
+  "spot_seconds": "54 29 ?",
+  "block_names": "Kol B'Ramah Sponsors",
+  "items": "Kol B'Ramah Sponsors | Kol B'Ramah Sponsors | Kol B'Ramah Sponsors",
+  "next_item": ""
  }
 ]
