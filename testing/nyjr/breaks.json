@@ -23252,5 +23252,38 @@
   "block_names": "Mesivta D'Rakia | Kol B'Ramah Sponsors",
   "items": "Mesivta D'Rakia | Kol B'Ramah Sponsors | Kol B'Ramah Sponsors | Mesivta D'Rakia | Mesivta D'Rakia | Mesivta D'Rakia",
   "next_item": "GLATSTEIN R, DANIEL - SHEMOS  BURNING BUSH  RAV MATTISYAHU"
+ },
+ {
+  "start_utc": "2026-12-27T05:07:08Z",
+  "start_et": "2026-12-27 00:07:08",
+  "hour_et": "2026-12-27 00:00",
+  "spots": 3,
+  "total_seconds": 175,
+  "spot_seconds": "93 23 59",
+  "block_names": "Mesivta D'Rakia | Kol B'Ramah Sponsors",
+  "items": "Mesivta D'Rakia | Kol B'Ramah Sponsors | Kol B'Ramah Sponsors",
+  "next_item": "Shlomo's Stories 1 - Yossele the Holy Miser"
+ },
+ {
+  "start_utc": "2026-12-27T05:51:32Z",
+  "start_et": "2026-12-27 00:51:32",
+  "hour_et": "2026-12-27 00:00",
+  "spots": 1,
+  "total_seconds": 30,
+  "spot_seconds": "30",
+  "block_names": "107.9  Kol  B'Ramah  Lakewood",
+  "items": "107.9  Kol  B'Ramah  Lakewood",
+  "next_item": "0:52\tShoshanna - 2"
+ },
+ {
+  "start_utc": "2026-12-27T06:02:53Z",
+  "start_et": "2026-12-27 01:02:53",
+  "hour_et": "2026-12-27 01:00",
+  "spots": 1,
+  "total_seconds": 29,
+  "spot_seconds": "29",
+  "block_names": "Tikun Chatzos",
+  "items": "Tikun Chatzos",
+  "next_item": "1:03\tLand of Your Soul - Al Naharos Bavel"
  }
 ]
