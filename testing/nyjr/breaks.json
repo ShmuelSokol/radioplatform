@@ -23813,5 +23813,38 @@
   "block_names": "Weather Schedule Sponsors",
   "items": "Weather Schedule Sponsors | Weather Schedule Sponsors | Weather Schedule Sponsors",
   "next_item": "17:03\tGlatstein\tShovavim - A - Leap - Year 010124"
+ },
+ {
+  "start_utc": "2026-12-27T22:10:01Z",
+  "start_et": "2026-12-27 17:10:01",
+  "hour_et": "2026-12-27 17:00",
+  "spots": 1,
+  "total_seconds": 55,
+  "spot_seconds": "55",
+  "block_names": "Weather Schedule Sponsors",
+  "items": "Weather Schedule Sponsors",
+  "next_item": "Shloime Taussig   5 Kolos - Im Omarti"
+ },
+ {
+  "start_utc": "2026-12-27T22:30:27Z",
+  "start_et": "2026-12-27 17:30:27",
+  "hour_et": "2026-12-27 17:00",
+  "spots": 3,
+  "total_seconds": 169,
+  "spot_seconds": "51 58 60",
+  "block_names": "Kol B'Ramah Sponsors",
+  "items": "Kol B'Ramah Sponsors | Kol B'Ramah Sponsors | Kol B'Ramah Sponsors",
+  "next_item": "Shulem Lemmer - K'sheulu Moshe"
+ },
+ {
+  "start_utc": "2026-12-27T23:00:00Z",
+  "start_et": "2026-12-27 18:00:00",
+  "hour_et": "2026-12-27 18:00",
+  "spots": 4,
+  "total_seconds": 254,
+  "spot_seconds": "82 72 70 30",
+  "block_names": "Childrens Hour",
+  "items": "Childrens Hour | Childrens Hour | Childrens Hour | Childrens Hour",
+  "next_item": "Yanky Strudel - Welcome to Kosher Kitchen 1"
  }
 ]
