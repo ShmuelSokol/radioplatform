@@ -23769,5 +23769,49 @@
   "block_names": "Weather Schedule Sponsors",
   "items": "Weather Schedule Sponsors | Weather Schedule Sponsors | Weather Schedule Sponsors",
   "next_item": "Glatstein R. Daniel - SHEMOS   YOSEF DOWN TO EGYPT"
+ },
+ {
+  "start_utc": "2026-12-27T21:08:01Z",
+  "start_et": "2026-12-27 16:08:01",
+  "hour_et": "2026-12-27 16:00",
+  "spots": 1,
+  "total_seconds": 55,
+  "spot_seconds": "55",
+  "block_names": "Weather Schedule Sponsors",
+  "items": "Weather Schedule Sponsors",
+  "next_item": "Craimer - V'choo Kechoson"
+ },
+ {
+  "start_utc": "2026-12-27T21:17:59Z",
+  "start_et": "2026-12-27 16:17:59",
+  "hour_et": "2026-12-27 16:00",
+  "spots": 1,
+  "total_seconds": 53,
+  "spot_seconds": "53",
+  "block_names": "CANDLES AT 4:23",
+  "items": "CANDLES AT 4:23",
+  "next_item": "Simcha Jacoby - Neshumeh Yeseireh"
+ },
+ {
+  "start_utc": "2026-12-27T21:32:37Z",
+  "start_et": "2026-12-27 16:32:37",
+  "hour_et": "2026-12-27 16:00",
+  "spots": 3,
+  "total_seconds": 120,
+  "spot_seconds": "30 58 32",
+  "block_names": "Kol B'Ramah Sponsors",
+  "items": "Kol B'Ramah Sponsors | Kol B'Ramah Sponsors | Kol B'Ramah Sponsors",
+  "next_item": "Craimer  Nashir B'Yachad - V'ani Sefilasi"
+ },
+ {
+  "start_utc": "2026-12-27T22:01:15Z",
+  "start_et": "2026-12-27 17:01:15",
+  "hour_et": "2026-12-27 17:00",
+  "spots": 3,
+  "total_seconds": 141,
+  "spot_seconds": "63 49 29",
+  "block_names": "Weather Schedule Sponsors",
+  "items": "Weather Schedule Sponsors | Weather Schedule Sponsors | Weather Schedule Sponsors",
+  "next_item": "17:03\tGlatstein\tShovavim - A - Leap - Year 010124"
  }
 ]
