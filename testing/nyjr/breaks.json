@@ -23186,5 +23186,16 @@
   "block_names": "Krias Shema Al HaMitah",
   "items": "Krias Shema Al HaMitah | Krias Shema Al HaMitah | Krias Shema Al HaMitah",
   "next_item": "Moishele's Tefillah Tree - intro Moisheles tefilah tree"
+ },
+ {
+  "start_utc": "2026-12-27T01:02:14Z",
+  "start_et": "2026-12-26 20:02:14",
+  "hour_et": "2026-12-26 20:00",
+  "spots": 2,
+  "total_seconds": 131,
+  "spot_seconds": "47 84",
+  "block_names": "More Stories for Kids",
+  "items": "More Stories for Kids | More Stories for Kids",
+  "next_item": "Moishele's Tefillah Tree - continue moisheles tefilah tree"
  }
 ]
