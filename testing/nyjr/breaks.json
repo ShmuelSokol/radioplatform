@@ -23428,5 +23428,49 @@
   "block_names": "Weather Sponsors",
   "items": "Weather Sponsors | Weather Sponsors",
   "next_item": "Gertner  Serenity - You"
+ },
+ {
+  "start_utc": "2026-12-27T13:32:33Z",
+  "start_et": "2026-12-27 08:32:33",
+  "hour_et": "2026-12-27 08:00",
+  "spots": 5,
+  "total_seconds": 242,
+  "spot_seconds": "46 66 38 60 32",
+  "block_names": "Sponsors",
+  "items": "Sponsors | Sponsors | Sponsors | Sponsors | Sponsors",
+  "next_item": "Baruch Levine  Bonim Atem - Yom Zeh"
+ },
+ {
+  "start_utc": "2026-12-27T13:59:57Z",
+  "start_et": "2026-12-27 08:59:57",
+  "hour_et": "2026-12-27 08:00",
+  "spots": 3,
+  "total_seconds": 134,
+  "spot_seconds": "74 56 4",
+  "block_names": "Weather Sponsors",
+  "items": "Weather Sponsors | Weather Sponsors | Weather Sponsors",
+  "next_item": "Pliskin R. Zeleg Encourage - Encourage 19 story"
+ },
+ {
+  "start_utc": "2026-12-27T14:04:05Z",
+  "start_et": "2026-12-27 09:04:05",
+  "hour_et": "2026-12-27 09:00",
+  "spots": 1,
+  "total_seconds": 6,
+  "spot_seconds": "6",
+  "block_names": "Weather Sponsors",
+  "items": "Weather Sponsors",
+  "next_item": "Glatstein R. Daniel - SHEMOS   GATHER SCATTER"
+ },
+ {
+  "start_utc": "2026-12-27T14:06:53Z",
+  "start_et": "2026-12-27 09:06:53",
+  "hour_et": "2026-12-27 09:00",
+  "spots": 1,
+  "total_seconds": null,
+  "spot_seconds": "?",
+  "block_names": "Weather Sponsors",
+  "items": "Weather Sponsors",
+  "next_item": ""
  }
 ]
