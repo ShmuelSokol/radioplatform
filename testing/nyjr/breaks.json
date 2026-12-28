@@ -23923,5 +23923,27 @@
   "block_names": "Weather Schedule Sponsors",
   "items": "Weather Schedule Sponsors",
   "next_item": "Kempeh  Moshiach - Ki Heharim"
+ },
+ {
+  "start_utc": "2026-12-28T01:29:39Z",
+  "start_et": "2026-12-27 20:29:39",
+  "hour_et": "2026-12-27 20:00",
+  "spots": 2,
+  "total_seconds": 68,
+  "spot_seconds": "35 33",
+  "block_names": "Kol B'Ramah Sponsors",
+  "items": "Kol B'Ramah Sponsors | Kol B'Ramah Sponsors",
+  "next_item": "Shmuly Schneider - Liros Bunim"
+ },
+ {
+  "start_utc": "2026-12-28T01:37:04Z",
+  "start_et": "2026-12-27 20:37:04",
+  "hour_et": "2026-12-27 20:00",
+  "spots": 1,
+  "total_seconds": 38,
+  "spot_seconds": "38",
+  "block_names": "Kol B'Ramah Sponsors",
+  "items": "Kol B'Ramah Sponsors",
+  "next_item": "GERTNER  ADEI AD - Pischi Li"
  }
 ]
