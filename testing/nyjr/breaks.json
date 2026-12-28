@@ -24330,5 +24330,49 @@
   "block_names": "Weather Schedule Sponsors",
   "items": "Weather Schedule Sponsors",
   "next_item": "Yonatan Razel - Dror Yikra"
+ },
+ {
+  "start_utc": "2026-12-28T18:30:05Z",
+  "start_et": "2026-12-28 13:30:05",
+  "hour_et": "2026-12-28 13:00",
+  "spots": 2,
+  "total_seconds": 93,
+  "spot_seconds": "54 39",
+  "block_names": "Kol B'Ramah Sponsors",
+  "items": "Kol B'Ramah Sponsors | Kol B'Ramah Sponsors",
+  "next_item": "13:31\tOorah - Sunrise"
+ },
+ {
+  "start_utc": "2026-12-28T18:36:50Z",
+  "start_et": "2026-12-28 13:36:50",
+  "hour_et": "2026-12-28 13:00",
+  "spots": 1,
+  "total_seconds": 34,
+  "spot_seconds": "34",
+  "block_names": "Kol B'Ramah Sponsors",
+  "items": "Kol B'Ramah Sponsors",
+  "next_item": "Hasc 20 - Forever One"
+ },
+ {
+  "start_utc": "2026-12-28T19:01:02Z",
+  "start_et": "2026-12-28 14:01:02",
+  "hour_et": "2026-12-28 14:00",
+  "spots": 2,
+  "total_seconds": 122,
+  "spot_seconds": "71 51",
+  "block_names": "Weather Schedule Sponsors",
+  "items": "Weather Schedule Sponsors | Weather Schedule Sponsors",
+  "next_item": "Glatstein R. Daniel - SHEMOS   GATHER SCATTER"
+ },
+ {
+  "start_utc": "2026-12-28T19:05:46Z",
+  "start_et": "2026-12-28 14:05:46",
+  "hour_et": "2026-12-28 14:00",
+  "spots": 2,
+  "total_seconds": null,
+  "spot_seconds": "29 ?",
+  "block_names": "Weather Schedule Sponsors",
+  "items": "Weather Schedule Sponsors | Weather Schedule Sponsors",
+  "next_item": ""
  }
 ]
