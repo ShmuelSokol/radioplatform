@@ -24429,5 +24429,49 @@
   "block_names": "Weather Schedule Sponsors",
   "items": "Weather Schedule Sponsors",
   "next_item": "Glatstein - shemot   name yisroel  2018"
+ },
+ {
+  "start_utc": "2026-12-28T20:08:35Z",
+  "start_et": "2026-12-28 15:08:35",
+  "hour_et": "2026-12-28 15:00",
+  "spots": 1,
+  "total_seconds": 54,
+  "spot_seconds": "54",
+  "block_names": "Weather Schedule Sponsors",
+  "items": "Weather Schedule Sponsors",
+  "next_item": "SHMUELI BRAZIL - Veyavo Melech Hakavod"
+ },
+ {
+  "start_utc": "2026-12-28T20:32:32Z",
+  "start_et": "2026-12-28 15:32:32",
+  "hour_et": "2026-12-28 15:00",
+  "spots": 4,
+  "total_seconds": 189,
+  "spot_seconds": "30 67 63 29",
+  "block_names": "Kol B'Ramah Sponsors",
+  "items": "Kol B'Ramah Sponsors | Kol B'Ramah Sponsors | Kol B'Ramah Sponsors | Kol B'Ramah Sponsors",
+  "next_item": "Miami Boys Choir 2011 - Ki Lecha"
+ },
+ {
+  "start_utc": "2026-12-28T21:02:20Z",
+  "start_et": "2026-12-28 16:02:20",
+  "hour_et": "2026-12-28 16:00",
+  "spots": 3,
+  "total_seconds": 159,
+  "spot_seconds": "61 63 35",
+  "block_names": "Weather Schedule Sponsors",
+  "items": "Weather Schedule Sponsors | Weather Schedule Sponsors | Weather Schedule Sponsors",
+  "next_item": "Glatstein R. Daniel - SHEMOS   600 BRICKS  FARECH X 2"
+ },
+ {
+  "start_utc": "2026-12-28T21:05:48Z",
+  "start_et": "2026-12-28 16:05:48",
+  "hour_et": "2026-12-28 16:00",
+  "spots": 1,
+  "total_seconds": 55,
+  "spot_seconds": "55",
+  "block_names": "Weather Schedule Sponsors",
+  "items": "Weather Schedule Sponsors",
+  "next_item": "Kunstler, Aryeh - Az Yashir"
  }
 ]
