@@ -24033,5 +24033,27 @@
   "block_names": "Rain Forest",
   "items": "Rain Forest",
   "next_item": "4:07\tNakai - Red Wind"
+ },
+ {
+  "start_utc": "2026-12-28T09:31:59Z",
+  "start_et": "2026-12-28 04:31:59",
+  "hour_et": "2026-12-28 04:00",
+  "spots": 2,
+  "total_seconds": 259,
+  "spot_seconds": "14 245",
+  "block_names": "Night Mix ID | Rain Forest",
+  "items": "Night Mix ID | Rain Forest",
+  "next_item": "Rainforest Magic - Living Galleries"
+ },
+ {
+  "start_utc": "2026-12-28T10:05:41Z",
+  "start_et": "2026-12-28 05:05:41",
+  "hour_et": "2026-12-28 05:00",
+  "spots": 1,
+  "total_seconds": 15,
+  "spot_seconds": "15",
+  "block_names": "Highest Frequncy",
+  "items": "Highest Frequncy",
+  "next_item": "5:05\tCall Of The Mountain\tMizmor L'david - Carlebach"
  }
 ]
