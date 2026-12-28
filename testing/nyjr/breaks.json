@@ -24369,10 +24369,65 @@
   "start_et": "2026-12-28 14:05:46",
   "hour_et": "2026-12-28 14:00",
   "spots": 2,
-  "total_seconds": null,
-  "spot_seconds": "29 ?",
+  "total_seconds": 84,
+  "spot_seconds": "29 55",
   "block_names": "Weather Schedule Sponsors",
   "items": "Weather Schedule Sponsors | Weather Schedule Sponsors",
-  "next_item": ""
+  "next_item": "YBC 6 - Y'Halilu"
+ },
+ {
+  "start_utc": "2026-12-28T19:19:57Z",
+  "start_et": "2026-12-28 14:19:57",
+  "hour_et": "2026-12-28 14:00",
+  "spots": 1,
+  "total_seconds": 35,
+  "spot_seconds": "35",
+  "block_names": "Kol B'Ramah Sponsors",
+  "items": "Kol B'Ramah Sponsors",
+  "next_item": "Sheves Achim 2 - Hu HaElokim"
+ },
+ {
+  "start_utc": "2026-12-28T19:29:57Z",
+  "start_et": "2026-12-28 14:29:57",
+  "hour_et": "2026-12-28 14:00",
+  "spots": 1,
+  "total_seconds": 63,
+  "spot_seconds": "63",
+  "block_names": "Kol B'Ramah Sponsors",
+  "items": "Kol B'Ramah Sponsors",
+  "next_item": "URI DAVIDI   ANI CHAI - Ata Imadi"
+ },
+ {
+  "start_utc": "2026-12-28T19:38:57Z",
+  "start_et": "2026-12-28 14:38:57",
+  "hour_et": "2026-12-28 14:00",
+  "spots": 1,
+  "total_seconds": 53,
+  "spot_seconds": "53",
+  "block_names": "Kol B'Ramah Sponsors",
+  "items": "Kol B'Ramah Sponsors",
+  "next_item": "Simcha Leiner 3 - V'heishiv"
+ },
+ {
+  "start_utc": "2026-12-28T20:02:02Z",
+  "start_et": "2026-12-28 15:02:02",
+  "hour_et": "2026-12-28 15:00",
+  "spots": 3,
+  "total_seconds": 138,
+  "spot_seconds": "89 33 16",
+  "block_names": "Weather Schedule Sponsors",
+  "items": "Weather Schedule Sponsors | Weather Schedule Sponsors | Weather Schedule Sponsors",
+  "next_item": "DR DAVE INTRO - HOW BITACHON WORKS"
+ },
+ {
+  "start_utc": "2026-12-28T20:06:36Z",
+  "start_et": "2026-12-28 15:06:36",
+  "hour_et": "2026-12-28 15:00",
+  "spots": 1,
+  "total_seconds": 19,
+  "spot_seconds": "19",
+  "block_names": "Weather Schedule Sponsors",
+  "items": "Weather Schedule Sponsors",
+  "next_item": "Glatstein - shemot   name yisroel  2018"
  }
 ]
