@@ -23945,5 +23945,27 @@
   "block_names": "Kol B'Ramah Sponsors",
   "items": "Kol B'Ramah Sponsors",
   "next_item": "GERTNER  ADEI AD - Pischi Li"
+ },
+ {
+  "start_utc": "2026-12-28T05:09:47Z",
+  "start_et": "2026-12-28 00:09:47",
+  "hour_et": "2026-12-28 00:00",
+  "spots": 2,
+  "total_seconds": 87,
+  "spot_seconds": "33 54",
+  "block_names": "Kol B'Ramah Sponsors",
+  "items": "Kol B'Ramah Sponsors | Kol B'Ramah Sponsors",
+  "next_item": "Shlomo at Dr Ritchies - 5 Mizmor Ldavid Nigun"
+ },
+ {
+  "start_utc": "2026-12-28T06:04:20Z",
+  "start_et": "2026-12-28 01:04:20",
+  "hour_et": "2026-12-28 01:00",
+  "spots": 2,
+  "total_seconds": 59,
+  "spot_seconds": "30 29",
+  "block_names": "107.9  Kol  B'Ramah  Lakewood | Tikun Chatzos",
+  "items": "107.9  Kol  B'Ramah  Lakewood | Tikun Chatzos",
+  "next_item": "Meydad Tasa - Al Naharos Bavel"
  }
 ]
