@@ -24226,10 +24226,32 @@
   "start_et": "2026-12-28 11:06:16",
   "hour_et": "2026-12-28 11:00",
   "spots": 1,
-  "total_seconds": null,
-  "spot_seconds": "?",
+  "total_seconds": 74,
+  "spot_seconds": "74",
   "block_names": "Weather Sponsors",
   "items": "Weather Sponsors",
+  "next_item": "Shalsheles 7 - Ki Mitzion"
+ },
+ {
+  "start_utc": "2026-12-28T16:31:11Z",
+  "start_et": "2026-12-28 11:31:11",
+  "hour_et": "2026-12-28 11:00",
+  "spots": 2,
+  "total_seconds": 127,
+  "spot_seconds": "70 57",
+  "block_names": "Kol B'Ramah Sponsors",
+  "items": "Kol B'Ramah Sponsors | Kol B'Ramah Sponsors",
+  "next_item": "Mizumen - Mimkomcha"
+ },
+ {
+  "start_utc": "2026-12-28T17:04:58Z",
+  "start_et": "2026-12-28 12:04:58",
+  "hour_et": "2026-12-28 12:00",
+  "spots": 3,
+  "total_seconds": null,
+  "spot_seconds": "65 56 ?",
+  "block_names": "Weather Schedule Sponsors",
+  "items": "Weather Schedule Sponsors | Weather Schedule Sponsors | Weather Schedule Sponsors",
   "next_item": ""
  }
 ]
