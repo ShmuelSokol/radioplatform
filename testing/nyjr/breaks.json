@@ -24143,5 +24143,60 @@
   "block_names": "Weather Sponsors",
   "items": "Weather Sponsors",
   "next_item": "Glatstein R. Daniel - SHEMOS   YOSEF DOWN TO EGYPT"
+ },
+ {
+  "start_utc": "2026-12-28T14:07:31Z",
+  "start_et": "2026-12-28 09:07:31",
+  "hour_et": "2026-12-28 09:00",
+  "spots": 2,
+  "total_seconds": 85,
+  "spot_seconds": "55 30",
+  "block_names": "Weather Sponsors",
+  "items": "Weather Sponsors | Weather Sponsors",
+  "next_item": "Shalsheles 7 - Sim Shalom"
+ },
+ {
+  "start_utc": "2026-12-28T14:31:00Z",
+  "start_et": "2026-12-28 09:31:00",
+  "hour_et": "2026-12-28 09:00",
+  "spots": 2,
+  "total_seconds": 143,
+  "spot_seconds": "77 66",
+  "block_names": "Kol B'Ramah Sponsors",
+  "items": "Kol B'Ramah Sponsors | Kol B'Ramah Sponsors",
+  "next_item": "Shainfeld  Naar Hayiti - O'vatuvo  Hagadol"
+ },
+ {
+  "start_utc": "2026-12-28T15:00:07Z",
+  "start_et": "2026-12-28 10:00:07",
+  "hour_et": "2026-12-28 10:00",
+  "spots": 2,
+  "total_seconds": 104,
+  "spot_seconds": "54 50",
+  "block_names": "Weather Sponsors",
+  "items": "Weather Sponsors | Weather Sponsors",
+  "next_item": "DR DAVE INTRO - HOW BITACHON WORKS"
+ },
+ {
+  "start_utc": "2026-12-28T15:03:44Z",
+  "start_et": "2026-12-28 10:03:44",
+  "hour_et": "2026-12-28 10:00",
+  "spots": 1,
+  "total_seconds": 19,
+  "spot_seconds": "19",
+  "block_names": "Weather Sponsors",
+  "items": "Weather Sponsors",
+  "next_item": "10:04\tGlatstein\tshemot  chofetz - Pursuers Didn't Die2020"
+ },
+ {
+  "start_utc": "2026-12-28T15:05:12Z",
+  "start_et": "2026-12-28 10:05:12",
+  "hour_et": "2026-12-28 10:00",
+  "spots": 1,
+  "total_seconds": 55,
+  "spot_seconds": "55",
+  "block_names": "Weather Sponsors",
+  "items": "Weather Sponsors",
+  "next_item": "Zevi Krausher - Vesimloch"
  }
 ]
