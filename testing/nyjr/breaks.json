@@ -24198,5 +24198,38 @@
   "block_names": "Weather Sponsors",
   "items": "Weather Sponsors",
   "next_item": "Zevi Krausher - Vesimloch"
+ },
+ {
+  "start_utc": "2026-12-28T15:32:54Z",
+  "start_et": "2026-12-28 10:32:54",
+  "hour_et": "2026-12-28 10:00",
+  "spots": 4,
+  "total_seconds": 190,
+  "spot_seconds": "30 75 33 52",
+  "block_names": "Kol B'Ramah Sponsors",
+  "items": "Kol B'Ramah Sponsors | Kol B'Ramah Sponsors | Kol B'Ramah Sponsors | Kol B'Ramah Sponsors",
+  "next_item": "Acheinu 3 - Geloibt"
+ },
+ {
+  "start_utc": "2026-12-28T15:59:58Z",
+  "start_et": "2026-12-28 10:59:58",
+  "hour_et": "2026-12-28 10:00",
+  "spots": 2,
+  "total_seconds": 108,
+  "spot_seconds": "71 37",
+  "block_names": "Weather Sponsors",
+  "items": "Weather Sponsors | Weather Sponsors",
+  "next_item": "Ask Rabbi Leff - Goyish Names"
+ },
+ {
+  "start_utc": "2026-12-28T16:06:16Z",
+  "start_et": "2026-12-28 11:06:16",
+  "hour_et": "2026-12-28 11:00",
+  "spots": 1,
+  "total_seconds": null,
+  "spot_seconds": "?",
+  "block_names": "Weather Sponsors",
+  "items": "Weather Sponsors",
+  "next_item": ""
  }
 ]
