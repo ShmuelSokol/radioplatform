@@ -24000,5 +24000,38 @@
   "block_names": "Highest Frequncy",
   "items": "Highest Frequncy",
   "next_item": "Aslan Rav - Segulah   Hafkeid Alav"
+ },
+ {
+  "start_utc": "2026-12-28T08:36:17Z",
+  "start_et": "2026-12-28 03:36:17",
+  "hour_et": "2026-12-28 03:00",
+  "spots": 1,
+  "total_seconds": 14,
+  "spot_seconds": "14",
+  "block_names": "Night Mix ID",
+  "items": "Night Mix ID",
+  "next_item": "3:36\tEyal Sela - Dublin"
+ },
+ {
+  "start_utc": "2026-12-28T09:00:45Z",
+  "start_et": "2026-12-28 04:00:45",
+  "hour_et": "2026-12-28 04:00",
+  "spots": 1,
+  "total_seconds": 14,
+  "spot_seconds": "14",
+  "block_names": "Highest Frequncy",
+  "items": "Highest Frequncy",
+  "next_item": "Fila Brazilla - Golden Brown"
+ },
+ {
+  "start_utc": "2026-12-28T09:02:56Z",
+  "start_et": "2026-12-28 04:02:56",
+  "hour_et": "2026-12-28 04:00",
+  "spots": 1,
+  "total_seconds": 243,
+  "spot_seconds": "243",
+  "block_names": "Rain Forest",
+  "items": "Rain Forest",
+  "next_item": "4:07\tNakai - Red Wind"
  }
 ]
