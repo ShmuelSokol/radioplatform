@@ -24248,10 +24248,87 @@
   "start_et": "2026-12-28 12:04:58",
   "hour_et": "2026-12-28 12:00",
   "spots": 3,
-  "total_seconds": null,
-  "spot_seconds": "65 56 ?",
+  "total_seconds": 141,
+  "spot_seconds": "65 56 20",
   "block_names": "Weather Schedule Sponsors",
   "items": "Weather Schedule Sponsors | Weather Schedule Sponsors | Weather Schedule Sponsors",
-  "next_item": ""
+  "next_item": "Pliskin My Father My King - 76 Shivisi HaShem"
+ },
+ {
+  "start_utc": "2026-12-28T17:10:13Z",
+  "start_et": "2026-12-28 12:10:13",
+  "hour_et": "2026-12-28 12:00",
+  "spots": 1,
+  "total_seconds": 4,
+  "spot_seconds": "4",
+  "block_names": "Weather Schedule Sponsors",
+  "items": "Weather Schedule Sponsors",
+  "next_item": "Glatstein R. Daniel - SHEMOS   THEY DIED RASHI POOR"
+ },
+ {
+  "start_utc": "2026-12-28T17:11:25Z",
+  "start_et": "2026-12-28 12:11:25",
+  "hour_et": "2026-12-28 12:00",
+  "spots": 1,
+  "total_seconds": 84,
+  "spot_seconds": "84",
+  "block_names": "Weather Schedule Sponsors",
+  "items": "Weather Schedule Sponsors",
+  "next_item": "KEMPEH NAFTOLI - Or Ein Sof"
+ },
+ {
+  "start_utc": "2026-12-28T17:30:05Z",
+  "start_et": "2026-12-28 12:30:05",
+  "hour_et": "2026-12-28 12:00",
+  "spots": 2,
+  "total_seconds": 108,
+  "spot_seconds": "54 54",
+  "block_names": "Kol B'Ramah Sponsors",
+  "items": "Kol B'Ramah Sponsors | Kol B'Ramah Sponsors",
+  "next_item": "Ari Samet & Anciil - Parenches"
+ },
+ {
+  "start_utc": "2026-12-28T17:37:26Z",
+  "start_et": "2026-12-28 12:37:26",
+  "hour_et": "2026-12-28 12:00",
+  "spots": 2,
+  "total_seconds": 66,
+  "spot_seconds": "36 30",
+  "block_names": "Kol B'Ramah Sponsors",
+  "items": "Kol B'Ramah Sponsors | Kol B'Ramah Sponsors",
+  "next_item": "Weber  Ben Melech - V'afilu B'hastura"
+ },
+ {
+  "start_utc": "2026-12-28T17:59:57Z",
+  "start_et": "2026-12-28 12:59:57",
+  "hour_et": "2026-12-28 12:00",
+  "spots": 3,
+  "total_seconds": 138,
+  "spot_seconds": "91 31 16",
+  "block_names": "Weather Schedule Sponsors",
+  "items": "Weather Schedule Sponsors | Weather Schedule Sponsors | Weather Schedule Sponsors",
+  "next_item": "Rabbi Leff Fund - 518 323 0376    ID 64848"
+ },
+ {
+  "start_utc": "2026-12-28T18:03:55Z",
+  "start_et": "2026-12-28 13:03:55",
+  "hour_et": "2026-12-28 13:00",
+  "spots": 1,
+  "total_seconds": 29,
+  "spot_seconds": "29",
+  "block_names": "Weather Schedule Sponsors",
+  "items": "Weather Schedule Sponsors",
+  "next_item": "Glatstein R. Daniel - SHEMOS   ONE MITZVAH GREATNESS"
+ },
+ {
+  "start_utc": "2026-12-28T18:06:01Z",
+  "start_et": "2026-12-28 13:06:01",
+  "hour_et": "2026-12-28 13:00",
+  "spots": 1,
+  "total_seconds": 55,
+  "spot_seconds": "55",
+  "block_names": "Weather Schedule Sponsors",
+  "items": "Weather Schedule Sponsors",
+  "next_item": "Yonatan Razel - Dror Yikra"
  }
 ]
