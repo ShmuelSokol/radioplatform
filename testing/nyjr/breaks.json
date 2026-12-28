@@ -24473,5 +24473,49 @@
   "block_names": "Weather Schedule Sponsors",
   "items": "Weather Schedule Sponsors",
   "next_item": "Kunstler, Aryeh - Az Yashir"
+ },
+ {
+  "start_utc": "2026-12-28T21:18:00Z",
+  "start_et": "2026-12-28 16:18:00",
+  "hour_et": "2026-12-28 16:00",
+  "spots": 1,
+  "total_seconds": 52,
+  "spot_seconds": "52",
+  "block_names": "CANDLES AT 4:23",
+  "items": "CANDLES AT 4:23",
+  "next_item": "Red Green - VeAl Hakol"
+ },
+ {
+  "start_utc": "2026-12-28T21:32:28Z",
+  "start_et": "2026-12-28 16:32:28",
+  "hour_et": "2026-12-28 16:00",
+  "spots": 2,
+  "total_seconds": 120,
+  "spot_seconds": "55 65",
+  "block_names": "Kol B'Ramah Sponsors",
+  "items": "Kol B'Ramah Sponsors | Kol B'Ramah Sponsors",
+  "next_item": "Yumi - Shuvu"
+ },
+ {
+  "start_utc": "2026-12-28T22:00:28Z",
+  "start_et": "2026-12-28 17:00:28",
+  "hour_et": "2026-12-28 17:00",
+  "spots": 3,
+  "total_seconds": 140,
+  "spot_seconds": "61 33 46",
+  "block_names": "Weather Schedule Sponsors",
+  "items": "Weather Schedule Sponsors | Weather Schedule Sponsors | Weather Schedule Sponsors",
+  "next_item": "Glatstein R. Daniel - SHEMOS   YOSEF DOWN TO EGYPT"
+ },
+ {
+  "start_utc": "2026-12-28T22:04:48Z",
+  "start_et": "2026-12-28 17:04:48",
+  "hour_et": "2026-12-28 17:00",
+  "spots": 1,
+  "total_seconds": 55,
+  "spot_seconds": "55",
+  "block_names": "Weather Schedule Sponsors",
+  "items": "Weather Schedule Sponsors",
+  "next_item": "LONDON SCHOOL OF JEWISH MUSIC - OSHIRAH"
  }
 ]
