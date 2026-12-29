@@ -25045,5 +25045,71 @@
   "block_names": "Weather Schedule Sponsors",
   "items": "Weather Schedule Sponsors | Weather Schedule Sponsors | Weather Schedule Sponsors | Weather Schedule Sponsors",
   "next_item": "Pliskin My Father My King - 98 Everyone Needs You"
+ },
+ {
+  "start_utc": "2026-12-29T17:08:27Z",
+  "start_et": "2026-12-29 12:08:27",
+  "hour_et": "2026-12-29 12:00",
+  "spots": 1,
+  "total_seconds": 4,
+  "spot_seconds": "4",
+  "block_names": "Weather Schedule Sponsors",
+  "items": "Weather Schedule Sponsors",
+  "next_item": "Glatstein R. Daniel - SHEMOS   GATHER SCATTER"
+ },
+ {
+  "start_utc": "2026-12-29T17:11:13Z",
+  "start_et": "2026-12-29 12:11:13",
+  "hour_et": "2026-12-29 12:00",
+  "spots": 1,
+  "total_seconds": 84,
+  "spot_seconds": "84",
+  "block_names": "Weather Schedule Sponsors",
+  "items": "Weather Schedule Sponsors",
+  "next_item": "Ohad   Oh ! - Odcha"
+ },
+ {
+  "start_utc": "2026-12-29T17:31:04Z",
+  "start_et": "2026-12-29 12:31:04",
+  "hour_et": "2026-12-29 12:00",
+  "spots": 3,
+  "total_seconds": 164,
+  "spot_seconds": "66 66 32",
+  "block_names": "Kol B'Ramah Sponsors",
+  "items": "Kol B'Ramah Sponsors | Kol B'Ramah Sponsors | Kol B'Ramah Sponsors",
+  "next_item": "Eitan Katz  Unplugged 3 - Utzu Eitza"
+ },
+ {
+  "start_utc": "2026-12-29T17:59:57Z",
+  "start_et": "2026-12-29 12:59:57",
+  "hour_et": "2026-12-29 12:00",
+  "spots": 3,
+  "total_seconds": 150,
+  "spot_seconds": "92 30 28",
+  "block_names": "Weather Schedule Sponsors",
+  "items": "Weather Schedule Sponsors | Weather Schedule Sponsors | Weather Schedule Sponsors",
+  "next_item": "Rabbi Leff Fund - 518 323 0376    ID 64848"
+ },
+ {
+  "start_utc": "2026-12-29T18:04:07Z",
+  "start_et": "2026-12-29 13:04:07",
+  "hour_et": "2026-12-29 13:00",
+  "spots": 1,
+  "total_seconds": 30,
+  "spot_seconds": "30",
+  "block_names": "Weather Schedule Sponsors",
+  "items": "Weather Schedule Sponsors",
+  "next_item": "Glatstein R. Daniel - SHEMOS   ONE MITZVAH GREATNESS"
+ },
+ {
+  "start_utc": "2026-12-29T18:06:13Z",
+  "start_et": "2026-12-29 13:06:13",
+  "hour_et": "2026-12-29 13:00",
+  "spots": 1,
+  "total_seconds": null,
+  "spot_seconds": "?",
+  "block_names": "Weather Schedule Sponsors",
+  "items": "Weather Schedule Sponsors",
+  "next_item": ""
  }
 ]
