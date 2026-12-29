@@ -25001,5 +25001,49 @@
   "block_names": "Weather Sponsors",
   "items": "Weather Sponsors | Weather Sponsors",
   "next_item": "Ask Rabbi Leff  Kosher - Bugs Bodek"
+ },
+ {
+  "start_utc": "2026-12-29T16:07:36Z",
+  "start_et": "2026-12-29 11:07:36",
+  "hour_et": "2026-12-29 11:00",
+  "spots": 1,
+  "total_seconds": 73,
+  "spot_seconds": "73",
+  "block_names": "Weather Sponsors",
+  "items": "Weather Sponsors",
+  "next_item": "Birchos Avicha - Teshuva"
+ },
+ {
+  "start_utc": "2026-12-29T16:30:31Z",
+  "start_et": "2026-12-29 11:30:31",
+  "hour_et": "2026-12-29 11:00",
+  "spots": 2,
+  "total_seconds": 81,
+  "spot_seconds": "35 46",
+  "block_names": "Kol B'Ramah Sponsors",
+  "items": "Kol B'Ramah Sponsors | Kol B'Ramah Sponsors",
+  "next_item": "Goldwag  Yesh Li Hakol - Bitchu"
+ },
+ {
+  "start_utc": "2026-12-29T16:36:08Z",
+  "start_et": "2026-12-29 11:36:08",
+  "hour_et": "2026-12-29 11:00",
+  "spots": 1,
+  "total_seconds": 38,
+  "spot_seconds": "38",
+  "block_names": "Kol B'Ramah Sponsors",
+  "items": "Kol B'Ramah Sponsors",
+  "next_item": "Red Green - Yetzaveh"
+ },
+ {
+  "start_utc": "2026-12-29T17:03:10Z",
+  "start_et": "2026-12-29 12:03:10",
+  "hour_et": "2026-12-29 12:00",
+  "spots": 4,
+  "total_seconds": 173,
+  "spot_seconds": "67 57 45 4",
+  "block_names": "Weather Schedule Sponsors",
+  "items": "Weather Schedule Sponsors | Weather Schedule Sponsors | Weather Schedule Sponsors | Weather Schedule Sponsors",
+  "next_item": "Pliskin My Father My King - 98 Everyone Needs You"
  }
 ]
