@@ -24957,5 +24957,49 @@
   "block_names": "Weather Sponsors",
   "items": "Weather Sponsors | Weather Sponsors | Weather Sponsors",
   "next_item": "DR DAVE INTRO - HOW BITACHON WORKS"
+ },
+ {
+  "start_utc": "2026-12-29T15:09:42Z",
+  "start_et": "2026-12-29 10:09:42",
+  "hour_et": "2026-12-29 10:00",
+  "spots": 1,
+  "total_seconds": 19,
+  "spot_seconds": "19",
+  "block_names": "Weather Sponsors",
+  "items": "Weather Sponsors",
+  "next_item": "Glatstein - shemot   name yisroel  2018"
+ },
+ {
+  "start_utc": "2026-12-29T15:11:40Z",
+  "start_et": "2026-12-29 10:11:40",
+  "hour_et": "2026-12-29 10:00",
+  "spots": 1,
+  "total_seconds": 55,
+  "spot_seconds": "55",
+  "block_names": "Weather Sponsors",
+  "items": "Weather Sponsors",
+  "next_item": "KEMPEH NAFTOLI - Anashim Ksherim"
+ },
+ {
+  "start_utc": "2026-12-29T15:33:10Z",
+  "start_et": "2026-12-29 10:33:10",
+  "hour_et": "2026-12-29 10:00",
+  "spots": 3,
+  "total_seconds": 193,
+  "spot_seconds": "62 45 86",
+  "block_names": "Kol B'Ramah Sponsors",
+  "items": "Kol B'Ramah Sponsors | Kol B'Ramah Sponsors | Kol B'Ramah Sponsors",
+  "next_item": "Goldstein Heshy Shomer Yisroel - LCha Dodi"
+ },
+ {
+  "start_utc": "2026-12-29T15:59:57Z",
+  "start_et": "2026-12-29 10:59:57",
+  "hour_et": "2026-12-29 10:00",
+  "spots": 2,
+  "total_seconds": 110,
+  "spot_seconds": "73 37",
+  "block_names": "Weather Sponsors",
+  "items": "Weather Sponsors | Weather Sponsors",
+  "next_item": "Ask Rabbi Leff  Kosher - Bugs Bodek"
  }
 ]
