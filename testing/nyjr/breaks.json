@@ -24770,5 +24770,49 @@
   "block_names": "Night Mix ID",
   "items": "Night Mix ID",
   "next_item": "Kakadu - Lightning Man"
+ },
+ {
+  "start_utc": "2026-12-29T09:10:38Z",
+  "start_et": "2026-12-29 04:10:38",
+  "hour_et": "2026-12-29 04:00",
+  "spots": 1,
+  "total_seconds": 14,
+  "spot_seconds": "14",
+  "block_names": "Highest Frequncy",
+  "items": "Highest Frequncy",
+  "next_item": "Call Of The Mountain - Yefets Niggun"
+ },
+ {
+  "start_utc": "2026-12-29T09:14:50Z",
+  "start_et": "2026-12-29 04:14:50",
+  "hour_et": "2026-12-29 04:00",
+  "spots": 1,
+  "total_seconds": 243,
+  "spot_seconds": "243",
+  "block_names": "Rain Forest",
+  "items": "Rain Forest",
+  "next_item": "4:18\tNakai - Night Forest"
+ },
+ {
+  "start_utc": "2026-12-29T09:37:19Z",
+  "start_et": "2026-12-29 04:37:19",
+  "hour_et": "2026-12-29 04:00",
+  "spots": 1,
+  "total_seconds": 14,
+  "spot_seconds": "14",
+  "block_names": "Night Mix ID",
+  "items": "Night Mix ID",
+  "next_item": "4:37\tEyal Sela - Mazhar"
+ },
+ {
+  "start_utc": "2026-12-29T09:56:59Z",
+  "start_et": "2026-12-29 04:56:59",
+  "hour_et": "2026-12-29 04:00",
+  "spots": 2,
+  "total_seconds": 260,
+  "spot_seconds": "246 14",
+  "block_names": "Rain Forest | Highest Frequncy",
+  "items": "Rain Forest | Highest Frequncy",
+  "next_item": "5:01\tCall Of The Mountain\tMizmor L'david - Carlebach"
  }
 ]
