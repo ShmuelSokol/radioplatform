@@ -24929,11 +24929,33 @@
   "start_utc": "2026-12-29T14:06:30Z",
   "start_et": "2026-12-29 09:06:30",
   "hour_et": "2026-12-29 09:00",
-  "spots": 1,
-  "total_seconds": null,
-  "spot_seconds": "?",
+  "spots": 2,
+  "total_seconds": 85,
+  "spot_seconds": "55 30",
   "block_names": "Weather Sponsors",
-  "items": "Weather Sponsors",
-  "next_item": ""
+  "items": "Weather Sponsors | Weather Sponsors",
+  "next_item": "Werdyger  Ashira - Ashira V' Azamra"
+ },
+ {
+  "start_utc": "2026-12-29T14:34:45Z",
+  "start_et": "2026-12-29 09:34:45",
+  "hour_et": "2026-12-29 09:00",
+  "spots": 3,
+  "total_seconds": 145,
+  "spot_seconds": "45 34 66",
+  "block_names": "Kol B'Ramah Sponsors",
+  "items": "Kol B'Ramah Sponsors | Kol B'Ramah Sponsors | Kol B'Ramah Sponsors",
+  "next_item": "Tofa'ah Instrumental 1 - Jerusalem Awakening"
+ },
+ {
+  "start_utc": "2026-12-29T15:04:31Z",
+  "start_et": "2026-12-29 10:04:31",
+  "hour_et": "2026-12-29 10:00",
+  "spots": 3,
+  "total_seconds": 139,
+  "spot_seconds": "56 51 32",
+  "block_names": "Weather Sponsors",
+  "items": "Weather Sponsors | Weather Sponsors | Weather Sponsors",
+  "next_item": "DR DAVE INTRO - HOW BITACHON WORKS"
  }
 ]
