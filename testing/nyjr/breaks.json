@@ -24627,5 +24627,38 @@
   "block_names": "Weather Schedule Sponsors",
   "items": "Weather Schedule Sponsors",
   "next_item": "Shades of  Green 2 - Shades of Hipsh"
+ },
+ {
+  "start_utc": "2026-12-29T01:29:46Z",
+  "start_et": "2026-12-28 20:29:46",
+  "hour_et": "2026-12-28 20:00",
+  "spots": 2,
+  "total_seconds": 68,
+  "spot_seconds": "35 33",
+  "block_names": "Kol B'Ramah Sponsors",
+  "items": "Kol B'Ramah Sponsors | Kol B'Ramah Sponsors",
+  "next_item": "Miami Boys Choir  Yavo - Boraich Oleinu"
+ },
+ {
+  "start_utc": "2026-12-29T01:37:00Z",
+  "start_et": "2026-12-28 20:37:00",
+  "hour_et": "2026-12-28 20:00",
+  "spots": 1,
+  "total_seconds": 39,
+  "spot_seconds": "39",
+  "block_names": "Kol B'Ramah Sponsors",
+  "items": "Kol B'Ramah Sponsors",
+  "next_item": "Eli Marcus - Keili Machzik"
+ },
+ {
+  "start_utc": "2026-12-29T01:59:59Z",
+  "start_et": "2026-12-28 20:59:59",
+  "hour_et": "2026-12-28 20:00",
+  "spots": 3,
+  "total_seconds": 175,
+  "spot_seconds": "61 103 11",
+  "block_names": "Mesivta D'Rakia",
+  "items": "Mesivta D'Rakia | Mesivta D'Rakia | Mesivta D'Rakia",
+  "next_item": "Weinberger MordechaI - CALL IN  718 298 2011 Dec. 28, 2026"
  }
 ]
