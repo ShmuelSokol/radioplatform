@@ -24759,5 +24759,16 @@
   "block_names": "Highest Frequncy",
   "items": "Highest Frequncy",
   "next_item": "Aslan Rav - Segulah   Hafkeid Alav"
+ },
+ {
+  "start_utc": "2026-12-29T08:37:35Z",
+  "start_et": "2026-12-29 03:37:35",
+  "hour_et": "2026-12-29 03:00",
+  "spots": 1,
+  "total_seconds": 15,
+  "spot_seconds": "15",
+  "block_names": "Night Mix ID",
+  "items": "Night Mix ID",
+  "next_item": "Kakadu - Lightning Man"
  }
 ]
