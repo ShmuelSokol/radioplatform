@@ -25293,10 +25293,32 @@
   "start_et": "2026-12-29 17:06:33",
   "hour_et": "2026-12-29 17:00",
   "spots": 1,
-  "total_seconds": null,
-  "spot_seconds": "?",
+  "total_seconds": 55,
+  "spot_seconds": "55",
   "block_names": "Weather Schedule Sponsors",
   "items": "Weather Schedule Sponsors",
-  "next_item": ""
+  "next_item": "Taamin Beatzmecha - Yehi Ratzon"
+ },
+ {
+  "start_utc": "2026-12-29T22:29:03Z",
+  "start_et": "2026-12-29 17:29:03",
+  "hour_et": "2026-12-29 17:00",
+  "spots": 3,
+  "total_seconds": 183,
+  "spot_seconds": "62 67 54",
+  "block_names": "Kol B'Ramah Sponsors",
+  "items": "Kol B'Ramah Sponsors | Kol B'Ramah Sponsors | Kol B'Ramah Sponsors",
+  "next_item": "Pruzbul - Hu"
+ },
+ {
+  "start_utc": "2026-12-29T23:00:00Z",
+  "start_et": "2026-12-29 18:00:00",
+  "hour_et": "2026-12-29 18:00",
+  "spots": 5,
+  "total_seconds": 272,
+  "spot_seconds": "86 73 28 56 29",
+  "block_names": "Childrens Hour",
+  "items": "Childrens Hour | Childrens Hour | Childrens Hour | Childrens Hour | Childrens Hour",
+  "next_item": "Uncle Moishy Mezuzah - Totally Grand 01"
  }
 ]
