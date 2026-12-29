@@ -24539,5 +24539,16 @@
   "block_names": "Childrens Hour",
   "items": "Childrens Hour | Childrens Hour | Childrens Hour | Childrens Hour",
   "next_item": "18:04\tUncle Reuven - 1"
+ },
+ {
+  "start_utc": "2026-12-28T23:59:59Z",
+  "start_et": "2026-12-28 18:59:59",
+  "hour_et": "2026-12-28 18:00",
+  "spots": 2,
+  "total_seconds": 129,
+  "spot_seconds": "89 40",
+  "block_names": "Krias Shema Al HaMitah",
+  "items": "Krias Shema Al HaMitah | Krias Shema Al HaMitah",
+  "next_item": "Cohen Rabbi Mordchai - Krias Shma al Hamitah"
  }
 ]
