@@ -24847,5 +24847,93 @@
   "block_names": "Weather Sponsors",
   "items": "Weather Sponsors | Weather Sponsors",
   "next_item": "Sruly Bornstein - Temurah 9"
+ },
+ {
+  "start_utc": "2026-12-29T12:39:26Z",
+  "start_et": "2026-12-29 07:39:26",
+  "hour_et": "2026-12-29 07:00",
+  "spots": 2,
+  "total_seconds": 70,
+  "spot_seconds": "65 5",
+  "block_names": "Weather Sponsors",
+  "items": "Weather Sponsors | Weather Sponsors",
+  "next_item": "Kosman R. Mishna - Taanis 3"
+ },
+ {
+  "start_utc": "2026-12-29T12:52:20Z",
+  "start_et": "2026-12-29 07:52:20",
+  "hour_et": "2026-12-29 07:00",
+  "spots": 1,
+  "total_seconds": 41,
+  "spot_seconds": "41",
+  "block_names": "Weather Sponsors",
+  "items": "Weather Sponsors",
+  "next_item": "Werdyger  Ashira - Doros"
+ },
+ {
+  "start_utc": "2026-12-29T12:59:58Z",
+  "start_et": "2026-12-29 07:59:58",
+  "hour_et": "2026-12-29 07:00",
+  "spots": 2,
+  "total_seconds": 138,
+  "spot_seconds": "60 78",
+  "block_names": "Weather Sponsors",
+  "items": "Weather Sponsors | Weather Sponsors",
+  "next_item": "Glatstein R. Daniel - SHEMOS   YISROEL  CHASAM SOFER REMEZ"
+ },
+ {
+  "start_utc": "2026-12-29T13:03:39Z",
+  "start_et": "2026-12-29 08:03:39",
+  "hour_et": "2026-12-29 08:00",
+  "spots": 2,
+  "total_seconds": 85,
+  "spot_seconds": "55 30",
+  "block_names": "Weather Sponsors",
+  "items": "Weather Sponsors | Weather Sponsors",
+  "next_item": "Joey Newcome Freilach - Heiligeh Rabbi Lefkowitz"
+ },
+ {
+  "start_utc": "2026-12-29T13:34:32Z",
+  "start_et": "2026-12-29 08:34:32",
+  "hour_et": "2026-12-29 08:00",
+  "spots": 4,
+  "total_seconds": 220,
+  "spot_seconds": "45 53 68 54",
+  "block_names": "Sponsors",
+  "items": "Sponsors | Sponsors | Sponsors | Sponsors",
+  "next_item": "Tzvi Silberstein - V'harev Na"
+ },
+ {
+  "start_utc": "2026-12-29T13:59:57Z",
+  "start_et": "2026-12-29 08:59:57",
+  "hour_et": "2026-12-29 08:00",
+  "spots": 3,
+  "total_seconds": 141,
+  "spot_seconds": "74 63 4",
+  "block_names": "Weather Sponsors",
+  "items": "Weather Sponsors | Weather Sponsors | Weather Sponsors",
+  "next_item": "Pliskin My Father My King - 51 Money"
+ },
+ {
+  "start_utc": "2026-12-29T14:04:29Z",
+  "start_et": "2026-12-29 09:04:29",
+  "hour_et": "2026-12-29 09:00",
+  "spots": 1,
+  "total_seconds": 5,
+  "spot_seconds": "5",
+  "block_names": "Weather Sponsors",
+  "items": "Weather Sponsors",
+  "next_item": "Glatstein R. Daniel - SHEMOS   CHASAM SOFER  TRIBES IN 3 PESUKIM"
+ },
+ {
+  "start_utc": "2026-12-29T14:06:30Z",
+  "start_et": "2026-12-29 09:06:30",
+  "hour_et": "2026-12-29 09:00",
+  "spots": 1,
+  "total_seconds": null,
+  "spot_seconds": "?",
+  "block_names": "Weather Sponsors",
+  "items": "Weather Sponsors",
+  "next_item": ""
  }
 ]
