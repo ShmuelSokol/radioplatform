@@ -25133,5 +25133,60 @@
   "block_names": "Weather Schedule Sponsors",
   "items": "Weather Schedule Sponsors | Weather Schedule Sponsors | Weather Schedule Sponsors",
   "next_item": "14:02\tGlatstein\tShovavim - A - Leap - Year 010124"
+ },
+ {
+  "start_utc": "2026-12-29T19:09:07Z",
+  "start_et": "2026-12-29 14:09:07",
+  "hour_et": "2026-12-29 14:00",
+  "spots": 1,
+  "total_seconds": 85,
+  "spot_seconds": "85",
+  "block_names": "Weather Schedule Sponsors",
+  "items": "Weather Schedule Sponsors",
+  "next_item": "Silberstein 2 - V'Shechezena"
+ },
+ {
+  "start_utc": "2026-12-29T19:19:56Z",
+  "start_et": "2026-12-29 14:19:56",
+  "hour_et": "2026-12-29 14:00",
+  "spots": 1,
+  "total_seconds": 34,
+  "spot_seconds": "34",
+  "block_names": "Kol B'Ramah Sponsors",
+  "items": "Kol B'Ramah Sponsors",
+  "next_item": "Srully Williger - Im Amarti"
+ },
+ {
+  "start_utc": "2026-12-29T19:29:56Z",
+  "start_et": "2026-12-29 14:29:56",
+  "hour_et": "2026-12-29 14:00",
+  "spots": 1,
+  "total_seconds": 34,
+  "spot_seconds": "34",
+  "block_names": "Kol B'Ramah Sponsors",
+  "items": "Kol B'Ramah Sponsors",
+  "next_item": "Yingerlach - HaRachaman"
+ },
+ {
+  "start_utc": "2026-12-29T19:38:56Z",
+  "start_et": "2026-12-29 14:38:56",
+  "hour_et": "2026-12-29 14:00",
+  "spots": 1,
+  "total_seconds": 63,
+  "spot_seconds": "63",
+  "block_names": "Kol B'Ramah Sponsors",
+  "items": "Kol B'Ramah Sponsors",
+  "next_item": "Piamenta Yehiyu L'Ratzon - V'ani Tefilati"
+ },
+ {
+  "start_utc": "2026-12-29T20:04:49Z",
+  "start_et": "2026-12-29 15:04:49",
+  "hour_et": "2026-12-29 15:00",
+  "spots": 3,
+  "total_seconds": null,
+  "spot_seconds": "11 99 ?",
+  "block_names": "Weather Schedule Sponsors",
+  "items": "Weather Schedule Sponsors | Weather Schedule Sponsors | Weather Schedule Sponsors",
+  "next_item": ""
  }
 ]
