@@ -24550,5 +24550,82 @@
   "block_names": "Krias Shema Al HaMitah",
   "items": "Krias Shema Al HaMitah | Krias Shema Al HaMitah",
   "next_item": "Cohen Rabbi Mordchai - Krias Shma al Hamitah"
+ },
+ {
+  "start_utc": "2026-12-29T00:09:13Z",
+  "start_et": "2026-12-28 19:09:13",
+  "hour_et": "2026-12-28 19:00",
+  "spots": 1,
+  "total_seconds": 40,
+  "spot_seconds": "40",
+  "block_names": "Krias Shema Al HaMitah",
+  "items": "Krias Shema Al HaMitah",
+  "next_item": "Moishele's Tefillah Tree - continue moisheles tefilah tree"
+ },
+ {
+  "start_utc": "2026-12-29T00:09:58Z",
+  "start_et": "2026-12-28 19:09:58",
+  "hour_et": "2026-12-28 19:00",
+  "spots": 2,
+  "total_seconds": 60,
+  "spot_seconds": "30 30",
+  "block_names": "More Stories for Kids",
+  "items": "More Stories for Kids | More Stories for Kids",
+  "next_item": "613 Pirkei Avos - Eizehu Chacham 7"
+ },
+ {
+  "start_utc": "2026-12-29T00:33:45Z",
+  "start_et": "2026-12-28 19:33:45",
+  "hour_et": "2026-12-28 19:00",
+  "spots": 2,
+  "total_seconds": 50,
+  "spot_seconds": "42 8",
+  "block_names": "More Stories for Kids",
+  "items": "More Stories for Kids | More Stories for Kids",
+  "next_item": "Kosman R. Mishna - Eruvin 5a"
+ },
+ {
+  "start_utc": "2026-12-29T00:41:35Z",
+  "start_et": "2026-12-28 19:41:35",
+  "hour_et": "2026-12-28 19:00",
+  "spots": 2,
+  "total_seconds": 43,
+  "spot_seconds": "12 31",
+  "block_names": "More Stories for Kids | Kol B'Ramah Sponsors",
+  "items": "More Stories for Kids | Kol B'Ramah Sponsors",
+  "next_item": "19:42\tReb Alter - 11"
+ },
+ {
+  "start_utc": "2026-12-29T00:46:07Z",
+  "start_et": "2026-12-28 19:46:07",
+  "hour_et": "2026-12-28 19:00",
+  "spots": 1,
+  "total_seconds": 32,
+  "spot_seconds": "32",
+  "block_names": "Kol B'Ramah Sponsors",
+  "items": "Kol B'Ramah Sponsors",
+  "next_item": "19:46\tUncle Moishy - We're So Proud 11"
+ },
+ {
+  "start_utc": "2026-12-29T00:59:59Z",
+  "start_et": "2026-12-28 19:59:59",
+  "hour_et": "2026-12-28 19:00",
+  "spots": 3,
+  "total_seconds": 138,
+  "spot_seconds": "61 66 11",
+  "block_names": "Weather Schedule Sponsors",
+  "items": "Weather Schedule Sponsors | Weather Schedule Sponsors | Weather Schedule Sponsors",
+  "next_item": "Glatstein R. Daniel - SHEMOS   ONE MITZVAH GREATNESS"
+ },
+ {
+  "start_utc": "2026-12-29T01:03:54Z",
+  "start_et": "2026-12-28 20:03:54",
+  "hour_et": "2026-12-28 20:00",
+  "spots": 1,
+  "total_seconds": 29,
+  "spot_seconds": "29",
+  "block_names": "Weather Schedule Sponsors",
+  "items": "Weather Schedule Sponsors",
+  "next_item": "Shades of  Green 2 - Shades of Hipsh"
  }
 ]
