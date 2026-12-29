@@ -24726,5 +24726,16 @@
   "block_names": "Tikun Chatzos",
   "items": "Tikun Chatzos",
   "next_item": "1:00\tLand of Your Soul - Im Eshkachech."
+ },
+ {
+  "start_utc": "2026-12-29T07:02:14Z",
+  "start_et": "2026-12-29 02:02:14",
+  "hour_et": "2026-12-29 02:00",
+  "spots": 1,
+  "total_seconds": 14,
+  "spot_seconds": "14",
+  "block_names": "Highest Frequncy",
+  "items": "Highest Frequncy",
+  "next_item": "Layl Shishi - Mahar V'Habah"
  }
 ]
