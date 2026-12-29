@@ -25183,10 +25183,65 @@
   "start_et": "2026-12-29 15:04:49",
   "hour_et": "2026-12-29 15:00",
   "spots": 3,
-  "total_seconds": null,
-  "spot_seconds": "11 99 ?",
+  "total_seconds": 138,
+  "spot_seconds": "11 99 28",
   "block_names": "Weather Schedule Sponsors",
   "items": "Weather Schedule Sponsors | Weather Schedule Sponsors | Weather Schedule Sponsors",
+  "next_item": "DR DAVE INTRO - HOW BITACHON WORKS"
+ },
+ {
+  "start_utc": "2026-12-29T20:09:51Z",
+  "start_et": "2026-12-29 15:09:51",
+  "hour_et": "2026-12-29 15:00",
+  "spots": 1,
+  "total_seconds": 19,
+  "spot_seconds": "19",
+  "block_names": "Weather Schedule Sponsors",
+  "items": "Weather Schedule Sponsors",
+  "next_item": "Glatstein R. Daniel - SHEMOS   600 BRICKS  FARECH X 2"
+ },
+ {
+  "start_utc": "2026-12-29T20:11:00Z",
+  "start_et": "2026-12-29 15:11:00",
+  "hour_et": "2026-12-29 15:00",
+  "spots": 1,
+  "total_seconds": 55,
+  "spot_seconds": "55",
+  "block_names": "Weather Schedule Sponsors",
+  "items": "Weather Schedule Sponsors",
+  "next_item": "Yehuda Green  Yearning - Yibone Hamikdosh"
+ },
+ {
+  "start_utc": "2026-12-29T20:35:03Z",
+  "start_et": "2026-12-29 15:35:03",
+  "hour_et": "2026-12-29 15:00",
+  "spots": 3,
+  "total_seconds": 156,
+  "spot_seconds": "58 66 32",
+  "block_names": "Kol B'Ramah Sponsors",
+  "items": "Kol B'Ramah Sponsors | Kol B'Ramah Sponsors | Kol B'Ramah Sponsors",
+  "next_item": "Menucha - Va'ani Tefilosi"
+ },
+ {
+  "start_utc": "2026-12-29T21:01:55Z",
+  "start_et": "2026-12-29 16:01:55",
+  "hour_et": "2026-12-29 16:00",
+  "spots": 4,
+  "total_seconds": 165,
+  "spot_seconds": "17 45 84 19",
+  "block_names": "Weather Schedule Sponsors",
+  "items": "Weather Schedule Sponsors | Weather Schedule Sponsors | Weather Schedule Sponsors | Weather Schedule Sponsors",
+  "next_item": "Glatstein R. Daniel - SHEMOS   YOSEF DOWN TO EGYPT"
+ },
+ {
+  "start_utc": "2026-12-29T21:06:41Z",
+  "start_et": "2026-12-29 16:06:41",
+  "hour_et": "2026-12-29 16:00",
+  "spots": 1,
+  "total_seconds": null,
+  "spot_seconds": "?",
+  "block_names": "Weather Schedule Sponsors",
+  "items": "Weather Schedule Sponsors",
   "next_item": ""
  }
 ]
