@@ -24814,5 +24814,38 @@
   "block_names": "Rain Forest | Highest Frequncy",
   "items": "Rain Forest | Highest Frequncy",
   "next_item": "5:01\tCall Of The Mountain\tMizmor L'david - Carlebach"
+ },
+ {
+  "start_utc": "2026-12-29T10:21:58Z",
+  "start_et": "2026-12-29 05:21:58",
+  "hour_et": "2026-12-29 05:00",
+  "spots": 1,
+  "total_seconds": 243,
+  "spot_seconds": "243",
+  "block_names": "Rain Forest",
+  "items": "Rain Forest",
+  "next_item": "Windjana - Skyland."
+ },
+ {
+  "start_utc": "2026-12-29T10:32:43Z",
+  "start_et": "2026-12-29 05:32:43",
+  "hour_et": "2026-12-29 05:00",
+  "spots": 1,
+  "total_seconds": 59,
+  "spot_seconds": "59",
+  "block_names": "Kol B'Ramah  WMDI  107.9  Lakewood",
+  "items": "Kol B'Ramah  WMDI  107.9  Lakewood",
+  "next_item": "5:33\tNakai - Red Wind"
+ },
+ {
+  "start_utc": "2026-12-29T10:59:58Z",
+  "start_et": "2026-12-29 05:59:58",
+  "hour_et": "2026-12-29 05:00",
+  "spots": 2,
+  "total_seconds": 70,
+  "spot_seconds": "64 6",
+  "block_names": "Weather Sponsors",
+  "items": "Weather Sponsors | Weather Sponsors",
+  "next_item": "Sruly Bornstein - Temurah 9"
  }
 ]
