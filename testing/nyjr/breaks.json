@@ -25777,10 +25777,54 @@
   "start_et": "2026-12-30 11:05:50",
   "hour_et": "2026-12-30 11:00",
   "spots": 2,
-  "total_seconds": null,
-  "spot_seconds": "19 ?",
+  "total_seconds": 73,
+  "spot_seconds": "19 54",
   "block_names": "Weather Sponsors",
   "items": "Weather Sponsors | Weather Sponsors",
-  "next_item": ""
+  "next_item": "Friedman  Yesh Tikvah - Haboicher"
+ },
+ {
+  "start_utc": "2026-12-30T16:30:15Z",
+  "start_et": "2026-12-30 11:30:15",
+  "hour_et": "2026-12-30 11:00",
+  "spots": 1,
+  "total_seconds": 34,
+  "spot_seconds": "34",
+  "block_names": "Kol B'Ramah Sponsors",
+  "items": "Kol B'Ramah Sponsors",
+  "next_item": "Michoel Streicher  English Album - Bar Mitzvah Boy"
+ },
+ {
+  "start_utc": "2026-12-30T16:35:31Z",
+  "start_et": "2026-12-30 11:35:31",
+  "hour_et": "2026-12-30 11:00",
+  "spots": 2,
+  "total_seconds": 73,
+  "spot_seconds": "35 38",
+  "block_names": "Kol B'Ramah Sponsors",
+  "items": "Kol B'Ramah Sponsors | Kol B'Ramah Sponsors",
+  "next_item": "Joey Newcomb - Nigun Erev Shabbos"
+ },
+ {
+  "start_utc": "2026-12-30T17:00:40Z",
+  "start_et": "2026-12-30 12:00:40",
+  "hour_et": "2026-12-30 12:00",
+  "spots": 4,
+  "total_seconds": 170,
+  "spot_seconds": "22 78 48 22",
+  "block_names": "Weather Schedule Sponsors",
+  "items": "Weather Schedule Sponsors | Weather Schedule Sponsors | Weather Schedule Sponsors | Weather Schedule Sponsors",
+  "next_item": "12:03\tUpgrades - 53  Learn From Your Successes"
+ },
+ {
+  "start_utc": "2026-12-30T17:06:13Z",
+  "start_et": "2026-12-30 12:06:13",
+  "hour_et": "2026-12-30 12:00",
+  "spots": 1,
+  "total_seconds": 4,
+  "spot_seconds": "4",
+  "block_names": "Weather Schedule Sponsors",
+  "items": "Weather Schedule Sponsors",
+  "next_item": "Glatstein R. Daniel - SHEMOS   CHASAM SOFER  TRIBES IN 3 PESUKIM"
  }
 ]
