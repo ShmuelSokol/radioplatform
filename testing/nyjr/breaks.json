@@ -25617,5 +25617,49 @@
   "block_names": "Weather Sponsors",
   "items": "Weather Sponsors | Weather Sponsors",
   "next_item": "Sruly Bornstein - Temurah 10"
+ },
+ {
+  "start_utc": "2026-12-30T12:28:33Z",
+  "start_et": "2026-12-30 07:28:33",
+  "hour_et": "2026-12-30 07:00",
+  "spots": 2,
+  "total_seconds": 77,
+  "spot_seconds": "68 9",
+  "block_names": "Weather Sponsors",
+  "items": "Weather Sponsors | Weather Sponsors",
+  "next_item": "Kosman R. Mishna - Taanis 4"
+ },
+ {
+  "start_utc": "2026-12-30T12:46:20Z",
+  "start_et": "2026-12-30 07:46:20",
+  "hour_et": "2026-12-30 07:00",
+  "spots": 1,
+  "total_seconds": 41,
+  "spot_seconds": "41",
+  "block_names": "Weather Sponsors",
+  "items": "Weather Sponsors",
+  "next_item": "NYBC 3 - Hanitzachon"
+ },
+ {
+  "start_utc": "2026-12-30T12:59:58Z",
+  "start_et": "2026-12-30 07:59:58",
+  "hour_et": "2026-12-30 07:00",
+  "spots": 2,
+  "total_seconds": 145,
+  "spot_seconds": "67 78",
+  "block_names": "Weather Sponsors",
+  "items": "Weather Sponsors | Weather Sponsors",
+  "next_item": "Glatstein R. Daniel - SHEMOS   YOSEF DOWN TO EGYPT"
+ },
+ {
+  "start_utc": "2026-12-30T13:04:23Z",
+  "start_et": "2026-12-30 08:04:23",
+  "hour_et": "2026-12-30 08:00",
+  "spots": 2,
+  "total_seconds": 85,
+  "spot_seconds": "55 30",
+  "block_names": "Weather Sponsors",
+  "items": "Weather Sponsors | Weather Sponsors",
+  "next_item": "8:05\tV'Havienu - Mi Adir"
  }
 ]
