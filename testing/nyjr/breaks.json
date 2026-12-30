@@ -25661,5 +25661,38 @@
   "block_names": "Weather Sponsors",
   "items": "Weather Sponsors | Weather Sponsors",
   "next_item": "8:05\tV'Havienu - Mi Adir"
+ },
+ {
+  "start_utc": "2026-12-30T13:32:23Z",
+  "start_et": "2026-12-30 08:32:23",
+  "hour_et": "2026-12-30 08:00",
+  "spots": 4,
+  "total_seconds": 244,
+  "spot_seconds": "52 53 55 84",
+  "block_names": "Sponsors",
+  "items": "Sponsors | Sponsors | Sponsors | Sponsors",
+  "next_item": "Eitan Katz  Shuvu - Asher Bara"
+ },
+ {
+  "start_utc": "2026-12-30T13:59:58Z",
+  "start_et": "2026-12-30 08:59:58",
+  "hour_et": "2026-12-30 08:00",
+  "spots": 3,
+  "total_seconds": 147,
+  "spot_seconds": "63 81 3",
+  "block_names": "Weather Sponsors",
+  "items": "Weather Sponsors | Weather Sponsors | Weather Sponsors",
+  "next_item": "9:02\tPliskin R. Zeleg\t15 - Consulting Others"
+ },
+ {
+  "start_utc": "2026-12-30T14:06:29Z",
+  "start_et": "2026-12-30 09:06:29",
+  "hour_et": "2026-12-30 09:00",
+  "spots": 1,
+  "total_seconds": 5,
+  "spot_seconds": "5",
+  "block_names": "Weather Sponsors",
+  "items": "Weather Sponsors",
+  "next_item": "Glatstein R. Daniel - SHEMOS   ONE MITZVAH GREATNESS"
  }
 ]
