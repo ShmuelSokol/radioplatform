@@ -25903,5 +25903,71 @@
   "block_names": "Weather Schedule Sponsors",
   "items": "Weather Schedule Sponsors | Weather Schedule Sponsors | Weather Schedule Sponsors",
   "next_item": "Glatstein R. Daniel - SHEMOS   GATHER SCATTER"
+ },
+ {
+  "start_utc": "2026-12-30T19:07:26Z",
+  "start_et": "2026-12-30 14:07:26",
+  "hour_et": "2026-12-30 14:00",
+  "spots": 1,
+  "total_seconds": 84,
+  "spot_seconds": "84",
+  "block_names": "Weather Schedule Sponsors",
+  "items": "Weather Schedule Sponsors",
+  "next_item": "NYBC 3 - B'ahava"
+ },
+ {
+  "start_utc": "2026-12-30T19:19:57Z",
+  "start_et": "2026-12-30 14:19:57",
+  "hour_et": "2026-12-30 14:00",
+  "spots": 1,
+  "total_seconds": 33,
+  "spot_seconds": "33",
+  "block_names": "Kol B'Ramah Sponsors",
+  "items": "Kol B'Ramah Sponsors",
+  "next_item": "Nochi Krohn Band - Ananim"
+ },
+ {
+  "start_utc": "2026-12-30T19:29:57Z",
+  "start_et": "2026-12-30 14:29:57",
+  "hour_et": "2026-12-30 14:00",
+  "spots": 1,
+  "total_seconds": 33,
+  "spot_seconds": "33",
+  "block_names": "Kol B'Ramah Sponsors",
+  "items": "Kol B'Ramah Sponsors",
+  "next_item": "Tofa'ah Instrumental 1 - Eishet Chail"
+ },
+ {
+  "start_utc": "2026-12-30T19:38:57Z",
+  "start_et": "2026-12-30 14:38:57",
+  "hour_et": "2026-12-30 14:00",
+  "spots": 1,
+  "total_seconds": 62,
+  "spot_seconds": "62",
+  "block_names": "Kol B'Ramah Sponsors",
+  "items": "Kol B'Ramah Sponsors",
+  "next_item": "Weber    Thank You - Thank You Hashem"
+ },
+ {
+  "start_utc": "2026-12-30T20:01:18Z",
+  "start_et": "2026-12-30 15:01:18",
+  "hour_et": "2026-12-30 15:00",
+  "spots": 3,
+  "total_seconds": 135,
+  "spot_seconds": "64 53 18",
+  "block_names": "Weather Schedule Sponsors",
+  "items": "Weather Schedule Sponsors | Weather Schedule Sponsors | Weather Schedule Sponsors",
+  "next_item": "DR DAVE INTRO - HOW BITACHON WORKS"
+ },
+ {
+  "start_utc": "2026-12-30T20:06:21Z",
+  "start_et": "2026-12-30 15:06:21",
+  "hour_et": "2026-12-30 15:00",
+  "spots": 1,
+  "total_seconds": 19,
+  "spot_seconds": "19",
+  "block_names": "Weather Schedule Sponsors",
+  "items": "Weather Schedule Sponsors",
+  "next_item": "Glatstein R. Daniel - SHEMOS   ONE MITZVAH GREATNESS"
  }
 ]
