@@ -25485,5 +25485,27 @@
   "block_names": "107.9  Kol  B'Ramah  Lakewood",
   "items": "107.9  Kol  B'Ramah  Lakewood",
   "next_item": "Shlomo at Dr Ritchies - 1 Krakow Nigun"
+ },
+ {
+  "start_utc": "2026-12-30T05:55:43Z",
+  "start_et": "2026-12-30 00:55:43",
+  "hour_et": "2026-12-30 00:00",
+  "spots": 1,
+  "total_seconds": 29,
+  "spot_seconds": "29",
+  "block_names": "107.9  Kol  B'Ramah  Lakewood",
+  "items": "107.9  Kol  B'Ramah  Lakewood",
+  "next_item": "WEBER  KORBAN - B CHOL EIS"
+ },
+ {
+  "start_utc": "2026-12-30T06:00:39Z",
+  "start_et": "2026-12-30 01:00:39",
+  "hour_et": "2026-12-30 01:00",
+  "spots": 1,
+  "total_seconds": 29,
+  "spot_seconds": "29",
+  "block_names": "Tikun Chatzos",
+  "items": "Tikun Chatzos",
+  "next_item": "Shwekey 3 - Im Eshkochech"
  }
 ]
