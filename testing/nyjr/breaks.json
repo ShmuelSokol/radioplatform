@@ -25397,5 +25397,38 @@
   "block_names": "Weather Schedule Sponsors",
   "items": "Weather Schedule Sponsors",
   "next_item": "Rechnitz 2018 - Yonim Weber"
+ },
+ {
+  "start_utc": "2026-12-30T01:29:23Z",
+  "start_et": "2026-12-29 20:29:23",
+  "hour_et": "2026-12-29 20:00",
+  "spots": 1,
+  "total_seconds": 33,
+  "spot_seconds": "33",
+  "block_names": "Kol B'Ramah Sponsors",
+  "items": "Kol B'Ramah Sponsors",
+  "next_item": "Yonatan Shainfeld - Lo Tenachu Oti"
+ },
+ {
+  "start_utc": "2026-12-30T01:33:21Z",
+  "start_et": "2026-12-29 20:33:21",
+  "hour_et": "2026-12-29 20:00",
+  "spots": 2,
+  "total_seconds": 86,
+  "spot_seconds": "58 28",
+  "block_names": "Kol B'Ramah Sponsors",
+  "items": "Kol B'Ramah Sponsors | Kol B'Ramah Sponsors",
+  "next_item": "Motty Steinmetz - Ana Bekoach"
+ },
+ {
+  "start_utc": "2026-12-30T01:59:59Z",
+  "start_et": "2026-12-29 20:59:59",
+  "hour_et": "2026-12-29 20:00",
+  "spots": 3,
+  "total_seconds": 184,
+  "spot_seconds": "63 61 60",
+  "block_names": "Mesivta D'Rakia",
+  "items": "Mesivta D'Rakia | Mesivta D'Rakia | Mesivta D'Rakia",
+  "next_item": "Irons R. Shmuel - The Men of the Great Assembly 03 pirkei"
  }
 ]
