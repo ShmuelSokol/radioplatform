@@ -25562,5 +25562,27 @@
   "block_names": "Highest Frequncy",
   "items": "Highest Frequncy",
   "next_item": "YANUKA - CLOSE TO HASHEM"
+ },
+ {
+  "start_utc": "2026-12-30T09:34:54Z",
+  "start_et": "2026-12-30 04:34:54",
+  "hour_et": "2026-12-30 04:00",
+  "spots": 1,
+  "total_seconds": 14,
+  "spot_seconds": "14",
+  "block_names": "Night Mix ID",
+  "items": "Night Mix ID",
+  "next_item": "Rainbow - With you in mind"
+ },
+ {
+  "start_utc": "2026-12-30T10:02:59Z",
+  "start_et": "2026-12-30 05:02:59",
+  "hour_et": "2026-12-30 05:00",
+  "spots": 1,
+  "total_seconds": 14,
+  "spot_seconds": "14",
+  "block_names": "Highest Frequncy",
+  "items": "Highest Frequncy",
+  "next_item": "Curtis - Rebirth"
  }
 ]
