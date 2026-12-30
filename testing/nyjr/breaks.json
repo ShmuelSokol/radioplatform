@@ -25518,5 +25518,27 @@
   "block_names": "Highest Frequncy",
   "items": "Highest Frequncy",
   "next_item": "2:03\tGuitar Soulo - Lakol Zman"
+ },
+ {
+  "start_utc": "2026-12-30T07:33:54Z",
+  "start_et": "2026-12-30 02:33:54",
+  "hour_et": "2026-12-30 02:00",
+  "spots": 1,
+  "total_seconds": 14,
+  "spot_seconds": "14",
+  "block_names": "Night Mix ID",
+  "items": "Night Mix ID",
+  "next_item": "GERTNER  ADEI AD - Zi Gezint    Lipa Schmeltzer"
+ },
+ {
+  "start_utc": "2026-12-30T08:02:57Z",
+  "start_et": "2026-12-30 03:02:57",
+  "hour_et": "2026-12-30 03:00",
+  "spots": 1,
+  "total_seconds": 14,
+  "spot_seconds": "14",
+  "block_names": "Highest Frequncy",
+  "items": "Highest Frequncy",
+  "next_item": "Aslan Rav - Segulah   Hafkeid Alav"
  }
 ]
