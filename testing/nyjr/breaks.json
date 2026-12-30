@@ -25507,5 +25507,16 @@
   "block_names": "Tikun Chatzos",
   "items": "Tikun Chatzos",
   "next_item": "Shwekey 3 - Im Eshkochech"
+ },
+ {
+  "start_utc": "2026-12-30T07:03:41Z",
+  "start_et": "2026-12-30 02:03:41",
+  "hour_et": "2026-12-30 02:00",
+  "spots": 1,
+  "total_seconds": 15,
+  "spot_seconds": "15",
+  "block_names": "Highest Frequncy",
+  "items": "Highest Frequncy",
+  "next_item": "2:03\tGuitar Soulo - Lakol Zman"
  }
 ]
