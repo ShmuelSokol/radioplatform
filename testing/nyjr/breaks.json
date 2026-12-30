@@ -25722,10 +25722,65 @@
   "start_et": "2026-12-30 10:04:42",
   "hour_et": "2026-12-30 10:00",
   "spots": 3,
-  "total_seconds": null,
-  "spot_seconds": "63 17 ?",
+  "total_seconds": 146,
+  "spot_seconds": "63 17 66",
   "block_names": "Weather Sponsors",
   "items": "Weather Sponsors | Weather Sponsors | Weather Sponsors",
+  "next_item": "DR DAVE INTRO - HOW BITACHON WORKS"
+ },
+ {
+  "start_utc": "2026-12-30T15:09:43Z",
+  "start_et": "2026-12-30 10:09:43",
+  "hour_et": "2026-12-30 10:00",
+  "spots": 1,
+  "total_seconds": 20,
+  "spot_seconds": "20",
+  "block_names": "Weather Sponsors",
+  "items": "Weather Sponsors",
+  "next_item": "Glatstein R. Daniel - SHEMOS   YISROEL  CHASAM SOFER REMEZ"
+ },
+ {
+  "start_utc": "2026-12-30T15:11:26Z",
+  "start_et": "2026-12-30 10:11:26",
+  "hour_et": "2026-12-30 10:00",
+  "spots": 1,
+  "total_seconds": 55,
+  "spot_seconds": "55",
+  "block_names": "Weather Sponsors",
+  "items": "Weather Sponsors",
+  "next_item": "Gertner V'Hiskin - Riboin"
+ },
+ {
+  "start_utc": "2026-12-30T15:30:54Z",
+  "start_et": "2026-12-30 10:30:54",
+  "hour_et": "2026-12-30 10:00",
+  "spots": 4,
+  "total_seconds": 199,
+  "spot_seconds": "30 84 33 52",
+  "block_names": "Kol B'Ramah Sponsors",
+  "items": "Kol B'Ramah Sponsors | Kol B'Ramah Sponsors | Kol B'Ramah Sponsors | Kol B'Ramah Sponsors",
+  "next_item": "Tasa  Yehudah B'nishmati - Milamalah"
+ },
+ {
+  "start_utc": "2026-12-30T15:59:57Z",
+  "start_et": "2026-12-30 10:59:57",
+  "hour_et": "2026-12-30 10:00",
+  "spots": 2,
+  "total_seconds": 118,
+  "spot_seconds": "64 54",
+  "block_names": "Weather Sponsors",
+  "items": "Weather Sponsors | Weather Sponsors",
+  "next_item": "Ask Rabbi Leff - Tu B'Av"
+ },
+ {
+  "start_utc": "2026-12-30T16:05:50Z",
+  "start_et": "2026-12-30 11:05:50",
+  "hour_et": "2026-12-30 11:00",
+  "spots": 2,
+  "total_seconds": null,
+  "spot_seconds": "19 ?",
+  "block_names": "Weather Sponsors",
+  "items": "Weather Sponsors | Weather Sponsors",
   "next_item": ""
  }
 ]
