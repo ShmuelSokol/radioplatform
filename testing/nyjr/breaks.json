@@ -25441,5 +25441,27 @@
   "block_names": "Mesivta D'Rakia | Kol B'Ramah Sponsors",
   "items": "Mesivta D'Rakia | Kol B'Ramah Sponsors | Kol B'Ramah Sponsors | Mesivta D'Rakia | Mesivta D'Rakia",
   "next_item": "Dr. Dave Leiberman Maximize Your Life - Disipline Motivation 2"
+ },
+ {
+  "start_utc": "2026-12-30T03:50:16Z",
+  "start_et": "2026-12-29 22:50:16",
+  "hour_et": "2026-12-29 22:00",
+  "spots": 3,
+  "total_seconds": 133,
+  "spot_seconds": "30 33 70",
+  "block_names": "Mesivta D'Rakia | Kol B'Ramah Sponsors",
+  "items": "Mesivta D'Rakia | Kol B'Ramah Sponsors | Kol B'Ramah Sponsors",
+  "next_item": "Sheves Chaverim - Shaarei Shamayim"
+ },
+ {
+  "start_utc": "2026-12-30T04:00:05Z",
+  "start_et": "2026-12-29 23:00:05",
+  "hour_et": "2026-12-29 23:00",
+  "spots": 2,
+  "total_seconds": 98,
+  "spot_seconds": "56 42",
+  "block_names": "Mesivta D'Rakia",
+  "items": "Mesivta D'Rakia | Mesivta D'Rakia",
+  "next_item": "Glatstein R. Daniel - Shemos   Mitzraim"
  }
 ]
