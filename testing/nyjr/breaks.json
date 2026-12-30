@@ -26046,5 +26046,49 @@
   "block_names": "Kol B'Ramah Sponsors",
   "items": "Kol B'Ramah Sponsors | Kol B'Ramah Sponsors",
   "next_item": "Yehuda!   Rak Likayeim Mitzvos - Kavei"
+ },
+ {
+  "start_utc": "2026-12-30T22:07:59Z",
+  "start_et": "2026-12-30 17:07:59",
+  "hour_et": "2026-12-30 17:00",
+  "spots": 3,
+  "total_seconds": 156,
+  "spot_seconds": "70 56 30",
+  "block_names": "Weather Schedule Sponsors",
+  "items": "Weather Schedule Sponsors | Weather Schedule Sponsors | Weather Schedule Sponsors",
+  "next_item": "17:10\tGlatstein\tShovavim - A - Leap - Year 010124"
+ },
+ {
+  "start_utc": "2026-12-30T22:17:00Z",
+  "start_et": "2026-12-30 17:17:00",
+  "hour_et": "2026-12-30 17:00",
+  "spots": 1,
+  "total_seconds": 55,
+  "spot_seconds": "55",
+  "block_names": "Weather Schedule Sponsors",
+  "items": "Weather Schedule Sponsors",
+  "next_item": "DOVID PEARLMAN - ACHSHAV"
+ },
+ {
+  "start_utc": "2026-12-30T22:31:32Z",
+  "start_et": "2026-12-30 17:31:32",
+  "hour_et": "2026-12-30 17:00",
+  "spots": 4,
+  "total_seconds": 184,
+  "spot_seconds": "30 71 60 23",
+  "block_names": "Kol B'Ramah Sponsors",
+  "items": "Kol B'Ramah Sponsors | Kol B'Ramah Sponsors | Kol B'Ramah Sponsors | Kol B'Ramah Sponsors",
+  "next_item": "Yehuda Green  Barcheini - Ma Ashiv"
+ },
+ {
+  "start_utc": "2026-12-30T22:59:56Z",
+  "start_et": "2026-12-30 17:59:56",
+  "hour_et": "2026-12-30 17:00",
+  "spots": 4,
+  "total_seconds": 269,
+  "spot_seconds": "64 60 60 85",
+  "block_names": "Childrens Hour",
+  "items": "Childrens Hour | Childrens Hour | Childrens Hour | Childrens Hour",
+  "next_item": "18:04\tUncle Moishy Chai\tMoishy - Moishy 1"
  }
 ]
