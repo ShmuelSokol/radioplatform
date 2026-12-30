@@ -25826,5 +25826,60 @@
   "block_names": "Weather Schedule Sponsors",
   "items": "Weather Schedule Sponsors",
   "next_item": "Glatstein R. Daniel - SHEMOS   CHASAM SOFER  TRIBES IN 3 PESUKIM"
+ },
+ {
+  "start_utc": "2026-12-30T17:08:13Z",
+  "start_et": "2026-12-30 12:08:13",
+  "hour_et": "2026-12-30 12:00",
+  "spots": 1,
+  "total_seconds": 84,
+  "spot_seconds": "84",
+  "block_names": "Weather Schedule Sponsors",
+  "items": "Weather Schedule Sponsors",
+  "next_item": "Chevra 3 - Yogati"
+ },
+ {
+  "start_utc": "2026-12-30T17:33:19Z",
+  "start_et": "2026-12-30 12:33:19",
+  "hour_et": "2026-12-30 12:00",
+  "spots": 3,
+  "total_seconds": 165,
+  "spot_seconds": "66 35 64",
+  "block_names": "Kol B'Ramah Sponsors",
+  "items": "Kol B'Ramah Sponsors | Kol B'Ramah Sponsors | Kol B'Ramah Sponsors",
+  "next_item": "12:36\tEmes - Sha'avas Ani'im"
+ },
+ {
+  "start_utc": "2026-12-30T17:59:57Z",
+  "start_et": "2026-12-30 12:59:57",
+  "hour_et": "2026-12-30 12:00",
+  "spots": 3,
+  "total_seconds": 148,
+  "spot_seconds": "63 67 18",
+  "block_names": "Weather Schedule Sponsors",
+  "items": "Weather Schedule Sponsors | Weather Schedule Sponsors | Weather Schedule Sponsors",
+  "next_item": "Rabbi Leff Fund - 518 323 0376    ID 64848"
+ },
+ {
+  "start_utc": "2026-12-30T18:04:04Z",
+  "start_et": "2026-12-30 13:04:04",
+  "hour_et": "2026-12-30 13:00",
+  "spots": 1,
+  "total_seconds": 30,
+  "spot_seconds": "30",
+  "block_names": "Weather Schedule Sponsors",
+  "items": "Weather Schedule Sponsors",
+  "next_item": "Glatstein - shemot shvatim order  2018"
+ },
+ {
+  "start_utc": "2026-12-30T18:06:32Z",
+  "start_et": "2026-12-30 13:06:32",
+  "hour_et": "2026-12-30 13:00",
+  "spots": 1,
+  "total_seconds": null,
+  "spot_seconds": "?",
+  "block_names": "Weather Schedule Sponsors",
+  "items": "Weather Schedule Sponsors",
+  "next_item": ""
  }
 ]
