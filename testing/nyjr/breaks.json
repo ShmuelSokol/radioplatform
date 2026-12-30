@@ -25876,10 +25876,32 @@
   "start_et": "2026-12-30 13:06:32",
   "hour_et": "2026-12-30 13:00",
   "spots": 1,
-  "total_seconds": null,
-  "spot_seconds": "?",
+  "total_seconds": 55,
+  "spot_seconds": "55",
   "block_names": "Weather Schedule Sponsors",
   "items": "Weather Schedule Sponsors",
-  "next_item": ""
+  "next_item": "Menucha 2 - Vhagish"
+ },
+ {
+  "start_utc": "2026-12-30T18:33:12Z",
+  "start_et": "2026-12-30 13:33:12",
+  "hour_et": "2026-12-30 13:00",
+  "spots": 3,
+  "total_seconds": 182,
+  "spot_seconds": "67 62 53",
+  "block_names": "Kol B'Ramah Sponsors",
+  "items": "Kol B'Ramah Sponsors | Kol B'Ramah Sponsors | Kol B'Ramah Sponsors",
+  "next_item": "NYBC - V'ahavta"
+ },
+ {
+  "start_utc": "2026-12-30T19:02:09Z",
+  "start_et": "2026-12-30 14:02:09",
+  "hour_et": "2026-12-30 14:00",
+  "spots": 3,
+  "total_seconds": 155,
+  "spot_seconds": "64 46 45",
+  "block_names": "Weather Schedule Sponsors",
+  "items": "Weather Schedule Sponsors | Weather Schedule Sponsors | Weather Schedule Sponsors",
+  "next_item": "Glatstein R. Daniel - SHEMOS   GATHER SCATTER"
  }
 ]
