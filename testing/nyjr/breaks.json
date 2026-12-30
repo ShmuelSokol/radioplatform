@@ -25331,5 +25331,71 @@
   "block_names": "Krias Shema Al HaMitah",
   "items": "Krias Shema Al HaMitah | Krias Shema Al HaMitah | Krias Shema Al HaMitah",
   "next_item": "Cohen Rabbi Mordchai - Krias Shma al Hamitah"
+ },
+ {
+  "start_utc": "2026-12-30T00:09:46Z",
+  "start_et": "2026-12-29 19:09:46",
+  "hour_et": "2026-12-29 19:00",
+  "spots": 2,
+  "total_seconds": 51,
+  "spot_seconds": "22 29",
+  "block_names": "Krias Shema Al HaMitah",
+  "items": "Krias Shema Al HaMitah | Krias Shema Al HaMitah",
+  "next_item": "Moishele's Tefillah Tree - continue moisheles tefilah tree"
+ },
+ {
+  "start_utc": "2026-12-30T00:10:42Z",
+  "start_et": "2026-12-29 19:10:42",
+  "hour_et": "2026-12-29 19:00",
+  "spots": 1,
+  "total_seconds": 32,
+  "spot_seconds": "32",
+  "block_names": "More Stories for Kids",
+  "items": "More Stories for Kids",
+  "next_item": "Ticket 2 Beneath Surface - 01 Stuck in World War ll."
+ },
+ {
+  "start_utc": "2026-12-30T00:12:02Z",
+  "start_et": "2026-12-29 19:12:02",
+  "hour_et": "2026-12-29 19:00",
+  "spots": 1,
+  "total_seconds": 61,
+  "spot_seconds": "61",
+  "block_names": "Kol B'Ramah Sponsors",
+  "items": "Kol B'Ramah Sponsors",
+  "next_item": "613 Torah Ave Tefilah - Asher Yatzar"
+ },
+ {
+  "start_utc": "2026-12-30T00:48:33Z",
+  "start_et": "2026-12-29 19:48:33",
+  "hour_et": "2026-12-29 19:00",
+  "spots": 2,
+  "total_seconds": 59,
+  "spot_seconds": "37 22",
+  "block_names": "Kol B'Ramah Sponsors",
+  "items": "Kol B'Ramah Sponsors | Kol B'Ramah Sponsors",
+  "next_item": "19:49\tKivi and Tuki - Goodbye Kivi & Tuki 8"
+ },
+ {
+  "start_utc": "2026-12-30T01:00:00Z",
+  "start_et": "2026-12-29 20:00:00",
+  "hour_et": "2026-12-29 20:00",
+  "spots": 2,
+  "total_seconds": 138,
+  "spot_seconds": "62 76",
+  "block_names": "Weather Schedule Sponsors",
+  "items": "Weather Schedule Sponsors | Weather Schedule Sponsors",
+  "next_item": "20:02\tGlatstein\tshemot  chofetz - Pursuers Didn't Die2020"
+ },
+ {
+  "start_utc": "2026-12-30T01:03:27Z",
+  "start_et": "2026-12-29 20:03:27",
+  "hour_et": "2026-12-29 20:00",
+  "spots": 1,
+  "total_seconds": 30,
+  "spot_seconds": "30",
+  "block_names": "Weather Schedule Sponsors",
+  "items": "Weather Schedule Sponsors",
+  "next_item": "Rechnitz 2018 - Yonim Weber"
  }
 ]
