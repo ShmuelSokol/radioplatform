@@ -26008,10 +26008,43 @@
   "start_et": "2026-12-30 16:06:40",
   "hour_et": "2026-12-30 16:00",
   "spots": 1,
-  "total_seconds": null,
-  "spot_seconds": "?",
+  "total_seconds": 55,
+  "spot_seconds": "55",
   "block_names": "Weather Schedule Sponsors",
   "items": "Weather Schedule Sponsors",
-  "next_item": ""
+  "next_item": "Goldwag  Am Echad - Gam Ki Elech"
+ },
+ {
+  "start_utc": "2026-12-30T21:17:57Z",
+  "start_et": "2026-12-30 16:17:57",
+  "hour_et": "2026-12-30 16:00",
+  "spots": 1,
+  "total_seconds": 32,
+  "spot_seconds": "32",
+  "block_names": "CANDLES AT 4:23",
+  "items": "CANDLES AT 4:23",
+  "next_item": "16:18\tGuitar Soulo - Ben Taymoh"
+ },
+ {
+  "start_utc": "2026-12-30T21:27:59Z",
+  "start_et": "2026-12-30 16:27:59",
+  "hour_et": "2026-12-30 16:00",
+  "spots": 1,
+  "total_seconds": 34,
+  "spot_seconds": "34",
+  "block_names": "Kol B'Ramah Sponsors",
+  "items": "Kol B'Ramah Sponsors",
+  "next_item": "SHWEKEY  Toast to Life - Hinei Elokeinu"
+ },
+ {
+  "start_utc": "2026-12-30T21:33:36Z",
+  "start_et": "2026-12-30 16:33:36",
+  "hour_et": "2026-12-30 16:00",
+  "spots": 2,
+  "total_seconds": 93,
+  "spot_seconds": "30 63",
+  "block_names": "Kol B'Ramah Sponsors",
+  "items": "Kol B'Ramah Sponsors | Kol B'Ramah Sponsors",
+  "next_item": "Yehuda!   Rak Likayeim Mitzvos - Kavei"
  }
 ]
