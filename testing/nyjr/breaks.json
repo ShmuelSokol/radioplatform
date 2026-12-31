@@ -26343,5 +26343,38 @@
   "block_names": "Rain Forest",
   "items": "Rain Forest",
   "next_item": "4:47\tNakai - Night Forest"
+ },
+ {
+  "start_utc": "2026-12-31T10:10:37Z",
+  "start_et": "2026-12-31 05:10:37",
+  "hour_et": "2026-12-31 05:00",
+  "spots": 1,
+  "total_seconds": 14,
+  "spot_seconds": "14",
+  "block_names": "Highest Frequncy",
+  "items": "Highest Frequncy",
+  "next_item": "Uluru - Freedom"
+ },
+ {
+  "start_utc": "2026-12-31T10:35:49Z",
+  "start_et": "2026-12-31 05:35:49",
+  "hour_et": "2026-12-31 05:00",
+  "spots": 2,
+  "total_seconds": 62,
+  "spot_seconds": "15 47",
+  "block_names": "Kol B'Ramah  WMDI  107.9  Lakewood",
+  "items": "Kol B'Ramah  WMDI  107.9  Lakewood | Kol B'Ramah  WMDI  107.9  Lakewood",
+  "next_item": "YANUKA - NIGUN HISBODEDUS"
+ },
+ {
+  "start_utc": "2026-12-31T10:59:58Z",
+  "start_et": "2026-12-31 05:59:58",
+  "hour_et": "2026-12-31 05:00",
+  "spots": 2,
+  "total_seconds": 72,
+  "spot_seconds": "66 6",
+  "block_names": "Weather Sponsors",
+  "items": "Weather Sponsors | Weather Sponsors",
+  "next_item": "Sruly Bornstein - Temurah 11"
  }
 ]
