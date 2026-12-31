@@ -26557,11 +26557,66 @@
   "start_utc": "2026-12-31T17:04:11Z",
   "start_et": "2026-12-31 12:04:11",
   "hour_et": "2026-12-31 12:00",
-  "spots": 3,
-  "total_seconds": null,
-  "spot_seconds": "69 61 ?",
+  "spots": 4,
+  "total_seconds": 177,
+  "spot_seconds": "69 61 43 4",
   "block_names": "Weather Schedule Sponsors",
-  "items": "Weather Schedule Sponsors | Weather Schedule Sponsors | Weather Schedule Sponsors",
-  "next_item": ""
+  "items": "Weather Schedule Sponsors | Weather Schedule Sponsors | Weather Schedule Sponsors | Weather Schedule Sponsors",
+  "next_item": "12:07\tUpgrades - 43  Happiness"
+ },
+ {
+  "start_utc": "2026-12-31T17:11:21Z",
+  "start_et": "2026-12-31 12:11:21",
+  "hour_et": "2026-12-31 12:00",
+  "spots": 1,
+  "total_seconds": 4,
+  "spot_seconds": "4",
+  "block_names": "Weather Schedule Sponsors",
+  "items": "Weather Schedule Sponsors",
+  "next_item": "Glatstein R. Daniel - SHEMOS   YOSEF DOWN TO EGYPT"
+ },
+ {
+  "start_utc": "2026-12-31T17:13:25Z",
+  "start_et": "2026-12-31 12:13:25",
+  "hour_et": "2026-12-31 12:00",
+  "spots": 1,
+  "total_seconds": 84,
+  "spot_seconds": "84",
+  "block_names": "Weather Schedule Sponsors",
+  "items": "Weather Schedule Sponsors",
+  "next_item": "BARUCH LEVINE Lev Chodosh - Odcha Hashem"
+ },
+ {
+  "start_utc": "2026-12-31T17:36:04Z",
+  "start_et": "2026-12-31 12:36:04",
+  "hour_et": "2026-12-31 12:00",
+  "spots": 3,
+  "total_seconds": 158,
+  "spot_seconds": "62 66 30",
+  "block_names": "Kol B'Ramah Sponsors",
+  "items": "Kol B'Ramah Sponsors | Kol B'Ramah Sponsors | Kol B'Ramah Sponsors",
+  "next_item": "GERTNER  ADEI AD - Adei Ad  Yossi Green"
+ },
+ {
+  "start_utc": "2026-12-31T17:59:57Z",
+  "start_et": "2026-12-31 12:59:57",
+  "hour_et": "2026-12-31 12:00",
+  "spots": 2,
+  "total_seconds": 146,
+  "spot_seconds": "89 57",
+  "block_names": "Weather Schedule Sponsors",
+  "items": "Weather Schedule Sponsors | Weather Schedule Sponsors",
+  "next_item": "Rabbi Leff Fund - 518 323 0376    ID 64848"
+ },
+ {
+  "start_utc": "2026-12-31T18:04:02Z",
+  "start_et": "2026-12-31 13:04:02",
+  "hour_et": "2026-12-31 13:00",
+  "spots": 1,
+  "total_seconds": 30,
+  "spot_seconds": "30",
+  "block_names": "Weather Schedule Sponsors",
+  "items": "Weather Schedule Sponsors",
+  "next_item": "Glatstein R. Daniel - SHEMOS   GATHER SCATTER"
  }
 ]
