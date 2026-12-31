@@ -26618,5 +26618,38 @@
   "block_names": "Weather Schedule Sponsors",
   "items": "Weather Schedule Sponsors",
   "next_item": "Glatstein R. Daniel - SHEMOS   GATHER SCATTER"
+ },
+ {
+  "start_utc": "2026-12-31T18:07:14Z",
+  "start_et": "2026-12-31 13:07:14",
+  "hour_et": "2026-12-31 13:00",
+  "spots": 1,
+  "total_seconds": 54,
+  "spot_seconds": "54",
+  "block_names": "Weather Schedule Sponsors",
+  "items": "Weather Schedule Sponsors",
+  "next_item": "Simcha Friedman - Lo Od Rega"
+ },
+ {
+  "start_utc": "2026-12-31T18:32:15Z",
+  "start_et": "2026-12-31 13:32:15",
+  "hour_et": "2026-12-31 13:00",
+  "spots": 3,
+  "total_seconds": 174,
+  "spot_seconds": "53 54 67",
+  "block_names": "Kol B'Ramah Sponsors",
+  "items": "Kol B'Ramah Sponsors | Kol B'Ramah Sponsors | Kol B'Ramah Sponsors",
+  "next_item": "Benny Friedman - Lchai Olamim"
+ },
+ {
+  "start_utc": "2026-12-31T19:02:28Z",
+  "start_et": "2026-12-31 14:02:28",
+  "hour_et": "2026-12-31 14:00",
+  "spots": 3,
+  "total_seconds": 139,
+  "spot_seconds": "57 56 26",
+  "block_names": "Weather Schedule Sponsors",
+  "items": "Weather Schedule Sponsors | Weather Schedule Sponsors | Weather Schedule Sponsors",
+  "next_item": "Glatstein R. Daniel - SHEMOS   RASHBA  ACHARON AFTER RISHON"
  }
 ]
