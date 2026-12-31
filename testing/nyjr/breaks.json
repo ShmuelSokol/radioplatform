@@ -26805,5 +26805,27 @@
   "block_names": "Weather Schedule Sponsors",
   "items": "Weather Schedule Sponsors",
   "next_item": "Ari Goldwag - Mikomo"
+ },
+ {
+  "start_utc": "2026-12-31T22:29:28Z",
+  "start_et": "2026-12-31 17:29:28",
+  "hour_et": "2026-12-31 17:00",
+  "spots": 4,
+  "total_seconds": 187,
+  "spot_seconds": "57 39 58 33",
+  "block_names": "Kol B'Ramah Sponsors",
+  "items": "Kol B'Ramah Sponsors | Kol B'Ramah Sponsors | Kol B'Ramah Sponsors | Kol B'Ramah Sponsors",
+  "next_item": "Gertner   Say Asay - Happy Birthday"
+ },
+ {
+  "start_utc": "2026-12-31T22:59:57Z",
+  "start_et": "2026-12-31 17:59:57",
+  "hour_et": "2026-12-31 17:00",
+  "spots": 4,
+  "total_seconds": 249,
+  "spot_seconds": "96 43 81 29",
+  "block_names": "Childrens Hour",
+  "items": "Childrens Hour | Childrens Hour | Childrens Hour | Childrens Hour",
+  "next_item": "Uncle Moishe  Suki & Ding - A Holiday"
  }
 ]
