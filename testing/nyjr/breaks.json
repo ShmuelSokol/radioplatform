@@ -26288,5 +26288,38 @@
   "block_names": "Night Mix ID",
   "items": "Night Mix ID",
   "next_item": "Micha Gammerman - Ma Anachnu"
+ },
+ {
+  "start_utc": "2026-12-31T08:08:55Z",
+  "start_et": "2026-12-31 03:08:55",
+  "hour_et": "2026-12-31 03:00",
+  "spots": 1,
+  "total_seconds": 14,
+  "spot_seconds": "14",
+  "block_names": "Highest Frequncy",
+  "items": "Highest Frequncy",
+  "next_item": "Aslan Rav - Segulah   Hafkeid Alav"
+ },
+ {
+  "start_utc": "2026-12-31T08:31:58Z",
+  "start_et": "2026-12-31 03:31:58",
+  "hour_et": "2026-12-31 03:00",
+  "spots": 1,
+  "total_seconds": 14,
+  "spot_seconds": "14",
+  "block_names": "Night Mix ID",
+  "items": "Night Mix ID",
+  "next_item": "3:32\tEyal Sela - Dawn"
+ },
+ {
+  "start_utc": "2026-12-31T09:00:30Z",
+  "start_et": "2026-12-31 04:00:30",
+  "hour_et": "2026-12-31 04:00",
+  "spots": 1,
+  "total_seconds": 14,
+  "spot_seconds": "14",
+  "block_names": "Highest Frequncy",
+  "items": "Highest Frequncy",
+  "next_item": "YANUKA - NIGUN SHAIACH"
  }
 ]
