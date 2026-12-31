@@ -26321,5 +26321,27 @@
   "block_names": "Highest Frequncy",
   "items": "Highest Frequncy",
   "next_item": "YANUKA - NIGUN SHAIACH"
+ },
+ {
+  "start_utc": "2026-12-31T09:36:18Z",
+  "start_et": "2026-12-31 04:36:18",
+  "hour_et": "2026-12-31 04:00",
+  "spots": 1,
+  "total_seconds": 14,
+  "spot_seconds": "14",
+  "block_names": "Night Mix ID",
+  "items": "Night Mix ID",
+  "next_item": "Windjana - Spirit Of Windjana"
+ },
+ {
+  "start_utc": "2026-12-31T09:43:50Z",
+  "start_et": "2026-12-31 04:43:50",
+  "hour_et": "2026-12-31 04:00",
+  "spots": 1,
+  "total_seconds": 235,
+  "spot_seconds": "235",
+  "block_names": "Rain Forest",
+  "items": "Rain Forest",
+  "next_item": "4:47\tNakai - Night Forest"
  }
 ]
