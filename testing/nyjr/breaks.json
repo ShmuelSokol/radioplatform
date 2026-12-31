@@ -26541,5 +26541,27 @@
   "block_names": "Weather Sponsors",
   "items": "Weather Sponsors",
   "next_item": "Dovid V'Shloime - Asoroh"
+ },
+ {
+  "start_utc": "2026-12-31T16:30:34Z",
+  "start_et": "2026-12-31 11:30:34",
+  "hour_et": "2026-12-31 11:00",
+  "spots": 3,
+  "total_seconds": 161,
+  "spot_seconds": "37 60 64",
+  "block_names": "Kol B'Ramah Sponsors",
+  "items": "Kol B'Ramah Sponsors | Kol B'Ramah Sponsors | Kol B'Ramah Sponsors",
+  "next_item": "Chevra 2 - Yehi Hashem Elokainu"
+ },
+ {
+  "start_utc": "2026-12-31T17:04:11Z",
+  "start_et": "2026-12-31 12:04:11",
+  "hour_et": "2026-12-31 12:00",
+  "spots": 3,
+  "total_seconds": null,
+  "spot_seconds": "69 61 ?",
+  "block_names": "Weather Schedule Sponsors",
+  "items": "Weather Schedule Sponsors | Weather Schedule Sponsors | Weather Schedule Sponsors",
+  "next_item": ""
  }
 ]
