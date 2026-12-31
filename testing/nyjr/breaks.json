@@ -26222,5 +26222,16 @@
   "block_names": "Mesivta D'Rakia",
   "items": "Mesivta D'Rakia | Mesivta D'Rakia | Mesivta D'Rakia",
   "next_item": "22:05\tTatz R. Akiva\tMiracles, Proofs, & Faith - Gateways."
+ },
+ {
+  "start_utc": "2026-12-31T03:59:34Z",
+  "start_et": "2026-12-30 22:59:34",
+  "hour_et": "2026-12-30 22:00",
+  "spots": 5,
+  "total_seconds": 190,
+  "spot_seconds": "34 69 35 10 42",
+  "block_names": "Mesivta D'Rakia | Kol B'Ramah Sponsors",
+  "items": "Mesivta D'Rakia | Kol B'Ramah Sponsors | Kol B'Ramah Sponsors | Mesivta D'Rakia | Mesivta D'Rakia",
+  "next_item": "Glatstein R. Daniel - SHEMOS  Kings  Yaakov Moshe"
  }
 ]
