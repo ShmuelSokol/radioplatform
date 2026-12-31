@@ -26712,10 +26712,54 @@
   "start_et": "2026-12-31 15:07:00",
   "hour_et": "2026-12-31 15:00",
   "spots": 1,
-  "total_seconds": null,
-  "spot_seconds": "?",
+  "total_seconds": 19,
+  "spot_seconds": "19",
   "block_names": "Weather Schedule Sponsors",
   "items": "Weather Schedule Sponsors",
-  "next_item": ""
+  "next_item": "Glatstein R. Daniel - SHEMOS   THEY DIED RASHI POOR"
+ },
+ {
+  "start_utc": "2026-12-31T20:08:27Z",
+  "start_et": "2026-12-31 15:08:27",
+  "hour_et": "2026-12-31 15:00",
+  "spots": 1,
+  "total_seconds": 54,
+  "spot_seconds": "54",
+  "block_names": "Weather Schedule Sponsors",
+  "items": "Weather Schedule Sponsors",
+  "next_item": "Lipa Faith - Mizrach"
+ },
+ {
+  "start_utc": "2026-12-31T20:32:32Z",
+  "start_et": "2026-12-31 15:32:32",
+  "hour_et": "2026-12-31 15:00",
+  "spots": 3,
+  "total_seconds": 175,
+  "spot_seconds": "34 63 78",
+  "block_names": "Kol B'Ramah Sponsors",
+  "items": "Kol B'Ramah Sponsors | Kol B'Ramah Sponsors | Kol B'Ramah Sponsors",
+  "next_item": "Baruch Levine   Kumzitz - Elul Niggun"
+ },
+ {
+  "start_utc": "2026-12-31T21:02:17Z",
+  "start_et": "2026-12-31 16:02:17",
+  "hour_et": "2026-12-31 16:00",
+  "spots": 3,
+  "total_seconds": 142,
+  "spot_seconds": "64 59 19",
+  "block_names": "Weather Schedule Sponsors",
+  "items": "Weather Schedule Sponsors | Weather Schedule Sponsors | Weather Schedule Sponsors",
+  "next_item": "Glatstein R. Daniel - SHEMOS   YISROEL  CHASAM SOFER REMEZ"
+ },
+ {
+  "start_utc": "2026-12-31T21:06:02Z",
+  "start_et": "2026-12-31 16:06:02",
+  "hour_et": "2026-12-31 16:00",
+  "spots": 1,
+  "total_seconds": 55,
+  "spot_seconds": "55",
+  "block_names": "Weather Schedule Sponsors",
+  "items": "Weather Schedule Sponsors",
+  "next_item": "Gertner  Yehaleli - Kein Yikoneis"
  }
 ]
