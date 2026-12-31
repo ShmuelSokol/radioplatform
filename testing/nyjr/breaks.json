@@ -26459,10 +26459,43 @@
   "start_et": "2026-12-31 09:05:44",
   "hour_et": "2026-12-31 09:00",
   "spots": 2,
-  "total_seconds": null,
-  "spot_seconds": "55 ?",
+  "total_seconds": 84,
+  "spot_seconds": "55 29",
   "block_names": "Weather Sponsors",
   "items": "Weather Sponsors | Weather Sponsors",
-  "next_item": ""
+  "next_item": "Craimer  Nashir B'Yachad - Mi Bon Siach"
+ },
+ {
+  "start_utc": "2026-12-31T14:34:07Z",
+  "start_et": "2026-12-31 09:34:07",
+  "hour_et": "2026-12-31 09:00",
+  "spots": 3,
+  "total_seconds": 155,
+  "spot_seconds": "85 36 34",
+  "block_names": "Kol B'Ramah Sponsors",
+  "items": "Kol B'Ramah Sponsors | Kol B'Ramah Sponsors | Kol B'Ramah Sponsors",
+  "next_item": "9:36\tLaufer - Kali"
+ },
+ {
+  "start_utc": "2026-12-31T15:01:16Z",
+  "start_et": "2026-12-31 10:01:16",
+  "hour_et": "2026-12-31 10:00",
+  "spots": 2,
+  "total_seconds": 108,
+  "spot_seconds": "58 50",
+  "block_names": "Weather Sponsors",
+  "items": "Weather Sponsors | Weather Sponsors",
+  "next_item": "DR DAVE INTRO - HOW BITACHON WORKS"
+ },
+ {
+  "start_utc": "2026-12-31T15:05:48Z",
+  "start_et": "2026-12-31 10:05:48",
+  "hour_et": "2026-12-31 10:00",
+  "spots": 1,
+  "total_seconds": 19,
+  "spot_seconds": "19",
+  "block_names": "Weather Sponsors",
+  "items": "Weather Sponsors",
+  "next_item": "Glatstein - shemot   name yisroel  2018"
  }
 ]
