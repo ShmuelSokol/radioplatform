@@ -26376,5 +26376,49 @@
   "block_names": "Weather Sponsors",
   "items": "Weather Sponsors | Weather Sponsors",
   "next_item": "Sruly Bornstein - Temurah 11"
+ },
+ {
+  "start_utc": "2026-12-31T12:16:31Z",
+  "start_et": "2026-12-31 07:16:31",
+  "hour_et": "2026-12-31 07:00",
+  "spots": 2,
+  "total_seconds": 72,
+  "spot_seconds": "63 9",
+  "block_names": "Weather Sponsors",
+  "items": "Weather Sponsors | Weather Sponsors",
+  "next_item": "Kosman R. Mishna - Yadayim 1a"
+ },
+ {
+  "start_utc": "2026-12-31T12:24:26Z",
+  "start_et": "2026-12-31 07:24:26",
+  "hour_et": "2026-12-31 07:00",
+  "spots": 1,
+  "total_seconds": 41,
+  "spot_seconds": "41",
+  "block_names": "Weather Sponsors",
+  "items": "Weather Sponsors",
+  "next_item": "Kempeh  Moshiach - Cholas Ahava"
+ },
+ {
+  "start_utc": "2026-12-31T12:59:58Z",
+  "start_et": "2026-12-31 07:59:58",
+  "hour_et": "2026-12-31 07:00",
+  "spots": 2,
+  "total_seconds": 134,
+  "spot_seconds": "62 72",
+  "block_names": "Weather Sponsors",
+  "items": "Weather Sponsors | Weather Sponsors",
+  "next_item": "Glatstein R. Daniel - SHEMOS   600 BRICKS  FARECH X 2"
+ },
+ {
+  "start_utc": "2026-12-31T13:03:02Z",
+  "start_et": "2026-12-31 08:03:02",
+  "hour_et": "2026-12-31 08:00",
+  "spots": 1,
+  "total_seconds": 84,
+  "spot_seconds": "84",
+  "block_names": "Weather Sponsors",
+  "items": "Weather Sponsors",
+  "next_item": "JOEY 3 - Im Yesh Mikvah Yesh Tikvah"
  }
 ]
