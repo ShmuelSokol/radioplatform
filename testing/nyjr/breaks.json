@@ -26200,5 +26200,27 @@
   "block_names": "Mesivta D'Rakia",
   "items": "Mesivta D'Rakia | Mesivta D'Rakia | Mesivta D'Rakia",
   "next_item": "Krohn R. Pesach - Tefilah through Torah"
+ },
+ {
+  "start_utc": "2026-12-31T02:49:13Z",
+  "start_et": "2026-12-30 21:49:13",
+  "hour_et": "2026-12-30 21:00",
+  "spots": 3,
+  "total_seconds": 128,
+  "spot_seconds": "35 33 60",
+  "block_names": "Mesivta D'Rakia | Kol B'Ramah Sponsors",
+  "items": "Mesivta D'Rakia | Kol B'Ramah Sponsors | Kol B'Ramah Sponsors",
+  "next_item": "Shloime Taussig - Yehi Yehi"
+ },
+ {
+  "start_utc": "2026-12-31T03:03:43Z",
+  "start_et": "2026-12-30 22:03:43",
+  "hour_et": "2026-12-30 22:00",
+  "spots": 3,
+  "total_seconds": 106,
+  "spot_seconds": "17 85 4",
+  "block_names": "Mesivta D'Rakia",
+  "items": "Mesivta D'Rakia | Mesivta D'Rakia | Mesivta D'Rakia",
+  "next_item": "22:05\tTatz R. Akiva\tMiracles, Proofs, & Faith - Gateways."
  }
 ]
