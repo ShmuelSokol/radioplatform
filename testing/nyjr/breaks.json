@@ -26497,5 +26497,49 @@
   "block_names": "Weather Sponsors",
   "items": "Weather Sponsors",
   "next_item": "Glatstein - shemot   name yisroel  2018"
+ },
+ {
+  "start_utc": "2026-12-31T15:07:46Z",
+  "start_et": "2026-12-31 10:07:46",
+  "hour_et": "2026-12-31 10:00",
+  "spots": 1,
+  "total_seconds": 55,
+  "spot_seconds": "55",
+  "block_names": "Weather Sponsors",
+  "items": "Weather Sponsors",
+  "next_item": "Tofa'ah Instrumental 1 - Crossroads"
+ },
+ {
+  "start_utc": "2026-12-31T15:33:00Z",
+  "start_et": "2026-12-31 10:33:00",
+  "hour_et": "2026-12-31 10:00",
+  "spots": 3,
+  "total_seconds": 199,
+  "spot_seconds": "66 101 32",
+  "block_names": "Kol B'Ramah Sponsors",
+  "items": "Kol B'Ramah Sponsors | Kol B'Ramah Sponsors | Kol B'Ramah Sponsors",
+  "next_item": "Joey Newcomb - Thank You Hashem"
+ },
+ {
+  "start_utc": "2026-12-31T15:59:57Z",
+  "start_et": "2026-12-31 10:59:57",
+  "hour_et": "2026-12-31 10:00",
+  "spots": 2,
+  "total_seconds": 113,
+  "spot_seconds": "75 38",
+  "block_names": "Weather Sponsors",
+  "items": "Weather Sponsors | Weather Sponsors",
+  "next_item": "Ask Rabbi Leff  Kosher - Minhagim"
+ },
+ {
+  "start_utc": "2026-12-31T16:05:10Z",
+  "start_et": "2026-12-31 11:05:10",
+  "hour_et": "2026-12-31 11:00",
+  "spots": 1,
+  "total_seconds": 74,
+  "spot_seconds": "74",
+  "block_names": "Weather Sponsors",
+  "items": "Weather Sponsors",
+  "next_item": "Dovid V'Shloime - Asoroh"
  }
 ]
