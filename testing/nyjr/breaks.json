@@ -27333,5 +27333,38 @@
   "block_names": "Weather Schedule Sponsors",
   "items": "Weather Schedule Sponsors",
   "next_item": "Glatstein - shemot   name yisroel  2018"
+ },
+ {
+  "start_utc": "2027-01-01T18:07:24Z",
+  "start_et": "2027-01-01 13:07:24",
+  "hour_et": "2027-01-01 13:00",
+  "spots": 1,
+  "total_seconds": 55,
+  "spot_seconds": "55",
+  "block_names": "Weather Schedule Sponsors",
+  "items": "Weather Schedule Sponsors",
+  "next_item": "13:08\tShabbas Hazak - Menucha Vsimcha"
+ },
+ {
+  "start_utc": "2027-01-01T18:31:18Z",
+  "start_et": "2027-01-01 13:31:18",
+  "hour_et": "2027-01-01 13:00",
+  "spots": 4,
+  "total_seconds": 211,
+  "spot_seconds": "65 83 30 33",
+  "block_names": "Kol B'Ramah Sponsors",
+  "items": "Kol B'Ramah Sponsors | Kol B'Ramah Sponsors | Kol B'Ramah Sponsors | Kol B'Ramah Sponsors",
+  "next_item": "NYBC 2 - Jew Joy"
+ },
+ {
+  "start_utc": "2027-01-01T19:03:01Z",
+  "start_et": "2027-01-01 14:03:01",
+  "hour_et": "2027-01-01 14:00",
+  "spots": 3,
+  "total_seconds": null,
+  "spot_seconds": "88 124 ?",
+  "block_names": "Weather Schedule Sponsors",
+  "items": "Weather Schedule Sponsors | Weather Schedule Sponsors | Weather Schedule Sponsors",
+  "next_item": ""
  }
 ]
