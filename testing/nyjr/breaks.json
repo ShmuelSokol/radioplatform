@@ -26838,5 +26838,71 @@
   "block_names": "Krias Shema Al HaMitah",
   "items": "Krias Shema Al HaMitah | Krias Shema Al HaMitah | Krias Shema Al HaMitah",
   "next_item": "Cohen Rabbi Mordchai - Krias Shma al Hamitah"
+ },
+ {
+  "start_utc": "2027-01-01T00:09:45Z",
+  "start_et": "2026-12-31 19:09:45",
+  "hour_et": "2026-12-31 19:00",
+  "spots": 2,
+  "total_seconds": 48,
+  "spot_seconds": "20 28",
+  "block_names": "Krias Shema Al HaMitah",
+  "items": "Krias Shema Al HaMitah | Krias Shema Al HaMitah",
+  "next_item": "Moishele's Tefillah Tree - continue moisheles tefilah tree"
+ },
+ {
+  "start_utc": "2027-01-01T00:10:38Z",
+  "start_et": "2026-12-31 19:10:38",
+  "hour_et": "2026-12-31 19:00",
+  "spots": 2,
+  "total_seconds": 59,
+  "spot_seconds": "31 28",
+  "block_names": "More Stories for Kids",
+  "items": "More Stories for Kids | More Stories for Kids",
+  "next_item": "Torah Island 1 - Part 1"
+ },
+ {
+  "start_utc": "2027-01-01T00:46:33Z",
+  "start_et": "2026-12-31 19:46:33",
+  "hour_et": "2026-12-31 19:00",
+  "spots": 2,
+  "total_seconds": 50,
+  "spot_seconds": "42 8",
+  "block_names": "More Stories for Kids",
+  "items": "More Stories for Kids | More Stories for Kids",
+  "next_item": "Kosman R. Mishna - Eruvin 5b"
+ },
+ {
+  "start_utc": "2027-01-01T00:54:30Z",
+  "start_et": "2026-12-31 19:54:30",
+  "hour_et": "2026-12-31 19:00",
+  "spots": 3,
+  "total_seconds": 109,
+  "spot_seconds": "12 33 64",
+  "block_names": "More Stories for Kids | Kol B'Ramah Sponsors",
+  "items": "More Stories for Kids | Kol B'Ramah Sponsors | Kol B'Ramah Sponsors",
+  "next_item": "Baruch  Shabbas - Wine and Kiddush 6"
+ },
+ {
+  "start_utc": "2027-01-01T00:59:56Z",
+  "start_et": "2026-12-31 19:59:56",
+  "hour_et": "2026-12-31 19:00",
+  "spots": 2,
+  "total_seconds": 125,
+  "spot_seconds": "65 60",
+  "block_names": "Weather Schedule Sponsors",
+  "items": "Weather Schedule Sponsors | Weather Schedule Sponsors",
+  "next_item": "20:02\tGlatstein\tshemot  chofetz - Pursuers Didn't Die2020"
+ },
+ {
+  "start_utc": "2027-01-01T01:03:10Z",
+  "start_et": "2026-12-31 20:03:10",
+  "hour_et": "2026-12-31 20:00",
+  "spots": 1,
+  "total_seconds": 49,
+  "spot_seconds": "49",
+  "block_names": "Weather Schedule Sponsors",
+  "items": "Weather Schedule Sponsors",
+  "next_item": "Kempeh  Moshiach - Ki Heharim"
  }
 ]
