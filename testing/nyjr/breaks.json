@@ -26904,5 +26904,27 @@
   "block_names": "Weather Schedule Sponsors",
   "items": "Weather Schedule Sponsors",
   "next_item": "Kempeh  Moshiach - Ki Heharim"
+ },
+ {
+  "start_utc": "2027-01-01T01:27:56Z",
+  "start_et": "2026-12-31 20:27:56",
+  "hour_et": "2026-12-31 20:00",
+  "spots": 1,
+  "total_seconds": 62,
+  "spot_seconds": "62",
+  "block_names": "Kol B'Ramah Sponsors",
+  "items": "Kol B'Ramah Sponsors",
+  "next_item": "20:29\tWagensberg Rabbi Abba\tShemos - Your Will is My Command  part 1"
+ },
+ {
+  "start_utc": "2027-01-01T01:59:22Z",
+  "start_et": "2026-12-31 20:59:22",
+  "hour_et": "2026-12-31 20:00",
+  "spots": 5,
+  "total_seconds": 175,
+  "spot_seconds": "38 32 64 33 8",
+  "block_names": "Kol B'Ramah Sponsors | Mesivta D'Rakia",
+  "items": "Kol B'Ramah Sponsors | Kol B'Ramah Sponsors | Mesivta D'Rakia | Mesivta D'Rakia | Mesivta D'Rakia",
+  "next_item": "21:02\tWagensberg Rabbi Abba\tShemos - Your Will is My Command part 2"
  }
 ]
