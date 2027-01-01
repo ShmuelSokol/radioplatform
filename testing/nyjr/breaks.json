@@ -27196,10 +27196,65 @@
   "start_et": "2027-01-01 10:03:58",
   "hour_et": "2027-01-01 10:00",
   "spots": 2,
-  "total_seconds": null,
-  "spot_seconds": "129 ?",
+  "total_seconds": 199,
+  "spot_seconds": "129 70",
   "block_names": "Weather Sponsors",
   "items": "Weather Sponsors | Weather Sponsors",
+  "next_item": "DR DAVE INTRO - HOW BITACHON WORKS"
+ },
+ {
+  "start_utc": "2027-01-01T15:10:05Z",
+  "start_et": "2027-01-01 10:10:05",
+  "hour_et": "2027-01-01 10:00",
+  "spots": 1,
+  "total_seconds": 19,
+  "spot_seconds": "19",
+  "block_names": "Weather Sponsors",
+  "items": "Weather Sponsors",
+  "next_item": "Glatstein R. Daniel - SHEMOS   CHASAM SOFER  TRIBES IN 3 PESUKIM"
+ },
+ {
+  "start_utc": "2027-01-01T15:12:20Z",
+  "start_et": "2027-01-01 10:12:20",
+  "hour_et": "2027-01-01 10:00",
+  "spots": 1,
+  "total_seconds": 54,
+  "spot_seconds": "54",
+  "block_names": "Weather Sponsors",
+  "items": "Weather Sponsors",
+  "next_item": "Ezkero - Boyee"
+ },
+ {
+  "start_utc": "2027-01-01T15:30:14Z",
+  "start_et": "2027-01-01 10:30:14",
+  "hour_et": "2027-01-01 10:00",
+  "spots": 4,
+  "total_seconds": 316,
+  "spot_seconds": "68 118 63 67",
+  "block_names": "Kol B'Ramah Sponsors",
+  "items": "Kol B'Ramah Sponsors | Kol B'Ramah Sponsors | Kol B'Ramah Sponsors | Kol B'Ramah Sponsors",
+  "next_item": "10:35\tCamp Tzelem - Aishes Chayil"
+ },
+ {
+  "start_utc": "2027-01-01T15:59:58Z",
+  "start_et": "2027-01-01 10:59:58",
+  "hour_et": "2027-01-01 10:00",
+  "spots": 3,
+  "total_seconds": 221,
+  "spot_seconds": "129 61 31",
+  "block_names": "Weather Sponsors",
+  "items": "Weather Sponsors | Weather Sponsors | Weather Sponsors",
+  "next_item": "Ask Rabbi Leff - Organ Donation"
+ },
+ {
+  "start_utc": "2027-01-01T16:06:32Z",
+  "start_et": "2027-01-01 11:06:32",
+  "hour_et": "2027-01-01 11:00",
+  "spots": 1,
+  "total_seconds": null,
+  "spot_seconds": "?",
+  "block_names": "Weather Sponsors",
+  "items": "Weather Sponsors",
   "next_item": ""
  }
 ]
