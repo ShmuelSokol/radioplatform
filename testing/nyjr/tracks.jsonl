@@ -14350,3 +14350,12 @@
 {"start_utc": "2027-01-01T07:55:38Z", "start_epoch": 1798790138, "playlist_time": "2:55", "artist": "Kuppy", "title": "Harachaman", "raw": "2:55\tKuppy\tHarachaman", "logged_utc": "2027-01-01T07:56:02Z"}
 {"start_utc": "2027-01-01T08:02:05Z", "start_epoch": 1798790525, "playlist_time": "3:02", "artist": "", "title": "Highest Frequncy", "raw": "3:02\tHighest Frequncy", "logged_utc": "2027-01-01T08:03:02Z"}
 {"start_utc": "2027-01-01T08:02:19Z", "start_epoch": 1798790539, "playlist_time": "3:02", "artist": "Aslan Rav", "title": "Segulah   Hafkeid Alav", "raw": "3:02\tAslan Rav\tSegulah   Hafkeid Alav", "logged_utc": "2027-01-01T08:03:02Z"}
+{"start_utc": "2027-01-01T08:13:06Z", "start_epoch": 1798791186, "playlist_time": "3:13", "artist": "Secret of Shabbas", "title": "Mimkomcha", "raw": "3:13\tSecret of Shabbas\tMimkomcha", "logged_utc": "2027-01-01T08:14:02Z"}
+{"start_utc": "2027-01-01T08:19:38Z", "start_epoch": 1798791578, "playlist_time": null, "artist": "3:19\tAri Goldwag", "title": "Boiee", "raw": "Lishuasacha\tBoiee", "logged_utc": "2027-01-01T08:20:02Z"}
+{"start_utc": "2027-01-01T08:25:38Z", "start_epoch": 1798791938, "playlist_time": null, "artist": "3:25\tShabbas Hazak", "title": "V'Shamru", "raw": "Briskman\tV'Shamru", "logged_utc": "2027-01-01T08:26:02Z"}
+{"start_utc": "2027-01-01T08:31:50Z", "start_epoch": 1798792310, "playlist_time": "3:31", "artist": "", "title": "Night Mix ID", "raw": "3:31\tNight Mix ID", "logged_utc": "2027-01-01T08:32:02Z"}
+{"start_utc": "2027-01-01T08:32:04Z", "start_epoch": 1798792324, "playlist_time": "3:32", "artist": "Call Of The Mountain", "title": "Shaffers Niggun", "raw": "3:32\tCall Of The Mountain\tShaffers Niggun", "logged_utc": "2027-01-01T08:33:02Z"}
+{"start_utc": "2027-01-01T08:39:20Z", "start_epoch": 1798792760, "playlist_time": null, "artist": "3:39\tEyal Sela", "title": "Dublin", "raw": "Darma\tDublin", "logged_utc": "2027-01-01T08:40:02Z"}
+{"start_utc": "2027-01-01T08:45:15Z", "start_epoch": 1798793115, "playlist_time": "3:45", "artist": "Yair Dalal", "title": "Dikklat Nour", "raw": "3:45\tYair Dalal\tDikklat Nour", "logged_utc": "2027-01-01T08:46:02Z"}
+{"start_utc": "2027-01-01T09:00:14Z", "start_epoch": 1798794014, "playlist_time": "4:00", "artist": "", "title": "Highest Frequncy", "raw": "4:00\tHighest Frequncy", "logged_utc": "2027-01-01T09:01:02Z"}
+{"start_utc": "2027-01-01T09:00:28Z", "start_epoch": 1798794028, "playlist_time": null, "artist": "4:00\tNakai", "title": "Island of Bows", "raw": "Island of Bows\tIsland of Bows", "logged_utc": "2027-01-01T09:01:02Z"}
