@@ -26926,5 +26926,16 @@
   "block_names": "Kol B'Ramah Sponsors | Mesivta D'Rakia",
   "items": "Kol B'Ramah Sponsors | Kol B'Ramah Sponsors | Mesivta D'Rakia | Mesivta D'Rakia | Mesivta D'Rakia",
   "next_item": "21:02\tWagensberg Rabbi Abba\tShemos - Your Will is My Command part 2"
+ },
+ {
+  "start_utc": "2027-01-01T03:01:16Z",
+  "start_et": "2026-12-31 22:01:16",
+  "hour_et": "2026-12-31 22:00",
+  "spots": 5,
+  "total_seconds": 222,
+  "spot_seconds": "36 35 50 64 37",
+  "block_names": "Mesivta D'Rakia | Kol B'Ramah Sponsors",
+  "items": "Mesivta D'Rakia | Kol B'Ramah Sponsors | Kol B'Ramah Sponsors | Mesivta D'Rakia | Mesivta D'Rakia",
+  "next_item": "Frand R. Yissocher - Sh'mos    Naming Babies"
  }
 ]
