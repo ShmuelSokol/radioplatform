@@ -27278,5 +27278,60 @@
   "block_names": "Weather Schedule Sponsors",
   "items": "Weather Schedule Sponsors | Weather Schedule Sponsors | Weather Schedule Sponsors | Weather Schedule Sponsors",
   "next_item": "Pliskin My Father My King - 38 Shema Yisroel"
+ },
+ {
+  "start_utc": "2027-01-01T17:07:03Z",
+  "start_et": "2027-01-01 12:07:03",
+  "hour_et": "2027-01-01 12:00",
+  "spots": 1,
+  "total_seconds": 4,
+  "spot_seconds": "4",
+  "block_names": "Weather Schedule Sponsors",
+  "items": "Weather Schedule Sponsors",
+  "next_item": "Glatstein - shemot   name yisroel  2018"
+ },
+ {
+  "start_utc": "2027-01-01T17:08:46Z",
+  "start_et": "2027-01-01 12:08:46",
+  "hour_et": "2027-01-01 12:00",
+  "spots": 2,
+  "total_seconds": 85,
+  "spot_seconds": "30 55",
+  "block_names": "Weather Schedule Sponsors",
+  "items": "Weather Schedule Sponsors | Weather Schedule Sponsors",
+  "next_item": "KEMPEH  SHABBOS - Kodesh"
+ },
+ {
+  "start_utc": "2027-01-01T17:30:17Z",
+  "start_et": "2027-01-01 12:30:17",
+  "hour_et": "2027-01-01 12:00",
+  "spots": 4,
+  "total_seconds": 201,
+  "spot_seconds": "74 30 66 31",
+  "block_names": "Kol B'Ramah Sponsors",
+  "items": "Kol B'Ramah Sponsors | Kol B'Ramah Sponsors | Kol B'Ramah Sponsors | Kol B'Ramah Sponsors",
+  "next_item": "JOEY 3 - Morocco Medley"
+ },
+ {
+  "start_utc": "2027-01-01T17:59:57Z",
+  "start_et": "2027-01-01 12:59:57",
+  "hour_et": "2027-01-01 12:00",
+  "spots": 3,
+  "total_seconds": 219,
+  "spot_seconds": "130 55 34",
+  "block_names": "Weather Schedule Sponsors",
+  "items": "Weather Schedule Sponsors | Weather Schedule Sponsors | Weather Schedule Sponsors",
+  "next_item": "Rabbi Leff Fund - 518 323 0376    ID 64848"
+ },
+ {
+  "start_utc": "2027-01-01T18:05:15Z",
+  "start_et": "2027-01-01 13:05:15",
+  "hour_et": "2027-01-01 13:00",
+  "spots": 1,
+  "total_seconds": 30,
+  "spot_seconds": "30",
+  "block_names": "Weather Schedule Sponsors",
+  "items": "Weather Schedule Sponsors",
+  "next_item": "Glatstein - shemot   name yisroel  2018"
  }
 ]
