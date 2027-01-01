@@ -27454,5 +27454,27 @@
   "block_names": "Weather Schedule Sponsors",
   "items": "Weather Schedule Sponsors",
   "next_item": "Glatstein R. Daniel - SHEMOS   CHASAM SOFER  TRIBES IN 3 PESUKIM"
+ },
+ {
+  "start_utc": "2027-01-01T21:08:50Z",
+  "start_et": "2027-01-01 16:08:50",
+  "hour_et": "2027-01-01 16:00",
+  "spots": 1,
+  "total_seconds": 54,
+  "spot_seconds": "54",
+  "block_names": "Weather Schedule Sponsors",
+  "items": "Weather Schedule Sponsors",
+  "next_item": "KEMPEH  SHABBOS - Ko Ribon"
+ },
+ {
+  "start_utc": "2027-01-01T21:17:57Z",
+  "start_et": "2027-01-01 16:17:57",
+  "hour_et": "2027-01-01 16:00",
+  "spots": 3,
+  "total_seconds": null,
+  "spot_seconds": "192 110 ?",
+  "block_names": "CANDLES AT 4:23",
+  "items": "CANDLES AT 4:23 | CANDLES AT 4:23 | CANDLES AT 4:23",
+  "next_item": ""
  }
 ]
