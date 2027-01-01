@@ -27102,5 +27102,27 @@
   "block_names": "Weather Sponsors",
   "items": "Weather Sponsors | Weather Sponsors | Weather Sponsors",
   "next_item": "Kosman R. Mishna - Yadayim 1b"
+ },
+ {
+  "start_utc": "2027-01-01T12:09:33Z",
+  "start_et": "2027-01-01 07:09:33",
+  "hour_et": "2027-01-01 07:00",
+  "spots": 1,
+  "total_seconds": 41,
+  "spot_seconds": "41",
+  "block_names": "Weather Sponsors",
+  "items": "Weather Sponsors",
+  "next_item": "Simply Tsfat  Fresh Air - L'cha Dodi"
+ },
+ {
+  "start_utc": "2027-01-01T12:59:58Z",
+  "start_et": "2027-01-01 07:59:58",
+  "hour_et": "2027-01-01 07:00",
+  "spots": 3,
+  "total_seconds": 216,
+  "spot_seconds": "129 55 32",
+  "block_names": "Weather Sponsors",
+  "items": "Weather Sponsors | Weather Sponsors | Weather Sponsors",
+  "next_item": "8:03\tGlatstein\tShovavim - A - Leap - Year 010124"
  }
 ]
