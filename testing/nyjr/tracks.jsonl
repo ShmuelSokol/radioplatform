@@ -14309,3 +14309,5 @@
 {"start_utc": "2027-01-01T04:03:27Z", "start_epoch": 1798776207, "playlist_time": "23:03", "artist": "", "title": "Mesivta D'Rakia", "raw": "23:03\tMesivta D'Rakia", "logged_utc": "2027-01-01T04:04:02Z"}
 {"start_utc": "2027-01-01T04:04:10Z", "start_epoch": 1798776250, "playlist_time": "23:04", "artist": "", "title": "Mesivta D'Rakia", "raw": "23:04\tMesivta D'Rakia", "logged_utc": "2027-01-01T04:05:02Z"}
 {"start_utc": "2027-01-01T04:04:23Z", "start_epoch": 1798776263, "playlist_time": "23:04", "artist": "Freedman R. Moshe A", "title": "SHEMOS 2027", "raw": "23:04\tFreedman R. Moshe A\tSHEMOS 2027", "logged_utc": "2027-01-01T04:05:02Z"}
+{"start_utc": "2027-01-01T04:32:45Z", "start_epoch": 1798777965, "playlist_time": "23:32", "artist": "", "title": "Mesivta D'Rakia", "raw": "23:32\tMesivta D'Rakia", "logged_utc": "2027-01-01T04:33:02Z"}
+{"start_utc": "2027-01-01T04:33:00Z", "start_epoch": 1798777980, "playlist_time": "23:33", "artist": "Glatstein R. Daniel", "title": "SHEMOS  Children of H'  R. Elchonan", "raw": "23:33\tGlatstein R. Daniel\tSHEMOS  Children of H'  R. Elchonan", "logged_utc": "2027-01-01T04:33:02Z"}
