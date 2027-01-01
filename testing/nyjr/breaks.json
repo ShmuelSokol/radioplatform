@@ -27360,11 +27360,66 @@
   "start_utc": "2027-01-01T19:03:01Z",
   "start_et": "2027-01-01 14:03:01",
   "hour_et": "2027-01-01 14:00",
+  "spots": 4,
+  "total_seconds": 301,
+  "spot_seconds": "88 124 56 33",
+  "block_names": "Weather Schedule Sponsors",
+  "items": "Weather Schedule Sponsors | Weather Schedule Sponsors | Weather Schedule Sponsors | Weather Schedule Sponsors",
+  "next_item": "Glatstein R. Daniel - SHEMOS   RASHBA  ACHARON AFTER RISHON"
+ },
+ {
+  "start_utc": "2027-01-01T19:10:48Z",
+  "start_et": "2027-01-01 14:10:48",
+  "hour_et": "2027-01-01 14:00",
+  "spots": 2,
+  "total_seconds": 84,
+  "spot_seconds": "30 54",
+  "block_names": "Weather Schedule Sponsors",
+  "items": "Weather Schedule Sponsors | Weather Schedule Sponsors",
+  "next_item": "14:12\tShabbas Hazak - Shalom Aleichem"
+ },
+ {
+  "start_utc": "2027-01-01T19:19:57Z",
+  "start_et": "2027-01-01 14:19:57",
+  "hour_et": "2027-01-01 14:00",
+  "spots": 1,
+  "total_seconds": 70,
+  "spot_seconds": "70",
+  "block_names": "Kol B'Ramah Sponsors",
+  "items": "Kol B'Ramah Sponsors",
+  "next_item": "Secret of Shabbas - Magen Avos"
+ },
+ {
+  "start_utc": "2027-01-01T19:29:57Z",
+  "start_et": "2027-01-01 14:29:57",
+  "hour_et": "2027-01-01 14:00",
+  "spots": 1,
+  "total_seconds": 81,
+  "spot_seconds": "81",
+  "block_names": "Kol B'Ramah Sponsors",
+  "items": "Kol B'Ramah Sponsors",
+  "next_item": "The Rebbe's Nigun  Williger - Yom Zeh Mechubad"
+ },
+ {
+  "start_utc": "2027-01-01T19:38:57Z",
+  "start_et": "2027-01-01 14:38:57",
+  "hour_et": "2027-01-01 14:00",
+  "spots": 1,
+  "total_seconds": 64,
+  "spot_seconds": "64",
+  "block_names": "Kol B'Ramah Sponsors",
+  "items": "Kol B'Ramah Sponsors",
+  "next_item": "Zevi Kaufman - Ki HaShem"
+ },
+ {
+  "start_utc": "2027-01-01T20:01:40Z",
+  "start_et": "2027-01-01 15:01:40",
+  "hour_et": "2027-01-01 15:00",
   "spots": 3,
-  "total_seconds": null,
-  "spot_seconds": "88 124 ?",
+  "total_seconds": 213,
+  "spot_seconds": "17 78 118",
   "block_names": "Weather Schedule Sponsors",
   "items": "Weather Schedule Sponsors | Weather Schedule Sponsors | Weather Schedule Sponsors",
-  "next_item": ""
+  "next_item": "DR DAVE INTRO - HOW BITACHON WORKS"
  }
 ]
