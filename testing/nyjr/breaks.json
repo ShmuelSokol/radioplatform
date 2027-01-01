@@ -26992,5 +26992,27 @@
   "block_names": "Highest Frequncy",
   "items": "Highest Frequncy",
   "next_item": "Secret of Shabbas - Ain Kamocha"
+ },
+ {
+  "start_utc": "2027-01-01T07:30:09Z",
+  "start_et": "2027-01-01 02:30:09",
+  "hour_et": "2027-01-01 02:00",
+  "spots": 1,
+  "total_seconds": 14,
+  "spot_seconds": "14",
+  "block_names": "Night Mix ID",
+  "items": "Night Mix ID",
+  "next_item": "L'Chaim Tisch 4 - Aishes Chayil"
+ },
+ {
+  "start_utc": "2027-01-01T08:02:05Z",
+  "start_et": "2027-01-01 03:02:05",
+  "hour_et": "2027-01-01 03:00",
+  "spots": 1,
+  "total_seconds": 14,
+  "spot_seconds": "14",
+  "block_names": "Highest Frequncy",
+  "items": "Highest Frequncy",
+  "next_item": "Aslan Rav - Segulah   Hafkeid Alav"
  }
 ]
