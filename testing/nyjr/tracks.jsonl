@@ -14383,3 +14383,11 @@
 {"start_utc": "2027-01-01T10:59:58Z", "start_epoch": 1798801198, "playlist_time": "6:00", "artist": "", "title": "Weather Sponsors", "raw": "6:00\tWeather Sponsors", "logged_utc": "2027-01-01T11:00:02Z"}
 {"start_utc": "2027-01-01T11:02:16Z", "start_epoch": 1798801336, "playlist_time": "6:02", "artist": "", "title": "Weather Sponsors", "raw": "6:02\tWeather Sponsors", "logged_utc": "2027-01-01T11:03:02Z"}
 {"start_utc": "2027-01-01T11:02:22Z", "start_epoch": 1798801342, "playlist_time": "6:02", "artist": "Sruly Bornstein", "title": "Temurah 12", "raw": "6:02\tSruly Bornstein\tTemurah 12", "logged_utc": "2027-01-01T11:03:02Z"}
+{"start_utc": "2027-01-01T11:46:51Z", "start_epoch": 1798804011, "playlist_time": "6:46", "artist": "", "title": "Weather Sponsors", "raw": "6:46\tWeather Sponsors", "logged_utc": "2027-01-01T11:47:02Z"}
+{"start_utc": "2027-01-01T11:46:56Z", "start_epoch": 1798804016, "playlist_time": null, "artist": "6:46\tShwekey  Shabbas\t10", "title": "13", "raw": "13", "logged_utc": "2027-01-01T11:47:02Z"}
+{"start_utc": "2027-01-01T11:54:39Z", "start_epoch": 1798804479, "playlist_time": null, "artist": "6:54\tShira Chadasha BC", "title": "Yishmichu", "raw": "Zeh L'Zeh\tYishmichu", "logged_utc": "2027-01-01T11:55:02Z"}
+{"start_utc": "2027-01-01T11:59:57Z", "start_epoch": 1798804797, "playlist_time": "6:59", "artist": "MI LI  TISHLER", "title": "Yogati", "raw": "6:59\tMI LI  TISHLER\tYogati", "logged_utc": "2027-01-01T12:00:02Z"}
+{"start_utc": "2027-01-01T12:02:50Z", "start_epoch": 1798804970, "playlist_time": "7:02", "artist": "", "title": "Weather Sponsors", "raw": "7:02\tWeather Sponsors", "logged_utc": "2027-01-01T12:03:02Z"}
+{"start_utc": "2027-01-01T12:03:01Z", "start_epoch": 1798804981, "playlist_time": "7:03", "artist": "", "title": "Weather Sponsors", "raw": "7:03\tWeather Sponsors", "logged_utc": "2027-01-01T12:03:02Z"}
+{"start_utc": "2027-01-01T12:04:59Z", "start_epoch": 1798805099, "playlist_time": "7:05", "artist": "", "title": "Weather Sponsors", "raw": "7:05\tWeather Sponsors", "logged_utc": "2027-01-01T12:05:02Z"}
+{"start_utc": "2027-01-01T12:05:07Z", "start_epoch": 1798805107, "playlist_time": "7:05", "artist": "Kosman R. Mishna", "title": "Yadayim 1b", "raw": "7:05\tKosman R. Mishna\tYadayim 1b", "logged_utc": "2027-01-01T12:06:02Z"}
