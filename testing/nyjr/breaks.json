@@ -27421,5 +27421,38 @@
   "block_names": "Weather Schedule Sponsors",
   "items": "Weather Schedule Sponsors | Weather Schedule Sponsors | Weather Schedule Sponsors",
   "next_item": "DR DAVE INTRO - HOW BITACHON WORKS"
+ },
+ {
+  "start_utc": "2027-01-01T20:07:29Z",
+  "start_et": "2027-01-01 15:07:29",
+  "hour_et": "2027-01-01 15:00",
+  "spots": 1,
+  "total_seconds": 19,
+  "spot_seconds": "19",
+  "block_names": "Weather Schedule Sponsors",
+  "items": "Weather Schedule Sponsors",
+  "next_item": "Glatstein R. Daniel - SHEMOS   THEY DIED RASHI POOR"
+ },
+ {
+  "start_utc": "2027-01-01T20:08:56Z",
+  "start_et": "2027-01-01 15:08:56",
+  "hour_et": "2027-01-01 15:00",
+  "spots": 1,
+  "total_seconds": 55,
+  "spot_seconds": "55",
+  "block_names": "Weather Schedule Sponsors",
+  "items": "Weather Schedule Sponsors",
+  "next_item": "Shimi Spitz - Ana Melech"
+ },
+ {
+  "start_utc": "2027-01-01T21:04:39Z",
+  "start_et": "2027-01-01 16:04:39",
+  "hour_et": "2027-01-01 16:00",
+  "spots": 1,
+  "total_seconds": 135,
+  "spot_seconds": "135",
+  "block_names": "Weather Schedule Sponsors",
+  "items": "Weather Schedule Sponsors",
+  "next_item": "Glatstein R. Daniel - SHEMOS   CHASAM SOFER  TRIBES IN 3 PESUKIM"
  }
 ]
