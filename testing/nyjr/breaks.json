@@ -27036,5 +27036,27 @@
   "block_names": "Highest Frequncy",
   "items": "Highest Frequncy",
   "next_item": "4:00\tNakai - Island of Bows"
+ },
+ {
+  "start_utc": "2027-01-01T09:34:58Z",
+  "start_et": "2027-01-01 04:34:58",
+  "hour_et": "2027-01-01 04:00",
+  "spots": 1,
+  "total_seconds": 14,
+  "spot_seconds": "14",
+  "block_names": "Night Mix ID",
+  "items": "Night Mix ID",
+  "next_item": "Uluru - Mulabulu"
+ },
+ {
+  "start_utc": "2027-01-01T10:00:06Z",
+  "start_et": "2027-01-01 05:00:06",
+  "hour_et": "2027-01-01 05:00",
+  "spots": 1,
+  "total_seconds": 14,
+  "spot_seconds": "14",
+  "block_names": "Highest Frequncy",
+  "items": "Highest Frequncy",
+  "next_item": "Call Of The Mountain - Bar Yochai"
  }
 ]
